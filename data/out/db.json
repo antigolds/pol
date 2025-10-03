@@ -1,0 +1,4400 @@
+{
+  "Q79969": {
+    "id": "Q79969",
+    "name": "Emma Goldman",
+    "parties": {},
+    "convictions": {
+      "Q79969-15DDCFC0-C6CC-43B8-9E89-14D31A5FAB40": {
+        "id": "Q79969-15DDCFC0-C6CC-43B8-9E89-14D31A5FAB40",
+        "label": "s\u00e9dition",
+        "sources": [],
+        "date": "1917-01-01T00:00:00Z"
+      }
+    },
+    "positions": []
+  },
+  "Q101410": {
+    "id": "Q101410",
+    "name": "Fran\u00e7ois Fillon",
+    "parties": {
+      "Q20012759": {
+        "id": "Q20012759",
+        "label": "Les R\u00e9publicains"
+      }
+    },
+    "convictions": {
+      "Q101410-f88f3353-4210-5177-787c-259c129976a1": {
+        "id": "Q101410-f88f3353-4210-5177-787c-259c129976a1",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.mediapart.fr/journal/france/170625/pas-de-prison-ferme-l-addition-finale-est-allegee-pour-francois-fillon"
+        ],
+        "date": "2025-06-17T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q63155011",
+        "label": "pr\u00e9sident du conseil r\u00e9gional des Pays de la Loire",
+        "start": "1998-03-20T00:00:00Z",
+        "end": "2002-05-16T00:00:00Z"
+      },
+      {
+        "id": "Q1587677",
+        "label": "Premier ministre fran\u00e7ais",
+        "start": "2007-05-17T00:00:00Z",
+        "end": "2012-05-16T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-06-23T00:00:00Z",
+        "end": "1993-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q30461",
+        "label": "pr\u00e9sident ou pr\u00e9sidente",
+        "start": "2001-04-19T00:00:00Z",
+        "end": "2012-09-12T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1997-06-12T00:00:00Z",
+        "end": "2002-06-07T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2007-06-20T00:00:00Z",
+        "end": "2007-07-19T00:00:00Z"
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": "1981-01-01T00:00:00Z",
+        "end": "1998-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q14828018",
+        "label": "s\u00e9nateur ou s\u00e9natrice de la Cinqui\u00e8me R\u00e9publique",
+        "start": "2004-09-26T00:00:00Z",
+        "end": "2004-11-01T00:00:00Z"
+      },
+      {
+        "id": "Q61291513",
+        "label": "conseiller r\u00e9gional des Pays de la Loire",
+        "start": "1998-01-01T00:00:00Z",
+        "end": "2007-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2002-06-19T00:00:00Z",
+        "end": "2002-07-19T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1986-04-02T00:00:00Z",
+        "end": "1988-05-14T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2012-06-20T00:00:00Z",
+        "end": "2017-06-20T00:00:00Z"
+      },
+      {
+        "id": "Q4657217",
+        "label": "conseiller",
+        "start": "2001-01-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q2726949",
+        "label": "minist\u00e8re de l'Enseignement sup\u00e9rieur et de la Recherche",
+        "start": "1993-01-01T00:00:00Z",
+        "end": "1995-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q16059954",
+        "label": "ministre de l'\u00c9ducation nationale en France",
+        "start": "2004-03-31T00:00:00Z",
+        "end": "2005-06-02T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1993-04-02T00:00:00Z",
+        "end": "1993-05-01T00:00:00Z"
+      },
+      {
+        "id": "Q1408517",
+        "label": "minist\u00e8re du Travail et de l'Emploi",
+        "start": "2002-03-07T00:00:00Z",
+        "end": "2004-03-31T00:00:00Z"
+      },
+      {
+        "id": "Q14828018",
+        "label": "s\u00e9nateur ou s\u00e9natrice de la Cinqui\u00e8me R\u00e9publique",
+        "start": "2005-09-18T00:00:00Z",
+        "end": "2007-06-17T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1981-07-02T00:00:00Z",
+        "end": "1986-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q62291867",
+        "label": "maire de Sabl\u00e9-sur-Sarthe",
+        "start": "1983-01-01T00:00:00Z",
+        "end": "2001-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q42178",
+        "label": "vice-pr\u00e9sident",
+        "start": "1985-01-01T00:00:00Z",
+        "end": "1992-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q65494714",
+        "label": "repr\u00e9sentant \u00e0 l'Assembl\u00e9e parlementaire du Conseil de l'Europe",
+        "start": "1988-11-17T00:00:00Z",
+        "end": "1991-09-25T00:00:00Z"
+      },
+      {
+        "id": "Q65494724",
+        "label": "suppl\u00e9ant de l'Assembl\u00e9e parlementaire du Conseil de l'Europe",
+        "start": "1997-06-23T00:00:00Z",
+        "end": "1998-01-26T00:00:00Z"
+      }
+    ]
+  },
+  "Q162708": {
+    "id": "Q162708",
+    "name": "Jean-Bedel Bokassa",
+    "parties": {
+      "Q1951132": {
+        "id": "Q1951132",
+        "label": "Mouvement d'\u00e9volution sociale de l'Afrique noire"
+      }
+    },
+    "convictions": {
+      "Q162708-d3f84a86-4ddd-cfa4-bdbd-a24edac55746": {
+        "id": "Q162708-d3f84a86-4ddd-cfa4-bdbd-a24edac55746",
+        "label": "d\u00e9tournement de fonds",
+        "sources": [],
+        "date": "1980-12-01T00:00:00Z"
+      },
+      "Q162708-2657a7b8-4287-24ba-ba33-48adebc6fc7b": {
+        "id": "Q162708-2657a7b8-4287-24ba-ba33-48adebc6fc7b",
+        "label": "trahison",
+        "sources": [],
+        "date": "1980-12-01T00:00:00Z"
+      },
+      "Q162708-085A6ECA-434E-4758-A4EE-ED8218491517": {
+        "id": "Q162708-085A6ECA-434E-4758-A4EE-ED8218491517",
+        "label": "meurtre",
+        "sources": [],
+        "date": "1980-12-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q2350808",
+        "label": "pr\u00e9sident \u00e0 vie",
+        "start": "1972-03-04T00:00:00Z",
+        "end": "1976-12-04T00:00:00Z"
+      },
+      {
+        "id": "Q4200342",
+        "label": "empereur de Centrafrique",
+        "start": "1976-12-04T00:00:00Z",
+        "end": "1979-09-21T00:00:00Z"
+      },
+      {
+        "id": "Q15710848",
+        "label": "pr\u00e9sident de la R\u00e9publique centrafricaine",
+        "start": "1966-01-01T00:00:00Z",
+        "end": "1979-09-21T00:00:00Z"
+      }
+    ]
+  },
+  "Q204975": {
+    "id": "Q204975",
+    "name": "Gaspard II de Coligny",
+    "parties": {},
+    "convictions": {
+      "Q204975-22f16786-437b-2eb0-a632-3d8909edf82a": {
+        "id": "Q204975-22f16786-437b-2eb0-a632-3d8909edf82a",
+        "label": "haute trahison",
+        "sources": [],
+        "date": "1562-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q109315254",
+        "label": "Gouverneur",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "Q215569": {
+    "id": "Q215569",
+    "name": "Alain Jupp\u00e9",
+    "parties": {
+      "Q20012759": {
+        "id": "Q20012759",
+        "label": "Les R\u00e9publicains"
+      },
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q215569-7f8552a3-4749-0c2e-50e6-03b9c5000bd3": {
+        "id": "Q215569-7f8552a3-4749-0c2e-50e6-03b9c5000bd3",
+        "label": "prise ill\u00e9gale d'int\u00e9r\u00eats",
+        "sources": [
+          "https://www.nouvelobs.com/societe/20041201.OBS2715/juppe-condamne-en-appela-un-an-d-ineligibilite.html"
+        ],
+        "date": "2004-12-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1986-04-02T00:00:00Z",
+        "end": "1986-04-02T00:00:00Z"
+      },
+      {
+        "id": "Q27898073",
+        "label": "maire de Bordeaux",
+        "start": "1995-06-19T00:00:00Z",
+        "end": "2004-12-13T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1997-06-12T00:00:00Z",
+        "end": "2002-06-18T00:00:00Z"
+      },
+      {
+        "id": "Q27898073",
+        "label": "maire de Bordeaux",
+        "start": "2006-10-08T00:00:00Z",
+        "end": "2019-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "1984-07-24T00:00:00Z",
+        "end": "1986-03-20T00:00:00Z"
+      },
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2002-06-19T00:00:00Z",
+        "end": "2004-09-30T00:00:00Z"
+      },
+      {
+        "id": "Q26268315",
+        "label": "membre du Conseil constitutionnel",
+        "start": "2019-02-21T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q20203208",
+        "label": "ministre des Affaires \u00e9trang\u00e8res",
+        "start": "1993-03-29T00:00:00Z",
+        "end": "1995-05-17T00:00:00Z"
+      },
+      {
+        "id": "Q20203208",
+        "label": "ministre des Affaires \u00e9trang\u00e8res",
+        "start": "2011-02-27T00:00:00Z",
+        "end": "2012-05-15T00:00:00Z"
+      },
+      {
+        "id": "Q1587677",
+        "label": "Premier ministre fran\u00e7ais",
+        "start": "1995-05-17T00:00:00Z",
+        "end": "1997-06-02T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-06-23T00:00:00Z",
+        "end": "1993-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1993-04-02T00:00:00Z",
+        "end": "1993-05-01T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "1989-07-25T00:00:00Z",
+        "end": "1989-10-15T00:00:00Z"
+      }
+    ]
+  },
+  "Q288477": {
+    "id": "Q288477",
+    "name": "\u00c9ric Zemmour",
+    "parties": {
+      "Q109932430": {
+        "id": "Q109932430",
+        "label": "Reconqu\u00eate"
+      }
+    },
+    "convictions": {
+      "Q288477-f2bde010-4c5f-4acf-d6ca-12783f286857": {
+        "id": "Q288477-f2bde010-4c5f-4acf-d6ca-12783f286857",
+        "label": "incitation \u00e0 la haine raciale",
+        "sources": [
+          "https://www.lexpress.fr/actualite/societe/justice/propos-anti-musulmans-eric-zemmour-definitivement-condamne_2098508.html",
+          "https://www.lemonde.fr/societe/article/2019/09/20/eric-zemmour-definitivement-condamne-pour-provocation-a-la-haine-raciale_6012389_3224.html"
+        ],
+        "date": "2018-05-03T00:00:00Z"
+      },
+      "Q288477-e31faba5-44db-aaa2-05ea-98eb1a06008f": {
+        "id": "Q288477-e31faba5-44db-aaa2-05ea-98eb1a06008f",
+        "label": "incitation \u00e0 la haine raciale",
+        "sources": [
+          "https://www.lepoint.fr/societe/eric-zemmour-condamne-pour-provocation-a-la-discrimination-raciale-18-02-2011-1296980_23.php"
+        ],
+        "date": "2011-02-18T00:00:00Z"
+      },
+      "Q288477-d67a3ce2-4cf6-97b7-9d44-01b9dc060383": {
+        "id": "Q288477-d67a3ce2-4cf6-97b7-9d44-01b9dc060383",
+        "label": "incitation \u00e0 la haine raciale",
+        "sources": [
+          "https://www.lemonde.fr/politique/article/2022/01/17/eric-zemmour-condamne-a-10-000-euros-d-amende-pour-provocation-a-la-haine-raciale_6109814_823448.html"
+        ],
+        "date": "2022-01-17T00:00:00Z"
+      },
+      "Q288477-67113a22-4860-6708-2d45-15c5584917d4": {
+        "id": "Q288477-67113a22-4860-6708-2d45-15c5584917d4",
+        "label": "injure",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2024/03/28/eric-zemmour-condamne-en-appel-pour-avoir-qualifie-le-prenom-d-hapsatou-sy-d-insulte-a-la-france_6224675_3224.html",
+          "https://www.humanite.fr/politique/eric-zemmour/affaire-du-prenom-dhapsatou-sy-zemmour-a-nouveau-condamne-pour-racisme",
+          "https://www.francetvinfo.fr/politique/eric-zemmour/eric-zemmour-condamne-a-4-000-euros-d-amende-pour-injure-raciste-envers-hapsatou-sy_5598524.html"
+        ],
+        "date": "2024-03-28T00:00:00Z"
+      },
+      "Q288477-ca60c2b5-45cb-3252-1d9d-4ed2b00a72d5": {
+        "id": "Q288477-ca60c2b5-45cb-3252-1d9d-4ed2b00a72d5",
+        "label": "incitation \u00e0 la haine raciale",
+        "sources": [
+          "https://www.ouest-france.fr/politique/eric-zemmour/eric-zemmour-condamne-a-15-000-euros-damende-pour-injures-publiques-et-provocation-a-la-haine-raciale-22fd62fe-d194-11ee-89c0-6cefac77e04a",
+          "https://www.humanite.fr/politique/eric-zemmour/racisme-eric-zemmour-condamne-pour-la-deuxieme-fois-en-deux-semaines"
+        ],
+        "date": "2024-02-22T00:00:00Z"
+      },
+      "Q288477-e4200e34-48e8-f5e7-ef12-c0c70499bef1": {
+        "id": "Q288477-e4200e34-48e8-f5e7-ef12-c0c70499bef1",
+        "label": "injure",
+        "sources": [
+          "https://www.ouest-france.fr/politique/eric-zemmour/eric-zemmour-condamne-a-15-000-euros-damende-pour-injures-publiques-et-provocation-a-la-haine-raciale-22fd62fe-d194-11ee-89c0-6cefac77e04a",
+          "https://www.humanite.fr/politique/eric-zemmour/racisme-eric-zemmour-condamne-pour-la-deuxieme-fois-en-deux-semaines"
+        ],
+        "date": "2024-02-22T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q1255921",
+        "label": "pr\u00e9sident ou pr\u00e9sidente",
+        "start": "2021-12-05T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q327009": {
+    "id": "Q327009",
+    "name": "Maurice Papon",
+    "parties": {
+      "Q1904825": {
+        "id": "Q1904825",
+        "label": "Union des d\u00e9mocrates pour la R\u00e9publique"
+      },
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      }
+    },
+    "convictions": {
+      "Q327009-FB42A182-981E-4D33-88E8-BF00A6CE5FE6": {
+        "id": "Q327009-FB42A182-981E-4D33-88E8-BF00A6CE5FE6",
+        "label": "crime contre l'humanit\u00e9",
+        "sources": [],
+        "date": "1998-04-02T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q16773102",
+        "label": "pr\u00e9fet de police de Paris",
+        "start": "1958-03-15T00:00:00Z",
+        "end": "1966-12-26T00:00:00Z"
+      },
+      {
+        "id": "Q75689612",
+        "label": "pr\u00e9fet de Constantine",
+        "start": "1956-05-01T00:00:00Z",
+        "end": "1958-03-01T00:00:00Z"
+      },
+      {
+        "id": "Q60978261",
+        "label": "d\u00e9put\u00e9 du Cher",
+        "start": "1973-04-02T00:00:00Z",
+        "end": "1978-04-02T00:00:00Z"
+      },
+      {
+        "id": "Q60978261",
+        "label": "d\u00e9put\u00e9 du Cher",
+        "start": "1968-07-11T00:00:00Z",
+        "end": "1973-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q64988695",
+        "label": "pr\u00e9fet des Landes",
+        "start": "1944-01-01T00:00:00Z",
+        "end": "1944-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q64825704",
+        "label": "maire de Saint-Amand-Montrond",
+        "start": "1971-01-01T00:00:00Z",
+        "end": "1983-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q83307",
+        "label": "ministre",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q68275234",
+        "label": "pr\u00e9fet de Corse",
+        "start": "1947-01-01T00:00:00Z",
+        "end": "1949-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q60978261",
+        "label": "d\u00e9put\u00e9 du Cher",
+        "start": "1978-04-03T00:00:00Z",
+        "end": "1978-05-05T00:00:00Z"
+      },
+      {
+        "id": "Q75689612",
+        "label": "pr\u00e9fet de Constantine",
+        "start": "1949-09-01T00:00:00Z",
+        "end": "1951-10-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q345408": {
+    "id": "Q345408",
+    "name": "Maurice Thorez",
+    "parties": {
+      "Q1332068": {
+        "id": "Q1332068",
+        "label": "Section fran\u00e7aise de l'Internationale ouvri\u00e8re"
+      },
+      "Q192821": {
+        "id": "Q192821",
+        "label": "Parti communiste fran\u00e7ais"
+      }
+    },
+    "convictions": {
+      "Q345408-a267aba2-4eb9-9f6c-c285-148a5aa57f51": {
+        "id": "Q345408-a267aba2-4eb9-9f6c-c285-148a5aa57f51",
+        "label": "d\u00e9sertion",
+        "sources": [
+          "https://www.lhistoire.fr/le-jour-o%C3%B9-thorez-d%C3%A9sert%C3%A9",
+          "https://lemiroirdunord.fr/2022/11/28/la-face-sombre-de-maurice-thorez-futur-depute-et-ministre-communiste/"
+        ],
+        "date": "1939-10-03T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1962-12-06T00:00:00Z",
+        "end": "1964-07-11T00:00:00Z"
+      },
+      {
+        "id": "Q877955",
+        "label": "vice-premier ministre",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1958-12-09T00:00:00Z",
+        "end": "1962-10-09T00:00:00Z"
+      }
+    ]
+  },
+  "Q431802": {
+    "id": "Q431802",
+    "name": "Jacques Benoist-M\u00e9chin",
+    "parties": {
+      "Q2498858": {
+        "id": "Q2498858",
+        "label": "Parti populaire fran\u00e7ais"
+      }
+    },
+    "convictions": {
+      "Q431802-acce35b9-4832-39d5-f535-57ea506dded4": {
+        "id": "Q431802-acce35b9-4832-39d5-f535-57ea506dded4",
+        "label": "intelligence avec l'ennemi",
+        "sources": [
+          "http://excerpts.numilog.com/books/9782226021960.pdf"
+        ],
+        "date": "1947-06-06T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q30461",
+        "label": "pr\u00e9sident ou pr\u00e9sidente",
+        "start": "1976-01-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q528581": {
+    "id": "Q528581",
+    "name": "Claude Gu\u00e9ant",
+    "parties": {
+      "Q20012759": {
+        "id": "Q20012759",
+        "label": "Les R\u00e9publicains"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q528581-f8667fb0-4c4c-21b2-d58a-3375bf64110d": {
+        "id": "Q528581-f8667fb0-4c4c-21b2-d58a-3375bf64110d",
+        "label": "favoritisme",
+        "sources": [
+          "https://www.nouvelobs.com/justice/20220121.OBS53516/sondages-de-l-elysee-claude-gueant-condamne-a-huit-mois-de-prison-ferme.html"
+        ],
+        "date": "2022-01-01T00:00:00Z"
+      },
+      "Q528581-300af67d-6b13-4b0f-a194-8b1fe03812f0": {
+        "id": "Q528581-300af67d-6b13-4b0f-a194-8b1fe03812f0",
+        "label": "d\u00e9tournement de fonds",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2021/12/13/claude-gueant-incarcere-en-application-de-sa-peine-dans-l-affaire-des-primes-en-liquide-du-ministere-de-l-interieur_6105846_3224.html"
+        ],
+        "date": "2017-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q17618208",
+        "label": "secr\u00e9taire g\u00e9n\u00e9ral de la pr\u00e9sidence de la R\u00e9publique",
+        "start": "2007-05-16T00:00:00Z",
+        "end": "2011-02-27T00:00:00Z"
+      },
+      {
+        "id": "Q76452768",
+        "label": "secr\u00e9taire g\u00e9n\u00e9ral de la pr\u00e9fecture de l'H\u00e9rault",
+        "start": "1985-01-01T00:00:00Z",
+        "end": "1986-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q66485969",
+        "label": "pr\u00e9fet du Doubs",
+        "start": "1998-01-22T00:00:00Z",
+        "end": "2000-06-21T00:00:00Z"
+      },
+      {
+        "id": "Q59289676",
+        "label": "directeur de cabinet du ministre de l'Int\u00e9rieur",
+        "start": "2005-06-09T00:00:00Z",
+        "end": "2007-01-15T00:00:00Z"
+      },
+      {
+        "id": "Q62694838",
+        "label": "pr\u00e9fet d'Ille-et-Vilaine",
+        "start": "2000-06-21T00:00:00Z",
+        "end": "2002-05-17T00:00:00Z"
+      },
+      {
+        "id": "Q20203006",
+        "label": "ministre de l'Int\u00e9rieur",
+        "start": "2011-02-27T00:00:00Z",
+        "end": "2012-05-10T00:00:00Z"
+      },
+      {
+        "id": "Q59289676",
+        "label": "directeur de cabinet du ministre de l'Int\u00e9rieur",
+        "start": "2002-05-16T00:00:00Z",
+        "end": "2004-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q7246152",
+        "label": "directeur de cabinet",
+        "start": "2004-01-01T00:00:00Z",
+        "end": "2004-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q39177822",
+        "label": "directeur g\u00e9n\u00e9ral de la Police nationale",
+        "start": "1994-09-06T00:00:00Z",
+        "end": "1998-01-22T00:00:00Z"
+      },
+      {
+        "id": "Q63052079",
+        "label": "pr\u00e9fet des Hautes-Alpes",
+        "start": "1991-07-31T00:00:00Z",
+        "end": "1993-04-05T00:00:00Z"
+      },
+      {
+        "id": "Q73896776",
+        "label": "secr\u00e9taire g\u00e9n\u00e9ral de la pr\u00e9fecture des Hauts-de-Seine",
+        "start": "1986-01-01T00:00:00Z",
+        "end": "1991-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q551744": {
+    "id": "Q551744",
+    "name": "Jean Richepin",
+    "parties": {},
+    "convictions": {
+      "Q551744-9a9952ee-4cf0-09dd-5521-8eb49aa9ca38": {
+        "id": "Q551744-9a9952ee-4cf0-09dd-5521-8eb49aa9ca38",
+        "label": "outrage aux bonnes m\u0153urs",
+        "sources": [],
+        "date": "1876-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q70495940",
+        "label": "fauteuil 2 de l'Acad\u00e9mie fran\u00e7aise",
+        "start": "1908-03-05T00:00:00Z",
+        "end": "1926-12-12T00:00:00Z"
+      },
+      {
+        "id": "Q62083748",
+        "label": "maire de Montchauvet",
+        "start": "1912-05-19T00:00:00Z",
+        "end": "1919-12-07T00:00:00Z"
+      }
+    ]
+  },
+  "Q558269": {
+    "id": "Q558269",
+    "name": "Yann Goulet",
+    "parties": {
+      "Q3141006": {
+        "id": "Q3141006",
+        "label": "Parti national breton"
+      }
+    },
+    "convictions": {
+      "Q558269-2cbb9aa3-48d4-8dcf-e832-777bc70dc725": {
+        "id": "Q558269-2cbb9aa3-48d4-8dcf-e832-777bc70dc725",
+        "label": "crime",
+        "sources": [
+          "http://www.liberation.fr/france/1999/08/26/mort-de-yann-goulet-l-allie-breton-de-hitler-il-etait-en-irlande-depuis-la-fin-de-la-guerre_280602"
+        ],
+        "date": "1947-01-01T00:00:00Z"
+      }
+    },
+    "positions": []
+  },
+  "Q703281": {
+    "id": "Q703281",
+    "name": "Joseph Darnand",
+    "parties": {
+      "Q2498858": {
+        "id": "Q2498858",
+        "label": "Parti populaire fran\u00e7ais"
+      },
+      "Q49629": {
+        "id": "Q49629",
+        "label": "Action fran\u00e7aise"
+      }
+    },
+    "convictions": {
+      "Q703281-bfb3e233-411f-bf81-d81d-0cecc367bd42": {
+        "id": "Q703281-bfb3e233-411f-bf81-d81d-0cecc367bd42",
+        "label": "trahison",
+        "sources": [],
+        "date": "1945-10-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q17578116",
+        "label": "ministre de l'Int\u00e9rieur",
+        "start": "1944-06-14T00:00:00Z",
+        "end": "1944-08-19T00:00:00Z"
+      }
+    ]
+  },
+  "Q709672": {
+    "id": "Q709672",
+    "name": "Louis Rossel",
+    "parties": {},
+    "convictions": {
+      "Q709672-94526818-3342-4962-891A-DEB86CF3DA0F": {
+        "id": "Q709672-94526818-3342-4962-891A-DEB86CF3DA0F",
+        "label": "meurtre",
+        "sources": [
+          "http://cewamale.free.fr/Geneami/condamnations.html"
+        ],
+        "date": "1887-03-14T00:00:00Z"
+      }
+    },
+    "positions": []
+  },
+  "Q945181": {
+    "id": "Q945181",
+    "name": "Patrick Balkany",
+    "parties": {
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q945181-d33b7ebd-45a7-2ea3-f41c-89f7dc42b79d": {
+        "id": "Q945181-d33b7ebd-45a7-2ea3-f41c-89f7dc42b79d",
+        "label": "prise ill\u00e9gale d'int\u00e9r\u00eats",
+        "sources": [
+          "http://www.capital.fr/enquetes/hommes-et-affaires/les-petits-secrets-de-patrick-balkany-945613",
+          "http://www.conseil-etat.fr/Actualites/Communiques/Pourvoi-M.-Balkany"
+        ],
+        "date": "1996-05-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62586436",
+        "label": "maire de Levallois-Perret",
+        "start": "1983-03-14T00:00:00Z",
+        "end": "1995-06-18T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-06-23T00:00:00Z",
+        "end": "1993-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2012-06-20T00:00:00Z",
+        "end": "2017-06-20T00:00:00Z"
+      },
+      {
+        "id": "Q62586436",
+        "label": "maire de Levallois-Perret",
+        "start": "2001-03-18T00:00:00Z",
+        "end": "2020-03-06T00:00:00Z"
+      },
+      {
+        "id": "Q65494578",
+        "label": "conseiller municipal de Levallois-Perret",
+        "start": "2014-03-23T00:00:00Z",
+        "end": "2020-05-17T00:00:00Z"
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": "1982-01-01T00:00:00Z",
+        "end": "1988-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2002-06-19T00:00:00Z",
+        "end": "2007-06-19T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2007-06-20T00:00:00Z",
+        "end": "2012-06-19T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1993-04-02T00:00:00Z",
+        "end": "1997-04-21T00:00:00Z"
+      }
+    ]
+  },
+  "Q981270": {
+    "id": "Q981270",
+    "name": "Serge Dassault",
+    "parties": {
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q981270-44825e48-45d7-16c4-e458-7cf966d6ea31": {
+        "id": "Q981270-44825e48-45d7-16c4-e458-7cf966d6ea31",
+        "label": "corruption",
+        "sources": [
+          "https://www.humanite.fr/node/198051"
+        ],
+        "date": "1998-12-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q14828018",
+        "label": "s\u00e9nateur ou s\u00e9natrice de la Cinqui\u00e8me R\u00e9publique",
+        "start": "2004-10-01T00:00:00Z",
+        "end": "2017-10-01T00:00:00Z"
+      },
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": "1986-03-21T00:00:00Z",
+        "end": "1995-06-23T00:00:00Z"
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": "1988-10-07T00:00:00Z",
+        "end": "2004-10-01T00:00:00Z"
+      },
+      {
+        "id": "Q62272574",
+        "label": "maire de Corbeil-Essonnes",
+        "start": "1995-06-24T00:00:00Z",
+        "end": "2009-06-08T00:00:00Z"
+      }
+    ]
+  },
+  "Q1097072": {
+    "id": "Q1097072",
+    "name": "Claude Pradille",
+    "parties": {
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q1097072-f15827af-4d5b-642f-1bd7-c5e64ae019cb": {
+        "id": "Q1097072-f15827af-4d5b-642f-1bd7-c5e64ae019cb",
+        "label": "corruption",
+        "sources": [
+          "https://france3-regions.francetvinfo.fr/occitanie/gard/nimes/nimes-claude-pradille-ancien-senateur-maire-sauve-condamne-deux-ans-ferme-appel-1608503.html"
+        ],
+        "date": "1995-07-01T00:00:00Z"
+      },
+      "Q1097072-0bab9112-497e-a753-5da7-aeac9167be72": {
+        "id": "Q1097072-0bab9112-497e-a753-5da7-aeac9167be72",
+        "label": "subornation de t\u00e9moin",
+        "sources": [
+          "https://france3-regions.francetvinfo.fr/occitanie/gard/nimes/nimes-claude-pradille-ancien-senateur-maire-sauve-condamne-deux-ans-ferme-appel-1608503.html"
+        ],
+        "date": "1995-07-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q14828018",
+        "label": "s\u00e9nateur ou s\u00e9natrice de la Cinqui\u00e8me R\u00e9publique",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": "1970-01-01T00:00:00Z",
+        "end": "1997-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q62586832",
+        "label": "maire de Sauve",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "Q1103356": {
+    "id": "Q1103356",
+    "name": "Sylvie Andrieux",
+    "parties": {
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q1103356-b5c2b732-6be4-454d-b96f-c3daf3993b07": {
+        "id": "Q1103356-b5c2b732-6be4-454d-b96f-c3daf3993b07",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.lefigaro.fr/flash-actu/2014/09/23/97001-20140923FILWWW00072-la-deputee-sylvie-andrieux-condamnee-en-appel-a-4-ans-de-prison-dont-3-avec-sursis.php",
+          "https://www.lemonde.fr/politique/article/2016/11/09/marseille-la-deputee-sylvie-andrieux-definitivement-condamnee-a-un-an-de-prison-ferme_5028494_823448.html"
+        ],
+        "date": "2014-09-23T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2007-06-20T00:00:00Z",
+        "end": "2012-06-19T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2012-06-20T00:00:00Z",
+        "end": "2016-12-08T00:00:00Z"
+      },
+      {
+        "id": "Q16886136",
+        "label": "conseiller r\u00e9gional",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1997-06-12T00:00:00Z",
+        "end": "2002-06-18T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2002-06-19T00:00:00Z",
+        "end": "2007-06-19T00:00:00Z"
+      }
+    ]
+  },
+  "Q1394083": {
+    "id": "Q1394083",
+    "name": "Fran\u00e7ois L\u00e9otard",
+    "parties": {
+      "Q3366676": {
+        "id": "Q3366676",
+        "label": "Parti r\u00e9publicain"
+      },
+      "Q827415": {
+        "id": "Q827415",
+        "label": "Union pour la d\u00e9mocratie fran\u00e7aise"
+      }
+    },
+    "convictions": {
+      "Q1394083-c1334025-4d28-8107-347f-e1f67e2e1531": {
+        "id": "Q1394083-c1334025-4d28-8107-347f-e1f67e2e1531",
+        "label": "complicit\u00e9",
+        "sources": [
+          "https://www.franceinfo.fr/politique/affaire/affaire-karachi/affaire-karachi-edouard-balladur-relaxe-et-francois-leotard-son-ex-ministre-de-la-defense-condamne-a-2-ans-de-prison-avec-sursis-et-100-000-euros-d-amende_4319643.html"
+        ],
+        "date": "2021-03-04T00:00:00Z"
+      },
+      "Q1394083-bf51d874-481f-89d9-8fea-325ce5e21d8a": {
+        "id": "Q1394083-bf51d874-481f-89d9-8fea-325ce5e21d8a",
+        "label": "outrage \u00e0 agent public",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2013/05/30/francois-leotard-condamne-pour-outrage_3421347_3224.html"
+        ],
+        "date": "2013-05-30T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62587193",
+        "label": "maire de Fr\u00e9jus",
+        "start": "1977-03-25T00:00:00Z",
+        "end": "1997-08-08T00:00:00Z"
+      },
+      {
+        "id": "Q12436652",
+        "label": "ministre de la Culture",
+        "start": "1986-03-20T00:00:00Z",
+        "end": "1988-05-10T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1997-06-12T00:00:00Z",
+        "end": "2001-12-27T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-06-23T00:00:00Z",
+        "end": "1992-07-01T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1978-04-03T00:00:00Z",
+        "end": "1981-05-22T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q52319034",
+        "label": "conseiller r\u00e9gional de Provence-Alpes-C\u00f4te d'Azur",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1993-04-02T00:00:00Z",
+        "end": "1993-05-02T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1981-07-02T00:00:00Z",
+        "end": "1986-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "Q2067897": {
+    "id": "Q2067897",
+    "name": "Jean-Paul Huchon",
+    "parties": {
+      "Q862828": {
+        "id": "Q862828",
+        "label": "Parti socialiste unifi\u00e9"
+      },
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q2067897-d7c193f9-47ab-1b2f-15ad-5cbe8681fbaf": {
+        "id": "Q2067897-d7c193f9-47ab-1b2f-15ad-5cbe8681fbaf",
+        "label": "prise ill\u00e9gale d'int\u00e9r\u00eats",
+        "sources": [
+          "http://tempsreel.nouvelobs.com/politique/20070116.OBS7190/dix-mois-requis-contre-jean-paul-huchon.html"
+        ],
+        "date": "2004-11-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q107398425",
+        "label": "pr\u00e9sident du conseil r\u00e9gional d'\u00cele-de-France",
+        "start": "1998-03-23T00:00:00Z",
+        "end": "2015-12-18T00:00:00Z"
+      },
+      {
+        "id": "Q61958668",
+        "label": "maire de Conflans-Sainte-Honorine",
+        "start": "1994-07-19T00:00:00Z",
+        "end": "2001-03-18T00:00:00Z"
+      },
+      {
+        "id": "Q61958668",
+        "label": "maire de Conflans-Sainte-Honorine",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "Q2401871": {
+    "id": "Q2401871",
+    "name": "Alain Carignon",
+    "parties": {
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q2401871-b6fe2d93-466b-034b-a388-8b377dd551b0": {
+        "id": "Q2401871-b6fe2d93-466b-034b-a388-8b377dd551b0",
+        "label": "subornation de t\u00e9moin",
+        "sources": [
+          "https://www.lemonde.fr/archives/article/1996/07/11/alain-carignon-a-ete-condamne-a-quatre-ans-de-prison-ferme_3724989_1819218.html"
+        ],
+        "date": "1996-07-01T00:00:00Z"
+      },
+      "Q2401871-95c42d4b-489d-38ca-e94d-4a042c50643e": {
+        "id": "Q2401871-95c42d4b-489d-38ca-e94d-4a042c50643e",
+        "label": "abus de biens sociaux",
+        "sources": [
+          "https://www.lemonde.fr/archives/article/1996/07/11/alain-carignon-a-ete-condamne-a-quatre-ans-de-prison-ferme_3724989_1819218.html"
+        ],
+        "date": "1996-07-01T00:00:00Z"
+      },
+      "Q2401871-2a5fc395-6db8-4ecc-80cd-b80288c705b7": {
+        "id": "Q2401871-2a5fc395-6db8-4ecc-80cd-b80288c705b7",
+        "label": "corruption",
+        "sources": [],
+        "date": "1996-07-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-06-23T00:00:00Z",
+        "end": "1988-11-02T00:00:00Z"
+      },
+      {
+        "id": "Q62116884",
+        "label": "maire de Grenoble",
+        "start": "1983-03-18T00:00:00Z",
+        "end": "1995-06-19T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1986-04-02T00:00:00Z",
+        "end": "1986-04-02T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1993-04-02T00:00:00Z",
+        "end": "1993-05-01T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "1984-07-24T00:00:00Z",
+        "end": "1986-03-20T00:00:00Z"
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "Q2825837": {
+    "id": "Q2825837",
+    "name": "Michel Mouillot",
+    "parties": {
+      "Q3366676": {
+        "id": "Q3366676",
+        "label": "Parti r\u00e9publicain"
+      },
+      "Q827415": {
+        "id": "Q827415",
+        "label": "Union pour la d\u00e9mocratie fran\u00e7aise"
+      }
+    },
+    "convictions": {
+      "Q2825837-b917873f-491e-c08b-385f-ae14b1d180c0": {
+        "id": "Q2825837-b917873f-491e-c08b-385f-ae14b1d180c0",
+        "label": "abus de biens sociaux",
+        "sources": [
+          "https://www.lemonde.fr/archives/article/2005/02/04/six-ans-de-prison-ferme-pour-l-ancien-maire-de-cannes-michel-mouillot_396807_1819218.html"
+        ],
+        "date": "2005-02-01T00:00:00Z"
+      },
+      "Q2825837-82e45148-41e4-913b-3abf-b37a5b747226": {
+        "id": "Q2825837-82e45148-41e4-913b-3abf-b37a5b747226",
+        "label": "prise ill\u00e9gale d'int\u00e9r\u00eats",
+        "sources": [
+          "https://www.lemonde.fr/archives/article/2005/02/04/six-ans-de-prison-ferme-pour-l-ancien-maire-de-cannes-michel-mouillot_396807_1819218.html"
+        ],
+        "date": "2005-02-01T00:00:00Z"
+      },
+      "Q2825837-51b4d968-477f-0416-6a87-e96fe86418cb": {
+        "id": "Q2825837-51b4d968-477f-0416-6a87-e96fe86418cb",
+        "label": "corruption",
+        "sources": [
+          "https://www.lemonde.fr/archives/article/2005/02/04/six-ans-de-prison-ferme-pour-l-ancien-maire-de-cannes-michel-mouillot_396807_1819218.html"
+        ],
+        "date": "2005-02-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q30086002",
+        "label": "maire de Cannes",
+        "start": "1989-03-24T00:00:00Z",
+        "end": "1997-02-13T00:00:00Z"
+      }
+    ]
+  },
+  "Q2830235": {
+    "id": "Q2830235",
+    "name": "Alain Robert",
+    "parties": {
+      "Q107877569": {
+        "id": "Q107877569",
+        "label": "Front national"
+      },
+      "Q3366359": {
+        "id": "Q3366359",
+        "label": "Parti des forces nouvelles"
+      },
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q761433": {
+        "id": "Q761433",
+        "label": "Centre national des ind\u00e9pendants et paysans"
+      },
+      "Q616463": {
+        "id": "Q616463",
+        "label": "Rassemblement pour la France et l'ind\u00e9pendance de l'Europe"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q2830235-b2edc82e-40ff-6aa4-bf8d-f0f74c42ed95": {
+        "id": "Q2830235-b2edc82e-40ff-6aa4-bf8d-f0f74c42ed95",
+        "label": "violence",
+        "sources": [],
+        "date": "1967-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q1255921",
+        "label": "pr\u00e9sident ou pr\u00e9sidente",
+        "start": "1968-01-01T00:00:00Z",
+        "end": "1969-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": "1986-01-01T00:00:00Z",
+        "end": "1998-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q6501749",
+        "label": "secr\u00e9taire g\u00e9n\u00e9ral",
+        "start": "1972-01-01T00:00:00Z",
+        "end": "1973-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": "1985-01-01T00:00:00Z",
+        "end": "1992-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q2926971": {
+    "id": "Q2926971",
+    "name": "Bruno Sandras",
+    "parties": {
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q2926971-cacc7493-4dad-4e8d-6b11-94346d3eca49": {
+        "id": "Q2926971-cacc7493-4dad-4e8d-6b11-94346d3eca49",
+        "label": "prise ill\u00e9gale d'int\u00e9r\u00eats",
+        "sources": [
+          "https://www.20minutes.fr/politique/799808-20111004-polynesie-gaston-flosse-condamne-quatre-ans-ferme-emplois-fictifs"
+        ],
+        "date": "2011-10-04T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "Q3102254": {
+    "id": "Q3102254",
+    "name": "Georges Beaufils",
+    "parties": {
+      "Q192821": {
+        "id": "Q192821",
+        "label": "Parti communiste fran\u00e7ais"
+      }
+    },
+    "convictions": {
+      "Q3102254-483e7923-40cb-c020-058c-9ef61a25831f": {
+        "id": "Q3102254-483e7923-40cb-c020-058c-9ef61a25831f",
+        "label": "espionnage",
+        "sources": [],
+        "date": "1978-01-01T00:00:00Z"
+      }
+    },
+    "positions": []
+  },
+  "Q3103572": {
+    "id": "Q3103572",
+    "name": "Georges Tron",
+    "parties": {
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q3103572-f071297c-4523-07bd-8b18-b6b61465337e": {
+        "id": "Q3103572-f071297c-4523-07bd-8b18-b6b61465337e",
+        "label": "agression sexuelle",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2022/04/06/georges-tron-definitivement-condamne-pour-viol-a-ete-libere-de-prison-sous-bracelet-electronique_6120870_3224.html"
+        ],
+        "date": "2021-02-01T00:00:00Z"
+      },
+      "Q3103572-6945a958-40ec-44c1-4166-19841993a973": {
+        "id": "Q3103572-6945a958-40ec-44c1-4166-19841993a973",
+        "label": "viol",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2022/04/06/georges-tron-definitivement-condamne-pour-viol-a-ete-libere-de-prison-sous-bracelet-electronique_6120870_3224.html"
+        ],
+        "date": "2021-02-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q65483168",
+        "label": "conseiller municipal de Draveil",
+        "start": "2020-05-18T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q63758931",
+        "label": "conseiller d\u00e9partemental de l'Essonne",
+        "start": "2015-04-02T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q62586249",
+        "label": "maire de Draveil",
+        "start": "2020-05-28T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q66499701",
+        "label": "conseiller communautaire de Val d'Yerres Val de Seine",
+        "start": "2016-03-09T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2011-01-01T00:00:00Z",
+        "end": "2012-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q65483168",
+        "label": "conseiller municipal de Draveil",
+        "start": "2014-03-23T00:00:00Z",
+        "end": "2020-05-17T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q62586249",
+        "label": "maire de Draveil",
+        "start": "2014-03-29T00:00:00Z",
+        "end": "2020-05-27T00:00:00Z"
+      },
+      {
+        "id": "Q62586249",
+        "label": "maire de Draveil",
+        "start": "1995-06-25T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q3119748": {
+    "id": "Q3119748",
+    "name": "Guillaume Chaudron-Rousseau",
+    "parties": {
+      "Q820122": {
+        "id": "Q820122",
+        "label": "montagnards"
+      }
+    },
+    "convictions": {
+      "Q3119748-ec86a463-41fb-1370-556b-38f4ec5e2c4d": {
+        "id": "Q3119748-ec86a463-41fb-1370-556b-38f4ec5e2c4d",
+        "label": "abus de pouvoir",
+        "sources": [],
+        "date": "1795-08-09T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q1988026",
+        "label": "repr\u00e9sentant en mission",
+        "start": "1793-03-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q59558111",
+        "label": "d\u00e9put\u00e9 de la Haute-Marne",
+        "start": "1791-10-01T00:00:00Z",
+        "end": "1795-03-02T00:00:00Z"
+      },
+      {
+        "id": "Q50384235",
+        "label": "inspecteur des eaux et for\u00eats",
+        "start": "1799-01-01T00:00:00Z",
+        "end": "1816-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q3123876": {
+    "id": "Q3123876",
+    "name": "G\u00e9rard Dalongeville",
+    "parties": {
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q3123876-067da9d8-ec40-450d-833a-41d5b1666a0f": {
+        "id": "Q3123876-067da9d8-ec40-450d-833a-41d5b1666a0f",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.liberation.fr/checknews/2019/01/21/condamnation-de-gueant-des-hommes-politiques-ont-ils-deja-fait-de-la-prison_1704320/"
+        ],
+        "date": "2013-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62584119",
+        "label": "maire d'H\u00e9nin-Beaumont",
+        "start": "2001-01-01T00:00:00Z",
+        "end": "2009-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q3154865": {
+    "id": "Q3154865",
+    "name": "Isabelle Balkany",
+    "parties": {
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q3154865-196f1e24-663b-40a7-b5db-e19f77b6b9ea": {
+        "id": "Q3154865-196f1e24-663b-40a7-b5db-e19f77b6b9ea",
+        "label": "d\u00e9tournement de fonds",
+        "sources": [
+          "https://www.leparisien.fr/hauts-de-seine-92/levallois-perret-patrick-balkany-reste-libre-04-03-2020-8272017.php"
+        ],
+        "date": "2020-03-04T00:00:00Z"
+      }
+    },
+    "positions": []
+  },
+  "Q3159512": {
+    "id": "Q3159512",
+    "name": "Jacques Masdeu-Arus",
+    "parties": {
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q3159512-2ceeab78-1b88-4c78-b6a2-e2e8fe36d62c": {
+        "id": "Q3159512-2ceeab78-1b88-4c78-b6a2-e2e8fe36d62c",
+        "label": "corruption",
+        "sources": [],
+        "date": "2006-12-12T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2007-06-20T00:00:00Z",
+        "end": "2009-08-05T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1993-04-02T00:00:00Z",
+        "end": "1997-04-21T00:00:00Z"
+      },
+      {
+        "id": "Q65506024",
+        "label": "conseiller municipal de Poissy",
+        "start": "1983-03-06T00:00:00Z",
+        "end": "2009-09-24T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1997-06-12T00:00:00Z",
+        "end": "2002-06-18T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-04-06T00:00:00Z",
+        "end": "1988-05-14T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-06-23T00:00:00Z",
+        "end": "1993-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q62085686",
+        "label": "maire de Poissy",
+        "start": "1983-03-13T00:00:00Z",
+        "end": "2008-03-21T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2002-06-19T00:00:00Z",
+        "end": "2007-06-19T00:00:00Z"
+      }
+    ]
+  },
+  "Q3159629": {
+    "id": "Q3159629",
+    "name": "Jacques M\u00e9decin",
+    "parties": {
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      }
+    },
+    "convictions": {
+      "Q3159629-abacd0a0-4668-8b9a-3b2b-f9febf6390e7": {
+        "id": "Q3159629-abacd0a0-4668-8b9a-3b2b-f9febf6390e7",
+        "label": "abus de confiance",
+        "sources": [
+          "https://www.liberation.fr/france-archive/1995/05/17/medecin-deux-ans-de-prison-fermel-ancien-maire-de-nice-comparaissait-dans-le-cadre-de-l-affaire-nice_133115/"
+        ],
+        "date": "1995-05-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q1872450",
+        "label": "pr\u00e9sident ou pr\u00e9sidente de conseil g\u00e9n\u00e9ral",
+        "start": "1973-01-01T00:00:00Z",
+        "end": "1990-12-05T00:00:00Z"
+      },
+      {
+        "id": "Q62083686",
+        "label": "maire de Nice",
+        "start": "1966-02-11T00:00:00Z",
+        "end": "1990-09-16T00:00:00Z"
+      },
+      {
+        "id": "Q59641266",
+        "label": "d\u00e9put\u00e9 des Alpes-Maritimes",
+        "start": "1967-04-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q3165682": {
+    "id": "Q3165682",
+    "name": "Jean-Fran\u00e7ois Jalkh",
+    "parties": {
+      "Q20666713": {
+        "id": "Q20666713",
+        "label": "Jeanne"
+      },
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      },
+      "Q12968": {
+        "id": "Q12968",
+        "label": "Rassemblement national de la jeunesse"
+      }
+    },
+    "convictions": {
+      "Q3165682-eac18ee0-462b-bf8e-6454-a22690b5fde0": {
+        "id": "Q3165682-eac18ee0-462b-bf8e-6454-a22690b5fde0",
+        "label": "escroquerie",
+        "sources": [
+          "https://www.liberation.fr/politique/elections/kits-de-campagne-le-rn-condamne-a-250-000-euros-damende-en-appel-20230315_W7FRBDHRY5HRXG6ZRRAOMI2XUY/"
+        ],
+        "date": "2020-06-16T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": "1992-03-01T00:00:00Z",
+        "end": "2010-03-01T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1986-04-02T00:00:00Z",
+        "end": "1988-05-14T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2014-07-01T00:00:00Z",
+        "end": "2015-06-14T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2015-06-15T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2019-07-02T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q3167962": {
+    "id": "Q3167962",
+    "name": "Jean-Michel Boucheron",
+    "parties": {
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q3167962-e3ce04da-40fa-11e1-b070-46c1d25f96c4": {
+        "id": "Q3167962-e3ce04da-40fa-11e1-b070-46c1d25f96c4",
+        "label": "fraude fiscale",
+        "sources": [
+          "https://www.francebleu.fr/infos/faits-divers-justice/l-ancien-maire-d-angouleme-jean-michel-boucheron-condamne-pour-fraude-fiscale-1522153541"
+        ],
+        "date": "2018-03-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1978-04-03T00:00:00Z",
+        "end": "1981-05-22T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-06-23T00:00:00Z",
+        "end": "1993-01-31T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1981-07-02T00:00:00Z",
+        "end": "1986-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1986-04-02T00:00:00Z",
+        "end": "1988-05-14T00:00:00Z"
+      },
+      {
+        "id": "Q61294943",
+        "label": "maire d'Angoul\u00eame",
+        "start": "1977-01-01T00:00:00Z",
+        "end": "1989-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q3168248": {
+    "id": "Q3168248",
+    "name": "Jean-No\u00ebl Gu\u00e9rini",
+    "parties": {
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q3168248-8383b420-4713-b11c-2e87-5e13a8bb0302": {
+        "id": "Q3168248-8383b420-4713-b11c-2e87-5e13a8bb0302",
+        "label": "prise ill\u00e9gale d'int\u00e9r\u00eats",
+        "sources": [
+          "https://www.leparisien.fr/faits-divers/proces-guerini-trois-ans-dont-18-mois-ferme-pour-jean-noel-six-ans-ferme-pour-alexandre-28-05-2021-DQASFTMAINCDVFJ5RKZPZNSKNM.php"
+        ],
+        "date": "2021-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q14828018",
+        "label": "s\u00e9nateur ou s\u00e9natrice de la Cinqui\u00e8me R\u00e9publique",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q140686",
+        "label": "pr\u00e9sident ou pr\u00e9sidente",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q16886136",
+        "label": "conseiller r\u00e9gional",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q63758872",
+        "label": "conseiller d\u00e9partemental des Bouches-du-Rh\u00f4ne",
+        "start": "2015-04-02T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q104455979",
+        "label": "pr\u00e9sident du Conseil g\u00e9n\u00e9ral des Bouches-du-Rh\u00f4ne",
+        "start": "1998-01-01T00:00:00Z",
+        "end": "2015-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q382617",
+        "label": "maire (France)",
+        "start": "1983-03-13T00:00:00Z",
+        "end": "1989-03-19T00:00:00Z"
+      }
+    ]
+  },
+  "Q3171174": {
+    "id": "Q3171174",
+    "name": "Jean Catelas",
+    "parties": {
+      "Q192821": {
+        "id": "Q192821",
+        "label": "Parti communiste fran\u00e7ais"
+      }
+    },
+    "convictions": {
+      "Q3171174-1300C449-24DA-4BB0-A9C0-9E472C97A155": {
+        "id": "Q3171174-1300C449-24DA-4BB0-A9C0-9E472C97A155",
+        "label": "meurtre",
+        "sources": [
+          "http://cewamale.free.fr/Geneami/condamnations.html"
+        ],
+        "date": "1941-09-21T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "Q3187497": {
+    "id": "Q3187497",
+    "name": "Jo\u00eblle Garriaud-Maylam",
+    "parties": {
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q3187497-0b5fa54a-4784-d1ac-b704-a950d246b70e": {
+        "id": "Q3187497-0b5fa54a-4784-d1ac-b704-a950d246b70e",
+        "label": "harc\u00e8lement moral",
+        "sources": [
+          "https://www.mediapart.fr/journal/france/310122/la-senatrice-lr-garriaud-maylam-condamnee-pour-harcelement-moral",
+          "https://www.liberation.fr/politique/senat-lelue-joelle-garriaud-maylam-condamnee-pour-harcelement-moral-une-premiere-20220201_354A4TI55NGEBO2TI3TATOFHGI/"
+        ],
+        "date": "2022-01-31T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q14828018",
+        "label": "s\u00e9nateur ou s\u00e9natrice de la Cinqui\u00e8me R\u00e9publique",
+        "start": "2004-10-01T00:00:00Z",
+        "end": "2023-10-02T00:00:00Z"
+      }
+    ]
+  },
+  "Q3191021": {
+    "id": "Q3191021",
+    "name": "J\u00e9r\u00f4me Peyrat",
+    "parties": {
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q3191021-97c1ecf8-4345-516a-6a88-11989a2cebe5": {
+        "id": "Q3191021-97c1ecf8-4345-516a-6a88-11989a2cebe5",
+        "label": "violence",
+        "sources": [
+          "https://www.sudouest.fr/dordogne/la-roque-gageac/dordogne-jerome-peyrat-reconnu-coupable-de-violences-volontaires-sur-son-ex-compagne-1859505.php"
+        ],
+        "date": "2020-09-18T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q66501211",
+        "label": "conseiller communautaire de Sarlat-P\u00e9rigord noir",
+        "start": "2014-05-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q62585500",
+        "label": "maire de La Roque-Gageac",
+        "start": "2020-05-18T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q62585500",
+        "label": "maire de La Roque-Gageac",
+        "start": "1995-06-18T00:00:00Z",
+        "end": "2020-05-17T00:00:00Z"
+      },
+      {
+        "id": "Q62585500",
+        "label": "maire de La Roque-Gageac",
+        "start": "2014-03-23T00:00:00Z",
+        "end": "2020-05-17T00:00:00Z"
+      },
+      {
+        "id": "Q16886136",
+        "label": "conseiller r\u00e9gional",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q65491473",
+        "label": "conseiller municipal de La Roque-Gageac",
+        "start": "2020-05-18T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q65491473",
+        "label": "conseiller municipal de La Roque-Gageac",
+        "start": "2014-03-23T00:00:00Z",
+        "end": "2020-05-17T00:00:00Z"
+      }
+    ]
+  },
+  "Q3288141": {
+    "id": "Q3288141",
+    "name": "Marc Joulaud",
+    "parties": {
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q3288141-6c885010-4e65-3c66-b6da-db79247339fd": {
+        "id": "Q3288141-6c885010-4e65-3c66-b6da-db79247339fd",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2024/04/24/francois-fillon-definitivement-juge-coupable-dans-l-affaire-des-emplois-fictifs-un-nouveau-proces-determinera-sa-peine_6229657_3224.html"
+        ],
+        "date": "2022-05-09T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q65517900",
+        "label": "conseiller municipal de Sabl\u00e9-sur-Sarthe",
+        "start": "2014-03-23T00:00:00Z",
+        "end": "2020-05-17T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2002-07-19T00:00:00Z",
+        "end": "2007-06-19T00:00:00Z"
+      },
+      {
+        "id": "Q62291867",
+        "label": "maire de Sabl\u00e9-sur-Sarthe",
+        "start": "2008-03-21T00:00:00Z",
+        "end": "2020-07-02T00:00:00Z"
+      },
+      {
+        "id": "Q62291867",
+        "label": "maire de Sabl\u00e9-sur-Sarthe",
+        "start": "2014-03-28T00:00:00Z",
+        "end": "2020-07-02T00:00:00Z"
+      },
+      {
+        "id": "Q66500241",
+        "label": "conseiller communautaire de Sabl\u00e9-sur-Sarthe",
+        "start": "2014-03-23T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2007-07-20T00:00:00Z",
+        "end": "2012-06-15T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2014-07-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q3291630": {
+    "id": "Q3291630",
+    "name": "Marie-Christine Arnautu",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q3291630-87039234-4655-9a49-e230-f0cd2dfbf7a3": {
+        "id": "Q3291630-87039234-4655-9a49-e230-f0cd2dfbf7a3",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.france24.com/fr/info-en-continu/20250411-proc%C3%A8s-du-rn-le-parti-marine-le-pen-et-11-autres-personnes-seront-jug%C3%A9s-en-appel",
+          "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html"
+        ],
+        "date": "2025-03-31T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2014-07-01T00:00:00Z",
+        "end": "2015-06-14T00:00:00Z"
+      },
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": "1998-03-01T00:00:00Z",
+        "end": "2010-03-01T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2015-06-15T00:00:00Z",
+        "end": "2019-07-01T00:00:00Z"
+      },
+      {
+        "id": "Q66501398",
+        "label": "conseiller de la M\u00e9tropole Nice C\u00f4te d'Azur",
+        "start": "2014-03-30T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q65503175",
+        "label": "conseiller municipal de Nice",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "Q3360387": {
+    "id": "Q3360387",
+    "name": "Padrig Montauzier",
+    "parties": {
+      "Q3142484": {
+        "id": "Q3142484",
+        "label": "Parti communiste breton"
+      },
+      "Q3086449": {
+        "id": "Q3086449",
+        "label": "Parti pour l'organisation d'une Bretagne libre"
+      },
+      "Q3023497": {
+        "id": "Q3023497",
+        "label": "Strollad ar Vro"
+      },
+      "Q2184595": {
+        "id": "Q2184595",
+        "label": "Adsav"
+      }
+    },
+    "convictions": {
+      "Q3360387-2c125561-408e-4f93-7723-eb14e11ffd49": {
+        "id": "Q3360387-2c125561-408e-4f93-7723-eb14e11ffd49",
+        "label": "attentat du ch\u00e2teau de Versailles",
+        "sources": [],
+        "date": "1978-11-30T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3029421",
+        "label": "directeur ou directrice de la publication",
+        "start": "2000-09-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q21621478": {
+    "id": "Q21621478",
+    "name": "Alexandre Vincendet",
+    "parties": {
+      "Q20012759": {
+        "id": "Q20012759",
+        "label": "Les R\u00e9publicains"
+      }
+    },
+    "convictions": {
+      "Q21621478-eae0770e-4804-9bce-ad0a-77a4bc605e8a": {
+        "id": "Q21621478-eae0770e-4804-9bce-ad0a-77a4bc605e8a",
+        "label": "violences sur mineur par ascendant",
+        "sources": [
+          "https://www.rue89lyon.fr/2021/12/07/accuse-de-violences-le-maire-de-rillieux-la-pape-alexandre-vincendet-dans-la-tourmente/"
+        ],
+        "date": "2020-11-18T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62090901",
+        "label": "maire de Rillieux-la-Pape",
+        "start": "2020-05-26T00:00:00Z",
+        "end": "2022-09-01T00:00:00Z"
+      },
+      {
+        "id": "Q62090901",
+        "label": "maire de Rillieux-la-Pape",
+        "start": "2014-03-23T00:00:00Z",
+        "end": "2020-05-25T00:00:00Z"
+      },
+      {
+        "id": "Q66501394",
+        "label": "Conseiller m\u00e9tropolitain de Lyon",
+        "start": "2014-03-30T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2022-06-22T00:00:00Z",
+        "end": "2024-06-09T00:00:00Z"
+      },
+      {
+        "id": "Q65517045",
+        "label": "conseiller municipal de Rillieux-la-Pape",
+        "start": "2020-05-18T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q65517045",
+        "label": "conseiller municipal de Rillieux-la-Pape",
+        "start": "2014-03-30T00:00:00Z",
+        "end": "2020-05-17T00:00:00Z"
+      }
+    ]
+  },
+  "Q3048": {
+    "id": "Q3048",
+    "name": "Charles Maurras",
+    "parties": {
+      "Q49629": {
+        "id": "Q49629",
+        "label": "Action fran\u00e7aise"
+      },
+      "Q604840": {
+        "id": "Q604840",
+        "label": "Ligue de la patrie fran\u00e7aise"
+      }
+    },
+    "convictions": {
+      "Q3048-676fa29e-45f3-a032-ee34-5e0877bf30dd": {
+        "id": "Q3048-676fa29e-45f3-a032-ee34-5e0877bf30dd",
+        "label": "intelligence avec l'ennemi",
+        "sources": [
+          "https://www.retronews.fr/journal/l-aurore-juill-1943-2001/28-janvier-1945/1717/2917139/1"
+        ],
+        "date": "1945-01-27T00:00:00Z"
+      },
+      "Q3048-6181daec-433b-c5f9-b2c3-8c49a22c62de": {
+        "id": "Q3048-6181daec-433b-c5f9-b2c3-8c49a22c62de",
+        "label": "menace de mort",
+        "sources": [
+          "https://www.retronews.fr/journal/l-action-francaise/9-fevrier-1927/4/502999/1"
+        ],
+        "date": "1927-02-08T00:00:00Z"
+      },
+      "Q3048-db06e857-47c6-953c-8b4b-b0d73452b2b9": {
+        "id": "Q3048-db06e857-47c6-953c-8b4b-b0d73452b2b9",
+        "label": "Provocation au meurtre",
+        "sources": [
+          "https://www.retronews.fr/journal/excelsior/30-octobre-1936/353/2788419/1"
+        ],
+        "date": "1936-10-29T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q56713150",
+        "label": "majoral du F\u00e9librige",
+        "start": "1941-01-01T00:00:00Z",
+        "end": "1945-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q70495967",
+        "label": "fauteuil 16 de l'Acad\u00e9mie fran\u00e7aise",
+        "start": "1938-06-09T00:00:00Z",
+        "end": "1945-01-27T00:00:00Z"
+      }
+    ]
+  },
+  "Q5721": {
+    "id": "Q5721",
+    "name": "Q5721",
+    "parties": {},
+    "convictions": {
+      "Q5721-333c2b42-4c0d-470b-ad86-a0124512abfb": {
+        "id": "Q5721-333c2b42-4c0d-470b-ad86-a0124512abfb",
+        "label": "haute trahison",
+        "sources": [],
+        "date": "1945-08-15T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q25291904",
+        "label": "ambassadeur de France en Espagne",
+        "start": "1939-03-02T00:00:00Z",
+        "end": "1940-05-16T00:00:00Z"
+      },
+      {
+        "id": "Q2622385",
+        "label": "ministre d'\u00c9tat",
+        "start": "1935-06-01T00:00:00Z",
+        "end": "1935-06-04T00:00:00Z"
+      },
+      {
+        "id": "Q70495970",
+        "label": "Fauteuil 18 de l'Acad\u00e9mie fran\u00e7aise",
+        "start": "1929-06-20T00:00:00Z",
+        "end": "1945-08-15T00:00:00Z"
+      },
+      {
+        "id": "Q3409212",
+        "label": "pr\u00e9sident du Conseil",
+        "start": "1940-06-16T00:00:00Z",
+        "end": "1942-04-17T00:00:00Z"
+      },
+      {
+        "id": "Q19018293",
+        "label": "chef de l'\u00c9tat fran\u00e7ais",
+        "start": "1940-07-11T00:00:00Z",
+        "end": "1944-08-20T00:00:00Z"
+      },
+      {
+        "id": "Q19808845",
+        "label": "co-prince fran\u00e7ais d'Andorre",
+        "start": "1940-07-11T00:00:00Z",
+        "end": "1944-08-20T00:00:00Z"
+      },
+      {
+        "id": "Q19018174",
+        "label": "ministre de la Guerre",
+        "start": "1934-02-09T00:00:00Z",
+        "end": "1934-11-08T00:00:00Z"
+      },
+      {
+        "id": "Q19018261",
+        "label": "vice-pr\u00e9sident du Conseil",
+        "start": "1940-05-18T00:00:00Z",
+        "end": "1940-06-16T00:00:00Z"
+      },
+      {
+        "id": "Q42178",
+        "label": "vice-pr\u00e9sident",
+        "start": "1920-01-01T00:00:00Z",
+        "end": "1931-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q12927": {
+    "id": "Q12927",
+    "name": "Marine Le Pen",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q12927-ef61d121-4c5a-aa5b-3efe-8bf55cf5a719": {
+        "id": "Q12927-ef61d121-4c5a-aa5b-3efe-8bf55cf5a719",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.lemonde.fr/les-decodeurs/article/2025/03/31/marine-le-pen-condamnee-dans-l-affaire-des-assistants-parlementaires-du-fn-ce-que-la-justice-lui-reproche_6588582_4355771.html"
+        ],
+        "date": "2025-03-31T00:00:00Z"
+      },
+      "Q12927-65d4d154-4f0b-08e0-1d72-10640b1f889c": {
+        "id": "Q12927-65d4d154-4f0b-08e0-1d72-10640b1f889c",
+        "label": "diffamation",
+        "sources": [
+          "https://www.lefigaro.fr/flash-actu/2010/06/01/97001-20100601FILWWW00514-les-le-pen-condamnes-pour-diffamation.php"
+        ],
+        "date": "2011-01-27T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2014-07-01T00:00:00Z",
+        "end": "2017-06-18T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2004-07-20T00:00:00Z",
+        "end": "2009-07-13T00:00:00Z"
+      },
+      {
+        "id": "Q63758845",
+        "label": "conseiller d\u00e9partemental du Pas-de-Calais",
+        "start": "2021-07-01T00:00:00Z",
+        "end": "2025-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2009-07-14T00:00:00Z",
+        "end": "2014-06-30T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2024-07-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2017-06-21T00:00:00Z",
+        "end": "2022-06-21T00:00:00Z"
+      },
+      {
+        "id": "Q1553195",
+        "label": "dirigeant de parti politique",
+        "start": "2011-01-16T00:00:00Z",
+        "end": "2021-12-13T00:00:00Z"
+      },
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": "2004-03-28T00:00:00Z",
+        "end": "2010-03-21T00:00:00Z"
+      },
+      {
+        "id": "Q62274430",
+        "label": "conseiller r\u00e9gional des Hauts-de-France",
+        "start": "2016-01-01T00:00:00Z",
+        "end": "2021-07-02T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2022-06-22T00:00:00Z",
+        "end": "2024-06-09T00:00:00Z"
+      }
+    ]
+  },
+  "Q57751": {
+    "id": "Q57751",
+    "name": "J\u00e9r\u00f4me Cahuzac",
+    "parties": {
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q57751-7660b0be-7ecc-4c7c-ab6f-2648bb2a0508": {
+        "id": "Q57751-7660b0be-7ecc-4c7c-ab6f-2648bb2a0508",
+        "label": "fraude fiscale",
+        "sources": [
+          "https://www.lesechos.fr/politique-societe/politique/ces-politiques-francais-condamnes-a-de-la-prison-ferme-1294999"
+        ],
+        "date": "2018-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1997-06-12T00:00:00Z",
+        "end": "2002-06-18T00:00:00Z"
+      },
+      {
+        "id": "Q61778981",
+        "label": "maire de Villeneuve-sur-Lot",
+        "start": "2001-03-23T00:00:00Z",
+        "end": "2012-06-28T00:00:00Z"
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2007-06-20T00:00:00Z",
+        "end": "2012-06-16T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2012-06-20T00:00:00Z",
+        "end": "2012-07-21T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2013-04-20T00:00:00Z",
+        "end": "2013-04-20T00:00:00Z"
+      }
+    ]
+  },
+  "Q3379749": {
+    "id": "Q3379749",
+    "name": "Philippe Doucet",
+    "parties": {
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q3379749-1e4793e2-4e4a-ce0a-c089-b79eb4bbd51a": {
+        "id": "Q3379749-1e4793e2-4e4a-ce0a-c089-b79eb4bbd51a",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.leparisien.fr/val-d-oise-95/lex-maire-dargenteuil-condamne-a-un-an-de-prison-avec-sursis-pour-detournement-de-fonds-publics-16-12-2024-QIOP3JRSWZB7FHI3EXTFBXE22E.php",
+          "https://www.bfmtv.com/paris/argenteuil-l-ancien-maire-philippe-doucet-condamne-a-18-mois-de-prison-avec-sursis-et-deux-ans-d-ineligibilite_AD-202312140980.html"
+        ],
+        "date": "2024-12-10T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q17221",
+        "label": "porte-parole",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q62108605",
+        "label": "maire d'Argenteuil",
+        "start": "2008-03-16T00:00:00Z",
+        "end": "2014-04-05T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2012-06-20T00:00:00Z",
+        "end": "2017-06-20T00:00:00Z"
+      }
+    ]
+  },
+  "Q3380331": {
+    "id": "Q3380331",
+    "name": "Philippe Martin",
+    "parties": {
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q3380331-6220759a-4956-8856-d3e2-3057d46f74c4": {
+        "id": "Q3380331-6220759a-4956-8856-d3e2-3057d46f74c4",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.rfi.fr/fr/en-bref/20220104-france-l-ancien-ministre-philippe-martin-condamn%C3%A9-%C3%A0-deux-ans-de-prison-avec-sursis-1"
+        ],
+        "date": "2022-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2012-06-20T00:00:00Z",
+        "end": "2013-08-02T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2014-05-03T00:00:00Z",
+        "end": "2017-06-20T00:00:00Z"
+      },
+      {
+        "id": "Q64988695",
+        "label": "pr\u00e9fet des Landes",
+        "start": "1994-08-08T00:00:00Z",
+        "end": "1995-10-04T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2007-06-20T00:00:00Z",
+        "end": "2012-06-19T00:00:00Z"
+      },
+      {
+        "id": "Q63758888",
+        "label": "conseiller d\u00e9partemental du Gers",
+        "start": "2015-04-02T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q41728845",
+        "label": "pr\u00e9fet du Gers",
+        "start": "1992-10-26T00:00:00Z",
+        "end": "1994-08-08T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2002-06-19T00:00:00Z",
+        "end": "2007-06-19T00:00:00Z"
+      }
+    ]
+  },
+  "Q3380441": {
+    "id": "Q3380441",
+    "name": "Philippe Nachbar",
+    "parties": {
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q3380441-a87451e3-4b01-f880-7f9a-6201faa0ee90": {
+        "id": "Q3380441-a87451e3-4b01-f880-7f9a-6201faa0ee90",
+        "label": "d\u00e9tournement de fonds",
+        "sources": [
+          "https://www.lemonde.fr/les-decodeurs/article/2023/01/10/frais-de-mandat-philippe-nachbar-ex-senateur-de-meurthe-et-moselle-condamne-pour-detournement-de-fonds-publics_6157334_4355770.html"
+        ],
+        "date": "2023-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q65494714",
+        "label": "repr\u00e9sentant \u00e0 l'Assembl\u00e9e parlementaire du Conseil de l'Europe",
+        "start": "2001-11-08T00:00:00Z",
+        "end": "2014-11-17T00:00:00Z"
+      },
+      {
+        "id": "Q14828018",
+        "label": "s\u00e9nateur ou s\u00e9natrice de la Cinqui\u00e8me R\u00e9publique",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q62457650",
+        "label": "conseiller r\u00e9gional du Grand Est",
+        "start": "2016-01-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q3396304": {
+    "id": "Q3396304",
+    "name": "Pons de Verdun",
+    "parties": {},
+    "convictions": {
+      "Q3396304-b8a9d626-409b-2e72-1571-465ecb32c380": {
+        "id": "Q3396304-b8a9d626-409b-2e72-1571-465ecb32c380",
+        "label": "r\u00e9gicide",
+        "sources": [],
+        "date": "1815-07-24T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q28218611",
+        "label": "membre du Conseil des Cinq-Cents",
+        "start": "1795-09-23T00:00:00Z",
+        "end": "1799-11-01T00:00:00Z"
+      },
+      {
+        "id": "Q2986310",
+        "label": "commissaire du gouvernement",
+        "start": "1801-02-06T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q50152741",
+        "label": "avocat g\u00e9n\u00e9ral",
+        "start": "1810-03-19T00:00:00Z",
+        "end": "1814-04-20T00:00:00Z"
+      },
+      {
+        "id": "Q20808382",
+        "label": "d\u00e9put\u00e9 de la Convention nationale",
+        "start": "1792-09-04T00:00:00Z",
+        "end": "1795-10-26T00:00:00Z"
+      },
+      {
+        "id": "Q2822901",
+        "label": "accusateur public",
+        "start": "1795-05-01T00:00:00Z",
+        "end": "1799-11-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q3435220": {
+    "id": "Q3435220",
+    "name": "Robert Gibrat",
+    "parties": {},
+    "convictions": {
+      "Q3435220-27fbbebf-4179-a06a-4459-c695356fcd27": {
+        "id": "Q3435220-27fbbebf-4179-a06a-4459-c695356fcd27",
+        "label": "indignit\u00e9 nationale",
+        "sources": [
+          "https://www.lemonde.fr/archives/article/1946/03/14/dix-ans-d-indignite-nationale-a-robert-gibrat_1873253_1819218.html"
+        ],
+        "date": "1946-03-14T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q64154210",
+        "label": "directeur adjoint ou directrice adjointe",
+        "start": "1929-01-01T00:00:00Z",
+        "end": "1935-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q736559",
+        "label": "secr\u00e9taire d'\u00c9tat",
+        "start": "1942-04-01T00:00:00Z",
+        "end": "1942-11-01T00:00:00Z"
+      },
+      {
+        "id": "Q1255921",
+        "label": "pr\u00e9sident ou pr\u00e9sidente",
+        "start": "1966-01-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q30461",
+        "label": "pr\u00e9sident ou pr\u00e9sidente",
+        "start": "1966-01-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q3479177": {
+    "id": "Q3479177",
+    "name": "Serge Ayoub",
+    "parties": {},
+    "convictions": {
+      "Q3479177-11076a5c-45e9-9cc9-6bbc-9648e21aa853": {
+        "id": "Q3479177-11076a5c-45e9-9cc9-6bbc-9648e21aa853",
+        "label": "agression",
+        "sources": [],
+        "date": "1994-01-19T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q1251441",
+        "label": "responsable",
+        "start": "1987-01-01T00:00:00Z",
+        "end": "2013-07-12T00:00:00Z"
+      },
+      {
+        "id": "Q1251441",
+        "label": "responsable",
+        "start": "2010-01-01T00:00:00Z",
+        "end": "2013-07-12T00:00:00Z"
+      }
+    ]
+  },
+  "Q3565487": {
+    "id": "Q3565487",
+    "name": "Wallerand de Saint-Just",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q3565487-c1aec3d7-4d75-aa7c-c918-04d27d756c66": {
+        "id": "Q3565487-c1aec3d7-4d75-aa7c-c918-04d27d756c66",
+        "label": "abus de biens sociaux",
+        "sources": [
+          "https://www.liberation.fr/politique/elections/kits-de-campagne-le-rn-condamne-a-250-000-euros-damende-en-appel-20230315_W7FRBDHRY5HRXG6ZRRAOMI2XUY/"
+        ],
+        "date": "2020-06-16T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": "2015-12-13T00:00:00Z",
+        "end": "2021-07-01T00:00:00Z"
+      },
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": "2021-07-02T00:00:00Z",
+        "end": "2025-03-01T00:00:00Z"
+      },
+      {
+        "id": "Q388338",
+        "label": "tr\u00e9sorier",
+        "start": "2009-01-01T00:00:00Z",
+        "end": "2021-07-04T00:00:00Z"
+      },
+      {
+        "id": "Q17989045",
+        "label": "vice-pr\u00e9sident",
+        "start": "2007-01-01T00:00:00Z",
+        "end": "2010-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q6169743": {
+    "id": "Q6169743",
+    "name": "Jean-Paul Alata",
+    "parties": {
+      "Q2132031": {
+        "id": "Q2132031",
+        "label": "Rassemblement du peuple fran\u00e7ais"
+      },
+      "Q1332068": {
+        "id": "Q1332068",
+        "label": "Section fran\u00e7aise de l'Internationale ouvri\u00e8re"
+      }
+    },
+    "convictions": {
+      "Q6169743-229c3f19-49aa-c438-ab1d-b8b67585620c": {
+        "id": "Q6169743-229c3f19-49aa-c438-ab1d-b8b67585620c",
+        "label": "trahison",
+        "sources": [],
+        "date": "1971-01-25T00:00:00Z"
+      }
+    },
+    "positions": []
+  },
+  "Q13632115": {
+    "id": "Q13632115",
+    "name": "Eug\u00e8ne Le B\u00e8gue de Germiny",
+    "parties": {
+      "Q877884": {
+        "id": "Q877884",
+        "label": "l\u00e9gitimisme"
+      }
+    },
+    "convictions": {
+      "Q13632115-b84f3af8-c0b6-4b77-8779-fa909b261fdf": {
+        "id": "Q13632115-b84f3af8-c0b6-4b77-8779-fa909b261fdf",
+        "label": "outrage public \u00e0 la pudeur",
+        "sources": [],
+        "date": "1876-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q55186687",
+        "label": "conseiller municipal de Paris",
+        "start": "1874-01-01T00:00:00Z",
+        "end": "1876-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q6501749",
+        "label": "secr\u00e9taire g\u00e9n\u00e9ral",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q61195372",
+        "label": "conseiller g\u00e9n\u00e9ral de la Seine",
+        "start": "1874-01-01T00:00:00Z",
+        "end": "1876-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q15526010": {
+    "id": "Q15526010",
+    "name": "Madeleine Marzin",
+    "parties": {
+      "Q192821": {
+        "id": "Q192821",
+        "label": "Parti communiste fran\u00e7ais"
+      }
+    },
+    "convictions": {
+      "Q15526010-8B445266-CD55-4C6A-8D56-1951FF66F1E5": {
+        "id": "Q15526010-8B445266-CD55-4C6A-8D56-1951FF66F1E5",
+        "label": "meurtre",
+        "sources": [
+          "http://cewamale.free.fr/Geneami/condamnations.html"
+        ],
+        "date": "1942-06-25T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1956-01-02T00:00:00Z",
+        "end": "1958-12-08T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1951-06-17T00:00:00Z",
+        "end": "1951-12-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q16963316": {
+    "id": "Q16963316",
+    "name": "Myl\u00e8ne Troszczynski",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q16963316-b159a8dd-4bf6-17c3-82fc-fb855be5d2ff": {
+        "id": "Q16963316-b159a8dd-4bf6-17c3-82fc-fb855be5d2ff",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.france24.com/fr/info-en-continu/20250411-proc%C3%A8s-du-rn-le-parti-marine-le-pen-et-11-autres-personnes-seront-jug%C3%A9s-en-appel",
+          "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html"
+        ],
+        "date": "2025-03-31T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2014-07-01T00:00:00Z",
+        "end": "2015-06-14T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2015-06-15T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q62274430",
+        "label": "conseiller r\u00e9gional des Hauts-de-France",
+        "start": "2016-01-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q17174898": {
+    "id": "Q17174898",
+    "name": "Dominique Bilde",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q17174898-41cbfc88-4f22-bc28-4952-d44a4ad57970": {
+        "id": "Q17174898-41cbfc88-4f22-bc28-4952-d44a4ad57970",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.france24.com/fr/info-en-continu/20250411-proc%C3%A8s-du-rn-le-parti-marine-le-pen-et-11-autres-personnes-seront-jug%C3%A9s-en-appel",
+          "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html"
+        ],
+        "date": "2025-03-31T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62457650",
+        "label": "conseiller r\u00e9gional du Grand Est",
+        "start": "2016-01-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2015-06-15T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2014-07-01T00:00:00Z",
+        "end": "2015-06-14T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2019-07-02T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q17175186": {
+    "id": "Q17175186",
+    "name": "Marie-Christine Boutonnet",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q17175186-fbb4e1fc-4de5-67b3-9b9a-b390ce7a5f63": {
+        "id": "Q17175186-fbb4e1fc-4de5-67b3-9b9a-b390ce7a5f63",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.france24.com/fr/info-en-continu/20250411-proc%C3%A8s-du-rn-le-parti-marine-le-pen-et-11-autres-personnes-seront-jug%C3%A9s-en-appel",
+          "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html"
+        ],
+        "date": "2025-03-31T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2015-06-15T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2014-07-01T00:00:00Z",
+        "end": "2015-06-14T00:00:00Z"
+      }
+    ]
+  },
+  "Q17632457": {
+    "id": "Q17632457",
+    "name": "Laurent Jacobelli",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      },
+      "Q12962": {
+        "id": "Q12962",
+        "label": "Debout la France"
+      }
+    },
+    "convictions": {
+      "Q17632457-57ae0282-4892-4217-af72-b1281b954469": {
+        "id": "Q17632457-57ae0282-4892-4217-af72-b1281b954469",
+        "label": "diffamation en droit fran\u00e7ais",
+        "sources": [
+          "https://www.lemonde.fr/politique/article/2025/09/02/laurent-jacobelli-condamne-pour-diffamation-et-outrage-envers-belkhir-belhaddad-qu-il-avait-traite-de-racaille_6638465_823448.html"
+        ],
+        "date": "2025-09-02T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2022-06-22T00:00:00Z",
+        "end": "2024-06-09T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2024-07-08T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q23804023": {
+    "id": "Q23804023",
+    "name": "Marc Giraud",
+    "parties": {
+      "Q20012759": {
+        "id": "Q20012759",
+        "label": "Les R\u00e9publicains"
+      }
+    },
+    "convictions": {
+      "Q23804023-ba2fb20c-4bd6-2500-9b35-77cede032bfd": {
+        "id": "Q23804023-ba2fb20c-4bd6-2500-9b35-77cede032bfd",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.francebleu.fr/infos/faits-divers-justice/marc-giraud-le-president-du-conseil-derpartemental-du-var-condamne-et-ineligible-1665126595"
+        ],
+        "date": "2022-10-14T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q65478671",
+        "label": "conseiller municipal de Carqueiranne",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q66501401",
+        "label": "conseiller de la M\u00e9tropole Toulon-Provence-M\u00e9diterran\u00e9e",
+        "start": "2014-03-30T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q62585310",
+        "label": "maire de Carqueiranne",
+        "start": "1997-01-01T00:00:00Z",
+        "end": "2015-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q23090514",
+        "label": "pr\u00e9sident ou pr\u00e9sidente de conseil d\u00e9partemental",
+        "start": "2015-04-02T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q63758938",
+        "label": "conseiller d\u00e9partemental du Var",
+        "start": "2015-04-02T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q24024852": {
+    "id": "Q24024852",
+    "name": "G\u00e9rald G\u00e9rin",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q24024852-e78f22eb-4e7f-53ab-1b28-69e623cb9f3c": {
+        "id": "Q24024852-e78f22eb-4e7f-53ab-1b28-69e623cb9f3c",
+        "label": "recel",
+        "sources": [
+          "https://www.france24.com/fr/info-en-continu/20250411-proc%C3%A8s-du-rn-le-parti-marine-le-pen-et-11-autres-personnes-seront-jug%C3%A9s-en-appel",
+          "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html"
+        ],
+        "date": "2025-03-31T00:00:00Z"
+      },
+      "Q24024852-1509d678-492c-a60b-5def-b3fdca456631": {
+        "id": "Q24024852-1509d678-492c-a60b-5def-b3fdca456631",
+        "label": "fraude fiscale",
+        "sources": [
+          "https://www.liberation.fr/societe/police-justice/lingots-caches-de-jean-marie-le-pen-le-majordome-condamne-a-deux-ans-de-prison-avec-sursis-20250121_JOTLXSLD4FGULGFB42GJF2JJXM/"
+        ],
+        "date": "2025-01-21T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q52319034",
+        "label": "conseiller r\u00e9gional de Provence-Alpes-C\u00f4te d'Azur",
+        "start": "2004-03-28T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q27898910": {
+    "id": "Q27898910",
+    "name": "Penelope Fillon",
+    "parties": {
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q27898910-c905aa01-4249-cb2b-fbec-f0fd6bb5ebf8": {
+        "id": "Q27898910-c905aa01-4249-cb2b-fbec-f0fd6bb5ebf8",
+        "label": "d\u00e9tournement de fonds publics",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2024/04/24/francois-fillon-definitivement-juge-coupable-dans-l-affaire-des-emplois-fictifs-un-nouveau-proces-determinera-sa-peine_6229657_3224.html"
+        ],
+        "date": "2022-05-09T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q15113603",
+        "label": "conseiller ou conseill\u00e8re municipale",
+        "start": "2014-03-28T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q28061629": {
+    "id": "Q28061629",
+    "name": "Pierre-Fran\u00e7ois Gossin",
+    "parties": {},
+    "convictions": {
+      "Q28061629-2ee1afb6-4afd-eff6-3a10-3096483498d8": {
+        "id": "Q28061629-2ee1afb6-4afd-eff6-3a10-3096483498d8",
+        "label": "conspiration",
+        "sources": [],
+        "date": "1794-07-22T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q59309522",
+        "label": "d\u00e9put\u00e9 aux \u00c9tats g\u00e9n\u00e9raux de 1789",
+        "start": "1789-04-30T00:00:00Z",
+        "end": "1791-09-30T00:00:00Z"
+      },
+      {
+        "id": "Q28218485",
+        "label": "d\u00e9put\u00e9 de l'Assembl\u00e9e constituante",
+        "start": "1789-04-30T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q3406479",
+        "label": "procureur-syndic",
+        "start": "1792-04-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q28598564": {
+    "id": "Q28598564",
+    "name": "Julien Sanchez",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q28598564-a5f1f051-41b0-b398-abe7-2d8266488579": {
+        "id": "Q28598564-a5f1f051-41b0-b398-abe7-2d8266488579",
+        "label": "incitation \u00e0 la haine raciale",
+        "sources": [
+          "https://www.nextinpact.com/article/49677/de-retour-a-cedh-responsabilite-penale-dun-elu-pour-commentaires-haineux-sur-facebook"
+        ],
+        "date": "2013-02-28T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q66499779",
+        "label": "conseiller communautaire de Beaucaire Terre d'Argence",
+        "start": "2014-03-30T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q65474421",
+        "label": "conseiller municipal de Beaucaire",
+        "start": "2014-03-30T00:00:00Z",
+        "end": "2020-05-17T00:00:00Z"
+      },
+      {
+        "id": "Q62335320",
+        "label": "conseiller r\u00e9gional de l'Occitanie",
+        "start": "2016-01-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q65474421",
+        "label": "conseiller municipal de Beaucaire",
+        "start": "2020-05-18T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "2024-07-16T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q62336152",
+        "label": "maire de Beaucaire",
+        "start": "2014-04-05T00:00:00Z",
+        "end": "2020-05-25T00:00:00Z"
+      },
+      {
+        "id": "Q62336152",
+        "label": "maire de Beaucaire",
+        "start": "2020-05-26T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q29343915": {
+    "id": "Q29343915",
+    "name": "Thierry L\u00e9gier",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      },
+      "Q49629": {
+        "id": "Q49629",
+        "label": "Action fran\u00e7aise"
+      }
+    },
+    "convictions": {
+      "Q29343915-e6b67461-4a7f-bcf1-c688-998b4acfa5eb": {
+        "id": "Q29343915-e6b67461-4a7f-bcf1-c688-998b4acfa5eb",
+        "label": "recel",
+        "sources": [
+          "https://www.france24.com/fr/info-en-continu/20250411-proc%C3%A8s-du-rn-le-parti-marine-le-pen-et-11-autres-personnes-seront-jug%C3%A9s-en-appel",
+          "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html"
+        ],
+        "date": "2025-03-31T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62286641",
+        "label": "conseiller r\u00e9gional de Haute-Normandie",
+        "start": "2010-03-01T00:00:00Z",
+        "end": "2015-12-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q30337284": {
+    "id": "Q30337284",
+    "name": "St\u00e9phane Trompille",
+    "parties": {
+      "Q23731823": {
+        "id": "Q23731823",
+        "label": "Renaissance"
+      },
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q30337284-3fd68233-4ee2-3625-7f72-2bfbf7afdbf2": {
+        "id": "Q30337284-3fd68233-4ee2-3625-7f72-2bfbf7afdbf2",
+        "label": "harc\u00e8lement sexuel",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2020/05/26/le-depute-lrm-de-l-ain-stephane-trompille-condamne-pour-harcelement-sexuel-aux-prud-hommes_6040811_3224.html"
+        ],
+        "date": "2020-05-20T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2017-06-21T00:00:00Z",
+        "end": "2022-06-21T00:00:00Z"
+      }
+    ]
+  },
+  "Q30339351": {
+    "id": "Q30339351",
+    "name": "L\u00e6titia Avia",
+    "parties": {
+      "Q23731823": {
+        "id": "Q23731823",
+        "label": "Renaissance"
+      }
+    },
+    "convictions": {
+      "Q30339351-b6d028b6-40c4-2c88-3a64-ce6a28fb96d1": {
+        "id": "Q30339351-b6d028b6-40c4-2c88-3a64-ce6a28fb96d1",
+        "label": "Harc\u00e8lement moral en France",
+        "sources": [
+          "https://www.francetvinfo.fr/societe/justice/harcelement-moral-laetitia-avia-condamnee-a-six-mois-de-prison-avec-sursis-et-deux-ans-d-ineligibilite_5932202.html"
+        ],
+        "date": "2023-07-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q17221",
+        "label": "porte-parole",
+        "start": "http://www.wikidata.org/.well-known/genid/df75ee1f1df0950fd599218337c676f8",
+        "end": "http://www.wikidata.org/.well-known/genid/680fdb01901a1cf3d2efc1e0f3a30f42"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2017-06-21T00:00:00Z",
+        "end": "2022-06-21T00:00:00Z"
+      }
+    ]
+  },
+  "Q30385935": {
+    "id": "Q30385935",
+    "name": "Adrien Quatennens",
+    "parties": {
+      "Q27978402": {
+        "id": "Q27978402",
+        "label": "La France insoumise"
+      },
+      "Q922707": {
+        "id": "Q922707",
+        "label": "Parti de gauche"
+      }
+    },
+    "convictions": {
+      "Q30385935-f51141bc-48c0-2d1e-a3e4-d1fa2e308007": {
+        "id": "Q30385935-f51141bc-48c0-2d1e-a3e4-d1fa2e308007",
+        "label": "violence conjugale",
+        "sources": [
+          "https://www.francetvinfo.fr/politique/adrien-quatennens/le-depute-lfi-adrien-quatennens-condamne-a-quatre-mois-de-prison-avec-sursis-dans-une-procedure-de-plaider-coupable-apres-une-gifle-contre-son-epouse_5541591.html"
+        ],
+        "date": "2022-12-13T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2022-06-22T00:00:00Z",
+        "end": "2024-06-09T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2017-06-21T00:00:00Z",
+        "end": "2022-06-21T00:00:00Z"
+      },
+      {
+        "id": "Q20481199",
+        "label": "coordinateur",
+        "start": "2019-06-22T00:00:00Z",
+        "end": "2022-09-18T00:00:00Z"
+      }
+    ]
+  },
+  "Q30512286": {
+    "id": "Q30512286",
+    "name": "M'jid El Guerrab",
+    "parties": {
+      "Q45149423": {
+        "id": "Q45149423",
+        "label": "Mouvement radical"
+      },
+      "Q23731823": {
+        "id": "Q23731823",
+        "label": "Renaissance"
+      },
+      "Q327591": {
+        "id": "Q327591",
+        "label": "ind\u00e9pendant"
+      },
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q30512286-ca435422-4f4e-79dc-b951-069dab48ba09": {
+        "id": "Q30512286-ca435422-4f4e-79dc-b951-069dab48ba09",
+        "label": "violence",
+        "sources": [
+          "https://www.francetvinfo.fr/politique/la-republique-en-marche/agression-d-un-ex-responsable-ps-le-depute-de-la-majorite-m-jid-el-guerrab-condamne-a-un-an-de-prison-ferme-et-deux-ans-d-ineligibilite_5134456.html"
+        ],
+        "date": "2022-05-12T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2017-06-21T00:00:00Z",
+        "end": "2022-06-21T00:00:00Z"
+      }
+    ]
+  },
+  "Q30517132": {
+    "id": "Q30517132",
+    "name": "Beno\u00eet Simian",
+    "parties": {
+      "Q170972": {
+        "id": "Q170972",
+        "label": "Parti socialiste"
+      }
+    },
+    "convictions": {
+      "Q30517132-73df62a1-4b0a-ca0f-792b-73e76969a554": {
+        "id": "Q30517132-73df62a1-4b0a-ca0f-792b-73e76969a554",
+        "label": "harc\u00e8lement moral",
+        "sources": [
+          "https://www.sudouest.fr/justice/gironde-huit-mois-de-prison-avec-sursis-pour-benoit-simian-11394774.php"
+        ],
+        "date": "2022-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62584886",
+        "label": "maire de Ludon-M\u00e9doc",
+        "start": "2014-03-01T00:00:00Z",
+        "end": "2018-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2017-06-21T00:00:00Z",
+        "end": "2022-06-21T00:00:00Z"
+      }
+    ]
+  },
+  "Q37851303": {
+    "id": "Q37851303",
+    "name": "Pierre G\u00e9rard",
+    "parties": {
+      "Q107877569": {
+        "id": "Q107877569",
+        "label": "Front national"
+      }
+    },
+    "convictions": {
+      "Q37851303-1f35a38b-44c7-e551-493f-2f5d52a61f8c": {
+        "id": "Q37851303-1f35a38b-44c7-e551-493f-2f5d52a61f8c",
+        "label": "indignit\u00e9 nationale",
+        "sources": [
+          "https://blog.francetvinfo.fr/derriere-le-front/2015/04/12/un-duel-inedit-dans-lhistoire-du-fn.html"
+        ],
+        "date": "1949-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q6501749",
+        "label": "secr\u00e9taire g\u00e9n\u00e9ral",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q6501749",
+        "label": "secr\u00e9taire g\u00e9n\u00e9ral",
+        "start": "1980-01-01T00:00:00Z",
+        "end": "1981-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q42959432": {
+    "id": "Q42959432",
+    "name": "Hubert Fayard",
+    "parties": {
+      "Q3039650": {
+        "id": "Q3039650",
+        "label": "Droit de chasse"
+      },
+      "Q1469596": {
+        "id": "Q1469596",
+        "label": "Mouvement national r\u00e9publicain"
+      },
+      "Q1070371": {
+        "id": "Q1070371",
+        "label": "Le Mouvement de la ruralit\u00e9"
+      },
+      "Q870654": {
+        "id": "Q870654",
+        "label": "Mouvement pour la France"
+      },
+      "Q761433": {
+        "id": "Q761433",
+        "label": "Centre national des ind\u00e9pendants et paysans"
+      },
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q42959432-ff386acc-47d9-26b5-ab3c-bb183445daef": {
+        "id": "Q42959432-ff386acc-47d9-26b5-ab3c-bb183445daef",
+        "label": "prox\u00e9n\u00e9tisme",
+        "sources": [
+          "https://france3-regions.francetvinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/vitrolles-hubert-fayard-mis-examen-incarcere-proxenetisme-1654446.html"
+        ],
+        "date": "2021-03-10T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62537600",
+        "label": "conseiller r\u00e9gional d'Auvergne",
+        "start": "1992-01-01T00:00:00Z",
+        "end": "1998-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q52319034",
+        "label": "conseiller r\u00e9gional de Provence-Alpes-C\u00f4te d'Azur",
+        "start": "1998-01-01T00:00:00Z",
+        "end": "2003-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q43256198": {
+    "id": "Q43256198",
+    "name": "Catherine Blein",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q43256198-998de266-43fd-b1a1-b69d-d1931a4da1d5": {
+        "id": "Q43256198-998de266-43fd-b1a1-b69d-d1931a4da1d5",
+        "label": "apologie du terrorisme en droit fran\u00e7ais",
+        "sources": [
+          "https://actu.fr/bretagne/mousteru_22156/bretagne-catherine-blein-ex-elue-regionale-fn-condamnee-apologie-terrorisme_31292624.html"
+        ],
+        "date": "2020-02-06T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62059762",
+        "label": "conseiller r\u00e9gional de Bretagne",
+        "start": "2015-12-13T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q63765927": {
+    "id": "Q63765927",
+    "name": "Q63765927",
+    "parties": {},
+    "convictions": {
+      "Q63765927-dbb62383-4de1-b530-8eba-a1f71a8eec5e": {
+        "id": "Q63765927-dbb62383-4de1-b530-8eba-a1f71a8eec5e",
+        "label": "prise ill\u00e9gale d'int\u00e9r\u00eats",
+        "sources": [
+          "https://www.lemonde.fr/politique/article/2025/05/16/la-maire-lr-de-la-seyne-sur-mer-nathalie-bicais-condamnee-a-cinq-ans-d-ineligibilite-immediate_6606409_823448.html"
+        ],
+        "date": "2025-05-16T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q66501401",
+        "label": "conseiller de la M\u00e9tropole Toulon-Provence-M\u00e9diterran\u00e9e",
+        "start": "2014-03-30T00:00:00Z",
+        "end": "2020-07-17T00:00:00Z"
+      },
+      {
+        "id": "Q65491544",
+        "label": "conseiller municipal de La Seyne-sur-Mer",
+        "start": "2014-03-23T00:00:00Z",
+        "end": "2020-07-17T00:00:00Z"
+      },
+      {
+        "id": "Q64825702",
+        "label": "maire de La Seyne-sur-Mer",
+        "start": "2020-07-05T00:00:00Z",
+        "end": "2025-05-19T00:00:00Z"
+      },
+      {
+        "id": "Q65491544",
+        "label": "conseiller municipal de La Seyne-sur-Mer",
+        "start": "2020-06-28T00:00:00Z",
+        "end": "2025-05-19T00:00:00Z"
+      },
+      {
+        "id": "Q63758938",
+        "label": "conseiller d\u00e9partemental du Var",
+        "start": "2015-04-02T00:00:00Z",
+        "end": "2025-05-19T00:00:00Z"
+      }
+    ]
+  },
+  "Q65602705": {
+    "id": "Q65602705",
+    "name": "Martin Sotton",
+    "parties": {},
+    "convictions": {
+      "Q65602705-ded73e99-43ee-d133-fe85-1f204f88ecc7": {
+        "id": "Q65602705-ded73e99-43ee-d133-fe85-1f204f88ecc7",
+        "label": "complicit\u00e9 de conduite d\u2019un v\u00e9hicule sans permis",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2023/04/25/le-maire-de-thizy-les-bourgs-condamne-pour-ses-soirees-alcoolisees-avec-des-mineurs-proteges_6170895_3224.html"
+        ],
+        "date": "2023-04-01T00:00:00Z"
+      },
+      "Q65602705-0f81f900-440a-1c76-a4a9-ea91db233da4": {
+        "id": "Q65602705-0f81f900-440a-1c76-a4a9-ea91db233da4",
+        "label": "incitation de mineurs \u00e0 la consommation d\u2019alcool",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2023/04/25/le-maire-de-thizy-les-bourgs-condamne-pour-ses-soirees-alcoolisees-avec-des-mineurs-proteges_6170895_3224.html"
+        ],
+        "date": "2023-04-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q65535467",
+        "label": "conseiller municipal de Thizy-les-Bourgs",
+        "start": "2020-05-18T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q65535467",
+        "label": "conseiller municipal de Thizy-les-Bourgs",
+        "start": "2014-03-23T00:00:00Z",
+        "end": "2020-05-17T00:00:00Z"
+      },
+      {
+        "id": "Q61958681",
+        "label": "maire de Thizy-les-Bourgs",
+        "start": "2020-05-24T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q61958681",
+        "label": "maire de Thizy-les-Bourgs",
+        "start": "2017-08-04T00:00:00Z",
+        "end": "2020-05-23T00:00:00Z"
+      }
+    ]
+  },
+  "Q78498877": {
+    "id": "Q78498877",
+    "name": "Agn\u00e8s Cerighelli",
+    "parties": {},
+    "convictions": {
+      "Q78498877-aecbdf12-41b9-5983-681f-80894c584b54": {
+        "id": "Q78498877-aecbdf12-41b9-5983-681f-80894c584b54",
+        "label": "homophobie",
+        "sources": [
+          "http://www.leparisien.fr/yvelines-78/saint-germain-en-laye-agnes-cerighelli-condamnee-pour-ses-propos-homophobes-sur-twitter-17-02-2020-8261433.php",
+          "https://www.ouest-france.fr/societe/justice/agnes-cerighelli-elue-de-saint-germain-en-laye-condamnee-pour-des-injures-homophobes-6741000"
+        ],
+        "date": "2020-02-17T00:00:00Z"
+      },
+      "Q78498877-60a1766d-46b5-1ada-b947-7c2015316168": {
+        "id": "Q78498877-60a1766d-46b5-1ada-b947-7c2015316168",
+        "label": "homophobie",
+        "sources": [
+          "https://www.ouest-france.fr/societe/justice/agnes-cerighelli-elue-de-saint-germain-en-laye-condamnee-pour-des-injures-homophobes-6741000"
+        ],
+        "date": "2019-03-01T00:00:00Z"
+      },
+      "Q78498877-329fa360-4096-ca54-ac23-6f5bc62680cb": {
+        "id": "Q78498877-329fa360-4096-ca54-ac23-6f5bc62680cb",
+        "label": "homophobie",
+        "sources": [
+          "https://www.assomousse.org/agnes-cerighelli-condamnee-pour-ses-propos-homophobes/"
+        ],
+        "date": "2022-03-16T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q15113603",
+        "label": "conseiller ou conseill\u00e8re municipale",
+        "start": "2014-04-06T00:00:00Z",
+        "end": "2020-05-25T00:00:00Z"
+      }
+    ]
+  },
+  "Q98235341": {
+    "id": "Q98235341",
+    "name": "Philippe Mathieu",
+    "parties": {},
+    "convictions": {
+      "Q98235341-ab9817f2-4e4b-b59a-f699-bb34a98dd6bb": {
+        "id": "Q98235341-ab9817f2-4e4b-b59a-f699-bb34a98dd6bb",
+        "label": "agression sexuelle",
+        "sources": [
+          "https://www.ladepeche.fr/2025/04/16/il-ne-fait-pas-que-regarder-il-agresse-un-ancien-maire-condamne-pour-avoir-agresse-un-joueur-de-foot-et-consulte-des-sites-pedopornographiques-12640765.php"
+        ],
+        "date": "2025-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q65505157",
+        "label": "conseiller municipal de Pierrefort",
+        "start": "2020-05-18T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q65430755",
+        "label": "maire de Pierrefort",
+        "start": "2020-05-23T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q98250956": {
+    "id": "Q98250956",
+    "name": "Mohamed Boudjellaba",
+    "parties": {},
+    "convictions": {
+      "Q98250956-65c0cb60-446c-402a-ad1a-c74dca03dcf2": {
+        "id": "Q98250956-65c0cb60-446c-402a-ad1a-c74dca03dcf2",
+        "label": "voie de fait",
+        "sources": [
+          "https://www.bfmtv.com/lyon/givors-quatre-mois-de-prison-avec-sursis-pour-le-maire-et-l-un-de-ses-administres_AN-202309130825.html",
+          "https://france3-regions.francetvinfo.fr/auvergne-rhone-alpes/rhone/lyon/le-maire-de-givors-condamne-a-quatre-mois-de-prison-avec-sursis-pour-violences-2839286.html",
+          "https://www.ouest-france.fr/auvergne-rhone-alpes/givors-69700/le-maire-de-givors-condamne-a-quatre-mois-de-prison-avec-sursis-pour-violences-754f4d82-53d2-11ee-bfe4-12df3a326052"
+        ],
+        "date": "2023-09-13T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q62586299",
+        "label": "maire de Givors",
+        "start": "2020-07-03T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q65486151",
+        "label": "conseiller municipal de Givors",
+        "start": "2020-06-28T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q110934545": {
+    "id": "Q110934545",
+    "name": "Caroline Parmentier",
+    "parties": {
+      "Q205150": {
+        "id": "Q205150",
+        "label": "Rassemblement national"
+      }
+    },
+    "convictions": {
+      "Q110934545-2085bb0c-4243-1d82-8e91-d197241897c6": {
+        "id": "Q110934545-2085bb0c-4243-1d82-8e91-d197241897c6",
+        "label": "diffamation en droit fran\u00e7ais",
+        "sources": [
+          "https://www.mediapart.fr/journal/france/160625/racisme-antisemitisme-et-homophobie-les-ecrits-de-la-deputee-censee-dediaboliser-le-rn"
+        ],
+        "date": "1995-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2022-06-22T00:00:00Z",
+        "end": "2024-06-09T00:00:00Z"
+      },
+      {
+        "id": "Q589298",
+        "label": "r\u00e9dacteur ou r\u00e9dactrice en chef",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2024-07-08T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q1450482",
+        "label": "collaborateur parlementaire",
+        "start": "2019-01-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q2722764",
+        "label": "animateur ou animatrice de radio",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": "2021-06-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "id": "Q1388151",
+        "label": "attach\u00e9 ou attach\u00e9e de presse",
+        "start": "2019-01-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q110962497": {
+    "id": "Q110962497",
+    "name": "Albert Legrand",
+    "parties": {},
+    "convictions": {
+      "Q110962497-7c7f0d8c-4645-78e0-2c67-641805445375": {
+        "id": "Q110962497-7c7f0d8c-4645-78e0-2c67-641805445375",
+        "label": "abus de confiance",
+        "sources": [
+          "https://www.retronews.fr/journal/le-progres-de-la-somme/2-fevrier-1900/2227/4678208/2"
+        ],
+        "date": "1900-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q59554395",
+        "label": "conseiller g\u00e9n\u00e9ral du Nord",
+        "start": "1880-01-01T00:00:00Z",
+        "end": "1892-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q62584383",
+        "label": "maire de Saint-Andr\u00e9-lez-Lille",
+        "start": "1878-01-01T00:00:00Z",
+        "end": "1888-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q23710140",
+        "label": "receveur particulier des finances",
+        "start": "1886-01-01T00:00:00Z",
+        "end": "1899-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q112640278": {
+    "id": "Q112640278",
+    "name": "S\u00e9bastien Delogu",
+    "parties": {
+      "Q27978402": {
+        "id": "Q27978402",
+        "label": "La France insoumise"
+      },
+      "Q192821": {
+        "id": "Q192821",
+        "label": "Parti communiste fran\u00e7ais"
+      }
+    },
+    "convictions": {
+      "Q112640278-a88940c3-43fd-deda-dda5-925b90f6e724": {
+        "id": "Q112640278-a88940c3-43fd-deda-dda5-925b90f6e724",
+        "label": "voie de fait",
+        "sources": [
+          "https://www.francetvinfo.fr/faits-divers/justice-proces/le-depute-sebastien-delogu-condamne-a-5-000-euros-d-amende-pour-des-violences-lors-d-un-blocus-d-un-lycee-a-marseille_7074330.html",
+          "https://www.lefigaro.fr/marseille/marseille-sebastien-delogu-condamne-a-5000-euros-d-amende-pour-des-violences-20250214",
+          "https://www.lemonde.fr/politique/article/2025/02/14/sebastien-delogu-depute-lfi-condamne-a-5-000-euros-d-amende-pour-des-violences-lors-du-blocus-d-un-lycee-a-marseille_6546299_823448.html"
+        ],
+        "date": "2025-02-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2022-06-22T00:00:00Z",
+        "end": "2024-06-09T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2024-07-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q114242201": {
+    "id": "Q114242201",
+    "name": "Simon Ibo",
+    "parties": {},
+    "convictions": {
+      "Q114242201-ee9089ef-4a43-57c8-574a-5766cd9bedb6": {
+        "id": "Q114242201-ee9089ef-4a43-57c8-574a-5766cd9bedb6",
+        "label": "Incitation \u00e0 la haine raciale",
+        "sources": [
+          "https://tel.archives-ouvertes.fr/tel-01728499/"
+        ],
+        "date": "2002-02-15T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q63610569",
+        "label": "conseiller r\u00e9gional de la Guadeloupe",
+        "start": "1998-01-01T00:00:00Z",
+        "end": "2003-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q65505976",
+        "label": "conseiller municipal de Pointe-\u00e0-Pitre",
+        "start": "1995-01-01T00:00:00Z",
+        "end": "2003-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "Q115773228": {
+    "id": "Q115773228",
+    "name": "\u00c9loi Sapor",
+    "parties": {},
+    "convictions": {
+      "Q115773228-f43ceaac-4fe6-ee5d-abfa-5fe743f0b6f2": {
+        "id": "Q115773228-f43ceaac-4fe6-ee5d-abfa-5fe743f0b6f2",
+        "label": "concussion",
+        "sources": [
+          "https://www.retronews.fr/journal/le-droit/21-juin-1894/1837/3873155/1"
+        ],
+        "date": "1894-06-16T00:00:00Z"
+      },
+      "Q115773228-24c3d470-4bff-9a95-08f5-1d07432f79d9": {
+        "id": "Q115773228-24c3d470-4bff-9a95-08f5-1d07432f79d9",
+        "label": "recel",
+        "sources": [
+          "https://www.retronews.fr/journal/le-droit/8-novembre-1897/1837/3871467/3"
+        ],
+        "date": "1893-06-17T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q382617",
+        "label": "maire (France)",
+        "start": "1881-06-17T00:00:00Z",
+        "end": "1892-08-21T00:00:00Z"
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": "1883-09-16T00:00:00Z",
+        "end": "1893-10-09T00:00:00Z"
+      }
+    ]
+  },
+  "Q116870344": {
+    "id": "Q116870344",
+    "name": "Rapha\u00ebl Arnault",
+    "parties": {
+      "Q1045425": {
+        "id": "Q1045425",
+        "label": "Nouveau Parti anticapitaliste"
+      }
+    },
+    "convictions": {
+      "Q116870344-ccf8c016-4289-8011-3f8f-e7bd15ca9fea": {
+        "id": "Q116870344-ccf8c016-4289-8011-3f8f-e7bd15ca9fea",
+        "label": "violences volontaires en r\u00e9union",
+        "sources": [
+          "https://www.europe1.fr/Police-Justice/info-europe-1-legislatives-2024-raphael-arnault-a-bien-deja-ete-condamne-pour-violences-en-reunion-4255309",
+          "https://www.lejdd.fr/politique/legislatives-le-candidat-nfp-raphael-arnault-deja-condamne-pour-violences-en-reunion-146879"
+        ],
+        "date": "2022-02-18T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2024-07-08T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  "Q124805381": {
+    "id": "Q124805381",
+    "name": "Gr\u00e9gory Zaoui",
+    "parties": {},
+    "convictions": {
+      "Q124805381-6c97ef0b-4bfe-93f3-05fd-698b4fced70e": {
+        "id": "Q124805381-6c97ef0b-4bfe-93f3-05fd-698b4fced70e",
+        "label": "escroquerie",
+        "sources": [
+          "https://www.lemonde.fr/police-justice/article/2018/05/23/escroquerie-a-la-taxe-carbone-neuf-ans-de-prison-pour-la-principale-prevenue_5303428_1653578.html"
+        ],
+        "date": "2018-05-01T00:00:00Z"
+      }
+    },
+    "positions": []
+  },
+  "Q133756547": {
+    "id": "Q133756547",
+    "name": "Nicolas Crochet",
+    "parties": {
+      "Q107877569": {
+        "id": "Q107877569",
+        "label": "Front national"
+      }
+    },
+    "convictions": {
+      "Q133756547-f0ca3d7b-432e-b9ef-0221-256ab770b199": {
+        "id": "Q133756547-f0ca3d7b-432e-b9ef-0221-256ab770b199",
+        "label": "complicit\u00e9",
+        "sources": [
+          "https://www.mediapart.fr/journal/france/301024/proces-des-assistants-du-rn-nicolas-crochet-le-vieil-ami-encombrant-de-marine-le-pen",
+          "https://www.liberation.fr/politique/elections/kits-de-campagne-le-rn-condamne-a-250-000-euros-damende-en-appel-20230315_W7FRBDHRY5HRXG6ZRRAOMI2XUY/"
+        ],
+        "date": "2023-03-15T00:00:00Z"
+      },
+      "Q133756547-d6e7d44b-46d7-6f4e-7254-02ab190ba0a7": {
+        "id": "Q133756547-d6e7d44b-46d7-6f4e-7254-02ab190ba0a7",
+        "label": "conduite en \u00e9tat d'ivresse",
+        "sources": [
+          "https://www.mediapart.fr/journal/france/301024/proces-des-assistants-du-rn-nicolas-crochet-le-vieil-ami-encombrant-de-marine-le-pen"
+        ],
+        "date": "2011-01-01T00:00:00Z"
+      },
+      "Q133756547-707f1cf4-44d6-177e-5dca-84660a24202e": {
+        "id": "Q133756547-707f1cf4-44d6-177e-5dca-84660a24202e",
+        "label": "voie de fait",
+        "sources": [
+          "https://www.mediapart.fr/journal/france/301024/proces-des-assistants-du-rn-nicolas-crochet-le-vieil-ami-encombrant-de-marine-le-pen"
+        ],
+        "date": "2014-01-01T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q1051798",
+        "label": "commissaire aux comptes",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "Q329": {
+    "id": "Q329",
+    "name": "Nicolas Sarkozy",
+    "parties": {
+      "Q20012759": {
+        "id": "Q20012759",
+        "label": "Les R\u00e9publicains"
+      },
+      "Q1904825": {
+        "id": "Q1904825",
+        "label": "Union des d\u00e9mocrates pour la R\u00e9publique"
+      },
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q329-7a719d46-4548-4383-e1b9-7e13a8532ec1": {
+        "id": "Q329-7a719d46-4548-4383-e1b9-7e13a8532ec1",
+        "label": "financement ill\u00e9gal de campagne \u00e9lectorale",
+        "sources": [
+          "https://www.lefigaro.fr/politique/affaire-bygmalion-nicolas-sarkozy-declare-coupable-de-financement-illegal-de-sa-campagne-de-2012-20210930"
+        ],
+        "date": "2021-09-30T00:00:00Z"
+      },
+      "Q329-3d871e17-4c8b-f873-df89-6d7acc3d3f27": {
+        "id": "Q329-3d871e17-4c8b-f873-df89-6d7acc3d3f27",
+        "label": "corruption et trafic d'influence",
+        "sources": [
+          "https://www.lemonde.fr/societe/article/2024/12/18/nicolas-sarkozy-definitivement-condamne-a-trois-ans-de-prison-dont-un-an-ferme-dans-l-affaire-des-ecoutes_6455528_3224.html"
+        ],
+        "date": "2023-05-17T00:00:00Z"
+      },
+      "Q329-a1ce00a3-4e54-6e5f-b68c-39c45bc89c0a": {
+        "id": "Q329-a1ce00a3-4e54-6e5f-b68c-39c45bc89c0a",
+        "label": "association de malfaiteurs",
+        "sources": [
+          "https://www.liberation.fr/societe/police-justice/proces-du-financement-libyen-lancien-president-de-la-republique-nicolas-sarkozy-reconnu-coupable-dassociation-de-malfaiteurs-20250925_XBFA2EH57BD2LPZ425EDRZG3OE/"
+        ],
+        "date": "2025-09-25T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1997-06-12T00:00:00Z",
+        "end": "2002-06-07T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "1999-07-20T00:00:00Z",
+        "end": "1999-09-14T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1995-09-24T00:00:00Z",
+        "end": "1997-04-21T00:00:00Z"
+      },
+      {
+        "id": "Q20203006",
+        "label": "ministre de l'Int\u00e9rieur",
+        "start": "2005-06-02T00:00:00Z",
+        "end": "2007-03-26T00:00:00Z"
+      },
+      {
+        "id": "Q12436652",
+        "label": "ministre de la Culture",
+        "start": "1994-07-19T00:00:00Z",
+        "end": "1995-05-11T00:00:00Z"
+      },
+      {
+        "id": "Q20203006",
+        "label": "ministre de l'Int\u00e9rieur",
+        "start": "2002-05-07T00:00:00Z",
+        "end": "2002-06-17T00:00:00Z"
+      },
+      {
+        "id": "Q19808845",
+        "label": "co-prince fran\u00e7ais d'Andorre",
+        "start": "2007-01-01T00:00:00Z",
+        "end": "2012-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q59239951",
+        "label": "conseiller r\u00e9gional d'\u00cele-de-France",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2005-03-14T00:00:00Z",
+        "end": "2005-07-02T00:00:00Z"
+      },
+      {
+        "id": "Q20203006",
+        "label": "ministre de l'Int\u00e9rieur",
+        "start": "2002-06-17T00:00:00Z",
+        "end": "2004-03-30T00:00:00Z"
+      },
+      {
+        "id": "Q191954",
+        "label": "pr\u00e9sident de la R\u00e9publique fran\u00e7aise",
+        "start": "2007-05-16T00:00:00Z",
+        "end": "2012-05-15T00:00:00Z"
+      },
+      {
+        "id": "Q3780304",
+        "label": "conseiller g\u00e9n\u00e9ral",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1993-04-02T00:00:00Z",
+        "end": "1993-05-01T00:00:00Z"
+      },
+      {
+        "id": "Q20202948",
+        "label": "ministre de l'\u00c9conomie, des Finances et de la Souverainet\u00e9 industrielle et num\u00e9rique",
+        "start": "2004-03-31T00:00:00Z",
+        "end": "2004-11-29T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "2002-06-19T00:00:00Z",
+        "end": "2002-07-18T00:00:00Z"
+      },
+      {
+        "id": "Q23090514",
+        "label": "pr\u00e9sident ou pr\u00e9sidente de conseil d\u00e9partemental",
+        "start": "2004-04-01T00:00:00Z",
+        "end": "2007-05-14T00:00:00Z"
+      },
+      {
+        "id": "Q61953099",
+        "label": "maire de Neuilly-sur-Seine",
+        "start": "1983-04-14T00:00:00Z",
+        "end": "2002-05-07T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-06-23T00:00:00Z",
+        "end": "1993-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q29962994",
+        "label": "ministre de l\u2019Action et des Comptes publics",
+        "start": "1993-03-30T00:00:00Z",
+        "end": "1995-01-19T00:00:00Z"
+      }
+    ]
+  },
+  "Q2105": {
+    "id": "Q2105",
+    "name": "Jacques Chirac",
+    "parties": {
+      "Q20012759": {
+        "id": "Q20012759",
+        "label": "Les R\u00e9publicains"
+      },
+      "Q7223378": {
+        "id": "Q7223378",
+        "label": "Union pour la nouvelle R\u00e9publique"
+      },
+      "Q1904825": {
+        "id": "Q1904825",
+        "label": "Union des d\u00e9mocrates pour la R\u00e9publique"
+      },
+      "Q1052584": {
+        "id": "Q1052584",
+        "label": "Rassemblement pour la R\u00e9publique"
+      },
+      "Q192821": {
+        "id": "Q192821",
+        "label": "Parti communiste fran\u00e7ais"
+      },
+      "Q173152": {
+        "id": "Q173152",
+        "label": "Union pour un mouvement populaire"
+      }
+    },
+    "convictions": {
+      "Q2105-441beeea-db18-4947-b15a-c6935f0007c4": {
+        "id": "Q2105-441beeea-db18-4947-b15a-c6935f0007c4",
+        "label": "d\u00e9tournement de fonds",
+        "sources": [],
+        "date": "2009-10-30T00:00:00Z"
+      }
+    },
+    "positions": [
+      {
+        "id": "Q59947266",
+        "label": "conseiller g\u00e9n\u00e9ral de la Corr\u00e8ze",
+        "start": "1968-01-01T00:00:00Z",
+        "end": "1988-01-01T00:00:00Z"
+      },
+      {
+        "id": "Q1872450",
+        "label": "pr\u00e9sident ou pr\u00e9sidente de conseil g\u00e9n\u00e9ral",
+        "start": "1970-03-15T00:00:00Z",
+        "end": "1979-03-25T00:00:00Z"
+      },
+      {
+        "id": "Q1587677",
+        "label": "Premier ministre fran\u00e7ais",
+        "start": "1974-05-27T00:00:00Z",
+        "end": "1976-08-25T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1993-04-02T00:00:00Z",
+        "end": "1995-05-16T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1973-04-02T00:00:00Z",
+        "end": "1973-05-06T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1981-07-02T00:00:00Z",
+        "end": "1986-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1988-06-23T00:00:00Z",
+        "end": "1993-04-01T00:00:00Z"
+      },
+      {
+        "id": "Q51624064",
+        "label": "ministre de l'Agriculture et du D\u00e9veloppement rural",
+        "start": "1973-04-05T00:00:00Z",
+        "end": "1974-03-01T00:00:00Z"
+      },
+      {
+        "id": "Q51624064",
+        "label": "ministre de l'Agriculture et du D\u00e9veloppement rural",
+        "start": "1972-07-07T00:00:00Z",
+        "end": "1973-03-28T00:00:00Z"
+      },
+      {
+        "id": "Q1553195",
+        "label": "dirigeant de parti politique",
+        "start": "1976-12-05T00:00:00Z",
+        "end": "1994-11-04T00:00:00Z"
+      },
+      {
+        "id": "Q27169",
+        "label": "d\u00e9put\u00e9 europ\u00e9en",
+        "start": "1979-07-17T00:00:00Z",
+        "end": "1980-04-28T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1986-04-02T00:00:00Z",
+        "end": "1986-04-03T00:00:00Z"
+      },
+      {
+        "id": "Q1587677",
+        "label": "Premier ministre fran\u00e7ais",
+        "start": "1986-03-20T00:00:00Z",
+        "end": "1988-05-10T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1978-04-03T00:00:00Z",
+        "end": "1981-05-22T00:00:00Z"
+      },
+      {
+        "id": "Q20203006",
+        "label": "ministre de l'Int\u00e9rieur",
+        "start": "1974-02-27T00:00:00Z",
+        "end": "1974-05-28T00:00:00Z"
+      },
+      {
+        "id": "Q12371988",
+        "label": "maire de Paris",
+        "start": "1977-03-20T00:00:00Z",
+        "end": "1995-05-16T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1968-07-11T00:00:00Z",
+        "end": "1968-08-12T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1976-11-15T00:00:00Z",
+        "end": "1978-04-02T00:00:00Z"
+      },
+      {
+        "id": "Q51190349",
+        "label": "ministre d\u00e9l\u00e9gu\u00e9 aux Relations avec le Parlement",
+        "start": "1971-01-07T00:00:00Z",
+        "end": "1972-07-05T00:00:00Z"
+      },
+      {
+        "id": "Q19808845",
+        "label": "co-prince fran\u00e7ais d'Andorre",
+        "start": "1995-05-17T00:00:00Z",
+        "end": "2007-05-16T00:00:00Z"
+      },
+      {
+        "id": "Q191954",
+        "label": "pr\u00e9sident de la R\u00e9publique fran\u00e7aise",
+        "start": "1995-05-17T00:00:00Z",
+        "end": "2007-05-16T00:00:00Z"
+      },
+      {
+        "id": "Q3044918",
+        "label": "d\u00e9put\u00e9 fran\u00e7ais",
+        "start": "1967-04-03T00:00:00Z",
+        "end": "1967-05-07T00:00:00Z"
+      }
+    ]
+  }
+}

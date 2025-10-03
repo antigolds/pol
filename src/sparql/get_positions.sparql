@@ -1,0 +1,18 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+
+SELECT ?person ?position ?positionLabel ?start ?end
+WHERE {
+  VALUES ?person { <VALUES> }
+
+  ?person p:P39 ?statement.
+  ?statement ps:P39 ?position.
+  OPTIONAL { ?statement pq:P580 ?start. }   # date de début
+  OPTIONAL { ?statement pq:P582 ?end. }     # date de fin
+
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+}

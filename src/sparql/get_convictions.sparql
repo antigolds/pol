@@ -12,9 +12,8 @@ SELECT ?person ?date ?personLabel ?party ?partyLabel ?statement ?offenseLabel ?s
 WHERE {
 
   # French politician
-  ?person wdt:P31 wd:Q5;
-          wdt:P106 wd:Q82955;
-          wdt:P27 wd:Q142.
+  ?person wdt:P106 wd:Q82955;  # Politician
+          wdt:P27 wd:Q142.  # French nationality
 
   ?person p:P1399 ?statement.
   ?statement ps:P1399 ?offense.
@@ -23,8 +22,13 @@ WHERE {
   # Source ?
   OPTIONAL { ?statement prov:wasDerivedFrom ?ref. ?ref pr:P854 ?source. }
 
+  OPTIONAL { ?person wdt:P102 ?party . }
+
   # Party
-  OPTIONAL { ?person wdt:P102 ?party. }
+  OPTIONAL {
+    ?person wdt:P463 ?party . # Member of
+    ?party wdt:P31 wd:Q7278 . # Org is a part
+  }
 
   SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
 }
