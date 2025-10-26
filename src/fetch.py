@@ -3,8 +3,15 @@
 from typing import Dict
 from SPARQLWrapper import SPARQLWrapper, JSON
 from os import path
+from urllib.parse import unquote
+from cache import cachier
 from model import Party, Politician, Conviction, Position
 import json
+import wikipedia
+
+
+wikipedia.set_lang("fr")
+
 
 CURR_FOLDER = path.dirname(__file__)
 
@@ -27,28 +34,64 @@ def main():
 
     fetch_positions(politicians)
 
+    fetch_wikipedia(politicians)
+
     to_json(politicians)
 
     print_results(politicians)
 
+
+@cachier()
+def _wikipedia(url) :
+
+    print("url", url)
+
+    id = url.split("/")[-1]
+    id = unquote(id)
+    id = id.replace("_", " ")
+
+    print(f"Fetching wikipedia info for {id}")
+
+    summary = wikipedia.summary(id, sentences=3)
+    #images = wikipedia.page(id).images
+
+    return summary, None
+
+def fetch_wikipedia(politicians: Dict[str, Politician]) :
+    for politician in politicians.values() :
+        if not politician.wikipedia :
+            continue
+
+        try:
+            summary, images = _wikipedia(politician.wikipedia)
+
+            politician.description = summary
+            #if images :
+            #    politician.image = images[0]
+        except Exception as e :
+            print(f"Failed to fetch wikipedia for {politician}", e)
+
+@cachier()
+def cached_sparql(query) :
+    sparql = SPARQLWrapper(WIKIDATA_ENDPOINT)
+    sparql.setQuery(query)
+    sparql.setReturnFormat(JSON)
+    return sparql.query().convert()["results"]["bindings"]
 
 def fetch_politicians_with_convictions():
 
     with open(GET_CONVICTIONS_QUERY) as f:
         query = f.read()
 
-    sparql = SPARQLWrapper(WIKIDATA_ENDPOINT)
-    sparql.setQuery(query)
-    sparql.setReturnFormat(JSON)
-    results = sparql.query().convert()
+    results = cached_sparql(query)
 
     # Results
     politicians: Dict[str, Politician] = {}
     parties: Dict[str, Party] = {}
 
-    print(f"NB RDF : {len(results["results"]["bindings"])}")
+    print(f"NB RDF : {len(results)}")
 
-    for result in results["results"]["bindings"]:
+    for result in results:
         person_id = _parse_id(result["person"]["value"])
         person_label = result["personLabel"]["value"]
 
@@ -68,7 +111,13 @@ def fetch_politicians_with_convictions():
             if party_id not in pol.parties:
                 pol.parties[party_id] = parties[party_id]
 
+        # Wikipedia
+        if "wikipedia" in result :
+            pol.wikipedia = result["wikipedia"]["value"]
 
+        # Image
+        if "image" in result:
+            pol.image = result["image"]["value"]
 
         # Condamnation
         convic_id = _parse_id(result["statement"]["value"])
@@ -99,16 +148,12 @@ def fetch_positions(politicians: Dict[str, Politician]):
 
     sparql_query = sparql_query.replace("<VALUES>", values_clause)
 
-    print(sparql_query)
 
-    sparql = SPARQLWrapper("https://query.wikidata.org/sparql")
-    sparql.setQuery(sparql_query)
-    sparql.setReturnFormat(JSON)
-    results = sparql.query().convert()
+    results = cached_sparql(sparql_query)
 
-    print(f"Nb position results {len(results["results"]["bindings"])}")
+    print(f"Nb position results {len(results)}")
 
-    for result in results["results"]["bindings"]:
+    for result in results:
         person_id = _parse_id(result["person"]["value"])
         if person_id not in politicians:
             print(f"Not found !", person_id)
@@ -127,8 +172,6 @@ def fetch_positions(politicians: Dict[str, Politician]):
             start=start_date,
             end=end_date,)
         pol.positions.append(position_obj)
-
-
 
 def to_json(politicians) :
     with open(JSON_PATH, "w") as f:

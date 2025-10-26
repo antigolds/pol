@@ -7,8 +7,9 @@ PREFIX pr: <http://www.wikidata.org/prop/reference/>
 PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
+PREFIX schema: <http://schema.org/>
 
-SELECT ?person ?date ?personLabel ?party ?partyLabel ?statement ?offenseLabel ?source
+SELECT ?person ?date ?personLabel ?party ?partyLabel ?statement ?offenseLabel ?source ?wikipedia ?image
 WHERE {
 
   # French politician
@@ -17,18 +18,30 @@ WHERE {
 
   ?person p:P1399 ?statement.
   ?statement ps:P1399 ?offense.
-  ?statement pq:P585 ?date.
+  OPTIONAL { ?statement pq:P585 ?date }
 
   # Source ?
   OPTIONAL { ?statement prov:wasDerivedFrom ?ref. ?ref pr:P854 ?source. }
 
   OPTIONAL { ?person wdt:P102 ?party . }
 
+  OPTIONAL { ?person wdt:P18  ?image. }
+
   # Party
   OPTIONAL {
     ?person wdt:P463 ?party . # Member of
     ?party wdt:P31 wd:Q7278 . # Org is a part
   }
+
+  # Wikipedia FR
+  OPTIONAL {
+    ?wikipedia schema:about ?person;
+               schema:inLanguage "fr";
+               schema:isPartOf <https://fr.wikipedia.org/>.
+  }
+
+  # Image (première image disponible)
+  #OPTIONAL { ?person wdt:P18 ?image. }
 
   SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
 }

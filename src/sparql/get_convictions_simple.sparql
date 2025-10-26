@@ -1,0 +1,30 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+PREFIX pr: <http://www.wikidata.org/prop/reference/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+PREFIX schema: <http://schema.org/>
+
+SELECT ?person ?personLabel ?wikipedia
+WHERE {
+
+  # French politician
+  ?person wdt:P106 wd:Q82955;  # Politician
+          wdt:P27 wd:Q142.  # French nationality
+
+  ?person p:P1399 ?statement.
+  ?statement ps:P1399 ?offense.
+
+  # Wikipedia FR
+  OPTIONAL {
+    ?wikipedia schema:about ?person;
+               schema:inLanguage "fr";
+               schema:isPartOf <https://fr.wikipedia.org/>.
+  }
+
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+}

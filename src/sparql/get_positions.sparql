@@ -4,15 +4,20 @@ PREFIX ps: <http://www.wikidata.org/prop/statement/>
 PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
-
-SELECT ?person ?position ?positionLabel ?start ?end
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT ?person ?position ?positionLabel ?start ?end ?party ?partyLabel
 WHERE {
-  VALUES ?person { <VALUES> }
+  VALUES ?person { wd:Q12927 }
 
   ?person p:P39 ?statement.
   ?statement ps:P39 ?position.
   OPTIONAL { ?statement pq:P580 ?start. }   # date de début
   OPTIONAL { ?statement pq:P582 ?end. }     # date de fin
+  OPTIONAL {
+      ?statement ?prop ?party .
+      ?party wdt:P31/wdt:P279* ?partyType .
+      FILTER(?partyType IN (wd:Q7278, wd:Q36378899))
+  }
 
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr". }
 }
