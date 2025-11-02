@@ -1,14 +1,18 @@
 
 
-from typing import Dict
+from typing import Dict, List
 from SPARQLWrapper import SPARQLWrapper, JSON
 from os import path
 from urllib.parse import unquote
-from cache import cachier
-from model import Party, Politician, Conviction, Position
+
+from ai import extract_wiki_condamnation
+from cache import cache
+from model import Party, Politician, Conviction, Position, PartyMemberShip
 import json
 import wikipedia
+from datetime import datetime
 
+from wiki import get_thumbnail, get_summary, extract_sections
 
 wikipedia.set_lang("fr")
 
@@ -16,11 +20,12 @@ wikipedia.set_lang("fr")
 CURR_FOLDER = path.dirname(__file__)
 
 GET_CONVICTIONS_QUERY = f"{CURR_FOLDER}/sparql/get_convictions.sparql"
+GET_CONVICTED_LIST_QUERY = f"{CURR_FOLDER}/sparql/get_convicted_list.sparql"
 GET_POSITIONS_QUERY = f"{CURR_FOLDER}/sparql/get_positions.sparql"
+GET_PARYY_QUERY = f"{CURR_FOLDER}/sparql/get_party.sparql"
 
 WIKIDATA_ENDPOINT= "https://query.wikidata.org/sparql"
 JSON_PATH = "data/out/db.json"
-
 
 
 def _parse_id(id) :
@@ -28,6 +33,14 @@ def _parse_id(id) :
         return id
     else:
         return id.split("/")[-1]
+
+def _parse_date(d):
+    if not d:
+        return None
+    try:
+        return datetime.fromisoformat(d.replace("Z", "")).date()
+    except Exception:
+        return None
 
 def main():
     politicians = fetch_politicians_with_convictions()
@@ -41,7 +54,7 @@ def main():
     print_results(politicians)
 
 
-@cachier()
+@cache()
 def _wikipedia(url) :
 
     print("url", url)
@@ -71,12 +84,35 @@ def fetch_wikipedia(politicians: Dict[str, Politician]) :
         except Exception as e :
             print(f"Failed to fetch wikipedia for {politician}", e)
 
-@cachier()
-def cached_sparql(query) :
+@cache()
+def sparql(query_filename, **params) :
+
+    with open(query_filename) as f:
+        query = f.read()
+
+    for key, val in params.items():
+        query = query.replace(key, val)
+
     sparql = SPARQLWrapper(WIKIDATA_ENDPOINT)
     sparql.setQuery(query)
     sparql.setReturnFormat(JSON)
     return sparql.query().convert()["results"]["bindings"]
+
+@cache()
+def get_convicted_list_from_wikidata() :
+    """
+    List french politicians with convictions from wikidata. returns dict WikiID => Page.
+    """
+    res= sparql(GET_CONVICTED_LIST_QUERY)
+
+    def cleanup_wikiurl(uri):
+        id = _parse_id(uri)
+        id = unquote(id)
+        return id.replace("_", " ")
+
+    return {_parse_id(item["person"]["value"]) : cleanup_wikiurl(item["wikipedia"]["value"]) for item in res}
+
+    print(res)
 
 def fetch_politicians_with_convictions():
 
@@ -192,3 +228,66 @@ def print_results(politicians:Dict[str, Politician]) :
 
 if __name__ == '__main__':
     main()
+
+@cache()
+def fetch_party_memberships(person_id) :
+
+    results = sparql(GET_PARYY_QUERY, PERSON_ID=person_id)
+
+    memberships = []
+    for res in results:
+        party_uri = res["party"]["value"]
+        party_id = party_uri.split("/")[-1]
+        party_label = res.get("partyLabel", {}).get("value", "")
+        start_raw = res.get("start", {}).get("value")
+        end_raw = res.get("end", {}).get("value")
+
+        start = _parse_date(start_raw)
+        end = _parse_date(end_raw)
+
+        memberships.append(
+            PartyMemberShip(
+                start=start,
+                end=end,
+                party=Party(id=party_id, label=party_label)))
+
+    return memberships
+
+
+def merge_politicians(wikidata, wikipedia) -> List[Politician]:
+
+    keys1 = set(wikidata.keys())
+    keys2 = set(wikipedia.keys())
+
+    intersection = keys1 & keys2
+    res = dict(**wikidata)
+    res.update(wikipedia)
+
+    print("len wiki data", len(wikidata))
+    print("len wikipedia", len(wikipedia))
+    print("len intersection", len(intersection))
+    print("len union", len(res))
+
+    res = list(Politician(id=key, name=val) for key, val in res.items())
+
+    return res
+
+@cache()
+def fetch_affaires(name):
+
+    text = extract_sections(name)
+    affaires = extract_wiki_condamnation(name, text)
+
+    return text, affaires.affaires
+
+
+
+def add_metadata(politician : Politician):
+
+    politician.image = get_thumbnail(politician.name)
+    politician.description = get_summary(politician.name)
+    politician.memberships = fetch_party_memberships(politician.id)
+    text, affaires = fetch_affaires(politician.name)
+    politician.wiki_sections = text
+    politician.affaires = affaires
+

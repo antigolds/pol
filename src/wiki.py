@@ -1,6 +1,6 @@
 import wikipediaapi
-from config import WIKI_AGENT
-from cache import cachier
+from config import WIKI_AGENT, ROOT_CAT, CONDEMN_WORDS
+from cache import cache
 import requests
 
 LANG = "fr"
@@ -10,7 +10,7 @@ wapi = wikipediaapi.Wikipedia(
     language=LANG,
     extract_format=wikipediaapi.ExtractFormat.WIKI)
 
-@cachier()
+@cache()
 def get_cat_members(cat_name):
     """List all pages members of a Wikimedia category"""
 
@@ -25,12 +25,12 @@ def get_cat_members(cat_name):
     cat = wapi.page(cat_name)
     return rec(cat)
 
-@cachier()
-def extract_sections(title, words=['condamn', 'appel', 'cassation', 'relax'], whole_section=True) :
+@cache()
+def extract_sections(title, words=CONDEMN_WORDS, whole_section=True) :
+
+    print("Fetching sections from wikipedia")
 
     page  = wapi.page(title)
-
-
 
     if isinstance(words, str):
         words = [words]
@@ -72,7 +72,23 @@ def extract_sections(title, words=['condamn', 'appel', 'cassation', 'relax'], wh
 
     return sec_rec(page, 1)
 
-@cachier()
+
+@cache()
+def get_convicted_list_from_wikipedia():
+    """
+    List pages from Wikipedia of the category ROOT_CAT.
+    Fetch their wikidata id and returns dict() if wikiid => wikipage
+    """
+    pages = get_cat_members(ROOT_CAT)
+    return {get_wikidata_id(page) : page for page in pages}
+
+
+@cache()
+def get_summary(title) :
+    page = wapi.page(title)
+    return page.summary
+
+@cache()
 def get_wikidata_id(titre):
 
     url = f"https://{LANG}.wikipedia.org/w/api.php"
@@ -97,7 +113,7 @@ def get_wikidata_id(titre):
 
     return wikidata_id
 
-@cachier()
+@cache()
 def get_thumbnail(title, size=400):
 
     url = f"https://{LANG}.wikipedia.org/w/api.php"

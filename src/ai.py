@@ -1,14 +1,10 @@
-from typing import List
-
-from babel.messages.pofile import read_po
-from cachier import cachier
 from langchain.agents import create_agent
 from langchain_openai import ChatOpenAI
+
+from cache import cache
 from config import AI_TOKEN, AI_ENDPOINT, AI_MODEL
-from pydantic import BaseModel, Field
 from langchain.agents.structured_output import ToolStrategy
-from datetime import date
-from enum import Enum
+from model import Affaires, Affaire
 
 _llm = None
 
@@ -23,9 +19,13 @@ Compile les différents jugements / appels d'une même affaire dans une unique i
 et inscris y le dernier état des condamnaations. Ne fournis que les peines restantes.
 Attache l'état du dernier appel en cours (definitif, appel, cassation).
 
-Lisse les infos inconnues / non mentionée à None/null.
+Laisse les infos inconnues / non mentionée à None/null.
 
-Supprime toute affaire pour lequel la personnalité a été totalement acquitée ou pas encore condamnée.
+Traite distinctement les sursis pour la peine de prison, d'inéligibilité et l'amende. Ne sondière un susrsi de l'une de 
+ces condamantions que si elle lui est explicitement rattachée. Ainsi dans 'une peine de 3 ans de prison avec 1 an d'inéligibilité et 3000€ d'amende', 
+la peine d'inéligibilité et l'amende sont fermes. 
+
+Supprime toute affaire pour laquelle la personnalité a été totalement acquitée ou pas encore condamnée.
 
 Renvoie le tout sous forme structurée.
 
@@ -43,30 +43,6 @@ Le text suivant compile des articles de presse en rapport à une affaire juridiq
 Tu dois extraire la liste des condamnations de cet élu et fournir :""" + PROMPT_COMMON
 
 
-class EtatRecours(str, Enum):
-    DEFINITIF = "definitif"
-    APPEL = "appel"
-    CASSATION = "cassation"
-
-class Affaire(BaseModel):
-
-    """Classe résumant l'état actuel / final des condamnations pour cet élu et pour une affaire donnée """
-
-    date_condamnation: date = Field(description="Date de la dernière décision jurdique sur cette affaire", default=None)
-    infraction: str = Field(description="Nom juridique de l'infraction", default=None)
-    titre:str = Field(description="Nom de l'affaire", default=None)
-    description: str = Field(description="Courte description de l'affaire", default=None)
-    prison_total_months:int = Field(description="Peine de prison totale, en mois, sursis compris", default=None)
-    prison_sursis_months:int = Field(description="Peine de prison, en mois, sursis uniquement", default=None)
-    amende_total: int = Field(description="Amende totale, en euros", default=None)
-    amende_sursis: int = Field(description="Amende, en euros, sursis uniquement", default=None)
-    ineligibilite_total_months: int = Field(description="Inélégibilité totale, sursis compris, en mois", default=None)
-    ineligibilite_sursis_months: int = Field(description="Inélégibilité totale, sursis uniquement, en mois", default=None)
-    autre_peine: str = Field(description="Autre type de peine", default=None)
-    etat_recours : EtatRecours = Field(description="Eventuel recours en cours", default=None)
-
-class Affaires(BaseModel):
-    condamnations : List[Affaire] = Field(default_factory=list)
 
 
 def get_llm():
@@ -98,15 +74,16 @@ def call_agent(prompt, out_format, text) :
     return res["structured_response"]
 
 
-@cachier()
+@cache()
 def extract_wiki_condamnation(who, text) -> Affaires:
 
     """Parse wiki text and extract several affaire"""
+    print(f"Extracting affaires with AI for {who}")
 
     prompt = PROMPT_WIKI.format(WHO=who)
     return call_agent(prompt=prompt, out_format=Affaires, text=text)
 
-@cachier()
+@cache()
 def extract_article_condamnation(who, text) -> Affaire:
     """Parse several articles and extract single affaire"""
 

@@ -12,19 +12,15 @@ PREFIX schema: <http://schema.org/>
 SELECT ?person ?personLabel ?wikipedia
 WHERE {
 
-  # French politician
   ?person wdt:P106 wd:Q82955;  # Politician
           wdt:P27 wd:Q142.  # French nationality
 
   ?person p:P1399 ?statement.
   ?statement ps:P1399 ?offense.
 
-  # Wikipedia FR
-  OPTIONAL {
-    ?wikipedia schema:about ?person;
+  ?wikipedia schema:about ?person;
                schema:inLanguage "fr";
                schema:isPartOf <https://fr.wikipedia.org/>.
-  }
 
   SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
 }

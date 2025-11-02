@@ -1,8 +1,14 @@
-from cachier import cachier, set_global_params
+from touch_cache import Settings, touch_cache
 
 CACHE_FOLDER = f"./data/cache"
 
-set_global_params(
-    cache_dir=CACHE_FOLDER,
-    separate_files=True)
+Settings.cache_dir = CACHE_FOLDER
+Settings.track_func = False
+Settings.track_globals = False
+Settings.track_files = False
+
+cache = lambda *args : touch_cache
+
+
+
 

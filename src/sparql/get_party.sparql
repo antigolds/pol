@@ -1,0 +1,16 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+
+SELECT ?party ?partyLabel ?start ?end WHERE {
+  wd:PERSON_ID p:P102 ?statement.              # Toutes les déclarations "membre du parti politique"
+  ?statement ps:P102 ?party.             # Le parti politique principal
+  OPTIONAL { ?statement pq:P580 ?start. }  # Date de début
+  OPTIONAL { ?statement pq:P582 ?end. }    # Date de fin
+
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+}
