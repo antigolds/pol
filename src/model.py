@@ -3,13 +3,13 @@ from typing import List, Optional, Dict
 from dataclasses_json import dataclass_json, config
 from datetime import datetime
 import json
+
+from pandas import DataFrame
 from pydantic import BaseModel, Field
 from enum import Enum
 from datetime import date
 from glob import glob
 import re
-
-from zmq.sugar import device
 
 from config import DB_PATH
 
@@ -146,6 +146,22 @@ class PartyMemberShip:
     start:date = None
     end:date = None
 
+
+def has_sanction(affaire : Affaire):
+    return (affaire.amende_total > 0) or (affaire.ineligibilite_total_months > 0) or (affaire.prison_total_months > 0)
+
+
+def load_affaires(data) :
+    affaires = list(Affaire.model_validate(item) for item in data["affaires"])
+    res = []
+    for affaire in affaires:
+        if has_sanction(affaire):
+            res.append(affaire)
+        else:
+            print(f"Skipping affaire {affaire.titre} for {data["name"]} : no sanction")
+    return res
+
+
 @dataclass_json
 @dataclass
 class Politician:
@@ -164,10 +180,11 @@ class Politician:
             id=data["id"],
             name=data["name"],
             wikipedia=data["wikipedia"],
+            image=data["image"],
             description=data["description"],
             memberships=list(PartyMemberShip(**item) for item in data["memberships"]),
             wiki_sections=data["wiki_sections"],
-            affaires=list(Affaire.model_validate(item) for item in data["affaires"]))
+            affaires=load_affaires(data))
 
 
     def short_description(self, nb_sentences= 3):
@@ -204,7 +221,7 @@ def load_politician(filename) :
 
 
 
-def load_data() :
+def load_data() -> Dict[str, Politician]:
     files = glob(f"{DB_PATH}/*.json")
     res = dict()
 
@@ -213,4 +230,35 @@ def load_data() :
         res[polit.name] = polit
 
     return res
+
+
+def load_condamn_as_df():
+
+    res = []
+    data = load_data()
+
+    for polit in data.values():
+
+        for affaire in polit.affaires :
+
+            item = dict()
+            res.append(item)
+
+            item["politician"] = polit.name
+            item["affaire"] = affaire.titre
+            item["annee"] = affaire.date_condamnation.year
+            item["prison_total"] = affaire.prison_total_months
+            item["prison_sursis"] = affaire.prison_sursis_months
+            item["amende_total"] = affaire.prison_total_months
+            item["amende_sursis"] = affaire.prison_sursis_months
+            item["ineligibilite_total"] = affaire.ineligibilite_total_months
+            item["ineligibilite_sursis"] = affaire.ineligibilite_sursis_months
+
+    res =  DataFrame.from_dict(res)
+    res["prison_ferme"] = res.prison_total - res.prison_sursis
+    res["amende_ferme"] = res.amende_total - res.amende_total
+    res["ineligibilite_ferme"] = res.ineligibilite_total - res.ineligibilite_sursis
+
+    return res
+
 

@@ -12,7 +12,7 @@ import json
 import wikipedia
 from datetime import datetime
 
-from wiki import get_thumbnail, get_summary, extract_sections
+from wiki import get_thumbnail, get_summary, extract_sections, get_url
 
 wikipedia.set_lang("fr")
 
@@ -287,6 +287,7 @@ def add_metadata(politician : Politician):
     politician.image = get_thumbnail(politician.name)
     politician.description = get_summary(politician.name)
     politician.memberships = fetch_party_memberships(politician.id)
+    politician.wikipedia = get_url(politician.name)
     text, affaires = fetch_affaires(politician.name)
     politician.wiki_sections = text
     politician.affaires = affaires

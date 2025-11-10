@@ -88,6 +88,12 @@ def get_summary(title) :
     page = wapi.page(title)
     return page.summary
 
+
+@cache()
+def get_url(title) :
+    page = wapi.page(title)
+    return page.fullurl
+
 @cache()
 def get_wikidata_id(titre):
 

@@ -1,0 +1,3 @@
+[submodule "src/wme"]
+	path = src/wme
+	url = https://github.com/wikimedia-enterprise/wme-sdk-python.git

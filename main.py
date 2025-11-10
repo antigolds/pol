@@ -11,12 +11,14 @@ from business import get_convicted_list_from_wikidata, merge_politicians, add_me
 from config import DB_PATH
 from model import Politician, save_politician
 from wiki import get_convicted_list_from_wikipedia
-
+from wme_utils import get_infobox
 
 
 def process_single(politician : Politician):
     print(f"Processing ... {politician.name}")
     add_metadata(politician)
+
+    #get_infobox(politician.name)
 
     filename = f"{DB_PATH}/{politician.name}.{politician.id}.json"
     save_politician(politician, filename)
