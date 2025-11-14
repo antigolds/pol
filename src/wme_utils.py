@@ -29,7 +29,7 @@ def get_infobox(name:str):
     if len(res) == 0 :
         return None
 
-    infoboxes = res[0]["infoboxes"]
+    infoboxes = res[0].get("infoboxes", [])
 
     if len(infoboxes) == 0:
         return None

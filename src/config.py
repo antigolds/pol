@@ -2,14 +2,42 @@ import os
 
 from dotenv import load_dotenv
 from os import environ
+import log
 
 load_dotenv()
 
 WIKI_AGENT = "Crapulopedia (raph@rjo.name)"
 ROOT_CAT = "Catégorie:Personnalité_politique_condamnée_à_une_peine_d'inéligibilité_en_France"
 CONDEMN_WORDS = ['condamn', 'appel', 'cassation', 'relax']
+
 AI_ENDPOINT = os.environ.get("AI_ENDPOINT")
 AI_TOKEN = os.environ.get("AI_TOKEN")
 AI_MODEL = os.environ.get("AI_MODEL")
 
-DB_PATH = f"./data/out/politicians/"
+PROJECT_PATH=os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+DATA_PATH =os.path.join(PROJECT_PATH, "data")
+print("Project path", PROJECT_PATH)
+
+DB_PATH = os.path.join(DATA_PATH, "out/politicians/")
+
+ADD_LABELS = {
+    "Q27978402" : "LFI",
+    "Q109932430" : "REC"
+}
+
+PARTY_REPLACED = {
+    # FN => RN
+    "Q107877569" : "Q205150", # Merge FN in RN
+    "Q3088504" : "Q205150", # RN nouvelle calédonie
+
+    # UMP, PRP => LR
+    "Q173152" : "Q20012759", # UMP => LR
+    "Q1052584" : "Q20012759", # RPR => LR
+
+    # PS nouvelle calédonie
+    "Q3366726" : "Q170972",
+    "Q3366743" : "Q170972",
+
+    # PC
+    "Q104186796" : "Q111606973"
+}

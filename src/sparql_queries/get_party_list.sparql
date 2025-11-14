@@ -1,0 +1,35 @@
+# Partis politiques français depuis la Ve République (1958)
+# avec leurs alias, dates, fusions et logo
+SELECT DISTINCT ?party ?partyLabel ?partyAltLabel ?logo ?inception ?dissolution ?replacedBy ?replaces ?wikipedia WHERE {
+  ?party wdt:P31 wd:Q7278;                # instance de parti politique
+         wdt:P17 wd:Q142.                 # pays : France
+
+  # Logo du parti
+  OPTIONAL { ?party wdt:P154 ?logo. }
+
+  # Date de création
+  OPTIONAL { ?party wdt:P571 ?inception. }
+
+  # Date de dissolution / fin
+  OPTIONAL { ?party wdt:P576 ?dissolution. }
+
+  # Fusions / renommages
+  OPTIONAL { ?party wdt:P1366 ?replacedBy. }   # remplacé par
+  OPTIONAL { ?party wdt:P1365 ?replaces. }     # remplace
+
+  # Lien vers la page Wikipédia en français
+  OPTIONAL {
+    ?wikipedia schema:about ?party ;
+                 schema:isPartOf <https://fr.wikipedia.org/> .
+  }
+
+  # Filtrage temporel : partis créés après 1958
+  FILTER (?inception >= "1958-01-01T00:00:00Z"^^xsd:dateTime)
+
+  SERVICE wikibase:label {
+    bd:serviceParam wikibase:language "fr,en".
+    ?party rdfs:label ?partyLabel.
+    ?party skos:altLabel ?partyAltLabel.
+  }
+}
+ORDER BY ?inception

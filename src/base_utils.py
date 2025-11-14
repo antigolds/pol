@@ -1,0 +1,26 @@
+import re
+from datetime import datetime
+
+from log import warning
+
+
+def _parse_id(id) :
+    if not "/" in id :
+        return id
+    else:
+        return id.split("/")[-1]
+
+
+def _parse_date(d):
+    if not d:
+        return None
+    try:
+        return datetime.fromisoformat(d.replace("Z", "")).date()
+    except Exception:
+        warning(f"Can't parse date : {d}")
+        return None
+
+
+def _remove_parenthesis(strval) :
+    res= re.sub(r'\([^)]*\)', '', strval)
+    return res.strip()

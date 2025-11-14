@@ -87,6 +87,9 @@ class Affaire(BaseModel):
     ineligibilite_sursis_months: int = Field(description="Inélégibilité totale, sursis uniquement, en mois", default=0)
     autre_peine: str = Field(description="Autre type de peine", default=None)
     etat_recours : EtatRecours = Field(description="Eventuel recours en cours", default=None)
+    party_id : str = None
+    party_label : str = None
+    party_sure: bool = False
 
     def format_prison(self):
         return format_time_sursis(self.prison_total_months, self.prison_sursis_months)
@@ -133,16 +136,46 @@ class Position:
     start: Optional[datetime] = field(metadata=dt_config)
     end: Optional[datetime] = field(metadata=dt_config)
 
+def max_date(date1, date2) :
+    """ None is considered infinity """
+    if date1 is None or date2 is None :
+        return None
+    return max(date1, date2)
+
 @dataclass_json
 @dataclass
 class Party:
     id: str
-    label: str
+    name: str
+    shortname: str
+    labels: list[str]
+    start: Optional[datetime] = field(metadata=dt_config)
+    end: Optional[datetime] = field(metadata=dt_config)
+    logo: Optional[str]=None
+    wikipedia : List[str] = field(default_factory=list)
+    other_ids: list[str] = field(default_factory=list)
+
+
+    def absorb(self, prev_party):
+
+        all_labels = self.labels + prev_party.labels
+        self.labels =  list(set(all_labels))
+
+        all_wiki = self.wikipedia + prev_party.wikipedia
+        self.wikipedia =list(set(all_wiki))
+
+        self.end = max_date(self.end, prev_party.end)
+        self.start = min(self.start, prev_party.start)
+
+        self.other_ids.append(prev_party.id)
+
+
 
 @dataclass_json
 @dataclass
 class PartyMemberShip:
-    party:Party
+    party_id:str = None
+    party_label:str = None
     start:date = None
     end:date = None
 
@@ -216,12 +249,10 @@ def load_politician(filename) :
     with open(filename, "r") as f:
         data = json.load(f)
         res = Politician.parse_dict(data)
-        res.name = _remove_parenthesis(res.name)
         return res
 
 
-
-def load_data() -> Dict[str, Politician]:
+def load_politicians() -> Dict[str, Politician]:
     files = glob(f"{DB_PATH}/*.json")
     res = dict()
 
@@ -235,7 +266,7 @@ def load_data() -> Dict[str, Politician]:
 def load_condamn_as_df():
 
     res = []
-    data = load_data()
+    data = load_politicians()
 
     for polit in data.values():
 

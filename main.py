@@ -2,6 +2,7 @@ import json
 from concurrent.futures.process import ProcessPoolExecutor
 from concurrent.futures.thread import ThreadPoolExecutor
 from datetime import date
+from functools import partial
 from typing import List
 
 from anyio.abc import Listener
@@ -10,15 +11,13 @@ from pydantic import BaseModel
 from business import get_convicted_list_from_wikidata, merge_politicians, add_metadata
 from config import DB_PATH
 from model import Politician, save_politician
+from party import Parties, process_parties
 from wiki import get_convicted_list_from_wikipedia
-from wme_utils import get_infobox
 
-
-def process_single(politician : Politician):
+def process_single(parties:Parties, politician : Politician):
     print(f"Processing ... {politician.name}")
-    add_metadata(politician)
 
-    #get_infobox(politician.name)
+    add_metadata(parties, politician)
 
     filename = f"{DB_PATH}/{politician.name}.{politician.id}.json"
     save_politician(politician, filename)
@@ -26,7 +25,7 @@ def process_single(politician : Politician):
 
 
 
-def main(parallel=True):
+def main(parallel=False):
 
     # Get from wikidata
     data_dict = get_convicted_list_from_wikidata()
@@ -37,13 +36,18 @@ def main(parallel=True):
     # Merge them
     politicians = merge_politicians(data_dict, wiki_dict)
 
+    # Fetch list of parties
+    parties = process_parties()
+
     # Add metadata in parallel
     if parallel :
         with ProcessPoolExecutor() as executor:
-            executor.map(process_single, politicians)
+            executor.map(
+                partial(process_single, parties),
+                politicians)
     else:
         for polit in politicians:
-            process_single(polit)
+            process_single(parties, polit)
 
 if __name__ == '__main__':
     main()

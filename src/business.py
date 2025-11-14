@@ -1,46 +1,35 @@
-
-
+from collections import defaultdict
+from dataclasses import dataclass, field
 from typing import Dict, List
-from SPARQLWrapper import SPARQLWrapper, JSON
-from os import path
 from urllib.parse import unquote
 
+import dataclasses_json
+from dataclasses_json import dataclass_json
 from ai import extract_wiki_condamnation
+from base_utils import _parse_id, _parse_date
 from cache import cache
+from log import warning, info
 from model import Party, Politician, Conviction, Position, PartyMemberShip
 import json
 import wikipedia
-from datetime import datetime
+import re
 
+from parse_membership import parse_line
+from party import load_parties, Parties
+from sparql import sparql
 from wiki import get_thumbnail, get_summary, extract_sections, get_url
+from wme_utils import get_infobox
 
 wikipedia.set_lang("fr")
 
+GET_CONVICTIONS_QUERY = f"get_convictions.sparql"
+GET_CONVICTED_LIST_QUERY = f"get_convicted_list.sparql"
 
-CURR_FOLDER = path.dirname(__file__)
+GET_POSITIONS_QUERY = f"get_positions.sparql"
+GET_PARTY_QUERY = f"get_party.sparql"
 
-GET_CONVICTIONS_QUERY = f"{CURR_FOLDER}/sparql/get_convictions.sparql"
-GET_CONVICTED_LIST_QUERY = f"{CURR_FOLDER}/sparql/get_convicted_list.sparql"
-GET_POSITIONS_QUERY = f"{CURR_FOLDER}/sparql/get_positions.sparql"
-GET_PARYY_QUERY = f"{CURR_FOLDER}/sparql/get_party.sparql"
-
-WIKIDATA_ENDPOINT= "https://query.wikidata.org/sparql"
 JSON_PATH = "data/out/db.json"
 
-
-def _parse_id(id) :
-    if not "/" in id :
-        return id
-    else:
-        return id.split("/")[-1]
-
-def _parse_date(d):
-    if not d:
-        return None
-    try:
-        return datetime.fromisoformat(d.replace("Z", "")).date()
-    except Exception:
-        return None
 
 def main():
     politicians = fetch_politicians_with_convictions()
@@ -84,19 +73,6 @@ def fetch_wikipedia(politicians: Dict[str, Politician]) :
         except Exception as e :
             print(f"Failed to fetch wikipedia for {politician}", e)
 
-@cache()
-def sparql(query_filename, **params) :
-
-    with open(query_filename) as f:
-        query = f.read()
-
-    for key, val in params.items():
-        query = query.replace(key, val)
-
-    sparql = SPARQLWrapper(WIKIDATA_ENDPOINT)
-    sparql.setQuery(query)
-    sparql.setReturnFormat(JSON)
-    return sparql.query().convert()["results"]["bindings"]
 
 @cache()
 def get_convicted_list_from_wikidata() :
@@ -110,9 +86,8 @@ def get_convicted_list_from_wikidata() :
         id = unquote(id)
         return id.replace("_", " ")
 
-    return {_parse_id(item["person"]["value"]) : cleanup_wikiurl(item["wikipedia"]["value"]) for item in res}
+    return {_parse_id(item["person"]) : cleanup_wikiurl(item["wikipedia"]) for item in res}
 
-    print(res)
 
 def fetch_politicians_with_convictions():
 
@@ -128,8 +103,8 @@ def fetch_politicians_with_convictions():
     print(f"NB RDF : {len(results)}")
 
     for result in results:
-        person_id = _parse_id(result["person"]["value"])
-        person_label = result["personLabel"]["value"]
+        person_id = _parse_id(result["person"])
+        person_label = result["personLabel"]
 
         # Politician
         if person_id not in politicians:
@@ -140,8 +115,8 @@ def fetch_politicians_with_convictions():
 
         # Party
         if "party" in result and "partyLabel" in result:
-            party_id = _parse_id(result["party"]["value"])
-            party_label = result["partyLabel"]["value"]
+            party_id = _parse_id(result["party"])
+            party_label = result["partyLabel"]
             if party_id not in parties:
                 parties[party_id] = Party(id=party_id, label=party_label)
             if party_id not in pol.parties:
@@ -149,23 +124,23 @@ def fetch_politicians_with_convictions():
 
         # Wikipedia
         if "wikipedia" in result :
-            pol.wikipedia = result["wikipedia"]["value"]
+            pol.wikipedia = result["wikipedia"]
 
         # Image
         if "image" in result:
-            pol.image = result["image"]["value"]
+            pol.image = result["image"]
 
         # Condamnation
-        convic_id = _parse_id(result["statement"]["value"])
+        convic_id = _parse_id(result["statement"])
         if convic_id not in pol.convictions:
             pol.convictions[convic_id] = Conviction(
                 id=convic_id,
-                label=result.get("offenseLabel", {}).get("value", ""),
+                label=result.get("offenseLabel", {}),
                 sources=[],
-                date=result.get("date", {}).get("value")
+                date=result.get("date", {})
             )
         # Ajouter la source si elle n'est pas déjà présente
-        source_url = result.get("source", {}).get("value")
+        source_url = result.get("source", {})
         if source_url and source_url not in pol.convictions[convic_id].sources:
             pol.convictions[convic_id].sources.append(source_url)
 
@@ -190,14 +165,14 @@ def fetch_positions(politicians: Dict[str, Politician]):
     print(f"Nb position results {len(results)}")
 
     for result in results:
-        person_id = _parse_id(result["person"]["value"])
+        person_id = _parse_id(result["person"])
         if person_id not in politicians:
             print(f"Not found !", person_id)
             continue  # sécurité, devrait toujours être présent
 
         pol = politicians[person_id]
 
-        pos_id = _parse_id(result["position"]["value"])
+        pos_id = _parse_id(result["position"])
         pos_label = result.get("positionLabel", {}).get("value", "")
         start_date = result.get("start", {}).get("value")
         end_date = result.get("end", {}).get("value")
@@ -230,29 +205,70 @@ if __name__ == '__main__':
     main()
 
 @cache()
-def fetch_party_memberships(person_id) :
+def fetch_party_memberships_from_wiki(parties:Parties, person_id:str) -> list[PartyMemberShip]:
 
-    results = sparql(GET_PARYY_QUERY, PERSON_ID=person_id)
+    results = sparql(GET_PARTY_QUERY, PERSON_ID=person_id)
 
     memberships = []
     for res in results:
-        party_uri = res["party"]["value"]
-        party_id = party_uri.split("/")[-1]
-        party_label = res.get("partyLabel", {}).get("value", "")
-        start_raw = res.get("start", {}).get("value")
-        end_raw = res.get("end", {}).get("value")
 
-        start = _parse_date(start_raw)
-        end = _parse_date(end_raw)
+        party_uri = res["party"]
+        party_id = _parse_id(party_uri)
+
+        if not party_id in parties.party_by_id:
+            warning(f"Party {party_id} not found in list of parties")
+            continue
+
+
+        party = parties.party_by_id[party_id]
 
         memberships.append(
             PartyMemberShip(
-                start=start,
-                end=end,
-                party=Party(id=party_id, label=party_label)))
+                start=_parse_date(res.get("start", None)),
+                end= _parse_date(res.get("end", None)),
+                party_id=party.id,
+                party_label=party.name))
 
     return memberships
 
+
+def add_party_memberships(parties : Parties, politician:Politician):
+    """Add memberships from wikidata and infoboxes"""
+    memberships = fetch_party_memberships_from_wiki(parties, politician.id)
+    memberships += fetch_memberships_from_infoboxes(parties, politician.name)
+
+    # Add start/end date of parties to missing start/end membership
+    for membership in memberships:
+        party = parties.party_by_id[membership.party_id]
+        if membership.start is None:
+            membership.start = party.start
+        if membership.end is None:
+            membership.end = party.end
+
+    # Merge memberships of same party
+    memberships_by_party = defaultdict(list)
+    for membership in memberships:
+        memberships_by_party[membership.party_id].append(membership)
+
+    res : list[PartyMemberShip] = list()
+
+    for party_id, memberships in memberships_by_party.items():
+
+        party = parties.party_by_id[party_id]
+        mindate, maxdate = None, None
+        for membership in memberships:
+            if membership.start is not None and (mindate is None or membership.start < mindate):
+                mindate = membership.start
+            if membership.end is not None and (maxdate is None or membership.end > maxdate):
+                maxdate = membership.end
+
+        res.append(PartyMemberShip(
+            start=mindate,
+            end=maxdate,
+            party_id=party.id,
+            party_label=party.name))
+
+    politician.memberships = res
 
 def merge_politicians(wikidata, wikipedia) -> List[Politician]:
 
@@ -281,14 +297,214 @@ def fetch_affaires(name):
     return text, affaires.affaires
 
 
+def months_difference(start_date, end_date, curr_date):
 
-def add_metadata(politician : Politician):
+    def diff_in_months(d1, d2):
+        """Retourne la différence en mois entre deux dates"""
+        return abs((d1.year - d2.year) * 12 + (d1.month - d2.month))
+
+    # Si curr_date est dans l'intervalle
+    if (start_date is None or curr_date >= start_date) and (end_date is None or curr_date <= end_date):
+        return 0
+
+    # Si curr_date est avant l'intervalle
+    if start_date is not None and curr_date < start_date:
+        return diff_in_months(curr_date, start_date)
+
+    # Si curr_date est après l'intervalle
+    if end_date is not None and curr_date > end_date:
+        return diff_in_months(curr_date, end_date)
+
+    # Cas ouvert et curr_date dans l'intervalle théorique
+    return 0
+
+def get_party(politician, date):
+    distances = dict()
+    for membership in politician.memberships:
+         distances[membership.party_id] = months_difference(membership.start, membership.end, date)
+
+    if len(distances) == 0:
+        return None, True
+
+    min_distance = min(distances.values())
+    candidates = [party_id for party_id, dist in distances.items() if dist == min_distance]
+
+    if len(candidates) == 1 :
+        return candidates[0], True
+    else:
+        warning(f"Several matches found for membershgip of {politician.name} at {date} : {candidates}")
+        return candidates[-1], False
+
+
+def assign_affaires(parties: Parties, polit:Politician):
+
+    for affaire in polit.affaires:
+        party_id, sure = get_party(politician=polit, date=affaire.date_condamnation)
+
+        if party_id is None:
+            continue
+
+        party = parties.party_by_id[party_id]
+        affaire.party_label = party.name
+        affaire.party_sure = sure
+
+
+def add_metadata(parties:Parties, politician : Politician):
 
     politician.image = get_thumbnail(politician.name)
     politician.description = get_summary(politician.name)
-    politician.memberships = fetch_party_memberships(politician.id)
+
+    add_party_memberships(parties, politician)
+
     politician.wikipedia = get_url(politician.name)
     text, affaires = fetch_affaires(politician.name)
     politician.wiki_sections = text
     politician.affaires = affaires
+
+    assign_affaires(parties, politician)
+
+
+
+@dataclass_json
+@dataclass
+class Section:
+    name:str
+    sections : list["Section"] = field(default_factory=list)
+    fields : dict = field(default_factory=dict)
+
+
+    def find_field_rec(self, search):
+        searh_fields = search.lower().split()
+        for field_key, val in self.fields.items():
+            if all(field in field_key.lower() for field  in searh_fields) :
+                return val
+        for section in self.sections:
+            res = section.find_field_rec(search)
+            if res :
+                return res
+        return None
+
+
+def add_links(part):
+    """Add agains links within a value as a false markdown syntax [text]{url}"""
+    res = part["value"]
+    if not "links" in part:
+        return res
+
+    replacements = {link["url"]: link["text"] for link in part["links"] if "text" in link}
+
+    for text, url in replacements.items():
+        markdown = f"[{text}]{{{url}}}"
+        res = res.replace(text, markdown)
+    return res
+
+def parse_section(data):
+    """Transform wikipedia infobox triplet into usable structures"""
+
+    name = data.get("name")
+    res = Section(name=name)
+
+    if "has_parts" in data:
+        parts = data["has_parts"]
+        for part in parts:
+            if part["type"] == "section" :
+                res.sections.append(parse_section(part))
+            elif part["type"] == "field":
+                value = part["value"]
+                if "name" in part :
+                    res.fields[part["name"]] = add_links(part)
+                else:
+                    res.fields[value] = None
+
+    return res
+
+
+
+
+def absorb_slash(text: str) -> str:
+    """
+    "A/ B" ==> "A"
+    """
+    pattern = re.compile(r'(\b\w+)\s*/\s*\w+', flags=re.IGNORECASE)
+    return re.sub(pattern, r'\1', text)
+
+def close_parenthesis(text: str) -> str:
+    """
+    fooo (bar) ==> foo(bar)
+    """
+    pattern = re.compile(r'\s*\(')
+    return re.sub(pattern, r'(', text)
+
+
+# False Markdown syntax [text]{url}
+MARKDOWN_LINK_RE = re.compile(r'\[([^\]]+)\]\{([^\}]+)\}')
+
+def fetch_memberships_from_infoboxes(all_parties: Parties, name) :
+
+    def _replace_link(match) :
+        """Lookup link"""
+
+        text, url = match.groups()
+
+        if url in all_parties.party_by_wikipedia :
+            return all_parties.party_by_wikipedia[url].id
+        else:
+            warning(f"Link not found in list of parties: {url}")
+            return text
+
+    def replace_links(text) :
+        return re.sub(MARKDOWN_LINK_RE, _replace_link, text)
+
+    def replace_keys(text: str) -> str:
+        if text is None :
+            return None
+
+        def replace_labels(match):
+            key = match.group(0).lower()
+            parties = all_parties.parties_by_label[key]
+            if len(parties) == 0 :
+                warning(f"Should not happen, no mapping for {key}")
+                return key
+            elif len(parties) > 1 :
+                warning(f"Several matches for {key} : {list(party for party in parties)}")
+
+            return list(parties)[0]
+
+        return re.sub(all_parties.label_pattern, replace_labels, text, flags=re.IGNORECASE)
+
+    res = []
+
+    infobox = get_infobox(name)
+    if infobox is None:
+        warning(f"No infobox found for {name}")
+        return res
+
+    infobox = parse_section(infobox)
+    partis_str = infobox.find_field_rec("parti politique")
+
+    info(f"Initial list of parties for {name} : {partis_str}")
+
+    if partis_str is None:
+        info(f"No party membership found for {name}")
+        return res
+
+    partis_str = replace_links(partis_str)
+    partis_str = replace_keys(partis_str)
+    partis_str = absorb_slash(partis_str)
+    partis_str = close_parenthesis(partis_str)
+
+    memberships = parse_line(partis_str)
+    for qid, start, end in memberships:
+        membership = PartyMemberShip(
+            start=start,
+            end=end,
+            party_id=qid,
+            party_label=all_parties.parties[qid].name)
+
+        res.append(membership)
+
+    return res
+
+
+
 

@@ -1,6 +1,7 @@
 from touch_cache import Settings, touch_cache
-
-CACHE_FOLDER = f"./data/cache"
+from config import PROJECT_PATH
+import os
+CACHE_FOLDER = os.path.join(PROJECT_PATH, "data", "cache")
 
 Settings.cache_dir = CACHE_FOLDER
 Settings.track_func = False

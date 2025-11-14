@@ -1,7 +1,7 @@
 from nicegui import ui, app
 from prometheus_client.decorator import contextmanager
 
-from model import load_data
+from model import load_politicians
 
 
 @contextmanager
@@ -86,7 +86,7 @@ def politician_page(name) :
 
 
 
-data = load_data()
+data = load_politicians()
 
 print("data", data)
 app.add_static_files('css', './static/css')
