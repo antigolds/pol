@@ -1,0 +1,29 @@
+{
+    "id": "Q2150162",
+    "name": "Richard Malli\u00e9",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Richard_Malli%C3%A9.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Richard_Malli%C3%A9",
+    "description": "Richard Malli\u00e9, n\u00e9 le 26 octobre 1948 \u00e0 Besan\u00e7on, est un homme politique fran\u00e7ais ayant occup\u00e9 le poste de maire de Bouc Bel Air.",
+    "memberships": [
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "start": "1978-01-01",
+            "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "start": "1976-12-05",
+            "end": "2015-12-31"
+        },
+        {
+            "party_id": "Q3366676",
+            "party_label": "Parti r\u00e9publicain",
+            "start": "1977-05-20",
+            "end": "1997-06-24"
+        }
+    ],
+    "wiki_sections": "",
+    "affaires": []
+}

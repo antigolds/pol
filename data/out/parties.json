@@ -1,0 +1,5640 @@
+{
+  "Q688738": {
+    "id": "Q688738",
+    "name": "Parti socialiste autonome",
+    "shortname": "Parti socialiste autonome",
+    "labels": [
+      "Parti socialiste autonome",
+      "PSA"
+    ],
+    "start": "1958-01-01",
+    "end": "1960-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_socialiste_autonome_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3550144": {
+    "id": "Q3550144",
+    "name": "Union des forces d\u00e9mocratiques",
+    "shortname": "Union des forces d\u00e9mocratiques",
+    "labels": [
+      "Union des forces d\u00e9mocratiques",
+      "Union des forces democratiques",
+      "Union des forces d\u00e9mocratiques"
+    ],
+    "start": "1958-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_forces_d\u00e9mocratiques_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q2575147": {
+    "id": "Q2575147",
+    "name": "Parti communiste guadeloup\u00e9en",
+    "shortname": "Parti communiste guadeloup\u00e9en",
+    "labels": [
+      "Parti communiste guadeloup\u00e9en",
+      "Guadeloupean Communist Party"
+    ],
+    "start": "1958-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_communiste_guadeloup\u00e9en"
+    ],
+    "other_ids": []
+  },
+  "Q944000": {
+    "id": "Q944000",
+    "name": "Parti progressiste martiniquais",
+    "shortname": "Parti progressiste martiniquais",
+    "labels": [
+      "Parti progressiste martiniquais"
+    ],
+    "start": "1958-03-22",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_progressiste_martiniquais"
+    ],
+    "other_ids": []
+  },
+  "Q3326762": {
+    "id": "Q3326762",
+    "name": "Mouvement populaire du 13-Mai",
+    "shortname": "Mouvement populaire du 13-Mai",
+    "labels": [
+      "Mouvement populaire du 13-Mai",
+      "Mouvement populaire du 13 mai"
+    ],
+    "start": "1958-06-01",
+    "end": "1960-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_populaire_du_13-Mai"
+    ],
+    "other_ids": []
+  },
+  "Q7223378": {
+    "id": "Q7223378",
+    "name": "Union pour la nouvelle R\u00e9publique",
+    "shortname": "Union pour la nouvelle R\u00e9publique",
+    "labels": [
+      "Union pour la nouvelle R\u00e9publique",
+      "UNR",
+      "UNR-UDT"
+    ],
+    "start": "1958-10-01",
+    "end": "1967-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Croix%20de%20Lorraine.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_pour_la_nouvelle_R\u00e9publique"
+    ],
+    "other_ids": []
+  },
+  "Q3366546": {
+    "id": "Q3366546",
+    "name": "Parti nationaliste",
+    "shortname": "Parti nationaliste",
+    "labels": [
+      "Parti nationaliste",
+      "Parti nationaliste"
+    ],
+    "start": "1958-10-07",
+    "end": "1959-02-13",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_nationaliste_(1958-1959)"
+    ],
+    "other_ids": []
+  },
+  "Q3091692": {
+    "id": "Q3091692",
+    "name": "Parti de la nation occitane",
+    "shortname": "Parti de la nation occitane",
+    "labels": [
+      "Parti de la nation occitane",
+      "Parti nationaliste occitan",
+      "PNO"
+    ],
+    "start": "1959-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/PNO.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_de_la_nation_occitane"
+    ],
+    "other_ids": []
+  },
+  "Q2680115": {
+    "id": "Q2680115",
+    "name": "Union d\u00e9mocratique du travail",
+    "shortname": "Union d\u00e9mocratique du travail",
+    "labels": [
+      "Union d\u00e9mocratique du travail"
+    ],
+    "start": "1959-01-01",
+    "end": "1966-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_d\u00e9mocratique_du_travail"
+    ],
+    "other_ids": []
+  },
+  "Q110607053": {
+    "id": "Q110607053",
+    "name": "Cercle du Panth\u00e9on",
+    "shortname": "Cercle du Panth\u00e9on",
+    "labels": [
+      "Cercle du Panth\u00e9on",
+      "CP"
+    ],
+    "start": "1959-06-03",
+    "end": "1972-01-01",
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q862828": {
+    "id": "Q862828",
+    "name": "Parti socialiste unifi\u00e9",
+    "shortname": "Parti socialiste unifi\u00e9",
+    "labels": [
+      "Parti socialiste unifi\u00e9",
+      "PSU",
+      "PARTI SOCIALISTE UNIFIE"
+    ],
+    "start": "1960-01-01",
+    "end": "1989-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Parti%20Socialiste%20Unifi%C3%A9.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_socialiste_unifi\u00e9_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3366504": {
+    "id": "Q3366504",
+    "name": "Parti lib\u00e9ral europ\u00e9en",
+    "shortname": "Parti lib\u00e9ral europ\u00e9en",
+    "labels": [
+      "Parti lib\u00e9ral europ\u00e9en",
+      "Parti liberal europeen"
+    ],
+    "start": "1960-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_lib\u00e9ral_europ\u00e9en"
+    ],
+    "other_ids": []
+  },
+  "Q1754053": {
+    "id": "Q1754053",
+    "name": "Front Alg\u00e9rie fran\u00e7aise",
+    "shortname": "Front Alg\u00e9rie fran\u00e7aise",
+    "labels": [
+      "Front Alg\u00e9rie fran\u00e7aise",
+      "Front Algerie Francaise"
+    ],
+    "start": "1960-06-15",
+    "end": "1960-12-15",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Front_Alg\u00e9rie_fran\u00e7aise"
+    ],
+    "other_ids": []
+  },
+  "Q54769213": {
+    "id": "Q54769213",
+    "name": "Front national pour l'Alg\u00e9rie fran\u00e7aise",
+    "shortname": "Front national pour l'Alg\u00e9rie fran\u00e7aise",
+    "labels": [
+      "Front national pour l'Alg\u00e9rie fran\u00e7aise",
+      "FNAF"
+    ],
+    "start": "1960-07-27",
+    "end": "1960-12-23",
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3366241": {
+    "id": "Q3366241",
+    "name": "Parti communiste r\u00e9volutionnaire trotskiste",
+    "shortname": "Parti communiste r\u00e9volutionnaire trotskiste",
+    "labels": [
+      "Parti communiste r\u00e9volutionnaire trotskiste",
+      "Parti communiste r\u00e9volutionnaire",
+      "PCRT"
+    ],
+    "start": "1962-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_communiste_r\u00e9volutionnaire_trotskiste"
+    ],
+    "other_ids": []
+  },
+  "Q16632068": {
+    "id": "Q16632068",
+    "name": "Enbata",
+    "shortname": "Enbata",
+    "labels": [
+      "Enbata"
+    ],
+    "start": "1963-05-15",
+    "end": "1974-01-30",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Enbata_(parti_politique)"
+    ],
+    "other_ids": []
+  },
+  "Q3400792": {
+    "id": "Q3400792",
+    "name": "Pouvoir ouvrier",
+    "shortname": "Pouvoir ouvrier",
+    "labels": [
+      "Pouvoir ouvrier"
+    ],
+    "start": "1963-07-01",
+    "end": "1969-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Pouvoir_ouvrier"
+    ],
+    "other_ids": []
+  },
+  "Q2406201": {
+    "id": "Q2406201",
+    "name": "Convention des institutions r\u00e9publicaines",
+    "shortname": "Convention des institutions r\u00e9publicaines",
+    "labels": [
+      "Convention des institutions r\u00e9publicaines",
+      "CIR"
+    ],
+    "start": "1964-06-01",
+    "end": "1971-06-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/LogoCIR.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Convention_des_institutions_r\u00e9publicaines"
+    ],
+    "other_ids": []
+  },
+  "Q3133988": {
+    "id": "Q3133988",
+    "name": "Here ai\u2019a",
+    "shortname": "Here ai\u2019a",
+    "labels": [
+      "Here ai\u2019a",
+      "Here ai'a",
+      "Here Ai'a",
+      "Here Ai\u2019a",
+      "Here Aia"
+    ],
+    "start": "1965-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Here_ai'a"
+    ],
+    "other_ids": []
+  },
+  "Q3550156": {
+    "id": "Q3550156",
+    "name": "Union des jeunes pour le progr\u00e8s",
+    "shortname": "Union des jeunes pour le progr\u00e8s",
+    "labels": [
+      "Union des jeunes pour le progr\u00e8s",
+      "UJP",
+      "Union des jeunes pour le progres"
+    ],
+    "start": "1965-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20ujp.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_jeunes_pour_le_progr\u00e8s"
+    ],
+    "other_ids": []
+  },
+  "Q17768655": {
+    "id": "Q17768655",
+    "name": "E'a Api",
+    "shortname": "Te Ea Api no Polynesia",
+    "labels": [
+      "E'a Api",
+      "Ea Api",
+      "Te E'a no Maohinui",
+      "Te Ea Api",
+      "Te Ea Api no Polynesia"
+    ],
+    "start": "1965-01-01",
+    "end": "1988-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/E'a_Api"
+    ],
+    "other_ids": []
+  },
+  "Q2019158": {
+    "id": "Q2019158",
+    "name": "F\u00e9d\u00e9ration de la gauche d\u00e9mocrate et socialiste",
+    "shortname": "F\u00e9d\u00e9ration de la gauche d\u00e9mocrate et socialiste",
+    "labels": [
+      "F\u00e9d\u00e9ration de la gauche d\u00e9mocrate et socialiste",
+      "FGDS"
+    ],
+    "start": "1965-09-10",
+    "end": "1968-11-07",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/LogoFGDS.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_de_la_gauche_d\u00e9mocrate_et_socialiste"
+    ],
+    "other_ids": []
+  },
+  "Q3091523": {
+    "id": "Q3091523",
+    "name": "F\u00e9d\u00e9ration d'action nationale et europ\u00e9enne",
+    "shortname": "Federation d'action nationaliste et europeenne",
+    "labels": [
+      "F\u00e9d\u00e9ration d'action nationale et europ\u00e9enne",
+      "FANE",
+      "Faisceaux Nationalistes Europens",
+      "F\u00e9d\u00e9ration d'Action nationale et europ\u00e9enne",
+      "Federation d'action nationaliste et europeenne",
+      "F\u00e9d\u00e9ration d'action nationaliste et europ\u00e9enne",
+      "F\u00e9d\u00e9ration D'action Nationaliste Et Europ\u00e9enne"
+    ],
+    "start": "1966-01-01",
+    "end": "1987-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/FANE%20emblem.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_d'action_nationale_et_europ\u00e9enne"
+    ],
+    "other_ids": []
+  },
+  "Q2915458": {
+    "id": "Q2915458",
+    "name": "Union des clubs pour le renouveau de la gauche",
+    "shortname": "Union des clubs pour le renouveau de la gauche",
+    "labels": [
+      "Union des clubs pour le renouveau de la gauche"
+    ],
+    "start": "1966-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_clubs_pour_le_renouveau_de_la_gauche"
+    ],
+    "other_ids": []
+  },
+  "Q2037506": {
+    "id": "Q2037506",
+    "name": "Centre d\u00e9mocrate",
+    "shortname": "Centre d\u00e9mocrate",
+    "labels": [
+      "Centre d\u00e9mocrate",
+      "Centre Democrate",
+      "Centre d\u00e9mocrate",
+      "Centre D\u00e9mocrate"
+    ],
+    "start": "1966-01-01",
+    "end": "1976-05-23",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Centre_d\u00e9mocrate_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q49648647": {
+    "id": "Q49648647",
+    "name": "Alliance r\u00e9publicaine pour les libert\u00e9s et le progr\u00e8s",
+    "shortname": "Alliance r\u00e9publicaine pour les libert\u00e9s et le progr\u00e8s",
+    "labels": [
+      "Alliance r\u00e9publicaine pour les libert\u00e9s et le progr\u00e8s",
+      "ARLP",
+      "Comit\u00e9s Tixier-Vignancour"
+    ],
+    "start": "1966-01-25",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Comit\u00e9s_Tixier-Vignancour"
+    ],
+    "other_ids": []
+  },
+  "Q3326745": {
+    "id": "Q3326745",
+    "name": "Mouvement nationaliste du progr\u00e8s",
+    "shortname": "Mouvement nationaliste du progr\u00e8s",
+    "labels": [
+      "Mouvement nationaliste du progr\u00e8s",
+      "MNP",
+      "Mouvement national du progr\u00e8s"
+    ],
+    "start": "1966-01-30",
+    "end": "1968-05-05",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_nationaliste_du_progr\u00e8s"
+    ],
+    "other_ids": []
+  },
+  "Q2300622": {
+    "id": "Q2300622",
+    "name": "r\u00e9publicains ind\u00e9pendants",
+    "shortname": "Comit\u00e9 d'\u00e9tudes et de liaison des R\u00e9publicains ind\u00e9pendants",
+    "labels": [
+      "r\u00e9publicains ind\u00e9pendants",
+      "RI",
+      "Comit\u00e9 d'\u00e9tudes et de liaison des R\u00e9publicains ind\u00e9pendants",
+      "F\u00e9d\u00e9ration nationale des r\u00e9publicaiins ind\u00e9pendants",
+      "FNRI",
+      "REPUBLICAINS INDEPENDANTS"
+    ],
+    "start": "1966-06-01",
+    "end": "1977-05-20",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Independent%20Republicans%20France.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_nationale_des_r\u00e9publicains_ind\u00e9pendants"
+    ],
+    "other_ids": []
+  },
+  "Q3419911": {
+    "id": "Q3419911",
+    "name": "Rassemblement europ\u00e9en de la libert\u00e9",
+    "shortname": "Rassemblement europ\u00e9en pour la libert\u00e9",
+    "labels": [
+      "Rassemblement europ\u00e9en de la libert\u00e9",
+      "REL",
+      "Rassemblement europ\u00e9en pour la libert\u00e9"
+    ],
+    "start": "1966-11-01",
+    "end": "1969-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_europ\u00e9en_de_la_libert\u00e9"
+    ],
+    "other_ids": []
+  },
+  "Q3326697": {
+    "id": "Q3326697",
+    "name": "Mouvement jeune r\u00e9volution",
+    "shortname": "Mouvement jeune r\u00e9volution",
+    "labels": [
+      "Mouvement jeune r\u00e9volution",
+      "Mouvement jeune revolution",
+      "Mouvement Jeune R\u00e9volution"
+    ],
+    "start": "1966-12-01",
+    "end": "1971-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_jeune_r\u00e9volution"
+    ],
+    "other_ids": []
+  },
+  "Q56310810": {
+    "id": "Q56310810",
+    "name": "Action r\u00e9gionaliste corse",
+    "shortname": "Action r\u00e9gionaliste corse",
+    "labels": [
+      "Action r\u00e9gionaliste corse"
+    ],
+    "start": "1967-01-01",
+    "end": "1973-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Action_r\u00e9gionaliste_corse"
+    ],
+    "other_ids": []
+  },
+  "Q3366229": {
+    "id": "Q3366229",
+    "name": "Parti communiste marxiste-l\u00e9niniste de France",
+    "shortname": "Parti communiste marxiste-l\u00e9niniste de France",
+    "labels": [
+      "Mouvement communiste fran\u00e7ais marxiste-l\u00e9niniste",
+      "Parti pour une alternative communiste",
+      "PCMLF",
+      "MCF",
+      "PAC",
+      "Parti communiste marxiste-l\u00e9niniste",
+      "PCML",
+      "Mouvement communiste fran\u00e7ais",
+      "Parti communiste marxiste-l\u00e9niniste de France"
+    ],
+    "start": "1966-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_communiste_fran\u00e7ais_marxiste-l\u00e9niniste",
+      "https://fr.wikipedia.org/wiki/Parti_communiste_marxiste-l\u00e9niniste_de_France"
+    ],
+    "other_ids": [
+      "Q3326535"
+    ]
+  },
+  "Q1904825": {
+    "id": "Q1904825",
+    "name": "Union des d\u00e9mocrates pour la R\u00e9publique",
+    "shortname": "Union des d\u00e9mocrates pour la R\u00e9publique",
+    "labels": [
+      "Union des d\u00e9mocrates pour la R\u00e9publique",
+      "UDR",
+      "UD-Ve"
+    ],
+    "start": "1967-11-26",
+    "end": "1976-12-05",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo-UDR.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_d\u00e9mocrates_pour_la_R\u00e9publique"
+    ],
+    "other_ids": []
+  },
+  "Q3099339": {
+    "id": "Q3099339",
+    "name": "Gauche prol\u00e9tarienne",
+    "shortname": "Nouvelle r\u00e9sistance populaire",
+    "labels": [
+      "Gauche prol\u00e9tarienne",
+      "Nouvelle r\u00e9sistance populaire"
+    ],
+    "start": "1968-01-01",
+    "end": "1973-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Gauche_prol\u00e9tarienne"
+    ],
+    "other_ids": []
+  },
+  "Q17354339": {
+    "id": "Q17354339",
+    "name": "Comit\u00e9s pour la d\u00e9fense de la R\u00e9publique",
+    "shortname": "Comit\u00e9s pour la d\u00e9fense de la R\u00e9publique",
+    "labels": [
+      "Comit\u00e9s pour la d\u00e9fense de la R\u00e9publique",
+      "Comit\u00e9s de d\u00e9fense de la R\u00e9publique"
+    ],
+    "start": "1968-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Comit\u00e9s_pour_la_d\u00e9fense_de_la_R\u00e9publique"
+    ],
+    "other_ids": []
+  },
+  "Q15985205": {
+    "id": "Q15985205",
+    "name": "Union d\u00e9mocratique",
+    "shortname": "Union d\u00e9mocratique",
+    "labels": [
+      "Union d\u00e9mocratique"
+    ],
+    "start": "1968-08-06",
+    "end": "1979-05-29",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_d\u00e9mocratique_(Nouvelle-Cal\u00e9donie)"
+    ],
+    "other_ids": []
+  },
+  "Q2838199": {
+    "id": "Q2838199",
+    "name": "Alliance marxiste r\u00e9volutionnaire",
+    "shortname": "Alliance marxiste r\u00e9volutionnaire",
+    "labels": [
+      "Alliance marxiste r\u00e9volutionnaire",
+      "Alliance marxiste revolutionnaire",
+      "Alliance Marxiste R\u00e9volutionnaire"
+    ],
+    "start": "1969-01-01",
+    "end": "1974-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Alliance_marxiste_r\u00e9volutionnaire"
+    ],
+    "other_ids": []
+  },
+  "Q2945578": {
+    "id": "Q2945578",
+    "name": "centre d\u00e9mocratie et progr\u00e8s",
+    "shortname": "centre d\u00e9mocratie et progr\u00e8s",
+    "labels": [
+      "centre d\u00e9mocratie et progr\u00e8s",
+      "Centre democratie et progres",
+      "Centre D\u00e9mocratie et Progr\u00e8s",
+      "Centre D\u00e9mocratie Et Progr\u00e8s"
+    ],
+    "start": "1969-01-01",
+    "end": "1976-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Centre_d\u00e9mocratie_et_progr\u00e8s"
+    ],
+    "other_ids": []
+  },
+  "Q3117408": {
+    "id": "Q3117408",
+    "name": "Union des communistes de France marxiste-l\u00e9niniste",
+    "shortname": "Union des communistes de France marxiste-l\u00e9niniste",
+    "labels": [
+      "Union des communistes de France marxiste-l\u00e9niniste",
+      "UCFML",
+      "Union des communistes de France"
+    ],
+    "start": "1969-01-01",
+    "end": "1985-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_communistes_de_France_marxiste-l\u00e9niniste"
+    ],
+    "other_ids": []
+  },
+  "Q170972": {
+    "id": "Q170972",
+    "name": "Parti socialiste",
+    "shortname": "Secr\u00e9tariat national du Parti socialiste",
+    "labels": [
+      "Secr\u00e9tariat national du Parti socialiste",
+      "PS France",
+      "Parti socialiste fran\u00e7ais",
+      "Parti socialiste",
+      "Parti socialiste de Nouvelle-Cal\u00e9donie",
+      "PS"
+    ],
+    "start": "1969-05-04",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_Progressistes",
+      "https://fr.wikipedia.org/wiki/Parti_socialiste_de_Nouvelle-Cal\u00e9donie",
+      "https://fr.wikipedia.org/wiki/Parti_socialiste_(France)"
+    ],
+    "other_ids": [
+      "Q3366726",
+      "Q3366743"
+    ]
+  },
+  "Q493404": {
+    "id": "Q493404",
+    "name": "Mouvement normand",
+    "shortname": "Le mouvement normand",
+    "labels": [
+      "Mouvement normand",
+      "Le mouvement normand"
+    ],
+    "start": "1969-09-29",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_normand"
+    ],
+    "other_ids": []
+  },
+  "Q3088574": {
+    "id": "Q3088574",
+    "name": "Front rouge",
+    "shortname": "Front rouge",
+    "labels": [
+      "Front rouge"
+    ],
+    "start": "1970-01-01",
+    "end": "1974-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Front_rouge_(organisation_politique)"
+    ],
+    "other_ids": []
+  },
+  "Q11914923": {
+    "id": "Q11914923",
+    "name": "Q11914923",
+    "shortname": "Q11914923",
+    "labels": [
+      "Q11914923"
+    ],
+    "start": "1970-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3366315": {
+    "id": "Q3366315",
+    "name": "Parti de la d\u00e9mocratie socialiste",
+    "shortname": "Parti de la d\u00e9mocratie socialiste",
+    "labels": [
+      "Parti de la d\u00e9mocratie socialiste",
+      "Parti de la democratie socialiste",
+      "Parti de la d\u00e9mocratie socialiste"
+    ],
+    "start": "1970-01-01",
+    "end": "1973-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_de_la_d\u00e9mocratie_socialiste_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3142484": {
+    "id": "Q3142484",
+    "name": "Parti communiste breton",
+    "shortname": "Strollad komunour Vreizh",
+    "labels": [
+      "Parti communiste breton",
+      "Strollad komunour Vreizh"
+    ],
+    "start": "1971-01-01",
+    "end": "1980-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Bandera%20de%20Strollad%20Kommunaur%20Breizh.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_communiste_breton"
+    ],
+    "other_ids": []
+  },
+  "Q6748471": {
+    "id": "Q6748471",
+    "name": "Lutte occitane",
+    "shortname": "Lucha occitania",
+    "labels": [
+      "Lutte occitane",
+      "Lucha occitania"
+    ],
+    "start": "1971-01-01",
+    "end": "1974-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Lutte_occitane"
+    ],
+    "other_ids": []
+  },
+  "Q3326707": {
+    "id": "Q3326707",
+    "name": "Mouvement lib\u00e9ral cal\u00e9donien",
+    "shortname": "Mouvement lib\u00e9ral cal\u00e9donien",
+    "labels": [
+      "Mouvement lib\u00e9ral cal\u00e9donien"
+    ],
+    "start": "1971-08-19",
+    "end": "1978-07-21",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_lib\u00e9ral_cal\u00e9donien"
+    ],
+    "other_ids": []
+  },
+  "Q427965": {
+    "id": "Q427965",
+    "name": "Parti radical de gauche",
+    "shortname": "Mouvement de la gauche radicale-socialiste",
+    "labels": [
+      "Parti radical de gauche",
+      "MRG",
+      "Radical",
+      "PRS",
+      "PRG",
+      "Parti radical-socialiste",
+      "Mouvement des radicaux de gauche",
+      "Mouvement de la gauche radicale-socialiste",
+      "PARTI RADICAL DE GAUCHE",
+      "PRG",
+      "le centre gauche"
+    ],
+    "start": "1972-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20-%20PRG%2C%20le%20centre%20gauche.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_radical_de_gauche"
+    ],
+    "other_ids": []
+  },
+  "Q3023497": {
+    "id": "Q3023497",
+    "name": "Strollad ar Vro",
+    "shortname": "Strollad ar Vro",
+    "labels": [
+      "Strollad ar Vro"
+    ],
+    "start": "1972-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Strollad_ar_Vro"
+    ],
+    "other_ids": []
+  },
+  "Q3117914": {
+    "id": "Q3117914",
+    "name": "Groupe r\u00e9volution socialiste",
+    "shortname": "Groupe r\u00e9volution socialiste",
+    "labels": [
+      "Groupe r\u00e9volution socialiste",
+      "Groupe R\u00e9volution Socialiste"
+    ],
+    "start": "1972-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Groupe_r\u00e9volution_socialiste"
+    ],
+    "other_ids": []
+  },
+  "Q3326823": {
+    "id": "Q3326823",
+    "name": "Mouvement r\u00e9formateur",
+    "shortname": "Mouvement R\u00e9formateur francais",
+    "labels": [
+      "Mouvement r\u00e9formateur",
+      "Mouvement reformateur",
+      "Mouvement r\u00e9formateur",
+      "Mouvement R\u00e9formateur francais",
+      "Mouvement R\u00e9formateur fran\u00e7ais"
+    ],
+    "start": "1972-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_r\u00e9formateur_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3782309": {
+    "id": "Q3782309",
+    "name": "Catalan Workers' Left",
+    "shortname": "Catalan Workers' Left",
+    "labels": [
+      "Catalan Workers' Left"
+    ],
+    "start": "1972-01-01",
+    "end": "1981-01-01",
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q11904073": {
+    "id": "Q11904073",
+    "name": "Q11904073",
+    "shortname": "Q11904073",
+    "labels": [
+      "Q11904073"
+    ],
+    "start": "1972-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q924501": {
+    "id": "Q924501",
+    "name": "Sabaudia-MRS",
+    "shortname": "Mouvement R\u00e9gion Savoie",
+    "labels": [
+      "Sabaudia-MRS",
+      "Mouvement R\u00e9gion Savoie"
+    ],
+    "start": "1972-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/MRS%20%282016%20logo%29.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Sabaudia_-_Mouvement_R\u00e9gion_Savoie"
+    ],
+    "other_ids": []
+  },
+  "Q3055016": {
+    "id": "Q3055016",
+    "name": "Entente d\u00e9mocratique et sociale",
+    "shortname": "Entente d\u00e9mocratique et sociale",
+    "labels": [
+      "Entente d\u00e9mocratique et sociale"
+    ],
+    "start": "1972-01-05",
+    "end": "1977-04-17",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Entente_d\u00e9mocratique_et_sociale"
+    ],
+    "other_ids": []
+  },
+  "Q205150": {
+    "id": "Q205150",
+    "name": "Rassemblement national",
+    "shortname": "Front national pour l'unit\u00e9 fran\u00e7aise",
+    "labels": [
+      "FNUF",
+      "Front national",
+      "Rassemblement national",
+      "RN",
+      "Front national pour l'unit\u00e9 fran\u00e7aise",
+      "FN"
+    ],
+    "start": "1972-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Rassemblement%20National.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_national_(Nouvelle-Cal\u00e9donie)",
+      "https://fr.wikipedia.org/wiki/Rassemblement_national",
+      "https://fr.wikipedia.org/wiki/Front_national_(parti_fran\u00e7ais)"
+    ],
+    "other_ids": [
+      "Q107877569",
+      "Q3088504"
+    ]
+  },
+  "Q2985453": {
+    "id": "Q2985453",
+    "name": "Comit\u00e9 faire front",
+    "shortname": "Comit\u00e9s faire front",
+    "labels": [
+      "Comit\u00e9 faire front",
+      "Comite faire front",
+      "Comit\u00e9 Faire Front",
+      "Comit\u00e9s faire front",
+      "Comit\u00e9s Faire Front"
+    ],
+    "start": "1973-10-01",
+    "end": "1974-11-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Comit\u00e9s_faire_front"
+    ],
+    "other_ids": []
+  },
+  "Q862627": {
+    "id": "Q862627",
+    "name": "Ligue communiste r\u00e9volutionnaire",
+    "shortname": "Ligue communiste r\u00e9volutionnaire",
+    "labels": [
+      "LC",
+      "LCR",
+      "Ligue communiste",
+      "Front communiste r\u00e9volutionnaire",
+      "Ligue communiste revolutionnaire",
+      "Ligue communiste r\u00e9volutionnaire"
+    ],
+    "start": "1969-01-01",
+    "end": "2009-02-05",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20LCR%20rouge.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Ligue_communiste_(1969)",
+      "https://fr.wikipedia.org/wiki/Ligue_communiste_r\u00e9volutionnaire"
+    ],
+    "other_ids": [
+      "Q3240305"
+    ]
+  },
+  "Q3550460": {
+    "id": "Q3550460",
+    "name": "Union progressiste en M\u00e9lan\u00e9sie",
+    "shortname": "Union progressiste en M\u00e9lan\u00e9sie",
+    "labels": [
+      "Union progressiste en M\u00e9lan\u00e9sie",
+      "Union progressiste m\u00e9lan\u00e9sienne"
+    ],
+    "start": "1974-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_progressiste_en_M\u00e9lan\u00e9sie"
+    ],
+    "other_ids": []
+  },
+  "Q9003283": {
+    "id": "Q9003283",
+    "name": "Herriko Alderdi Sozialista",
+    "shortname": "Herriko Alderdi Sozialista",
+    "labels": [
+      "Herriko Alderdi Sozialista",
+      "HAS"
+    ],
+    "start": "1974-01-01",
+    "end": "1975-01-01",
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q111142231": {
+    "id": "Q111142231",
+    "name": "mouvement guyanais de d\u00e9colonisation",
+    "shortname": "mouvement guyanais de d\u00e9colonisation",
+    "labels": [
+      "mouvement guyanais de d\u00e9colonisation",
+      "Moguyde",
+      "MOGUYDE"
+    ],
+    "start": "1974-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q119626692": {
+    "id": "Q119626692",
+    "name": "parti f\u00e9ministe",
+    "shortname": "parti f\u00e9ministe",
+    "labels": [
+      "parti f\u00e9ministe"
+    ],
+    "start": "1974-01-01",
+    "end": "1978-01-01",
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q60847144": {
+    "id": "Q60847144",
+    "name": "Partitu corsu per u sucialisimu",
+    "shortname": "Partitu corsu per u sucialisimu",
+    "labels": [
+      "Partitu corsu per u sucialisimu"
+    ],
+    "start": "1974-08-10",
+    "end": "1976-05-05",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Partitu_Corsu_per_u_Sucialisimu"
+    ],
+    "other_ids": []
+  },
+  "Q3366359": {
+    "id": "Q3366359",
+    "name": "Parti des forces nouvelles",
+    "shortname": "Parti des forces nouvelles",
+    "labels": [
+      "Parti des forces nouvelles",
+      "PFN"
+    ],
+    "start": "1974-11-09",
+    "end": "1998-02-03",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Parti%20des%20forces%20nouvelles.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_des_forces_nouvelles_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q6778654": {
+    "id": "Q6778654",
+    "name": "Marxist\u2013Leninist Communist Organisation of R\u00e9union",
+    "shortname": "Marxist\u2013Leninist Communist Organisation of R\u00e9union",
+    "labels": [
+      "Marxist\u2013Leninist Communist Organisation of R\u00e9union"
+    ],
+    "start": "1975-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3366347": {
+    "id": "Q3366347",
+    "name": "Parti de lib\u00e9ration kanak",
+    "shortname": "Parti de lib\u00e9ration kanake",
+    "labels": [
+      "Parti de lib\u00e9ration kanak",
+      "Palika",
+      "Parti de lib\u00e9ration kanake"
+    ],
+    "start": "1975-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_de_lib\u00e9ration_kanak"
+    ],
+    "other_ids": []
+  },
+  "Q3088580": {
+    "id": "Q3088580",
+    "name": "Front socialiste autogestionnaire breton",
+    "shortname": "Front autonomiste socialiste autogestionnaire breton",
+    "labels": [
+      "Front socialiste autogestionnaire breton",
+      "FASAB",
+      "Front autonomiste socialiste autogestionnaire breton",
+      "FSAB",
+      "Stourm Breizh"
+    ],
+    "start": "1975-06-08",
+    "end": "1979-01-26",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Front_socialiste_autogestionnaire_breton"
+    ],
+    "other_ids": []
+  },
+  "Q3240649": {
+    "id": "Q3240649",
+    "name": "Ligue ouvri\u00e8re r\u00e9volutionnaire",
+    "shortname": "Ligue ouvri\u00e8re r\u00e9volutionnaire",
+    "labels": [
+      "Ligue ouvri\u00e8re r\u00e9volutionnaire",
+      "LOR"
+    ],
+    "start": "1976-01-01",
+    "end": "1987-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Ligue_ouvri\u00e8re_r\u00e9volutionnaire"
+    ],
+    "other_ids": []
+  },
+  "Q1618280": {
+    "id": "Q1618280",
+    "name": "Organisation communiste marxiste-l\u00e9niniste \u2013 Voie prol\u00e9tarienne",
+    "shortname": "Organisation communiste marxiste-l\u00e9niniste \u2013 Voie prol\u00e9tarienne",
+    "labels": [
+      "Organisation communiste marxiste-l\u00e9niniste \u2013 Voie prol\u00e9tarienne",
+      "VP",
+      "OCML - Voie prol\u00e9tarienne",
+      "OCML-VP",
+      "Organisation communiste marxiste-l\u00e9niniste voie prol\u00e9tarienne",
+      "Voie prol\u00e9tarienne",
+      "Voix prol\u00e9tarienne"
+    ],
+    "start": "1976-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Voix_prol\u00e9tarienne"
+    ],
+    "other_ids": []
+  },
+  "Q3366735": {
+    "id": "Q3366735",
+    "name": "Parti socialiste cal\u00e9donien",
+    "shortname": "Parti socialiste cal\u00e9donien",
+    "labels": [
+      "Parti socialiste cal\u00e9donien"
+    ],
+    "start": "1976-01-01",
+    "end": "1985-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_socialiste_cal\u00e9donien"
+    ],
+    "other_ids": []
+  },
+  "Q2985649": {
+    "id": "Q2985649",
+    "name": "Comit\u00e9s communistes pour l'autogestion",
+    "shortname": "Comit\u00e9s communistes pour l'autogestion",
+    "labels": [
+      "Comit\u00e9s communistes pour l'autogestion",
+      "Comites communistes pour l'autogestion",
+      "Comit\u00e9s Communistes Pour L'autogestion"
+    ],
+    "start": "1977-01-01",
+    "end": "1982-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Comit\u00e9s_communistes_pour_l'autogestion"
+    ],
+    "other_ids": []
+  },
+  "Q849847": {
+    "id": "Q849847",
+    "name": "Union du peuple corse",
+    "shortname": "Union du peuple corse",
+    "labels": [
+      "Union du peuple corse"
+    ],
+    "start": "1977-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Unione_di_u_Populu_Corsu"
+    ],
+    "other_ids": []
+  },
+  "Q3226266": {
+    "id": "Q3226266",
+    "name": "Le Rassemblement",
+    "shortname": "Rassemblement pour la Cal\u00e9donie dans la R\u00e9publique",
+    "labels": [
+      "Le Rassemblement",
+      "Le Rassemblement-UMP",
+      "Rassemblement pour la Cal\u00e9donie dans la R\u00e9publique",
+      "RPCR"
+    ],
+    "start": "1977-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Le_Rassemblement"
+    ],
+    "other_ids": []
+  },
+  "Q3419935": {
+    "id": "Q3419935",
+    "name": "Rassemblement pour la Cal\u00e9donie",
+    "shortname": "Rassemblement pour la Cal\u00e9donie",
+    "labels": [
+      "Rassemblement pour la Cal\u00e9donie",
+      "Rassemblement pour la Caledonie",
+      "Rassemblement pour la cal\u00e9donie",
+      "Rassemblement Pour La Cal\u00e9donie",
+      "Rassemblement pour la cal\u00e9donie",
+      "Rassemblement pour la Cal\u00e9donie",
+      "Rassemblement Pour La Cal\u00e9donie"
+    ],
+    "start": "1977-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_Cal\u00e9donie"
+    ],
+    "other_ids": []
+  },
+  "Q3513932": {
+    "id": "Q3513932",
+    "name": "Tahoeraa huiraatira",
+    "shortname": "Tahoera'a Huiraatira",
+    "labels": [
+      "Tahoeraa huiraatira",
+      "Tahoera'a",
+      "Tahoera'a Huiraatira",
+      "Tahoeraa Huiraatira",
+      "Tahoeraa Huiraatiraa",
+      "Tahoeraa Huiratiraa"
+    ],
+    "start": "1977-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Drapeau%20Tahoeraa.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Amuitahiraa_o_te_nuna'a_Maohi"
+    ],
+    "other_ids": []
+  },
+  "Q11696853": {
+    "id": "Q11696853",
+    "name": "Socialist Organisation of National Liberation",
+    "shortname": "Socialist Organisation of National Liberation",
+    "labels": [
+      "Socialist Organisation of National Liberation"
+    ],
+    "start": "1977-01-01",
+    "end": "1979-01-01",
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q2746044": {
+    "id": "Q2746044",
+    "name": "Tavini Huiraatira",
+    "shortname": "Tavini Huiraatira",
+    "labels": [
+      "Tavini Huiraatira"
+    ],
+    "start": "1977-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Tavini%20Huiraatira.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Tavini_huiraatira"
+    ],
+    "other_ids": []
+  },
+  "Q3366676": {
+    "id": "Q3366676",
+    "name": "Parti r\u00e9publicain",
+    "shortname": "Parti r\u00e9publicain fran\u00e7ais",
+    "labels": [
+      "Parti r\u00e9publicain",
+      "PR",
+      "PRF",
+      "Parti r\u00e9publicain fran\u00e7ais"
+    ],
+    "start": "1977-05-20",
+    "end": "1997-06-24",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Parti%20Republicain.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_r\u00e9publicain_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3064795": {
+    "id": "Q3064795",
+    "name": "Union populaire pour la lib\u00e9ration de la Guadeloupe",
+    "shortname": "Union populaire pour la lib\u00e9ration de la Guadeloupe",
+    "labels": [
+      "Union populaire pour la lib\u00e9ration de la Guadeloupe",
+      "Union Populaire pour la Liberation de Guadeloupe",
+      "UPLG"
+    ],
+    "start": "1978-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Guadeloupe%20%28UPLG%29.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_populaire_pour_la_lib\u00e9ration_de_la_Guadeloupe"
+    ],
+    "other_ids": []
+  },
+  "Q827415": {
+    "id": "Q827415",
+    "name": "Union pour la d\u00e9mocratie fran\u00e7aise",
+    "shortname": "Union pour la d\u00e9mocratie fran\u00e7aise",
+    "labels": [
+      "Force d\u00e9mocrate",
+      "UDF-FD",
+      "Union pour la d\u00e9mocratie fran\u00e7aise",
+      "U.D.F.",
+      "FD",
+      "Union pour la democratie francaise",
+      "Union democratie francaise",
+      "UDF"
+    ],
+    "start": "1978-01-01",
+    "end": "2007-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/UDF%20logo%2C%201978.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Force_d\u00e9mocrate_(France)",
+      "https://fr.wikipedia.org/wiki/Union_pour_la_d\u00e9mocratie_fran\u00e7aise"
+    ],
+    "other_ids": [
+      "Q3076886"
+    ]
+  },
+  "Q3550207": {
+    "id": "Q3550207",
+    "name": "Union des travailleurs communistes libertaires",
+    "shortname": "Union des travailleurs communistes libertaires",
+    "labels": [
+      "Union des travailleurs communistes libertaires",
+      "UTCL"
+    ],
+    "start": "1978-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_travailleurs_communistes_libertaires"
+    ],
+    "other_ids": []
+  },
+  "Q3327506": {
+    "id": "Q3327506",
+    "name": "Nouvelle Action royaliste",
+    "shortname": "Nouvelle Action royaliste",
+    "labels": [
+      "Nouvelle Action royaliste",
+      "Nouvelle Action fran\u00e7aise"
+    ],
+    "start": "1978-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Nouvelle_Action_royaliste"
+    ],
+    "other_ids": []
+  },
+  "Q3142671": {
+    "id": "Q3142671",
+    "name": "Mouvement ind\u00e9pendantiste martiniquais",
+    "shortname": "Mouvement ind\u00e9pendantiste martiniquais",
+    "labels": [
+      "Mouvement ind\u00e9pendantiste martiniquais",
+      "Mouvement independantiste martiniquais"
+    ],
+    "start": "1978-07-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Bandera%20del%20MIM.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_ind\u00e9pendantiste_martiniquais"
+    ],
+    "other_ids": []
+  },
+  "Q1145020": {
+    "id": "Q1145020",
+    "name": "Union d\u00e9mocratique bretonne",
+    "shortname": "Union d\u00e9mocratique bretonne",
+    "labels": [
+      "Union d\u00e9mocratique bretonne",
+      "UDB",
+      "Union democratique bretonne",
+      "UNION DEMOCRATIQUE BRETONNE"
+    ],
+    "start": "1979-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_d\u00e9mocratique_bretonne"
+    ],
+    "other_ids": []
+  },
+  "Q3092163": {
+    "id": "Q3092163",
+    "name": "F\u00e9d\u00e9ration socialiste cal\u00e9donienne",
+    "shortname": "F\u00e9d\u00e9ration socialiste cal\u00e9donienne",
+    "labels": [
+      "F\u00e9d\u00e9ration socialiste cal\u00e9donienne"
+    ],
+    "start": "1979-01-01",
+    "end": "1981-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_socialiste_cal\u00e9donienne"
+    ],
+    "other_ids": []
+  },
+  "Q3326836": {
+    "id": "Q3326836",
+    "name": "Mouvement socialiste cal\u00e9donien",
+    "shortname": "Mouvement socialiste cal\u00e9donien",
+    "labels": [
+      "Mouvement socialiste cal\u00e9donien"
+    ],
+    "start": "1979-01-01",
+    "end": "1981-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_socialiste_cal\u00e9donien"
+    ],
+    "other_ids": []
+  },
+  "Q3366206": {
+    "id": "Q3366206",
+    "name": "Parti communiste des ouvriers de France",
+    "shortname": "Parti communiste des ouvriers de France",
+    "labels": [
+      "Parti communiste des ouvriers de France",
+      "PCOF"
+    ],
+    "start": "1979-03-18",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo-PCOF.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_communiste_des_ouvriers_de_France"
+    ],
+    "other_ids": []
+  },
+  "Q3092111": {
+    "id": "Q3092111",
+    "name": "F\u00e9d\u00e9ration pour une nouvelle soci\u00e9t\u00e9 cal\u00e9donienne",
+    "shortname": "F\u00e9d\u00e9ration pour une nouvelle soci\u00e9t\u00e9 cal\u00e9donienne",
+    "labels": [
+      "F\u00e9d\u00e9ration pour une nouvelle soci\u00e9t\u00e9 cal\u00e9donienne"
+    ],
+    "start": "1979-05-29",
+    "end": "1998-11-11",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_pour_une_nouvelle_soci\u00e9t\u00e9_cal\u00e9donienne"
+    ],
+    "other_ids": []
+  },
+  "Q3238003": {
+    "id": "Q3238003",
+    "name": "Lib\u00e9ration kanak socialiste",
+    "shortname": "Dynamique autochtone ou la terre en partage",
+    "labels": [
+      "Lib\u00e9ration kanak socialiste",
+      "LKS",
+      "Dynamique autochtone ou la terre en partage",
+      "Liberation kanak socialiste",
+      "Lib\u00e9ration Kanak Socialiste",
+      "Lib\u00e9ration kanake socialiste"
+    ],
+    "start": "1981-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Lib\u00e9ration_kanak_socialiste"
+    ],
+    "other_ids": []
+  },
+  "Q111133745": {
+    "id": "Q111133745",
+    "name": "Parti capitaliste populaire",
+    "shortname": "Parti capitaliste populaire",
+    "labels": [
+      "Parti capitaliste populaire",
+      "PCP"
+    ],
+    "start": "1981-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q2639582": {
+    "id": "Q2639582",
+    "name": "War-Sav - Gauche ind\u00e9pendantiste bretonne",
+    "shortname": "War-Sav - Gauche ind\u00e9pendantiste bretonne",
+    "labels": [
+      "War-Sav - Gauche ind\u00e9pendantiste bretonne",
+      "Breizhistance",
+      "Emgann",
+      "Emgann-MGI"
+    ],
+    "start": "1981-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/War-Sav%20Gauche%20ind%C3%A9pendantiste%20bretonne.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/War-Sav_\u2013_Gauche_ind\u00e9pendantiste_bretonne"
+    ],
+    "other_ids": []
+  },
+  "Q3086449": {
+    "id": "Q3086449",
+    "name": "Parti pour l'organisation d'une Bretagne libre",
+    "shortname": "Parti pour l'organisation d'une Bretagne libre",
+    "labels": [
+      "Parti pour l'organisation d'une Bretagne libre",
+      "Parti pour l'organisation de la Bretagne libre",
+      "POBL"
+    ],
+    "start": "1982-01-01",
+    "end": "2000-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_pour_l'organisation_d'une_Bretagne_libre"
+    ],
+    "other_ids": []
+  },
+  "Q2827744": {
+    "id": "Q2827744",
+    "name": "Ai'a Api",
+    "shortname": "Ai'a Api",
+    "labels": [
+      "Ai'a Api",
+      "Ai\u2019a Api"
+    ],
+    "start": "1982-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Ai'a_Api"
+    ],
+    "other_ids": []
+  },
+  "Q2985652": {
+    "id": "Q2985652",
+    "name": "Comit\u00e9s d'action r\u00e9publicaine",
+    "shortname": "Comit\u00e9s d'action r\u00e9publicaine",
+    "labels": [
+      "Comit\u00e9s d'action r\u00e9publicaine",
+      "CAR",
+      "Comit\u00e9 d'action r\u00e9publicaine"
+    ],
+    "start": "1982-01-20",
+    "end": "1990-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Comit\u00e9s_d'action_r\u00e9publicaine"
+    ],
+    "other_ids": []
+  },
+  "Q3326766": {
+    "id": "Q3326766",
+    "name": "Mouvement populaire franciscain",
+    "shortname": "Mouvement populaire franciscain",
+    "labels": [
+      "Mouvement populaire franciscain"
+    ],
+    "start": "1982-12-30",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_populaire_franciscain"
+    ],
+    "other_ids": []
+  },
+  "Q2994179": {
+    "id": "Q2994179",
+    "name": "Conseil national des comit\u00e9s populaires",
+    "shortname": "Conseil national des comit\u00e9s populaires",
+    "labels": [
+      "Conseil national des comit\u00e9s populaires",
+      "Conseil National des Comit\u00e9s Populaires"
+    ],
+    "start": "1983-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Conseil_national_des_comit\u00e9s_populaires"
+    ],
+    "other_ids": []
+  },
+  "Q3082926": {
+    "id": "Q3082926",
+    "name": "Frankiz Breizh",
+    "shortname": "Frankiz Breizh",
+    "labels": [
+      "Frankiz Breizh",
+      "FRANKIZ BREIZH"
+    ],
+    "start": "1984-01-01",
+    "end": "2008-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Frankiz_Breizh"
+    ],
+    "other_ids": []
+  },
+  "Q3366231": {
+    "id": "Q3366231",
+    "name": "Parti communiste pour l'ind\u00e9pendance et le socialisme",
+    "shortname": "Parti communiste pour l'ind\u00e9pendance et le socialisme",
+    "labels": [
+      "Parti communiste pour l'ind\u00e9pendance et le socialisme",
+      "Pati Kominis pour Lend\u00e9pandans ek Sosyalizm",
+      "Pkls"
+    ],
+    "start": "1984-05-22",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_communiste_pour_l'ind\u00e9pendance_et_le_socialisme"
+    ],
+    "other_ids": []
+  },
+  "Q3326810": {
+    "id": "Q3326810",
+    "name": "Mouvement pour un parti des travailleurs",
+    "shortname": "Mouvement pour un parti des travailleurs",
+    "labels": [
+      "Mouvement pour un parti des travailleurs",
+      "MPPT"
+    ],
+    "start": "1985-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_pour_un_parti_des_travailleurs"
+    ],
+    "other_ids": []
+  },
+  "Q2860223": {
+    "id": "Q2860223",
+    "name": "Archipel demain",
+    "shortname": "Archipel demain",
+    "labels": [
+      "Archipel demain",
+      "Archipel Demain"
+    ],
+    "start": "1985-01-24",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Archipel_demain"
+    ],
+    "other_ids": []
+  },
+  "Q922179": {
+    "id": "Q922179",
+    "name": "Unitat Catalana",
+    "shortname": "Unitat Catalana",
+    "labels": [
+      "Unitat Catalana"
+    ],
+    "start": "1986-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Unitat_Catalana"
+    ],
+    "other_ids": []
+  },
+  "Q3755102": {
+    "id": "Q3755102",
+    "name": "Euskal Batasuna",
+    "shortname": "Euskal Batasuna",
+    "labels": [
+      "Euskal Batasuna",
+      "EUSKAL BATASUNA"
+    ],
+    "start": "1986-01-01",
+    "end": "2001-01-01",
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q1125061": {
+    "id": "Q1125061",
+    "name": "Eusko Alkartasuna",
+    "shortname": "Eusko Alkartasuna",
+    "labels": [
+      "Eusko Alkartasuna"
+    ],
+    "start": "1986-09-04",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Eusko%20Alkartasuna%20%281986-2008%29.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Eusko_Alkartasuna"
+    ],
+    "other_ids": []
+  },
+  "Q1539236": {
+    "id": "Q1539236",
+    "name": "Parti occitan",
+    "shortname": "Partit occitan",
+    "labels": [
+      "Parti occitan",
+      "Partit occitan"
+    ],
+    "start": "1987-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Partit-occitan-2015.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Partit_occitan"
+    ],
+    "other_ids": []
+  },
+  "Q1754290": {
+    "id": "Q1754290",
+    "name": "A Cuncolta Naziunalista",
+    "shortname": "A Cuncolta Naziunalista",
+    "labels": [
+      "A Cuncolta Naziunalista",
+      "A Cuncolta",
+      "Cunculta indipendista"
+    ],
+    "start": "1987-01-01",
+    "end": "1998-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/A_Cuncolta_Naziunalista"
+    ],
+    "other_ids": []
+  },
+  "Q3366552": {
+    "id": "Q3366552",
+    "name": "Parti nationaliste fran\u00e7ais et europ\u00e9en",
+    "shortname": "Parti nationaliste fran\u00e7ais et europ\u00e9en",
+    "labels": [
+      "Parti nationaliste fran\u00e7ais et europ\u00e9en",
+      "Parti nationaliste francais et europeen",
+      "Parti Nationaliste Fran\u00e7ais et Europ\u00e9en",
+      "PNFE"
+    ],
+    "start": "1987-01-01",
+    "end": "2013-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_nationaliste_fran\u00e7ais_et_europ\u00e9en"
+    ],
+    "other_ids": []
+  },
+  "Q3107400": {
+    "id": "Q3107400",
+    "name": "Union du peuple alsacien",
+    "shortname": "Union du peuple alsacien",
+    "labels": [
+      "Union du peuple alsacien"
+    ],
+    "start": "1988-01-01",
+    "end": "2009-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/LogoUPA.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_du_peuple_alsacien"
+    ],
+    "other_ids": []
+  },
+  "Q2746868": {
+    "id": "Q2746868",
+    "name": "Abertzaleen Batasuna",
+    "shortname": "Abertzaleen Batasuna",
+    "labels": [
+      "Abertzaleen Batasuna"
+    ],
+    "start": "1988-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/LogoAB.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Abertzaleen_Batasuna"
+    ],
+    "other_ids": []
+  },
+  "Q1400150": {
+    "id": "Q1400150",
+    "name": "Alsace d'abord",
+    "shortname": "Alsace d'abord",
+    "labels": [
+      "Alsace d'abord",
+      "Alsace d\u2019abord"
+    ],
+    "start": "1989-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Alsace%20d%27abord%20Logo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Alsace_d'abord"
+    ],
+    "other_ids": []
+  },
+  "Q1070371": {
+    "id": "Q1070371",
+    "name": "Le Mouvement de la ruralit\u00e9",
+    "shortname": "Chasse P\u00eache Nature et Traditions",
+    "labels": [
+      "Le Mouvement de la ruralit\u00e9",
+      "Chasse P\u00eache Nature et Traditions",
+      "Chasse",
+      "P\u00eache",
+      "Nature",
+      "Chasse",
+      "P\u00eache",
+      "Nature",
+      "et Traditions",
+      "Chasse",
+      "p\u00eache",
+      "nature",
+      "traditions",
+      "CPNT",
+      "LMR"
+    ],
+    "start": "1989-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Le_Mouvement_de_la_ruralit\u00e9"
+    ],
+    "other_ids": []
+  },
+  "Q2838215": {
+    "id": "Q2838215",
+    "name": "Alliance nationaliste corse",
+    "shortname": "Alliance nationaliste corse",
+    "labels": [
+      "Alliance nationaliste corse",
+      "Accolta Naziunale Corsa",
+      "Alliance nationale corse",
+      "Alliance Nationaliste Corse",
+      "ANC-PSI"
+    ],
+    "start": "1989-01-01",
+    "end": "1992-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Alliance_nationaliste_corse"
+    ],
+    "other_ids": []
+  },
+  "Q1865275": {
+    "id": "Q1865275",
+    "name": "Mouvement lib\u00e9ral et mod\u00e9r\u00e9",
+    "shortname": "Mouvement lib\u00e9ral et mod\u00e9r\u00e9",
+    "labels": [
+      "Mouvement lib\u00e9ral et mod\u00e9r\u00e9",
+      "MLM"
+    ],
+    "start": "1989-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q2840414": {
+    "id": "Q2840414",
+    "name": "Alternative rouge et verte",
+    "shortname": "L'Alternative rouge et verte",
+    "labels": [
+      "Alternative rouge et verte",
+      "Alternative Rouge et Verte",
+      "Alternative Rouge Et Verte",
+      "L'Alternative rouge et verte",
+      "L'Alternative Rouge et Verte",
+      "L'Alternative Rouge Et Verte"
+    ],
+    "start": "1989-11-26",
+    "end": "1998-03-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Alternative_rouge_et_verte"
+    ],
+    "other_ids": []
+  },
+  "Q3326777": {
+    "id": "Q3326777",
+    "name": "Mouvement pour l'autod\u00e9termination",
+    "shortname": "Mouvement pour l'autod\u00e9termination",
+    "labels": [
+      "Mouvement pour l'autod\u00e9termination",
+      "Mouvement pour l'autodetermination",
+      "Mouvement Pour L'autod\u00e9termination"
+    ],
+    "start": "1990-01-01",
+    "end": "1999-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Muvimentu_per_l'Autodeterminazione"
+    ],
+    "other_ids": []
+  },
+  "Q2937918": {
+    "id": "Q2937918",
+    "name": "Cara\u00efbe \u00c9cologie Les Verts Guadeloupe",
+    "shortname": "Cara\u00efbe \u00c9cologie Les Verts Guadeloupe",
+    "labels": [
+      "Cara\u00efbe \u00c9cologie Les Verts Guadeloupe"
+    ],
+    "start": "1991-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Cara\u00efbe_\u00c9cologie_Les_Verts_Guadeloupe"
+    ],
+    "other_ids": []
+  },
+  "Q628594": {
+    "id": "Q628594",
+    "name": "Parti des travailleurs",
+    "shortname": "Parti des travailleurs",
+    "labels": [
+      "Parti des travailleurs",
+      "PT"
+    ],
+    "start": "1991-01-01",
+    "end": "2008-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Parti%20des%20travailleurs.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_des_travailleurs_(France,_1991)"
+    ],
+    "other_ids": []
+  },
+  "Q3366640": {
+    "id": "Q3366640",
+    "name": "Parti progressiste d\u00e9mocratique guadeloup\u00e9en",
+    "shortname": "Parti progressiste d\u00e9mocratique guadeloup\u00e9en",
+    "labels": [
+      "Parti progressiste d\u00e9mocratique guadeloup\u00e9en",
+      "Parti progressiste democratique guadeloupeen"
+    ],
+    "start": "1991-09-29",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20the%20Progressive%20Democratic%20Party%20of%20Guadeloupe.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_progressiste_d\u00e9mocratique_guadeloup\u00e9en"
+    ],
+    "other_ids": []
+  },
+  "Q3077017": {
+    "id": "Q3077017",
+    "name": "Forces d\u00e9mocratiques de Guyane",
+    "shortname": "Forces d\u00e9mocratiques de Guyane",
+    "labels": [
+      "Forces d\u00e9mocratiques de Guyane"
+    ],
+    "start": "1992-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Forces_d\u00e9mocratiques_de_Guyane"
+    ],
+    "other_ids": []
+  },
+  "Q2998048": {
+    "id": "Q2998048",
+    "name": "Corsica Nazione",
+    "shortname": "Corsica nazione indipendente",
+    "labels": [
+      "Corsica Nazione",
+      "Corsica nazione",
+      "Corsica nazione indipendente",
+      "Corsica Nazione Indipendente"
+    ],
+    "start": "1992-01-01",
+    "end": "2009-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Corsica%20Nazione%20logo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Corsica_Nazione"
+    ],
+    "other_ids": []
+  },
+  "Q3326619": {
+    "id": "Q3326619",
+    "name": "Mouvement des d\u00e9mocrates et \u00e9cologistes pour une Martinique souveraine",
+    "shortname": "Mouvement des d\u00e9mocrates et \u00e9cologistes pour une Martinique souveraine",
+    "labels": [
+      "Mouvement des d\u00e9mocrates et \u00e9cologistes pour une Martinique souveraine",
+      "MODEMAS",
+      "Mouvement des democrates et ecologistes pour une Martinique souveraine",
+      "Mouvement des D\u00e9mocrates et Ecologistes pour une Martinique Souveraine",
+      "Mouvement des d\u00e9mocrates et \u00e9cologistes pour une martinique souveraine",
+      "Mouvement Des D\u00e9mocrates Et \u00c9cologistes Pour Une Martinique Souveraine"
+    ],
+    "start": "1992-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_des_d\u00e9mocrates_et_\u00e9cologistes_pour_une_Martinique_souveraine"
+    ],
+    "other_ids": []
+  },
+  "Q2840413": {
+    "id": "Q2840413",
+    "name": "Alternative d\u00e9mocratie socialisme",
+    "shortname": "Alternative d\u00e9mocratie socialisme",
+    "labels": [
+      "Alternative d\u00e9mocratie socialisme",
+      "Alternative D\u00e9mocratie Socialisme"
+    ],
+    "start": "1992-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3099352": {
+    "id": "Q3099352",
+    "name": "Gauche r\u00e9volutionnaire",
+    "shortname": "Gauche r\u00e9volutionnaire",
+    "labels": [
+      "Gauche r\u00e9volutionnaire",
+      "Gauche r\u00e9volutionnaire"
+    ],
+    "start": "1992-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3419936": {
+    "id": "Q3419936",
+    "name": "Rassemblement pour la France",
+    "shortname": "Rassemblement pour la France",
+    "labels": [
+      "Rassemblement pour la France",
+      "RPF"
+    ],
+    "start": "1992-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3326640": {
+    "id": "Q3326640",
+    "name": "Mouvement des r\u00e9formateurs",
+    "shortname": "Mouvement des r\u00e9formateurs",
+    "labels": [
+      "Mouvement des r\u00e9formateurs",
+      "Mouvement des reformateurs",
+      "MOUVEMENT DES REFORMATEURS",
+      "Mouvement Des R\u00e9formateurs"
+    ],
+    "start": "1992-10-10",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Mouvement%20des%20r%C3%A9formateurs.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_des_r\u00e9formateurs"
+    ],
+    "other_ids": []
+  },
+  "Q3091641": {
+    "id": "Q3091641",
+    "name": "Walwari",
+    "shortname": "Walwari",
+    "labels": [
+      "Walwari"
+    ],
+    "start": "1992-11-30",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Walwari"
+    ],
+    "other_ids": []
+  },
+  "Q1321802": {
+    "id": "Q1321802",
+    "name": "Mouvement r\u00e9publicain et citoyen",
+    "shortname": "Mouvement r\u00e9publicain et citoyen\uff0c\u7f29\u5199\u4e3aMRC",
+    "labels": [
+      "Mouvement r\u00e9publicain et citoyen",
+      "MRC",
+      "Mouvement republicain et citoyen",
+      "MOUVEMENT REPUBLICAIN ET CITOYEN",
+      "Mouvement r\u00e9publicain et citoyen\uff0c\u7f29\u5199\u4e3aMRC"
+    ],
+    "start": "1993-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_r\u00e9publicain_et_citoyen"
+    ],
+    "other_ids": []
+  },
+  "Q3227883": {
+    "id": "Q3227883",
+    "name": "Le Tr\u00e8fle - Les nouveaux \u00e9cologistes",
+    "shortname": "Les nouveaux \u00e9cologistes du rassemblement nature et animaux",
+    "labels": [
+      "Le Tr\u00e8fle - Les nouveaux \u00e9cologistes",
+      "Le Tr\u00e8fle",
+      "Le Trefle - les Nouveaux Ecologistes",
+      "Le tr\u00e8fle - les nouveaux \u00e9cologistes",
+      "Le Tr\u00e8fle - les Nouveaux \u00c9cologistes",
+      "Le Tr\u00e8fle - Les Nouveaux \u00c9cologistes",
+      "Les nouveaux \u00e9cologistes - Homme - Nature - Animaux",
+      "Les nouveaux \u00e9cologistes du rassemblement nature et animaux",
+      "NEHNA",
+      "NERNA",
+      "Rassemblement nature et animaux"
+    ],
+    "start": "1993-01-01",
+    "end": "2013-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Le_Tr\u00e8fle_-_Les_nouveaux_\u00e9cologistes"
+    ],
+    "other_ids": []
+  },
+  "Q1951112": {
+    "id": "Q1951112",
+    "name": "Mouvement des citoyens",
+    "shortname": "Mouvement des citoyens",
+    "labels": [
+      "Mouvement des citoyens",
+      "MDC",
+      "MOUVEMENT DES CITOYENS",
+      "Mouvement des citoyens"
+    ],
+    "start": "1993-05-02",
+    "end": "2002-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_des_citoyens_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3419905": {
+    "id": "Q3419905",
+    "name": "Rassemblement d\u00e9mocratique oc\u00e9anien",
+    "shortname": "Rassemblement d\u00e9mocratique oc\u00e9anien",
+    "labels": [
+      "Rassemblement d\u00e9mocratique oc\u00e9anien",
+      "Rassemblement democratique oceanien",
+      "Rassemblement D\u00e9mocratique Oc\u00e9anien"
+    ],
+    "start": "1994-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_d\u00e9mocratique_oc\u00e9anien"
+    ],
+    "other_ids": []
+  },
+  "Q2996341": {
+    "id": "Q2996341",
+    "name": "Convention pour une alternative progressiste",
+    "shortname": "Convention pour une alternative progressiste",
+    "labels": [
+      "Convention pour une alternative progressiste",
+      "Convention pour une Alternative Progressiste",
+      "Convention Pour Une Alternative Progressiste"
+    ],
+    "start": "1994-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Convention_pour_une_alternative_progressiste"
+    ],
+    "other_ids": []
+  },
+  "Q959435": {
+    "id": "Q959435",
+    "name": "Rassemblement du peuple franc-comtois",
+    "shortname": "Rassemblement du peuple franc-comtois",
+    "labels": [
+      "Rassemblement du peuple franc-comtois"
+    ],
+    "start": "1994-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q2182920": {
+    "id": "Q2182920",
+    "name": "Guadeloupe unie, solidaire et responsable",
+    "shortname": "Guadeloupe unie, solidaire et responsable",
+    "labels": [
+      "Guadeloupe unie, solidaire et responsable",
+      "Guadeloupe unie",
+      "socialisme et r\u00e9alit\u00e9s",
+      "GUSR"
+    ],
+    "start": "1994-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Guadeloupe_unie,_solidaire_et_responsable"
+    ],
+    "other_ids": []
+  },
+  "Q870654": {
+    "id": "Q870654",
+    "name": "Mouvement pour la France",
+    "shortname": "Mouvement pour la France",
+    "labels": [
+      "Mouvement pour la France",
+      "MPF",
+      "MOUVEMENT POUR LA FRANCE"
+    ],
+    "start": "1994-11-20",
+    "end": "2018-06-28",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_pour_la_France"
+    ],
+    "other_ids": []
+  },
+  "Q3058074": {
+    "id": "Q3058074",
+    "name": "F\u00e9d\u00e9ration r\u00e9gions et peuples solidaires",
+    "shortname": "F\u00e9d\u00e9ration de R\u00e9gions et Peuples Solidaires",
+    "labels": [
+      "F\u00e9d\u00e9ration r\u00e9gions et peuples solidaires",
+      "F\u00e9d\u00e9ration de R\u00e9gions et Peuples Solidaires",
+      "F\u00e9d\u00e9ration Peuples & R\u00e9gions Solidaires",
+      "Federation regions & peuples solidaires",
+      "F\u00e9d\u00e9ration R\u00e9gions & Peuples Solidaires",
+      "R&PS",
+      "R\u00e9gions et Peuples Solidaires"
+    ],
+    "start": "1995-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/R\u00e9gions_et_peuples_solidaires"
+    ],
+    "other_ids": []
+  },
+  "Q2639023": {
+    "id": "Q2639023",
+    "name": "Ligue savoisienne",
+    "shortname": "Ligue savoisienne",
+    "labels": [
+      "Ligue savoisienne"
+    ],
+    "start": "1995-01-01",
+    "end": "2012-10-21",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Ligue_savoisienne"
+    ],
+    "other_ids": []
+  },
+  "Q3366468": {
+    "id": "Q3366468",
+    "name": "Parti f\u00e9d\u00e9raliste",
+    "shortname": "Parti f\u00e9d\u00e9raliste",
+    "labels": [
+      "Parti f\u00e9d\u00e9raliste",
+      "Parti federaliste",
+      "Parti f\u00e9d\u00e9raliste"
+    ],
+    "start": "1995-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20PFE%20langue%20fran%C3%A7aise.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_f\u00e9d\u00e9raliste_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3549297": {
+    "id": "Q3549297",
+    "name": "Une Nouvelle-Cal\u00e9donie pour tous",
+    "shortname": "Une Nouvelle-Cal\u00e9donie pour tous",
+    "labels": [
+      "Une Nouvelle-Cal\u00e9donie pour tous"
+    ],
+    "start": "1995-06-09",
+    "end": "1999-11-11",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Une_Nouvelle-Cal\u00e9donie_pour_tous"
+    ],
+    "other_ids": []
+  },
+  "Q3326916": {
+    "id": "Q3326916",
+    "name": "Rassemblement saint-martinois",
+    "shortname": "Mouvement pour la justice et la prosp\u00e9rit\u00e9",
+    "labels": [
+      "Rassemblement saint-martinois",
+      "MAP",
+      "MJP",
+      "Mouvement pour la justice et la prosp\u00e9rit\u00e9",
+      "Movement for Justice and Prosperity",
+      "Movement for the advancement of the people"
+    ],
+    "start": "1996-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_saint-martinois"
+    ],
+    "other_ids": []
+  },
+  "Q97995879": {
+    "id": "Q97995879",
+    "name": "Droite de France",
+    "shortname": "Parti pour la libert\u00e9",
+    "labels": [
+      "Droite de France",
+      "DDF",
+      "PPL",
+      "Parti pour la libert\u00e9"
+    ],
+    "start": "1996-02-28",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3489438": {
+    "id": "Q3489438",
+    "name": "Solidarit\u00e9 et progr\u00e8s",
+    "shortname": "Solidarit\u00e9 et progr\u00e8s",
+    "labels": [
+      "Solidarit\u00e9 et progr\u00e8s",
+      "S&P",
+      "SOLIDARITE ET PROGRES"
+    ],
+    "start": "1996-02-29",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Solidaridad%20y%20progreso%20logo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Solidarit\u00e9_et_progr\u00e8s"
+    ],
+    "other_ids": []
+  },
+  "Q686372": {
+    "id": "Q686372",
+    "name": "D\u00e9mocratie lib\u00e9rale",
+    "shortname": "D\u00e9mocratie lib\u00e9rale",
+    "labels": [
+      "D\u00e9mocratie lib\u00e9rale"
+    ],
+    "start": "1997-06-24",
+    "end": "2002-11-17",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/D\u00e9mocratie_lib\u00e9rale_(parti_politique)"
+    ],
+    "other_ids": []
+  },
+  "Q3077029": {
+    "id": "Q3077029",
+    "name": "Forces martiniquaises de progr\u00e8s",
+    "shortname": "Forces martiniquaises de progr\u00e8s",
+    "labels": [
+      "Forces martiniquaises de progr\u00e8s",
+      "Forces martiniquaises de progres",
+      "Forces Martiniquaises De Progr\u00e8s"
+    ],
+    "start": "1998-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Forces_martiniquaises_de_progr\u00e8s"
+    ],
+    "other_ids": []
+  },
+  "Q3091620": {
+    "id": "Q3091620",
+    "name": "F\u00e9d\u00e9ration des comit\u00e9s de coordination ind\u00e9pendantistes",
+    "shortname": "F\u00e9d\u00e9ration des comit\u00e9s de coordination ind\u00e9pendantistes",
+    "labels": [
+      "F\u00e9d\u00e9ration des comit\u00e9s de coordination ind\u00e9pendantistes",
+      "FCCI",
+      "Federation des comites de coordination independantistes",
+      "F\u00e9d\u00e9ration Des Comit\u00e9s De Coordination Ind\u00e9pendantistes"
+    ],
+    "start": "1998-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_des_comit\u00e9s_de_coordination_ind\u00e9pendantistes"
+    ],
+    "other_ids": []
+  },
+  "Q2929327": {
+    "id": "Q2929327",
+    "name": "B\u00e2tir le pays Martinique",
+    "shortname": "B\u00e2tir le pays Martinique",
+    "labels": [
+      "B\u00e2tir le pays Martinique",
+      "Batir le pays Martinique",
+      "B\u00e2tir le pays martinique",
+      "B\u00e2tir le Pays Martinique",
+      "B\u00e2tir Le Pays Martinique"
+    ],
+    "start": "1998-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/B\u00e2tir_le_pays_Martinique"
+    ],
+    "other_ids": []
+  },
+  "Q1976709": {
+    "id": "Q1976709",
+    "name": "Droite lib\u00e9rale-chr\u00e9tienne",
+    "shortname": "Droite lib\u00e9rale-chr\u00e9tienne",
+    "labels": [
+      "Droite lib\u00e9rale-chr\u00e9tienne",
+      "DROITE LIBERALE CHRETIENNE",
+      "Droite lib\u00e9rale chr\u00e9tienne",
+      "Droite liberale-chretienne",
+      "La Droite"
+    ],
+    "start": "1998-04-17",
+    "end": "2003-09-25",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Droite_lib\u00e9rale-chr\u00e9tienne"
+    ],
+    "other_ids": []
+  },
+  "Q3412217": {
+    "id": "Q3412217",
+    "name": "P\u00f4le r\u00e9publicain ind\u00e9pendant et lib\u00e9ral",
+    "shortname": "P\u00f4le r\u00e9publicain ind\u00e9pendant et lib\u00e9ral",
+    "labels": [
+      "P\u00f4le r\u00e9publicain ind\u00e9pendant et lib\u00e9ral",
+      "Pole republicain independant et liberal"
+    ],
+    "start": "1998-05-01",
+    "end": "1998-11-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/P\u00f4le_r\u00e9publicain,_ind\u00e9pendant_et_lib\u00e9ral"
+    ],
+    "other_ids": []
+  },
+  "Q579601": {
+    "id": "Q579601",
+    "name": "Unit\u00e9 radicale",
+    "shortname": "Unit\u00e9 radicale",
+    "labels": [
+      "Unit\u00e9 radicale",
+      "Unite Radicale"
+    ],
+    "start": "1998-06-01",
+    "end": "2002-08-06",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Unit\u00e9_radicale"
+    ],
+    "other_ids": []
+  },
+  "Q616463": {
+    "id": "Q616463",
+    "name": "Rassemblement pour la France et l'ind\u00e9pendance de l'Europe",
+    "shortname": "Rassemblement pour la France et l'ind\u00e9pendance de l'Europe",
+    "labels": [
+      "Rassemblement pour la France et l'ind\u00e9pendance de l'Europe"
+    ],
+    "start": "1999-01-01",
+    "end": "2011-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_France"
+    ],
+    "other_ids": []
+  },
+  "Q3236041": {
+    "id": "Q3236041",
+    "name": "Les Verts Pacifique",
+    "shortname": "Les Verts Pacifique",
+    "labels": [
+      "Les Verts Pacifique"
+    ],
+    "start": "1999-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_Verts_Pacifique"
+    ],
+    "other_ids": []
+  },
+  "Q3366621": {
+    "id": "Q3366621",
+    "name": "Parti pour la lib\u00e9ration de la Martinique",
+    "shortname": "Parti pour la lib\u00e9ration de la Martinique",
+    "labels": [
+      "Parti pour la lib\u00e9ration de la Martinique",
+      "Palima",
+      "Parti pour la liberation de la Martinique",
+      "Parti pour la lib\u00e9ration de la martinique",
+      "Parti pour la Lib\u00e9ration de la Martinique"
+    ],
+    "start": "1999-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_pour_la_lib\u00e9ration_de_la_Martinique"
+    ],
+    "other_ids": []
+  },
+  "Q3419884": {
+    "id": "Q3419884",
+    "name": "Rassemblement des contribuables fran\u00e7ais",
+    "shortname": "Rassemblement des contribuables fran\u00e7ais",
+    "labels": [
+      "Rassemblement des contribuables fran\u00e7ais",
+      "Rassemblement des contribuables francais",
+      "Rassemblement Des Contribuables Francais",
+      "Rassemblement des Contribuables Fran\u00e7ais",
+      "Rassemblement Des Contribuables Fran\u00e7ais"
+    ],
+    "start": "1999-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_des_contribuables_fran\u00e7ais"
+    ],
+    "other_ids": []
+  },
+  "Q12962": {
+    "id": "Q12962",
+    "name": "Debout la France",
+    "shortname": "Debout la R\u00e9publique",
+    "labels": [
+      "Debout la France",
+      "Debout la R\u00e9publique",
+      "DLF",
+      "DLR"
+    ],
+    "start": "1999-02-03",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Debout%20la%20France%20logo%20%282017%29.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Debout_la_France"
+    ],
+    "other_ids": []
+  },
+  "Q3326671": {
+    "id": "Q3326671",
+    "name": "Mouvement pour le d\u00e9veloppement de Mayotte",
+    "shortname": "Mouvement pour le d\u00e9veloppement de Mayotte",
+    "labels": [
+      "Mouvement pour le d\u00e9veloppement de Mayotte",
+      "MDM",
+      "Mouvement departementaliste mahorais",
+      "Mouvement d\u00e9partementaliste mahorais",
+      "Mouvement D\u00e9partementaliste Mahorais",
+      "MOUVEMENT POUR LE DEVELOPPEMENT DE MAYOTTE"
+    ],
+    "start": "1999-08-26",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_pour_le_d\u00e9veloppement_de_Mayotte"
+    ],
+    "other_ids": []
+  },
+  "Q1469596": {
+    "id": "Q1469596",
+    "name": "Mouvement national r\u00e9publicain",
+    "shortname": "MOUVEMENT NATIONAL REPUBLICAIN \" MNR\"",
+    "labels": [
+      "Mouvement national r\u00e9publicain",
+      "MNR",
+      "Front national-Mouvement national",
+      "MOUVEMENT NATIONAL REPUBLICAIN \" MNR\""
+    ],
+    "start": "1999-10-02",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_national_r\u00e9publicain"
+    ],
+    "other_ids": []
+  },
+  "Q2837983": {
+    "id": "Q2837983",
+    "name": "Alliance",
+    "shortname": "Alliance",
+    "labels": [
+      "Alliance"
+    ],
+    "start": "1999-11-11",
+    "end": "2004-08-28",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Alliance_(Nouvelle-Cal\u00e9donie)"
+    ],
+    "other_ids": []
+  },
+  "Q2937151": {
+    "id": "Q2937151",
+    "name": "Cap sur l'avenir",
+    "shortname": "Cap sur l'avenir",
+    "labels": [
+      "Cap sur l'avenir"
+    ],
+    "start": "2000-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Cap_sur_l'avenir"
+    ],
+    "other_ids": []
+  },
+  "Q2184595": {
+    "id": "Q2184595",
+    "name": "Adsav",
+    "shortname": "Adsav",
+    "labels": [
+      "Adsav"
+    ],
+    "start": "2000-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Adsav"
+    ],
+    "other_ids": []
+  },
+  "Q5613281": {
+    "id": "Q5613281",
+    "name": "Objectif Guadeloupe",
+    "shortname": "Objectif Guadeloupe",
+    "labels": [
+      "Objectif Guadeloupe"
+    ],
+    "start": "2000-03-18",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Objectif_Guadeloupe"
+    ],
+    "other_ids": []
+  },
+  "Q3366387": {
+    "id": "Q3366387",
+    "name": "Parti du plaisir",
+    "shortname": "Partis du Plaisir",
+    "labels": [
+      "Parti du plaisir",
+      "Partis du Plaisir"
+    ],
+    "start": "2001-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_du_plaisir"
+    ],
+    "other_ids": []
+  },
+  "Q611469": {
+    "id": "Q611469",
+    "name": "Alliance royale",
+    "shortname": "Alliance royale",
+    "labels": [
+      "Alliance royale",
+      "AR"
+    ],
+    "start": "2001-01-25",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Alliance%20Royale%20Logo.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Alliance_royale"
+    ],
+    "other_ids": []
+  },
+  "Q693622": {
+    "id": "Q693622",
+    "name": "Parti chr\u00e9tien-d\u00e9mocrate",
+    "shortname": "Forum des r\u00e9publicains sociaux",
+    "labels": [
+      "Parti chr\u00e9tien-d\u00e9mocrate",
+      "PCD",
+      "Forum des r\u00e9publicains sociaux",
+      "VIA LA VOIE DU PEUPLE.",
+      "Via",
+      "la voie du peuple",
+      "voie du peuple"
+    ],
+    "start": "2001-02-27",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Via,_la_voie_du_peuple"
+    ],
+    "other_ids": []
+  },
+  "Q2906723": {
+    "id": "Q2906723",
+    "name": "bloc Catal\u00e0",
+    "shortname": "bloc Catal\u00e0",
+    "labels": [
+      "bloc Catal\u00e0",
+      "Bloc Catala"
+    ],
+    "start": "2001-10-23",
+    "end": "2006-12-03",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Bloc%20catal%C3%A0.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Bloc_Catal\u00e0"
+    ],
+    "other_ids": []
+  },
+  "Q3068452": {
+    "id": "Q3068452",
+    "name": "Fer's Elsass",
+    "shortname": "Fer's Elsass",
+    "labels": [
+      "Fer's Elsass"
+    ],
+    "start": "2002-01-01",
+    "end": "2009-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Fer's_Elsass"
+    ],
+    "other_ids": []
+  },
+  "Q2996312": {
+    "id": "Q2996312",
+    "name": "Convention d\u00e9mocrate",
+    "shortname": "Convention d\u00e9mocrate-F\u00e9d\u00e9ration des clubs Perspectives et R\u00e9alit\u00e9s",
+    "labels": [
+      "Convention d\u00e9mocrate",
+      "Convention d\u00e9mocrate-F\u00e9d\u00e9ration des clubs Perspectives et R\u00e9alit\u00e9s",
+      "Convention d\u00e9mocrate-Perspectives et R\u00e9alit\u00e9s.",
+      "F\u00e9d\u00e9ration nationale des Clubs Perspectives et R\u00e9alit\u00e9s"
+    ],
+    "start": "2002-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Convention_d\u00e9mocrate_\u2013_F\u00e9d\u00e9ration_des_Clubs_Perspectives_et_R\u00e9alit\u00e9s"
+    ],
+    "other_ids": []
+  },
+  "Q251300": {
+    "id": "Q251300",
+    "name": "Parti breton",
+    "shortname": "Strollad Breizh",
+    "labels": [
+      "Parti breton",
+      "Strollad Breizh"
+    ],
+    "start": "2002-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3550193": {
+    "id": "Q3550193",
+    "name": "Union des r\u00e9publicains radicaux",
+    "shortname": "Union des r\u00e9publicains radicaux",
+    "labels": [
+      "Union des r\u00e9publicains radicaux",
+      "URR",
+      "U2R",
+      "Union des republicains radicaux",
+      "Union des R\u00e9publicains Radicaux"
+    ],
+    "start": "2002-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q50380967": {
+    "id": "Q50380967",
+    "name": "Parti de l'in-nocence",
+    "shortname": "Parti de l'in-nocence",
+    "labels": [
+      "Parti de l'in-nocence",
+      "PI"
+    ],
+    "start": "2002-11-29",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_de_l'in-nocence"
+    ],
+    "other_ids": []
+  },
+  "Q1418625": {
+    "id": "Q1418625",
+    "name": "Partitu di a Nazione Corsa",
+    "shortname": "Partitu di a Nazione Corsa",
+    "labels": [
+      "Partitu di a Nazione Corsa",
+      "Parti de la Nation corse"
+    ],
+    "start": "2002-12-07",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Partitu_di_a_Nazione_Corsa"
+    ],
+    "other_ids": []
+  },
+  "Q708392": {
+    "id": "Q708392",
+    "name": "Europe - D\u00e9mocratie - Esp\u00e9ranto",
+    "shortname": "Europe - D\u00e9mocratie - Esp\u00e9ranto",
+    "labels": [
+      "Europe - D\u00e9mocratie - Esp\u00e9ranto",
+      "E-D-E",
+      "Europe - Democratie - Esperanto",
+      "Europe - d\u00e9mocratie - esp\u00e9ranto",
+      "Europe-D\u00e9mocratie-Esp\u00e9ranto",
+      "E\u016dropo Demokratio Esperanto",
+      "E\u016dropo-Demokratio-Esperanto"
+    ],
+    "start": "2003-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20EDE.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Europe_D\u00e9mocratie_Esp\u00e9ranto"
+    ],
+    "other_ids": []
+  },
+  "Q3326813": {
+    "id": "Q3326813",
+    "name": "Mouvement pour une alternative r\u00e9publicaine et sociale",
+    "shortname": "Mouvement pour une allternative r\u00e9publicaine et sociale",
+    "labels": [
+      "Mouvement pour une alternative r\u00e9publicaine et sociale",
+      "Mouvement pour une allternative r\u00e9publicaine et sociale",
+      "Mouvement pour une alternative republicaine et sociale",
+      "Mouvement Pour Une Alternative R\u00e9publicaine Et Sociale"
+    ],
+    "start": "2003-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_pour_une_alternative_r\u00e9publicaine_et_sociale"
+    ],
+    "other_ids": []
+  },
+  "Q3576675": {
+    "id": "Q3576675",
+    "name": "\u00c0 gauche en Guyane",
+    "shortname": "\u00c0 gauche en Guyane",
+    "labels": [
+      "\u00c0 gauche en Guyane"
+    ],
+    "start": "2003-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/\u00c0_gauche_en_Guyane"
+    ],
+    "other_ids": []
+  },
+  "Q111606973": {
+    "id": "Q111606973",
+    "name": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+    "shortname": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+    "labels": [
+      "Parti communiste mao\u00efste",
+      "PCMLM",
+      "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+      "PCM",
+      "PCm",
+      "PC",
+      "Parti communiste marxiste-l\u00e9niniste mao\u00efste",
+      "PCF"
+    ],
+    "start": "2003-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": [
+      "Q104186796"
+    ]
+  },
+  "Q116456095": {
+    "id": "Q116456095",
+    "name": "Union des r\u00e9volutionnaires-communistes de France",
+    "shortname": "Union des r\u00e9volutionnaires-communistes de France",
+    "labels": [
+      "Union des r\u00e9volutionnaires-communistes de France",
+      "Union des r\u00e9volutionnaires communistes de France",
+      "URCF"
+    ],
+    "start": "2003-01-01",
+    "end": "2015-06-20",
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q868850": {
+    "id": "Q868850",
+    "name": "Les Identitaires",
+    "shortname": "Jeunesses identitaires",
+    "labels": [
+      "Les Identitaires",
+      "Bloc identitaire",
+      "ID magazine",
+      "Jeunesses identitaires",
+      "LES IDENTITAIRES"
+    ],
+    "start": "2003-04-06",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_Identitaires"
+    ],
+    "other_ids": []
+  },
+  "Q3419928": {
+    "id": "Q3419928",
+    "name": "Rassemblement pour l'ind\u00e9pendance et la souverainet\u00e9 de la France",
+    "shortname": "Rassemblement pour l'ind\u00e9pendance et la souverainet\u00e9 de la France",
+    "labels": [
+      "Rassemblement pour l'ind\u00e9pendance et la souverainet\u00e9 de la France",
+      "Rassemblement pour l'ind\u00e9pendance de la France",
+      "Rassemblement pour l'Ind\u00e9pendance de la France",
+      "Rassemblement pour l'independance et la souverainete de la France",
+      "Rassemblement pour l'ind\u00e9pendance et la souverainet\u00e9 de la france",
+      "Rassemblement pour l'Ind\u00e9pendance et la Souverainet\u00e9 de la France",
+      "Rassemblement Pour L'ind\u00e9pendance Et La Souverainet\u00e9 De La France",
+      "Rassemblement Pour L'Ind\u00e9pendance Et La Souverainet\u00e9 De La France",
+      "Rassemblement pour l\u2019ind\u00e9pendance et la souverainet\u00e9 de la France"
+    ],
+    "start": "2003-04-23",
+    "end": "2014-02-08",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_pour_l'ind\u00e9pendance_et_la_souverainet\u00e9_de_la_France"
+    ],
+    "other_ids": []
+  },
+  "Q3202705": {
+    "id": "Q3202705",
+    "name": "L'Avenir ensemble",
+    "shortname": "L'Avenir ensemble",
+    "labels": [
+      "L'Avenir ensemble",
+      "Avenir ensemble",
+      "Avenir Ensemble"
+    ],
+    "start": "2004-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/L'Avenir_ensemble"
+    ],
+    "other_ids": []
+  },
+  "Q3550671": {
+    "id": "Q3550671",
+    "name": "Unir et Construire dans le Renouveau",
+    "shortname": "Unir et Construire dans le Renouveau",
+    "labels": [
+      "Unir et Construire dans le Renouveau"
+    ],
+    "start": "2004-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Unir_et_construire_dans_le_renouveau"
+    ],
+    "other_ids": []
+  },
+  "Q3752423": {
+    "id": "Q3752423",
+    "name": "Herritarren Zerrenda",
+    "shortname": "Herritarren Zerrenda",
+    "labels": [
+      "Herritarren Zerrenda"
+    ],
+    "start": "2004-01-01",
+    "end": "2004-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Herritarren%20Zerrenda.jpg",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3150477": {
+    "id": "Q3150477",
+    "name": "Indig\u00e8nes de la R\u00e9publique",
+    "shortname": "Mouvement des Indig\u00e8nes de la R\u00e9publique",
+    "labels": [
+      "Indig\u00e8nes de la R\u00e9publique",
+      "PIR",
+      "Appel des indigenes de la Republique",
+      "Appel des indig\u00e8nes de la r\u00e9publique",
+      "Appel des indig\u00e8nes de la R\u00e9publique",
+      "Appel des Indig\u00e8nes de la R\u00e9publique",
+      "Appel Des Indig\u00e8nes De La R\u00e9publique",
+      "Indig\u00e8ne de la R\u00e9publique",
+      "Indigenes de la Republique",
+      "Indig\u00e8nes de la r\u00e9publique",
+      "Indig\u00e8nes De La R\u00e9publique",
+      "Les indig\u00e8nes de la r\u00e9publique",
+      "Mouvement des Indig\u00e8nes de la R\u00e9publique",
+      "Parti des indig\u00e8nes de la R\u00e9publique",
+      "Parti des Indig\u00e8nes de la R\u00e9publique"
+    ],
+    "start": "2005-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Indig\u00e8nes_de_la_R\u00e9publique"
+    ],
+    "other_ids": []
+  },
+  "Q3366608": {
+    "id": "Q3366608",
+    "name": "Parti populiste",
+    "shortname": "Parti populiste",
+    "labels": [
+      "Parti populiste"
+    ],
+    "start": "2005-01-01",
+    "end": "2011-01-01",
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3342154": {
+    "id": "Q3342154",
+    "name": "Nissa Rebela",
+    "shortname": "Nissa Rebela",
+    "labels": [
+      "Nissa Rebela",
+      "Lou Bastioun",
+      "Nissa rebela"
+    ],
+    "start": "2005-01-01",
+    "end": "2015-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Nissa_Rebela"
+    ],
+    "other_ids": []
+  },
+  "Q3419904": {
+    "id": "Q3419904",
+    "name": "Rassemblement d\u00e9mocratique martiniquais",
+    "shortname": "Rassemblement d\u00e9mocratique pour la Martinique",
+    "labels": [
+      "Rassemblement d\u00e9mocratique martiniquais",
+      "Rassemblement democratique martiniquais",
+      "Rassemblement D\u00e9mocratique Martiniquais",
+      "Rassemblement d\u00e9mocratique pour la Martinique"
+    ],
+    "start": "2006-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_d\u00e9mocratique_pour_la_Martinique"
+    ],
+    "other_ids": []
+  },
+  "Q3054907": {
+    "id": "Q3054907",
+    "name": "Ensemble pour construire",
+    "shortname": "Ensemble pour construire",
+    "labels": [
+      "Ensemble pour construire",
+      "ENSEMBLE POUR CONSTRUIRE"
+    ],
+    "start": "2006-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Ensemble_pour_construire"
+    ],
+    "other_ids": []
+  },
+  "Q3326471": {
+    "id": "Q3326471",
+    "name": "Mouvement Franche-Comt\u00e9",
+    "shortname": "Mouvement Franche-Comt\u00e9",
+    "labels": [
+      "Mouvement Franche-Comt\u00e9",
+      "MFC"
+    ],
+    "start": "2006-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_Franche-Comt\u00e9"
+    ],
+    "other_ids": []
+  },
+  "Q111465633": {
+    "id": "Q111465633",
+    "name": "Le Parti des Europ\u00e9ens",
+    "shortname": "Parti socialiste pour l'union de la nation europ\u00e9enne",
+    "labels": [
+      "Le Parti des Europ\u00e9ens",
+      "LPE",
+      "Parti des europ\u00e9ens",
+      "Parti socialiste pour l'union de la nation europ\u00e9enne",
+      "Parti socialiste unitaire national-europ\u00e9en",
+      "PSUNE"
+    ],
+    "start": "2006-02-22",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q1154768": {
+    "id": "Q1154768",
+    "name": "Alternative lib\u00e9rale",
+    "shortname": "Alternative lib\u00e9rale",
+    "labels": [
+      "Alternative lib\u00e9rale",
+      "Alternative liberale",
+      "ALTERNATIVE LIBERALE"
+    ],
+    "start": "2006-03-01",
+    "end": "2011-07-07",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Alternative_lib\u00e9rale"
+    ],
+    "other_ids": []
+  },
+  "Q3366612": {
+    "id": "Q3366612",
+    "name": "Parti pour la d\u00e9croissance",
+    "shortname": "Parti pour la d\u00e9croissance",
+    "labels": [
+      "Parti pour la d\u00e9croissance",
+      "Europe D\u00e9croissance",
+      "PARTI POUR LA DECROISSANCE"
+    ],
+    "start": "2006-04-08",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_pour_la_d\u00e9croissance"
+    ],
+    "other_ids": []
+  },
+  "Q5291": {
+    "id": "Q5291",
+    "name": "Parti pirate",
+    "shortname": "French Pirate Party",
+    "labels": [
+      "Parti pirate",
+      "French Pirate Party",
+      "Pirate Party"
+    ],
+    "start": "2006-06-21",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Parti%20Pirate.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_pirate_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3550234": {
+    "id": "Q3550234",
+    "name": "Union du Peuple fran\u00e7ais",
+    "shortname": "L'Union du Peuple fran\u00e7ais",
+    "labels": [
+      "Union du Peuple fran\u00e7ais",
+      "L'Union du Peuple fran\u00e7ais",
+      "Union du peuple fran\u00e7ais"
+    ],
+    "start": "2006-11-22",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q283184": {
+    "id": "Q283184",
+    "name": "Parti travailliste",
+    "shortname": "Parti travailliste\uff0c\u7f29\u5199\u4e3aPT",
+    "labels": [
+      "Parti travailliste",
+      "Parti travailliste\uff0c\u7f29\u5199\u4e3aPT"
+    ],
+    "start": "2007-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_travailliste_(Nouvelle-Cal\u00e9donie)"
+    ],
+    "other_ids": []
+  },
+  "Q584558": {
+    "id": "Q584558",
+    "name": "La Gauche moderne",
+    "shortname": "La Gauche moderne",
+    "labels": [
+      "La Gauche moderne",
+      "La Gauche moderne",
+      "LGM"
+    ],
+    "start": "2007-01-01",
+    "end": "2017-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/La_Gauche_moderne"
+    ],
+    "other_ids": []
+  },
+  "Q2742126": {
+    "id": "Q2742126",
+    "name": "Les Progressistes",
+    "shortname": "Les Progressistes",
+    "labels": [
+      "Les Progressistes"
+    ],
+    "start": "2007-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q2984612": {
+    "id": "Q2984612",
+    "name": "Col\u00e8re et espoir",
+    "shortname": "Communistes en Somme",
+    "labels": [
+      "Col\u00e8re et espoir",
+      "CE",
+      "Communistes en Somme"
+    ],
+    "start": "2007-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/ColereEspoire.jpg",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3326629": {
+    "id": "Q3326629",
+    "name": "Mouvement des jeunes bretons",
+    "shortname": "Mouvement des jeunes bretons",
+    "labels": [
+      "Mouvement des jeunes bretons",
+      "Ar Vretoned Yaouank",
+      "Jeunes Bretons",
+      "MJB AVY",
+      "Mouvement des Jeunes Bretons"
+    ],
+    "start": "2007-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q3345132": {
+    "id": "Q3345132",
+    "name": "Nouvel \u00e9lan pour Mayotte",
+    "shortname": "Nouvel \u00e9lan pour Mayotte",
+    "labels": [
+      "Nouvel \u00e9lan pour Mayotte",
+      "Nouvel \u00c9lan pour Mayotte"
+    ],
+    "start": "2007-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Nouvel_\u00c9lan_pour_Mayotte"
+    ],
+    "other_ids": []
+  },
+  "Q3347799": {
+    "id": "Q3347799",
+    "name": "O Porinetia To Tatou Ai'a",
+    "shortname": "O Porinetia To Tatou Ai'a",
+    "labels": [
+      "O Porinetia To Tatou Ai'a",
+      "To Tatou Ai'a",
+      "To Tatou Ai'A"
+    ],
+    "start": "2007-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/O_Porinetia_to_tatou_ai'a"
+    ],
+    "other_ids": []
+  },
+  "Q3272709": {
+    "id": "Q3272709",
+    "name": "MARS - Gauche r\u00e9publicaine",
+    "shortname": "MARS - Gauche r\u00e9publicaine",
+    "labels": [
+      "MARS - Gauche r\u00e9publicaine",
+      "Mars-gauche r\u00e9publicaine",
+      "MARS-GR"
+    ],
+    "start": "2007-03-24",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/MARS_-_Gauche_r\u00e9publicaine"
+    ],
+    "other_ids": []
+  },
+  "Q7030472": {
+    "id": "Q7030472",
+    "name": "Union populaire r\u00e9publicaine",
+    "shortname": "Union populaire r\u00e9publicaine",
+    "labels": [
+      "Union populaire r\u00e9publicaine",
+      "UPR",
+      "UNION POPULAIRE REPUBLICAINE"
+    ],
+    "start": "2007-03-25",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Union%20Populaire%20R%C3%A9publicaine.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_populaire_r\u00e9publicaine_(2007)"
+    ],
+    "other_ids": []
+  },
+  "Q853418": {
+    "id": "Q853418",
+    "name": "Les Centristes",
+    "shortname": "Parti social lib\u00e9ral europ\u00e9en",
+    "labels": [
+      "Les Centristes",
+      "LC",
+      "NC",
+      "Le Nouveau Centre",
+      "Nouveau Centre",
+      "Parti social lib\u00e9ral europ\u00e9en",
+      "PSLE",
+      "PSLE - LES CENTRISTES"
+    ],
+    "start": "2007-05-29",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_Centristes_-_Le_Nouveau_Centre"
+    ],
+    "other_ids": []
+  },
+  "Q587370": {
+    "id": "Q587370",
+    "name": "Mouvement d\u00e9mocrate",
+    "shortname": "Mouvement d\u00e9mocrate",
+    "labels": [
+      "Mouvement d\u00e9mocrate",
+      "MoDem"
+    ],
+    "start": "2007-12-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/MoDem%20logo%202019.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_d\u00e9mocrate_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3088446": {
+    "id": "Q3088446",
+    "name": "Front comtois",
+    "shortname": "Front comtois",
+    "labels": [
+      "Front comtois",
+      "Front Comtois"
+    ],
+    "start": "2008-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Front_comtois"
+    ],
+    "other_ids": []
+  },
+  "Q3092109": {
+    "id": "Q3092109",
+    "name": "F\u00e9d\u00e9ration pour une alternative sociale et \u00e9cologique",
+    "shortname": "F\u00e9d\u00e9ration pour une alternative sociale et \u00e9cologique",
+    "labels": [
+      "F\u00e9d\u00e9ration pour une alternative sociale et \u00e9cologique",
+      "FASE",
+      "Alternative citoyenne",
+      "Alternative Citoyenne"
+    ],
+    "start": "2008-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_pour_une_alternative_sociale_et_\u00e9cologique"
+    ],
+    "other_ids": []
+  },
+  "Q922707": {
+    "id": "Q922707",
+    "name": "Parti de gauche",
+    "shortname": "Parti de gauche",
+    "labels": [
+      "Parti de gauche",
+      "PG"
+    ],
+    "start": "2008-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Nouveau%20logotype%20PG.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_de_gauche_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3326518": {
+    "id": "Q3326518",
+    "name": "Mouvement cal\u00e9donien fran\u00e7ais",
+    "shortname": "Mouvement cal\u00e9donien fran\u00e7ais",
+    "labels": [
+      "Mouvement cal\u00e9donien fran\u00e7ais"
+    ],
+    "start": "2008-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_cal\u00e9donien_fran\u00e7ais"
+    ],
+    "other_ids": []
+  },
+  "Q3326585": {
+    "id": "Q3326585",
+    "name": "Mouvement de la diversit\u00e9",
+    "shortname": "Mouvement de la diversit\u00e9",
+    "labels": [
+      "Mouvement de la diversit\u00e9"
+    ],
+    "start": "2008-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_de_la_diversit\u00e9"
+    ],
+    "other_ids": []
+  },
+  "Q3345203": {
+    "id": "Q3345203",
+    "name": "Nouvelle droite populaire",
+    "shortname": "Nouvelle droite populaire",
+    "labels": [
+      "Nouvelle droite populaire",
+      "NOUVELLE DROITE POPULAIRE"
+    ],
+    "start": "2008-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q111142481": {
+    "id": "Q111142481",
+    "name": "parti progressiste guyanais",
+    "shortname": "parti progressiste guyanais",
+    "labels": [
+      "parti progressiste guyanais",
+      "PARTI PROGRESSISTE GUYANAIS",
+      "PPG"
+    ],
+    "start": "2008-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q2838038": {
+    "id": "Q2838038",
+    "name": "Alliance citoyenne pour la d\u00e9mocratie en Europe - Avenir d\u00e9mocrate",
+    "shortname": "Alliance citoyenne pour la d\u00e9mocratie en Europe - Avenir d\u00e9mocrate",
+    "labels": [
+      "Alliance citoyenne pour la d\u00e9mocratie en Europe - Avenir d\u00e9mocrate",
+      "ACDE-Avenir d\u00e9mocrate",
+      "Alliance citoyenne pour la d\u00e9mocratie en Europe",
+      "Alliance des citoyens pour la democratie",
+      "Alliance des citoyens pour la d\u00e9mocratie",
+      "Avenir d\u00e9mocrate",
+      "Avenir D\u00e9mocrate"
+    ],
+    "start": "2008-02-11",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q107360580": {
+    "id": "Q107360580",
+    "name": "Objectif R\u00e9union",
+    "shortname": "PARTI POLITIQUE OBJECTIF REUNION",
+    "labels": [
+      "Objectif R\u00e9union",
+      "OR",
+      "PARTI POLITIQUE OBJECTIF REUNION"
+    ],
+    "start": "2008-04-17",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q2934607": {
+    "id": "Q2934607",
+    "name": "Cal\u00e9donie ensemble",
+    "shortname": "Cal\u00e9donie ensemble",
+    "labels": [
+      "Cal\u00e9donie ensemble"
+    ],
+    "start": "2008-10-11",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Cal\u00e9donie_ensemble"
+    ],
+    "other_ids": []
+  },
+  "Q3456455": {
+    "id": "Q3456455",
+    "name": "R\u00e9publique et socialisme",
+    "shortname": "R\u00e9publique et socialisme",
+    "labels": [
+      "R\u00e9publique et socialisme",
+      "R\u00e9publique et Socialisme"
+    ],
+    "start": "2009-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q6541459": {
+    "id": "Q6541459",
+    "name": "Libertas France",
+    "shortname": "Libertas France",
+    "labels": [
+      "Libertas France"
+    ],
+    "start": "2009-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q111606177": {
+    "id": "Q111606177",
+    "name": "Organisation des communistes de France",
+    "shortname": "Organisation des communistes de France",
+    "labels": [
+      "Organisation des communistes de France",
+      "OCF"
+    ],
+    "start": "2009-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q1568745": {
+    "id": "Q1568745",
+    "name": "Unser Land",
+    "shortname": "Unser Land",
+    "labels": [
+      "Unser Land"
+    ],
+    "start": "2009-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Unser%20Land.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Unser_Land"
+    ],
+    "other_ids": []
+  },
+  "Q3326849": {
+    "id": "Q3326849",
+    "name": "Mouvement des progressistes",
+    "shortname": "Mouvement unitaire progressiste",
+    "labels": [
+      "Mouvement des progressistes",
+      "MUP",
+      "MdP",
+      "Mouvement unitaire progressiste"
+    ],
+    "start": "2009-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20-%20Mouvement%20des%20progressistes.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_des_progressistes"
+    ],
+    "other_ids": []
+  },
+  "Q1995268": {
+    "id": "Q1995268",
+    "name": "Corsica Libera",
+    "shortname": "Corsica Libera",
+    "labels": [
+      "Corsica Libera",
+      "Corsica libara",
+      "CORSICA LIBERA"
+    ],
+    "start": "2009-02-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Corsica_Libera"
+    ],
+    "other_ids": []
+  },
+  "Q1045425": {
+    "id": "Q1045425",
+    "name": "Nouveau Parti anticapitaliste",
+    "shortname": "Nouveau Parti anticapitaliste",
+    "labels": [
+      "Nouveau Parti anticapitaliste",
+      "NPA"
+    ],
+    "start": "2009-02-05",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20du%20NPA%20-%20l%27Anticapitaliste.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Nouveau_Parti_anticapitaliste"
+    ],
+    "other_ids": []
+  },
+  "Q736406": {
+    "id": "Q736406",
+    "name": "Parti de la France",
+    "shortname": "Parti de la France",
+    "labels": [
+      "Parti de la France",
+      "PDF"
+    ],
+    "start": "2009-02-23",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_de_la_France"
+    ],
+    "other_ids": []
+  },
+  "Q1495924": {
+    "id": "Q1495924",
+    "name": "Gauche unitaire",
+    "shortname": "Gauche unitaire",
+    "labels": [
+      "Gauche unitaire",
+      "GAUCHE UNITAIRE"
+    ],
+    "start": "2009-03-14",
+    "end": "2015-09-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Gauche_unitaire"
+    ],
+    "other_ids": []
+  },
+  "Q3178046": {
+    "id": "Q3178046",
+    "name": "Jeunes Chr\u00e9tiens-D\u00e9mocrates",
+    "shortname": "Jeunes Chr\u00e9tiens-D\u00e9mocrates",
+    "labels": [
+      "Jeunes Chr\u00e9tiens-D\u00e9mocrates",
+      "Jeunes Chr\u00e9tiens-Democrates"
+    ],
+    "start": "2009-06-20",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Jeunes_chr\u00e9tiens-d\u00e9mocrates"
+    ],
+    "other_ids": []
+  },
+  "Q762083": {
+    "id": "Q762083",
+    "name": "Alliance centriste",
+    "shortname": "Rassembler les centristes",
+    "labels": [
+      "Alliance centriste",
+      "ALLIANCE CENTRISTE",
+      "Rassembler les centristes",
+      "Union centriste-UDF"
+    ],
+    "start": "2009-06-27",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Alliance%20Centriste%20Logo%202018.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Alliance_centriste"
+    ],
+    "other_ids": []
+  },
+  "Q41438511": {
+    "id": "Q41438511",
+    "name": "Alliance solidaire des Fran\u00e7ais de l\u2019\u00e9tranger",
+    "shortname": "Alliance solidaire des Fran\u00e7ais de l\u2019\u00e9tranger",
+    "labels": [
+      "Alliance solidaire des Fran\u00e7ais de l\u2019\u00e9tranger",
+      "Alliance Solidaire des Fran\u00e7ais de l\u2019Etranger",
+      "Alliance Solidaire des Fran\u00e7ais de l\u2019\u00c9tranger",
+      "ASFE"
+    ],
+    "start": "2009-08-08",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Alliance_solidaire_des_Fran\u00e7ais_de_l'\u00e9tranger"
+    ],
+    "other_ids": []
+  },
+  "Q3240530": {
+    "id": "Q3240530",
+    "name": "Ligue du Sud",
+    "shortname": "Ligue du Sud",
+    "labels": [
+      "Ligue du Sud",
+      "LS"
+    ],
+    "start": "2010-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Ligue_du_Sud_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3326461": {
+    "id": "Q3326461",
+    "name": "Mouvement Bretagne et Progr\u00e8s",
+    "shortname": "Mouvement Bretagne et Progr\u00e8s",
+    "labels": [
+      "Mouvement Bretagne et Progr\u00e8s"
+    ],
+    "start": "2010-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Pour_la_Bretagne_!"
+    ],
+    "other_ids": []
+  },
+  "Q3366664": {
+    "id": "Q3366664",
+    "name": "Parti r\u00e9gionaliste martiniquais",
+    "shortname": "Parti r\u00e9gionaliste martiniquais",
+    "labels": [
+      "Parti r\u00e9gionaliste martiniquais"
+    ],
+    "start": "2010-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_r\u00e9gionaliste_martiniquais"
+    ],
+    "other_ids": []
+  },
+  "Q111187255": {
+    "id": "Q111187255",
+    "name": "Parti lorrain",
+    "shortname": "Parti lorrain",
+    "labels": [
+      "Parti lorrain",
+      "PL"
+    ],
+    "start": "2010-01-05",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q265926": {
+    "id": "Q265926",
+    "name": "Mouvement de d\u00e9colonisation et d'\u00e9mancipation sociale",
+    "shortname": "Mouvement de d\u00e9colonisation et d'\u00e9mancipation sociale",
+    "labels": [
+      "Mouvement de d\u00e9colonisation et d'\u00e9mancipation sociale"
+    ],
+    "start": "2010-01-16",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_de_d\u00e9colonisation_et_d'\u00e9mancipation_sociale"
+    ],
+    "other_ids": []
+  },
+  "Q923401": {
+    "id": "Q923401",
+    "name": "R\u00e9publique solidaire",
+    "shortname": "R\u00e9publique solidaire",
+    "labels": [
+      "R\u00e9publique solidaire",
+      "RS",
+      "R\u00e9publique Solidaire"
+    ],
+    "start": "2010-06-18",
+    "end": "2012-01-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/R\u00e9publique_solidaire"
+    ],
+    "other_ids": []
+  },
+  "Q20666713": {
+    "id": "Q20666713",
+    "name": "Jeanne",
+    "shortname": "Jeanne",
+    "labels": [
+      "Jeanne"
+    ],
+    "start": "2010-11-09",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Jeanne_(micro-parti)"
+    ],
+    "other_ids": []
+  },
+  "Q613786": {
+    "id": "Q613786",
+    "name": "Les \u00c9cologistes \u2013 Europe \u00c9cologie Les Verts",
+    "shortname": "Les \u00c9cologistes \u2013 Europe \u00c9cologie Les Verts",
+    "labels": [
+      "Les \u00c9cologistes \u2013 Europe \u00c9cologie Les Verts",
+      "EELV",
+      "LE",
+      "Europe \u00c9cologie \u2013 Les Verts",
+      "Europe \u00c9cologie-Les Verts",
+      "Les \u00c9cologistes",
+      "Les \u00c9cologistes \u2013 EELV"
+    ],
+    "start": "2010-11-13",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Europe%20Ecologie-Les%20Verts%20Logo.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_\u00c9cologistes"
+    ],
+    "other_ids": []
+  },
+  "Q3550422": {
+    "id": "Q3550422",
+    "name": "Union pour la d\u00e9mocratie",
+    "shortname": "Union pour la d\u00e9mocratie",
+    "labels": [
+      "Union pour la d\u00e9mocratie"
+    ],
+    "start": "2011-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_pour_la_d\u00e9mocratie_(Saint-Martin)"
+    ],
+    "other_ids": []
+  },
+  "Q3550447": {
+    "id": "Q3550447",
+    "name": "Union pour un destin cal\u00e9donien",
+    "shortname": "Union pour un destin cal\u00e9donien",
+    "labels": [
+      "Union pour un destin cal\u00e9donien",
+      "Union pour un Destin Cal\u00e9donien"
+    ],
+    "start": "2011-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/LogoUDC.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_pour_un_destin_cal\u00e9donien"
+    ],
+    "other_ids": []
+  },
+  "Q2740895": {
+    "id": "Q2740895",
+    "name": "Sortu",
+    "shortname": "Sortu",
+    "labels": [
+      "Sortu"
+    ],
+    "start": "2011-02-09",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/SortuLogo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Sortu"
+    ],
+    "other_ids": []
+  },
+  "Q2053544": {
+    "id": "Q2053544",
+    "name": "L'Alliance r\u00e9publicaine, \u00e9cologiste et sociale",
+    "shortname": "L'Alliance r\u00e9publicaine, \u00e9cologiste et sociale",
+    "labels": [
+      "L'Alliance r\u00e9publicaine, \u00e9cologiste et sociale",
+      "Alliance r\u00e9publicaine",
+      "\u00e9cologiste et sociale",
+      "Conf\u00e9d\u00e9ration des centres"
+    ],
+    "start": "2011-06-26",
+    "end": "2012-09-18",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/L'Alliance_r\u00e9publicaine,_\u00e9cologiste_et_sociale"
+    ],
+    "other_ids": []
+  },
+  "Q3041979": {
+    "id": "Q3041979",
+    "name": "Dynamik unitaire Sud",
+    "shortname": "Dynamik unitaire Sud",
+    "labels": [
+      "Dynamik unitaire Sud"
+    ],
+    "start": "2011-11-05",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Dynamik_unitaire_Sud"
+    ],
+    "other_ids": []
+  },
+  "Q3099321": {
+    "id": "Q3099321",
+    "name": "Gauche anticapitaliste",
+    "shortname": "Gauche anticapitaliste\uff0c\u7f29\u5199\u4e3aGA",
+    "labels": [
+      "Gauche anticapitaliste",
+      "Gauche anticapitaliste\uff0c\u7f29\u5199\u4e3aGA"
+    ],
+    "start": "2011-11-06",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Gauche_anticapitaliste_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q3326782": {
+    "id": "Q3326782",
+    "name": "Pour La R\u00e9union",
+    "shortname": "Mouvement pour la R\u00e9union",
+    "labels": [
+      "Pour La R\u00e9union",
+      "Mouvement pour la R\u00e9union"
+    ],
+    "start": "2012-05-13",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Pour_La_R\u00e9union"
+    ],
+    "other_ids": []
+  },
+  "Q3208379": {
+    "id": "Q3208379",
+    "name": "La Droite forte",
+    "shortname": "La Droite forte",
+    "labels": [
+      "La Droite forte",
+      "Droite forte"
+    ],
+    "start": "2012-07-01",
+    "end": "2018-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo-La%20Droite%20forte.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/La_Droite_forte"
+    ],
+    "other_ids": []
+  },
+  "Q530916": {
+    "id": "Q530916",
+    "name": "Force europ\u00e9enne d\u00e9mocrate",
+    "shortname": "Force europ\u00e9enne d\u00e9mocrate",
+    "labels": [
+      "Force europ\u00e9enne d\u00e9mocrate"
+    ],
+    "start": "2012-07-10",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Force_europ\u00e9enne_d\u00e9mocrate"
+    ],
+    "other_ids": []
+  },
+  "Q82892": {
+    "id": "Q82892",
+    "name": "Union des d\u00e9mocrates et ind\u00e9pendants",
+    "shortname": "Union des d\u00e9mocrates et ind\u00e9pendants",
+    "labels": [
+      "Union des d\u00e9mocrates et ind\u00e9pendants",
+      "UDI",
+      "UNION DES DEMOCRATES ET INDEPENDANTS",
+      "Union des radicaux",
+      "centristes",
+      "ind\u00e9pendants et d\u00e9mocrates"
+    ],
+    "start": "2012-09-18",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20UDI%202019.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_d\u00e9mocrates_et_ind\u00e9pendants"
+    ],
+    "other_ids": []
+  },
+  "Q13406421": {
+    "id": "Q13406421",
+    "name": "La Manif pour tous",
+    "shortname": "Syndicat de la famille",
+    "labels": [
+      "La Manif pour tous",
+      "LMPT",
+      "Manif pour tous",
+      "Syndicat de la famille"
+    ],
+    "start": "2012-11-17",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/La_Manif_pour_tous"
+    ],
+    "other_ids": []
+  },
+  "Q19276426": {
+    "id": "Q19276426",
+    "name": "Union des d\u00e9mocrates musulmans fran\u00e7ais",
+    "shortname": "Union des d\u00e9mocrates musulmans fran\u00e7ais",
+    "labels": [
+      "Union des d\u00e9mocrates musulmans fran\u00e7ais",
+      "UDMF"
+    ],
+    "start": "2012-11-22",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/UDMF%20Logo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_d\u00e9mocrates_musulmans_fran\u00e7ais"
+    ],
+    "other_ids": []
+  },
+  "Q15985227": {
+    "id": "Q15985227",
+    "name": "Nouvelle \u00c9cologie d\u00e9mocrate",
+    "shortname": "Nouvelle \u00c9cologie d\u00e9mocrate",
+    "labels": [
+      "Nouvelle \u00c9cologie d\u00e9mocrate",
+      "NED"
+    ],
+    "start": "2013-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q87070507": {
+    "id": "Q87070507",
+    "name": "Allons enfants",
+    "shortname": "Allons enfants",
+    "labels": [
+      "Allons enfants",
+      "AE"
+    ],
+    "start": "2013-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Allons%20enfants%20Logo.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Allons_Enfants_(parti_politique)"
+    ],
+    "other_ids": []
+  },
+  "Q112805929": {
+    "id": "Q112805929",
+    "name": "Le Progr\u00e8s",
+    "shortname": "Mouvement Le Progr\u00e8s",
+    "labels": [
+      "Le Progr\u00e8s",
+      "MLP",
+      "Mouvement Le Progr\u00e8s",
+      "P974",
+      "Progr\u00e8s 974"
+    ],
+    "start": "2013-03-03",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Le_Progr\u00e8s_(parti_politique)"
+    ],
+    "other_ids": []
+  },
+  "Q3080554": {
+    "id": "Q3080554",
+    "name": "Force r\u00e9publicaine",
+    "shortname": "Force r\u00e9publicaine",
+    "labels": [
+      "Force r\u00e9publicaine",
+      "Soci\u00e9t\u00e9 civile",
+      "ForceRep",
+      "France.9"
+    ],
+    "start": "2013-03-28",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Force_r\u00e9publicaine"
+    ],
+    "other_ids": []
+  },
+  "Q18188987": {
+    "id": "Q18188987",
+    "name": "Nous Citoyens",
+    "shortname": "Nous Citoyens",
+    "labels": [
+      "Nous Citoyens",
+      "Nous citoyens"
+    ],
+    "start": "2013-07-11",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Nous%20Citoyens.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Nous_Citoyens_\u2013_France"
+    ],
+    "other_ids": []
+  },
+  "Q135875402": {
+    "id": "Q135875402",
+    "name": "Breizh Europa",
+    "shortname": "Breizh Europa",
+    "labels": [
+      "Breizh Europa"
+    ],
+    "start": "2013-10-23",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q107360566": {
+    "id": "Q107360566",
+    "name": "Croire et oser",
+    "shortname": "Croire et oser",
+    "labels": [
+      "Croire et oser"
+    ],
+    "start": "2013-10-31",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q15985232": {
+    "id": "Q15985232",
+    "name": "Ensemble !",
+    "shortname": "Ensemble !",
+    "labels": [
+      "Ensemble !",
+      "Ensemble",
+      "E !",
+      "E!"
+    ],
+    "start": "2013-11-24",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Ensemble.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Ensemble_(parti_fran\u00e7ais)"
+    ],
+    "other_ids": []
+  },
+  "Q15629523": {
+    "id": "Q15629523",
+    "name": "Nouvelle Donne",
+    "shortname": "Nouvelle Donne",
+    "labels": [
+      "Nouvelle Donne",
+      "Nouvelle donne",
+      "Nouvelle donne"
+    ],
+    "start": "2013-11-28",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20-%20Nouvelle%20Donne.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Nouvelle_Donne_(parti_politique)"
+    ],
+    "other_ids": []
+  },
+  "Q71978544": {
+    "id": "Q71978544",
+    "name": "Objectif France",
+    "shortname": "Objectif France",
+    "labels": [
+      "OF",
+      "PARTI LIBERAL DEMOCRATE",
+      "PLD",
+      "Objectif France",
+      "Parti lib\u00e9ral d\u00e9mocrate"
+    ],
+    "start": "2008-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_lib\u00e9ral_d\u00e9mocrate_(France)"
+    ],
+    "other_ids": [
+      "Q3366506"
+    ]
+  },
+  "Q18744486": {
+    "id": "Q18744486",
+    "name": "Front d\u00e9mocrate",
+    "shortname": "Front d\u00e9mocrate",
+    "labels": [
+      "Front d\u00e9mocrate",
+      "FD",
+      "FrontDem"
+    ],
+    "start": "2014-09-27",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Front_d\u00e9mocrate"
+    ],
+    "other_ids": []
+  },
+  "Q107301552": {
+    "id": "Q107301552",
+    "name": "Volontaires pour la France",
+    "shortname": "Volontaires pour la France",
+    "labels": [
+      "Volontaires pour la France",
+      "VPF"
+    ],
+    "start": "2015-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Volontaires_pour_la_France"
+    ],
+    "other_ids": []
+  },
+  "Q30278715": {
+    "id": "Q30278715",
+    "name": "Parti \u00e9galit\u00e9 et justice",
+    "shortname": "Parti \u00e9galit\u00e9 et justice",
+    "labels": [
+      "Parti \u00e9galit\u00e9 et justice",
+      "Parti \u00e9galite justice",
+      "Parti \u00e9galit\u00e9-justice",
+      "PEJ"
+    ],
+    "start": "2015-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_\u00e9galit\u00e9_et_justice"
+    ],
+    "other_ids": []
+  },
+  "Q21055512": {
+    "id": "Q21055512",
+    "name": "Union des d\u00e9mocrates et des \u00e9cologistes",
+    "shortname": "Union des d\u00e9mocrates et des \u00e9cologistes",
+    "labels": [
+      "Union des d\u00e9mocrates et des \u00e9cologistes",
+      "UDE",
+      "Union des d\u00e9mocrates et \u00e9cologistes"
+    ],
+    "start": "2015-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Union%20des%20d%C3%A9mocrates%20et%20%C3%A9cologistes%20logo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_d\u00e9mocrates_et_des_\u00e9cologistes"
+    ],
+    "other_ids": []
+  },
+  "Q21647579": {
+    "id": "Q21647579",
+    "name": "Rassemblement Bleu-blanc-rouge",
+    "shortname": "Rassemblement Bleu-blanc-rouge",
+    "labels": [
+      "Rassemblement Bleu-blanc-rouge"
+    ],
+    "start": "2015-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Rassemblement_Bleu-blanc-rouge"
+    ],
+    "other_ids": []
+  },
+  "Q21290708": {
+    "id": "Q21290708",
+    "name": "Nouvelle Gauche socialiste",
+    "shortname": "Nouvelle Gauche socialiste",
+    "labels": [
+      "Nouvelle Gauche socialiste",
+      "NGS",
+      "LSI",
+      "Les Socialistes insoumis"
+    ],
+    "start": "2015-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/NGS%20Logo%202022.jpg",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q116059218": {
+    "id": "Q116059218",
+    "name": "F\u00e9d\u00e9ration libertaire unitaire ouverte",
+    "shortname": "F\u00e9d\u00e9ration libertaire unitaire ouverte",
+    "labels": [
+      "F\u00e9d\u00e9ration libertaire unitaire ouverte"
+    ],
+    "start": "2015-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q20012759": {
+    "id": "Q20012759",
+    "name": "Les R\u00e9publicains",
+    "shortname": "Les R\u00e9publicains",
+    "labels": [
+      "U.M.P.",
+      "Rassemblement pour la R\u00e9publique",
+      "Union pour un mouvement populaire",
+      "RPR",
+      "Union en mouvement",
+      "UNION POUR UN MOUVEMENT POPULAIRE",
+      "UMP",
+      "Union pour la majorit\u00e9 pr\u00e9sidentielle",
+      "LR",
+      "Rassemblement pour la republique",
+      "Les R\u00e9publicains"
+    ],
+    "start": "1976-12-05",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Les%20R%C3%A9publicains%20-%20logo%20%28France%2C%202023%29.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains",
+      "https://fr.wikipedia.org/wiki/Union_pour_un_mouvement_populaire",
+      "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_R\u00e9publique"
+    ],
+    "other_ids": [
+      "Q173152",
+      "Q1052584"
+    ]
+  },
+  "Q2989703": {
+    "id": "Q2989703",
+    "name": "Parti r\u00e9volutionnaire Communistes",
+    "shortname": "Parti r\u00e9volutionnaire Communistes",
+    "labels": [
+      "PR-C",
+      "Communistes",
+      "Parti r\u00e9volutionnaire Communistes",
+      "PCRF",
+      "Parti communiste r\u00e9volutionnaire de France",
+      "CommunisteS",
+      "PRC"
+    ],
+    "start": "2000-05-13",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Parti%20r%C3%A9volutionnaire%20Communistes%20Logo%202.png",
+    "wikipedia": [],
+    "other_ids": [
+      "Q116456156",
+      "Q63483685"
+    ]
+  },
+  "Q106899676": {
+    "id": "Q106899676",
+    "name": "Guyane rassemblement",
+    "shortname": "Guyane rassemblement",
+    "labels": [
+      "Guyane rassemblement"
+    ],
+    "start": "2015-09-12",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Guyane_rassemblement"
+    ],
+    "other_ids": []
+  },
+  "Q24939885": {
+    "id": "Q24939885",
+    "name": "Parti des travailleurs",
+    "shortname": "Parti ouvrier ind\u00e9pendant d\u00e9mocratique",
+    "labels": [
+      "Parti des travailleurs",
+      "PT",
+      "Parti ouvrier ind\u00e9pendant d\u00e9mocratique",
+      "POID"
+    ],
+    "start": "2015-11-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo-Parti-Travailleurs-France-2023.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_des_travailleurs_(France,_2015)"
+    ],
+    "other_ids": []
+  },
+  "Q2638999": {
+    "id": "Q2638999",
+    "name": "Parti ouvrier ind\u00e9pendant",
+    "shortname": "Parti ouvrier ind\u00e9pendant",
+    "labels": [
+      "Parti ouvrier ind\u00e9pendant",
+      "PARTI OUVRIER INDEPENDANT",
+      "POI"
+    ],
+    "start": "2015-11-22",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_ouvrier_ind\u00e9pendant"
+    ],
+    "other_ids": []
+  },
+  "Q133696143": {
+    "id": "Q133696143",
+    "name": "Cercle d'action l\u00e9gitimiste",
+    "shortname": "Cercle d'action l\u00e9gitimiste",
+    "labels": [
+      "Cercle d'action l\u00e9gitimiste"
+    ],
+    "start": "2015-12-19",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logotype%20du%20Cercle%20d%27Action%20L%C3%A9gitimiste%20%28C.A.L.%29.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Cercle_d'action_l\u00e9gitimiste"
+    ],
+    "other_ids": []
+  },
+  "Q30591536": {
+    "id": "Q30591536",
+    "name": "Parti de la solidarit\u00e9 de la patrie",
+    "shortname": "Parti de la solidarit\u00e9 de la patrie",
+    "labels": [
+      "Parti de la solidarit\u00e9 de la patrie",
+      "STAR"
+    ],
+    "start": "2016-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_de_la_solidarit\u00e9_de_la_patrie"
+    ],
+    "other_ids": []
+  },
+  "Q30741057": {
+    "id": "Q30741057",
+    "name": "R\u00e9zistan's \u00c9galit\u00e9 974",
+    "shortname": "R\u00e9zistan's \u00c9galit\u00e9 974",
+    "labels": [
+      "R\u00e9zistan's \u00c9galit\u00e9 974",
+      "R\u00c9974",
+      "R\u00e9zistans \u00c9galit\u00e9 974",
+      "R\u00e9zistans' \u00c9galit\u00e9 974",
+      "R\u00e9zistans'\u00c9galit\u00e9 974"
+    ],
+    "start": "2016-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/R\u00e9zistan's_\u00c9galit\u00e9_974"
+    ],
+    "other_ids": []
+  },
+  "Q30041450": {
+    "id": "Q30041450",
+    "name": "577 Les ind\u00e9pendants",
+    "shortname": "577 Les Ind\u00e9pendants de la droite et du centre",
+    "labels": [
+      "Territoires en mouvement",
+      "Les Ind\u00e9pendants de la droite et du centre",
+      "TEM",
+      "TeM",
+      "577 Les Ind\u00e9pendants de la droite et du centre",
+      "577 Les ind\u00e9pendants",
+      "577 Pour la France",
+      "577 pour la France",
+      "577 Les Ind\u00e9pendants",
+      "577"
+    ],
+    "start": "2011-09-05",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Territoires_en_mouvement"
+    ],
+    "other_ids": [
+      "Q3518826"
+    ]
+  },
+  "Q105084759": {
+    "id": "Q105084759",
+    "name": "Droite lib'",
+    "shortname": "Droite lib'",
+    "labels": [
+      "Droite lib'",
+      "D\u2019Lib\u2019",
+      "DLib\u2019",
+      "droite lib",
+      "DroiteLib"
+    ],
+    "start": "2016-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q27978402": {
+    "id": "Q27978402",
+    "name": "La France insoumise",
+    "shortname": "La France insoumise",
+    "labels": [
+      "La France insoumise",
+      "France insoumise",
+      "la FI",
+      "LFI"
+    ],
+    "start": "2016-02-10",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/LFI%20Logo%202024.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/La_France_insoumise"
+    ],
+    "other_ids": []
+  },
+  "Q23691290": {
+    "id": "Q23691290",
+    "name": "Tapura Huiraatira",
+    "shortname": "Tapura Huiraatira",
+    "labels": [
+      "Tapura Huiraatira"
+    ],
+    "start": "2016-02-20",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Tapura_huiraatira"
+    ],
+    "other_ids": []
+  },
+  "Q39052782": {
+    "id": "Q39052782",
+    "name": "R\u00e9sistons !",
+    "shortname": "Mouvements R\u00e9sistons",
+    "labels": [
+      "R\u00e9sistons !",
+      "Mouvements R\u00e9sistons",
+      "R\u00e9sistons",
+      "RESISTONS !",
+      "R\u00e9sistons!"
+    ],
+    "start": "2016-03-10",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20de%20R%C3%A9sistons.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/R\u00e9sistons"
+    ],
+    "other_ids": []
+  },
+  "Q30728539": {
+    "id": "Q30728539",
+    "name": "Comit\u00e9s Jeanne",
+    "shortname": "Jeanne Committees",
+    "labels": [
+      "Comit\u00e9s Jeanne",
+      "Jeanne Committees",
+      "Joan Committees"
+    ],
+    "start": "2016-03-22",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Comit\u00e9s_Jeanne"
+    ],
+    "other_ids": []
+  },
+  "Q23731823": {
+    "id": "Q23731823",
+    "name": "Renaissance",
+    "shortname": "La R\u00e9publique en marche !",
+    "labels": [
+      "Renaissance",
+      "En marche",
+      "En marche !",
+      "En marche!",
+      "La Rem",
+      "La Republique en marche",
+      "La R\u00e9publique en marche !",
+      "LaREM",
+      "LREM"
+    ],
+    "start": "2016-04-06",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Renaissance-logotype-officiel.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Renaissance_(parti)"
+    ],
+    "other_ids": []
+  },
+  "Q107366687": {
+    "id": "Q107366687",
+    "name": "Nouvelle force de Guyane",
+    "shortname": "NOUVELLE FORCE DE GUYANE - N. F. GUYANE",
+    "labels": [
+      "Nouvelle force de Guyane",
+      "NFG",
+      "NOUVELLE FORCE DE GUYANE - N. F. GUYANE"
+    ],
+    "start": "2016-05-20",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Nouvelle_force_de_Guyane"
+    ],
+    "other_ids": []
+  },
+  "Q27867942": {
+    "id": "Q27867942",
+    "name": "Parti animaliste",
+    "shortname": "Parti animaliste",
+    "labels": [
+      "Parti animaliste",
+      "Animal Party"
+    ],
+    "start": "2016-11-14",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_animaliste"
+    ],
+    "other_ids": []
+  },
+  "Q111225168": {
+    "id": "Q111225168",
+    "name": "Gauche d\u00e9mocratique et sociale",
+    "shortname": "Gauche d\u00e9mocratique et sociale",
+    "labels": [
+      "Gauche d\u00e9mocratique et sociale",
+      "GDS"
+    ],
+    "start": "2017-01-01",
+    "end": "2025-02-01",
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Gauche_d\u00e9mocratique_et_sociale"
+    ],
+    "other_ids": []
+  },
+  "Q29885064": {
+    "id": "Q29885064",
+    "name": "D\u00e8s demain",
+    "shortname": "D\u00e8s demain",
+    "labels": [
+      "D\u00e8s demain"
+    ],
+    "start": "2017-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/D%C3%A8s%20Demain%20logo.svg",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q111187258": {
+    "id": "Q111187258",
+    "name": "Prouv\u00e8n\u00e7o Nacioun",
+    "shortname": "Prouv\u00e8n\u00e7o Nacioun",
+    "labels": [
+      "Prouv\u00e8n\u00e7o Nacioun"
+    ],
+    "start": "2017-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q120630018": {
+    "id": "Q120630018",
+    "name": "F\u00e9d\u00e9ration citoyenne",
+    "shortname": "F\u00e9d\u00e9ration citoyenne",
+    "labels": [
+      "F\u00e9d\u00e9ration citoyenne"
+    ],
+    "start": "2017-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q111630131": {
+    "id": "Q111630131",
+    "name": "PACTE",
+    "shortname": "Parti antisp\u00e9ciste citoyen pour la transparence et l'ethique",
+    "labels": [
+      "PACTE",
+      "Parti antisp\u00e9ciste citoyen pour la transparence et l'ethique"
+    ],
+    "start": "2017-03-20",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/PACTE%20Logo.png",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q47001428": {
+    "id": "Q47001428",
+    "name": "Parti national-lib\u00e9ral",
+    "shortname": "Parti national-lib\u00e9ral",
+    "labels": [
+      "Parti national-lib\u00e9ral",
+      "PNL",
+      "PARTI NATIONAL-LIBERAL"
+    ],
+    "start": "2017-05-27",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_national-lib\u00e9ral_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q31400965": {
+    "id": "Q31400965",
+    "name": "G\u00e9n\u00e9ration.s",
+    "shortname": "Mouvement du 1er-Juillet",
+    "labels": [
+      "G\u00e9n\u00e9ration.s",
+      "G\u00e9n\u00e9rations",
+      "G.s",
+      "G\u22c5s",
+      "G\u00e9n\u00e9ration.s",
+      "le mouvement",
+      "G\u00e9n\u00e9ration\u22c5s",
+      "M1717",
+      "Mouvement du 1er-Juillet"
+    ],
+    "start": "2017-07-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/G%C2%B7s%20Logo-complet%20couleur.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/G\u00e9n\u00e9ration.s"
+    ],
+    "other_ids": []
+  },
+  "Q64503948": {
+    "id": "Q64503948",
+    "name": "Libres",
+    "shortname": "Libres !",
+    "labels": [
+      "Libres",
+      "Libres !"
+    ],
+    "start": "2017-07-08",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q65128542": {
+    "id": "Q65128542",
+    "name": "Soyons libres",
+    "shortname": "Soyons libres",
+    "labels": [
+      "Soyons libres",
+      "SL",
+      "Libres",
+      "Libres !"
+    ],
+    "start": "2017-09-10",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Soyons_libres"
+    ],
+    "other_ids": []
+  },
+  "Q106689968": {
+    "id": "Q106689968",
+    "name": "La France audacieuse",
+    "shortname": "La France audacieuse",
+    "labels": [
+      "La France audacieuse"
+    ],
+    "start": "2017-10-14",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/La_France_audacieuse"
+    ],
+    "other_ids": []
+  },
+  "Q3068323": {
+    "id": "Q3068323",
+    "name": "Femu a Corsica",
+    "shortname": "Femu a Corsica",
+    "labels": [
+      "Femu a Corsica",
+      "FEMU A CORSICA"
+    ],
+    "start": "2017-10-15",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Femu_a_Corsica"
+    ],
+    "other_ids": []
+  },
+  "Q43807777": {
+    "id": "Q43807777",
+    "name": "Agir, la droite constructive",
+    "shortname": "Agir, la droite constructive",
+    "labels": [
+      "Agir, la droite constructive",
+      "Agir",
+      "AGIR",
+      "LA DROITE CONSTRUCTIVE"
+    ],
+    "start": "2017-11-26",
+    "end": "2022-09-17",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Agir%20%28France%2C%202017-2022%29%20-%20Logo.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Agir"
+    ],
+    "other_ids": []
+  },
+  "Q39075176": {
+    "id": "Q39075176",
+    "name": "Les R\u00e9publicains cal\u00e9doniens",
+    "shortname": "Les R\u00e9publicains cal\u00e9doniens",
+    "labels": [
+      "Les R\u00e9publicains cal\u00e9doniens",
+      "LRC"
+    ],
+    "start": "2017-12-07",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains_cal\u00e9doniens"
+    ],
+    "other_ids": []
+  },
+  "Q45149423": {
+    "id": "Q45149423",
+    "name": "Mouvement radical",
+    "shortname": "Mouvement radical",
+    "labels": [
+      "Parti r\u00e9publicain",
+      "radical et radical-socialiste",
+      "Mouvement radical",
+      "Parti radical",
+      "social et lib\u00e9ral",
+      "parti radical socialiste",
+      "parti radical valoisien",
+      "Parti radical-socialiste",
+      "MR",
+      "parti r\u00e9publicain radical"
+    ],
+    "start": "1972-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Mouvement_radical",
+      "https://fr.wikipedia.org/wiki/Parti_radical_(France)"
+    ],
+    "other_ids": [
+      "Q1542710"
+    ]
+  },
+  "Q55597872": {
+    "id": "Q55597872",
+    "name": "Les Radicaux de gauche",
+    "shortname": "Les Radicaux de gauche",
+    "labels": [
+      "Les Radicaux de gauche",
+      "LRDG"
+    ],
+    "start": "2017-12-14",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_Radicaux_de_gauche"
+    ],
+    "other_ids": []
+  },
+  "Q100989633": {
+    "id": "Q100989633",
+    "name": "P\u00e9yi Guyane",
+    "shortname": "P\u00e9yi Guyane",
+    "labels": [
+      "P\u00e9yi Guyane",
+      "Pays Guyane"
+    ],
+    "start": "2018-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/P\u00e9yi_Guyane"
+    ],
+    "other_ids": []
+  },
+  "Q109019177": {
+    "id": "Q109019177",
+    "name": "Core in Fronte",
+    "shortname": "Rinnovu per Bastia",
+    "labels": [
+      "Core in Fronte",
+      "Per u rinnovu",
+      "Rinnovu",
+      "Rinnovu naziunale",
+      "Rinnovu per Bastia",
+      "U Rinnovu"
+    ],
+    "start": "2018-01-21",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Core_in_Fronte"
+    ],
+    "other_ids": []
+  },
+  "Q51844819": {
+    "id": "Q51844819",
+    "name": "R\u00e9volution \u00e9cologique pour le vivant",
+    "shortname": "Rassemblement des \u00e9cologistes pour le vivant",
+    "labels": [
+      "R\u00e9volution \u00e9cologique pour le vivant",
+      "REV",
+      "Rassemblement des \u00e9cologistes pour le vivant"
+    ],
+    "start": "2018-02-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/REV%20Logo%202020.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/R\u00e9volution_\u00e9cologique_pour_le_vivant"
+    ],
+    "other_ids": []
+  },
+  "Q58329311": {
+    "id": "Q58329311",
+    "name": "Gauche r\u00e9publicaine et socialiste",
+    "shortname": "Alternative pour un programme r\u00e9publicain",
+    "labels": [
+      "Gauche r\u00e9publicaine et socialiste",
+      "GRS",
+      "Alternative pour un programme r\u00e9publicain",
+      "\u00e9cologiste et socialiste",
+      "APR\u00c9S"
+    ],
+    "start": "2018-10-19",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Gauche_r\u00e9publicaine_et_socialiste"
+    ],
+    "other_ids": []
+  },
+  "Q58366009": {
+    "id": "Q58366009",
+    "name": "Place publique",
+    "shortname": "Place publique",
+    "labels": [
+      "Place publique",
+      "PP"
+    ],
+    "start": "2018-11-06",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Place%20publique.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Place_publique_(parti_politique)"
+    ],
+    "other_ids": []
+  },
+  "Q124653728": {
+    "id": "Q124653728",
+    "name": "Occitanie Pa\u00eds N\u00f2stre",
+    "shortname": "Occitanie Pa\u00eds N\u00f2stre",
+    "labels": [
+      "Occitanie Pa\u00eds N\u00f2stre"
+    ],
+    "start": "2019-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Occitanie%20Pa%C3%ADs%20N%C3%B2stre.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Occitanie_Pa\u00eds_N\u00f2stre"
+    ],
+    "other_ids": []
+  },
+  "Q127272169": {
+    "id": "Q127272169",
+    "name": "Pour une \u00e9cologie populaire et sociale",
+    "shortname": "Pour une \u00e9cologie populaire et sociale",
+    "labels": [
+      "Pour une \u00e9cologie populaire et sociale",
+      "PEPS",
+      "POUR UNE ECOLOGIE POPULAIRE ET SOCIALE"
+    ],
+    "start": "2019-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Pour_une_\u00e9cologie_populaire_et_sociale"
+    ],
+    "other_ids": []
+  },
+  "Q61992223": {
+    "id": "Q61992223",
+    "name": "Valeur absolue",
+    "shortname": "Je suis fran\u00e7ais et europ\u00e9en",
+    "labels": [
+      "Valeur absolue",
+      "VA",
+      "Je suis fran\u00e7ais",
+      "Je suis fran\u00e7ais et europ\u00e9en",
+      "JSFee"
+    ],
+    "start": "2019-01-22",
+    "end": "2020-01-01",
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Valeur%20absolue%20Logo.png",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q65143318": {
+    "id": "Q65143318",
+    "name": "P\u00e9yi-A",
+    "shortname": "P\u00e9yi-A",
+    "labels": [
+      "P\u00e9yi-A",
+      "P\u00e9yi A"
+    ],
+    "start": "2019-02-03",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/P\u00e9yi-A"
+    ],
+    "other_ids": []
+  },
+  "Q62056504": {
+    "id": "Q62056504",
+    "name": "Les \u00c9mergents",
+    "shortname": "Les \u00c9mergents",
+    "labels": [
+      "Les \u00c9mergents"
+    ],
+    "start": "2019-02-14",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q63978533": {
+    "id": "Q63978533",
+    "name": "R\u00e9publique souveraine",
+    "shortname": "R\u00e9publique souveraine",
+    "labels": [
+      "R\u00e9publique souveraine",
+      "RS"
+    ],
+    "start": "2019-03-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9publique%20souveraine%20Logo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/R\u00e9publique_souveraine"
+    ],
+    "other_ids": []
+  },
+  "Q65123851": {
+    "id": "Q65123851",
+    "name": "L'\u00c9veil oc\u00e9anien",
+    "shortname": "L'\u00c9veil oc\u00e9anien",
+    "labels": [
+      "L'\u00c9veil oc\u00e9anien",
+      "EO"
+    ],
+    "start": "2019-03-02",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/L'\u00c9veil_oc\u00e9anien"
+    ],
+    "other_ids": []
+  },
+  "Q80196524": {
+    "id": "Q80196524",
+    "name": "G\u00e9n\u00e9rations NC",
+    "shortname": "G\u00e9n\u00e9rations NC",
+    "labels": [
+      "G\u00e9n\u00e9rations NC"
+    ],
+    "start": "2019-07-03",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/G\u00e9n\u00e9rations_NC"
+    ],
+    "other_ids": []
+  },
+  "Q96803616": {
+    "id": "Q96803616",
+    "name": "#NousDemain",
+    "shortname": "le mouvement",
+    "labels": [
+      "#NousDemain",
+      "#NousDemain",
+      "le mouvement",
+      "Nous Demain",
+      "NousDemain"
+    ],
+    "start": "2020-01-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Nous%20Demain%20Logo.png",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q107463085": {
+    "id": "Q107463085",
+    "name": "Parti politique pour la paix et la protection de la plan\u00e8te",
+    "shortname": "Parti politique pour la paix et la protection de la plan\u00e8te",
+    "labels": [
+      "Parti politique pour la paix et la protection de la plan\u00e8te",
+      "P5",
+      "PARTI POLITIQUE POUR LA PAIX ET LA PROTECTION DE LA PLANETE"
+    ],
+    "start": "2020-01-13",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q97015296": {
+    "id": "Q97015296",
+    "name": "Territoires de progr\u00e8s",
+    "shortname": "ASSOCIATION DE FINANCEMENT DU MOUVEMENT TERRITOIRES DE PROGRES",
+    "labels": [
+      "Territoires de progr\u00e8s",
+      "TDP",
+      "ASSOCIATION DE FINANCEMENT DU MOUVEMENT TERRITOIRES DE PROGRES"
+    ],
+    "start": "2020-02-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20the%20Territories%20of%20Progress.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/D\u00e9mocrates_et_progressistes"
+    ],
+    "other_ids": []
+  },
+  "Q86998495": {
+    "id": "Q86998495",
+    "name": "Libert\u00e9 \u00c9cologie Fraternit\u00e9",
+    "shortname": "fraternit\u00e9 - D\u00e9mocratie et territoires",
+    "labels": [
+      "Libert\u00e9 \u00c9cologie Fraternit\u00e9",
+      "LEF",
+      "D\u00e9mocratie et territoires",
+      "LEF D\u00e9mocratie et territoires",
+      "Libert\u00e9",
+      "\u00e9cologie et fraternit\u00e9",
+      "Libert\u00e9",
+      "\u00e9cologie",
+      "fraternit\u00e9 - D\u00e9mocratie et territoires",
+      "parti Libert\u00e9 \u00c9cologie Fraternit\u00e9",
+      "parti Libert\u00e9 \u00c9cologie Fraternit\u00e9"
+    ],
+    "start": "2020-02-15",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Libert\u00e9_\u00c9cologie_Fraternit\u00e9"
+    ],
+    "other_ids": []
+  },
+  "Q105616754": {
+    "id": "Q105616754",
+    "name": "Mouvement national-d\u00e9mocrate",
+    "shortname": "Mouvement national-d\u00e9mocrate",
+    "labels": [
+      "MND",
+      "La DF",
+      "Mouvement national-d\u00e9mocrate",
+      "Dissidence fran\u00e7aise",
+      "DF"
+    ],
+    "start": "2011-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Dissidence_fran\u00e7aise",
+      "https://fr.wikipedia.org/wiki/Mouvement_national-d\u00e9mocrate"
+    ],
+    "other_ids": [
+      "Q63456377"
+    ]
+  },
+  "Q109023546": {
+    "id": "Q109023546",
+    "name": "En commun",
+    "shortname": "En commun",
+    "labels": [
+      "En commun"
+    ],
+    "start": "2020-05-22",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20en%20commun.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/En_commun"
+    ],
+    "other_ids": []
+  },
+  "Q98970272": {
+    "id": "Q98970272",
+    "name": "Reprenons le contr\u00f4le !",
+    "shortname": "Reprenons le contr\u00f4le !",
+    "labels": [
+      "Reprenons le contr\u00f4le !"
+    ],
+    "start": "2020-07-14",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q110903754": {
+    "id": "Q110903754",
+    "name": "A here ia Porinetia",
+    "shortname": "A here ia Porinetia",
+    "labels": [
+      "A here ia Porinetia",
+      "I Love Polynesia"
+    ],
+    "start": "2020-09-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/A_here_ia_Porinetia"
+    ],
+    "other_ids": []
+  },
+  "Q104212739": {
+    "id": "Q104212739",
+    "name": "Les Nouveaux D\u00e9mocrates",
+    "shortname": "Les Nouveaux D\u00e9mocrates",
+    "labels": [
+      "Les Nouveaux D\u00e9mocrates",
+      "ND"
+    ],
+    "start": "2020-12-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Les%20Nouveaux%20D%C3%A9mocrates%20Logo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_Nouveaux_D\u00e9mocrates"
+    ],
+    "other_ids": []
+  },
+  "Q108315594": {
+    "id": "Q108315594",
+    "name": "Les Localistes",
+    "shortname": "Les Localistes !",
+    "labels": [
+      "Les Localistes",
+      "Les Localistes !",
+      "Parti localiste"
+    ],
+    "start": "2021-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q112117108": {
+    "id": "Q112117108",
+    "name": "L'Engagement",
+    "shortname": "L'Engagement",
+    "labels": [
+      "L'Engagement",
+      "L\u2019Engagement"
+    ],
+    "start": "2021-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q115925919": {
+    "id": "Q115925919",
+    "name": "Parti national breton",
+    "shortname": "Parti national breton",
+    "labels": [
+      "Parti national breton"
+    ],
+    "start": "2021-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q106920710": {
+    "id": "Q106920710",
+    "name": "Union des centristes et des \u00e9cologistes",
+    "shortname": "Union des centristes et des \u00e9cologistes",
+    "labels": [
+      "Union des centristes et des \u00e9cologistes",
+      "UCE"
+    ],
+    "start": "2021-01-11",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_centristes_et_des_\u00e9cologistes_(France)"
+    ],
+    "other_ids": []
+  },
+  "Q105728238": {
+    "id": "Q105728238",
+    "name": "Cap \u00c9cologie",
+    "shortname": "Cap \u00c9cologie",
+    "labels": [
+      "Cap \u00c9cologie",
+      "CE"
+    ],
+    "start": "2021-02-27",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q22981822": {
+    "id": "Q22981822",
+    "name": "R\u00e9volution permanente",
+    "shortname": "R\u00e9volution permanente",
+    "labels": [
+      "R\u00e9volution permanente",
+      "RP",
+      "R\u00e9volution Permanente"
+    ],
+    "start": "2021-06-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9volution%20Permenente.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/R\u00e9volution_permanente_(parti_politique)"
+    ],
+    "other_ids": []
+  },
+  "Q126485197": {
+    "id": "Q126485197",
+    "name": "\u00c9quinoxe",
+    "shortname": "\u00c9quinoxe",
+    "labels": [
+      "\u00c9quinoxe"
+    ],
+    "start": "2021-08-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/%C3%89quinoxe%20Logo.png",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q108846587": {
+    "id": "Q108846587",
+    "name": "Horizons",
+    "shortname": "Horizons",
+    "labels": [
+      "Horizons"
+    ],
+    "start": "2021-10-09",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Parti%20Politique%20Horizons%20-%202021.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Horizons"
+    ],
+    "other_ids": []
+  },
+  "Q109932430": {
+    "id": "Q109932430",
+    "name": "Reconqu\u00eate",
+    "shortname": "parti Eric Zemmour",
+    "labels": [
+      "Reconqu\u00eate",
+      "parti Eric Zemmour",
+      "RECONQUETE",
+      "Reconqu\u00eate\u00a0!",
+      "REC"
+    ],
+    "start": "2021-12-05",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20du%20parti%20Reconqu%C3%AAte.svg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Reconqu\u00eate_(parti_politique)"
+    ],
+    "other_ids": []
+  },
+  "Q114245689": {
+    "id": "Q114245689",
+    "name": "Le Peuple de France",
+    "shortname": "The People of France",
+    "labels": [
+      "Le Peuple de France",
+      "The People of France"
+    ],
+    "start": "2022-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q113500977": {
+    "id": "Q113500977",
+    "name": "\u00c9ducation D\u00e9mocratie Dignit\u00e9",
+    "shortname": "\u00c9ducation D\u00e9mocratie Dignit\u00e9",
+    "labels": [
+      "\u00c9ducation D\u00e9mocratie Dignit\u00e9",
+      "EDD"
+    ],
+    "start": "2022-02-17",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/EDD%20Logo.png",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q111780068": {
+    "id": "Q111780068",
+    "name": "Refondation r\u00e9publicaine",
+    "shortname": "Refondation r\u00e9publicaine",
+    "labels": [
+      "Refondation r\u00e9publicaine",
+      "RR"
+    ],
+    "start": "2022-04-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q126899229": {
+    "id": "Q126899229",
+    "name": "F\u00e9d\u00e9ration progressiste",
+    "shortname": "ASSOCIATION DE FINANCEMENT DE LA FEDERATION PROGRESSISTE",
+    "labels": [
+      "F\u00e9d\u00e9ration progressiste",
+      "FP",
+      "ASSOCIATION DE FINANCEMENT DE LA FEDERATION PROGRESSISTE",
+      "F\u00e9d\u00e9ration des progressistes",
+      "La F\u00e9d\u00e9ration progressiste"
+    ],
+    "start": "2022-06-07",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_progressiste"
+    ],
+    "other_ids": []
+  },
+  "Q125771262": {
+    "id": "Q125771262",
+    "name": "Nouveau Parti anticapitaliste \u2013 L'Anticapitaliste",
+    "shortname": "Nouveau Parti anticapitaliste \u2013 L'Anticapitaliste",
+    "labels": [
+      "Nouveau Parti anticapitaliste \u2013 L'Anticapitaliste",
+      "NPA",
+      "Nouveau Parti anticapitaliste-L'Anticapitaliste",
+      "NPA-B"
+    ],
+    "start": "2022-12-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q115965423": {
+    "id": "Q115965423",
+    "name": "Nouveau Parti anticapitaliste \u2013 R\u00e9volutionnaires",
+    "shortname": "Nouveau Parti anticapitaliste \u2013 R\u00e9volutionnaires",
+    "labels": [
+      "Nouveau Parti anticapitaliste \u2013 R\u00e9volutionnaires",
+      "NPA",
+      "Nouveau Parti anticapitaliste-R\u00e9volutionnaires",
+      "NPA-C",
+      "NPA-R",
+      "NPA-R\u00e9volutionnaires"
+    ],
+    "start": "2022-12-11",
+    "end": null,
+    "logo": null,
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q123528596": {
+    "id": "Q123528596",
+    "name": "Nouvelle \u00c9nergie",
+    "shortname": "Nouvelle \u00c9nergie pour la France",
+    "labels": [
+      "Nouvelle \u00c9nergie",
+      "Nouvelle \u00c9nergie pour la France"
+    ],
+    "start": "2023-01-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Nouvelle_\u00c9nergie"
+    ],
+    "other_ids": []
+  },
+  "Q135755468": {
+    "id": "Q135755468",
+    "name": "La Convention",
+    "shortname": "La Convention",
+    "labels": [
+      "La Convention",
+      "Convention"
+    ],
+    "start": "2023-02-01",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/La_Convention"
+    ],
+    "other_ids": []
+  },
+  "Q110627877": {
+    "id": "Q110627877",
+    "name": "L'Avenir fran\u00e7ais",
+    "shortname": "L'Avenir fran\u00e7ais",
+    "labels": [
+      "L'Avenir fran\u00e7ais"
+    ],
+    "start": "2023-03-21",
+    "end": null,
+    "logo": null,
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/L'Avenir_fran\u00e7ais"
+    ],
+    "other_ids": []
+  },
+  "Q127413320": {
+    "id": "Q127413320",
+    "name": "L'Apr\u00e8s",
+    "shortname": "L'Association pour la r\u00e9publique \u00e9cologique et sociale",
+    "labels": [
+      "L'Apr\u00e8s",
+      "Association pour la r\u00e9publique \u00e9cologique et sociale",
+      "L'Association pour la r\u00e9publique \u00e9cologique et sociale"
+    ],
+    "start": "2024-05-21",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/LAPRES%20logo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/L'Apr\u00e8s"
+    ],
+    "other_ids": []
+  },
+  "Q132734039": {
+    "id": "Q132734039",
+    "name": "Solution d\u00e9mocratique",
+    "shortname": "Solution d\u00e9mocratique",
+    "labels": [
+      "Solution d\u00e9mocratique",
+      "SD"
+    ],
+    "start": "2024-08-01",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20du%20parti%20politique%20fran%C3%A7ais%20Solution%20D%C3%A9mocratique.png",
+    "wikipedia": [],
+    "other_ids": []
+  },
+  "Q127038760": {
+    "id": "Q127038760",
+    "name": "Union des droites pour la R\u00e9publique",
+    "shortname": "UDR - UNION DES DROITES POUR LA REPUBLIQUE",
+    "labels": [
+      "Union des droites pour la R\u00e9publique",
+      "UDR",
+      "RAD",
+      "\u00c0 droite ! Les Amis d'\u00c9ric Ciotti",
+      "\u00c0D!",
+      "ADAEC",
+      "Association des Amis d'\u00c9ric Ciotti",
+      "R\u00e9publicains \u00e0 droite",
+      "UDR - UNION DES DROITES POUR LA REPUBLIQUE",
+      "Union de l'extr\u00eame droite",
+      "UXD"
+    ],
+    "start": "2024-08-31",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/UDR%20logo.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Union_des_droites_pour_la_R\u00e9publique"
+    ],
+    "other_ids": []
+  },
+  "Q130517388": {
+    "id": "Q130517388",
+    "name": "Identit\u00e9-Libert\u00e9s",
+    "shortname": "Mouvement Conservateur",
+    "labels": [
+      "Identit\u00e9-Libert\u00e9s",
+      "Mouvement Conservateur"
+    ],
+    "start": "2024-10-08",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Identit%C3%A9-Libert%C3%A9s.png",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Identit\u00e9-Libert\u00e9s"
+    ],
+    "other_ids": []
+  },
+  "Q135035384": {
+    "id": "Q135035384",
+    "name": "La France humaniste",
+    "shortname": "La France humaniste",
+    "labels": [
+      "La France humaniste",
+      "HF"
+    ],
+    "start": "2025-06-17",
+    "end": null,
+    "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/La%20France%20Humaniste.jpg",
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/La_France_Humaniste"
+    ],
+    "other_ids": []
+  }
+}

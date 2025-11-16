@@ -11,19 +11,21 @@ _llm = None
 
 PROMPT_COMMON = """
 * La date
-* Le motif juridique de la condamnation
+* Le nom juridique de l'infraction (au sens nomenclature NATINF)
 * Les peines (prison, inéligibilité, amende et autres), total et sursis 
 * L'affaire éventuelle à laquelle appartient cette condamnation
 
 Compile les différents jugements / appels d'une même affaire dans une unique instance "Affaire" 
-et inscris y le dernier état des condamnaations. Ne fournis que les peines restantes.
+et inscris y le dernier état des condamnations. Ne fournis que les peines restantes.
 Attache l'état du dernier appel en cours (definitif, appel, cassation).
 
 Laisse les infos inconnues / non mentionée à None/null.
 
-Traite distinctement les sursis pour la peine de prison, d'inéligibilité et l'amende. Ne sondière un susrsi de l'une de 
-ces condamantions que si elle lui est explicitement rattachée. Ainsi dans 'une peine de 3 ans de prison avec 1 an d'inéligibilité et 3000€ d'amende', 
-la peine d'inéligibilité et l'amende sont fermes. 
+Traite distinctement les sursis pour la peine de prison, d'inéligibilité et l'amende. Ne considère un sursi de l'une de 
+ces condamantions que si elle lui est explicitement rattachée. Ainsi dans 'une peine de 3 ans de prison avec 1 an d'inéligibilité et 3000€ d'amende' : 
+la peine d'inéligibilité et l'amende sont fermes.
+
+N'inclue que les condamnations pour laquelle l'élu ({WHO}) est auteur (pas victime ou témoin, ...) 
 
 Supprime toute affaire pour laquelle la personnalité a été totalement acquitée ou pas encore condamnée.
 

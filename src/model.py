@@ -12,6 +12,7 @@ from glob import glob
 import re
 
 from config import DB_PATH
+from log import info
 
 
 # Fonctions utilitaires pour sérialiser / désérialiser en ISO
@@ -87,6 +88,7 @@ class Affaire(BaseModel):
     ineligibilite_sursis_months: int = Field(description="Inélégibilité totale, sursis uniquement, en mois", default=0)
     autre_peine: str = Field(description="Autre type de peine", default=None)
     etat_recours : EtatRecours = Field(description="Eventuel recours en cours", default=None)
+    author:Optional["Politician"] = None
     party_id : str = None
     party_label : str = None
     party_sure: bool = False
@@ -184,15 +186,7 @@ def has_sanction(affaire : Affaire):
     return (affaire.amende_total > 0) or (affaire.ineligibilite_total_months > 0) or (affaire.prison_total_months > 0)
 
 
-def load_affaires(data) :
-    affaires = list(Affaire.model_validate(item) for item in data["affaires"])
-    res = []
-    for affaire in affaires:
-        if has_sanction(affaire):
-            res.append(affaire)
-        else:
-            print(f"Skipping affaire {affaire.titre} for {data["name"]} : no sanction")
-    return res
+
 
 
 @dataclass_json
@@ -217,7 +211,7 @@ class Politician:
             description=data["description"],
             memberships=list(PartyMemberShip(**item) for item in data["memberships"]),
             wiki_sections=data["wiki_sections"],
-            affaires=load_affaires(data))
+            affaires=list(Affaire.model_validate(item) for item in data["affaires"]))
 
 
     def short_description(self, nb_sentences= 3):
@@ -249,6 +243,11 @@ def load_politician(filename) :
     with open(filename, "r") as f:
         data = json.load(f)
         res = Politician.parse_dict(data)
+
+        #Attach self as author in all affaires
+        for affaire in res.affaires:
+            affaire.author = res
+
         return res
 
 
@@ -258,6 +257,15 @@ def load_politicians() -> Dict[str, Politician]:
 
     for filename in files:
         polit = load_politician(filename)
+
+        # Remove affaires without sanctions
+        polit.affaires = list(affaire for affaire in polit.affaires if has_sanction(affaire))
+
+        # Skip politicians without remaining affaires
+        if len(polit.affaires) == 0:
+            info(f"Empty affaires for {polit.name}. Skipping")
+            continue
+
         res[polit.name] = polit
 
     return res
@@ -280,10 +288,12 @@ def load_condamn_as_df():
             item["annee"] = affaire.date_condamnation.year
             item["prison_total"] = affaire.prison_total_months
             item["prison_sursis"] = affaire.prison_sursis_months
-            item["amende_total"] = affaire.prison_total_months
-            item["amende_sursis"] = affaire.prison_sursis_months
+            item["amende_total"] = affaire.amende_total
+            item["amende_sursis"] = affaire.amende_sursis
             item["ineligibilite_total"] = affaire.ineligibilite_total_months
             item["ineligibilite_sursis"] = affaire.ineligibilite_sursis_months
+            item["party"] = affaire.party_label
+            item["party_sure"] = affaire.party_sure
 
     res =  DataFrame.from_dict(res)
     res["prison_ferme"] = res.prison_total - res.prison_sursis

@@ -1,0 +1,53 @@
+{
+    "id": "Q30343090",
+    "name": "Sandrine Josso",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/20240708-P1010557_Sandrine_Josso_Wikipedia.jpg/500px-20240708-P1010557_Sandrine_Josso_Wikipedia.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Sandrine_Josso",
+    "description": "Sandrine Josso, n\u00e9e le 19 septembre 1975 \u00e0 Gu\u00e9rande (Loire-Atlantique), est une femme politique fran\u00e7aise. Elle est membre du MoDem depuis 2021.\nMembre de l'Alliance centriste puis de La R\u00e9publique en marche (LREM) jusqu\u2019en 2019, elle est d\u00e9put\u00e9e de la septi\u00e8me circonscription de la Loire-Atlantique depuis 2017. \u00c0 l'Assembl\u00e9e, elle est membre successivement du groupe LREM, du groupe Libert\u00e9s et territoires, des non-inscrits, puis du groupe d\u00e9mocrate.",
+    "memberships": [
+        {
+            "party_id": "Q104212739",
+            "party_label": "Les Nouveaux D\u00e9mocrates",
+            "start": "2020-01-01",
+            "end": "2021-12-31"
+        },
+        {
+            "party_id": "Q762083",
+            "party_label": "Alliance centriste",
+            "start": "2015-01-01",
+            "end": "2017-01-01"
+        },
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "start": "2017-01-01",
+            "end": "2019-12-31"
+        },
+        {
+            "party_id": "Q587370",
+            "party_label": "Mouvement d\u00e9mocrate",
+            "start": "2021-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Sandrine Josso\n\n## Biographie\n\n### \u00c9lections municipales de 2020\n\nEn 2020, elle se pr\u00e9sente aux \u00e9lections municipales \u00e0 La Baule-Escoublac. Sa liste obtient 4,2 % des voix au premier tour. Le scrutin est remport\u00e9 par la liste men\u00e9e par Franck Louvrier, qu'elle avait battu en 2017 aux \u00e9lections l\u00e9gislatives.\nEn janvier 2021, elle est condamn\u00e9e par le tribunal administratif de Nantes \u00e0 une peine d'in\u00e9ligibilit\u00e9 d'un an pour ne pas avoir pr\u00e9sent\u00e9 dans les temps ses comptes de campagne dans le cadre de ces \u00e9lections municipales. Elle ne fait pas appel de cette condamnation.\n## Affaires judiciaires\n\n### Comptes de campagne pour les \u00e9lections municipales de 2020\n\nEn f\u00e9vrier 2021, Sandrine Josso est condamn\u00e9e par le tribunal administratif de Nantes \u00e0 une peine d'in\u00e9ligibilit\u00e9 d'un an pour avoir tard\u00e9 \u00e0 rendre ses comptes de campagne pour les \u00e9lections municipales de 2020.",
+    "affaires": [
+        {
+            "date_condamnation": "2021-01-01",
+            "infraction": "Non pr\u00e9sentation dans les d\u00e9lais des comptes de campagne",
+            "titre": "Comptes de campagne pour les \u00e9lections municipales de 2020",
+            "description": "Condamnation pour non-respect du d\u00e9lai de d\u00e9p\u00f4t des comptes de campagne des \u00e9lections municipales de 2020 \u00e0 La Baule-Escoublac.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 12,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "",
+            "etat_recours": "definitif",
+            "party_label": "Mouvement d\u00e9mocrate",
+            "party_sure": false
+        }
+    ]
+}

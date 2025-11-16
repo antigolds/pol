@@ -1,0 +1,53 @@
+{
+    "id": "Q3360387",
+    "name": "Padrig Montauzier",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Padrig_Montauzier",
+    "description": "Patrick Montauzier, dit Padrig Montauzier, est un homme politique et terroriste fran\u00e7ais.\nIl est membre du Front de lib\u00e9ration de la Bretagne et a \u00e9t\u00e9 condamn\u00e9 \u00e0 15 ans de r\u00e9clusion criminelle pour sa responsabilit\u00e9 dans l'attentat du ch\u00e2teau de Versailles en 1978. Il est pr\u00e9sident de Parti pour l'organisation d'une Bretagne libre (POBL) puis pr\u00e9sident-fondateur de l'Adsav.",
+    "memberships": [
+        {
+            "party_id": "Q2184595",
+            "party_label": "Adsav",
+            "start": "2000-01-01",
+            "end": "2016-12-31"
+        },
+        {
+            "party_id": "Q3142484",
+            "party_label": "Parti communiste breton",
+            "start": "1971-01-01",
+            "end": "1972-12-31"
+        },
+        {
+            "party_id": "Q3086449",
+            "party_label": "Parti pour l'organisation d'une Bretagne libre",
+            "start": "1982-01-01",
+            "end": "2000-12-31"
+        },
+        {
+            "party_id": "Q3023497",
+            "party_label": "Strollad ar Vro",
+            "start": "1970-01-01",
+            "end": "1977-12-31"
+        }
+    ],
+    "wiki_sections": "\n# Padrig Montauzier\n\n## Biographie\n\n### Parcours politique\n\nSon engagement dans le mouvement breton date du d\u00e9but des ann\u00e9es 1970. Apr\u00e8s avoir particip\u00e9 \u00e0 la fondation du Parti communiste breton, il rejoint Strollad ar Vro (SAV). Il passe \u00e0 l'action clandestine, et monte, avec des amis, une cellule d'action directe du Front de lib\u00e9ration de la Bretagne implant\u00e9e en Ille-et-Vilaine et participe \u00e0 l'attentat contre le ch\u00e2teau de Versailles en juin 1978.\nArr\u00eat\u00e9 dans les jours qui suivent l'attentat, il est incarc\u00e9r\u00e9 \u00e0 la centrale de Fresnes. En d\u00e9cembre 1978, Montauzier, contre qui le procureur g\u00e9n\u00e9ral Raoul B\u00e9teille avait \u00e9voqu\u00e9 la peine de mort, est condamn\u00e9 \u00e0 quinze ans de r\u00e9clusion criminelle. Il est amnisti\u00e9 en 1981 par Fran\u00e7ois Mitterrand.\nIl participe \u00e0 la cr\u00e9ation, les 20 et 21 novembre 1982, avec Yann Fou\u00e9r\u00e9 et des militants nationalistes le Parti pour l'organisation d'une Bretagne libre (POBL) et en devient le secr\u00e9taire g\u00e9n\u00e9ral. Le POBL est le si\u00e8ge de fortes tensions internes en 1999 entre une aile nationaliste radicale d'un c\u00f4t\u00e9 et une aile nationaliste mod\u00e9r\u00e9e de l'autre.\nUne scission intervient en janvier 2000 avec la cr\u00e9ation par Padrig Montauzier et Yann Duchet d'Adsav \u00ab qui se tourne vers l'extr\u00eame-droite nationaliste \u00bb.\nPadrig Montauzier c\u00e8de la pr\u00e9sidence d'Adsav \u00e0 Fr\u00e9d\u00e9ric Bouder lors du Congr\u00e8s de janvier 2008. En 2008, il se pr\u00e9sente \u00e0 l'\u00e9lection cantonale en tant que candidat d'Adsav pour le canton de Dol-de-Bretagne et obtient 4 % des voix (278 votes).\nEn 2021, il est invit\u00e9 par le Parti de la France \u00e0 la f\u00eate du cochon \u00e0 Treffendel.\nSon appara\u00eet dans un groupe de soutient d'\u00c9ric Zemmour lors de l'\u00e9lection pr\u00e9sidentielle de 2022.",
+    "affaires": [
+        {
+            "date_condamnation": "1978-12-01",
+            "infraction": "Attentat contre le ch\u00e2teau de Versailles",
+            "titre": "Affaire du ch\u00e2teau de Versailles (1978)",
+            "description": "Participation \u00e0 un attentat commis par une cellule d'action directe du Front de lib\u00e9ration de la Bretagne.",
+            "prison_total_months": 180,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "R\u00e9clusion criminelle",
+            "etat_recours": "definitif",
+            "party_label": "Strollad ar Vro",
+            "party_sure": true
+        }
+    ]
+}

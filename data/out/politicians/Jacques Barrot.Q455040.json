@@ -1,0 +1,41 @@
+{
+    "id": "Q455040",
+    "name": "Jacques Barrot",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Jacques_Barrot_2004_%28cropped%29.jpg/500px-Jacques_Barrot_2004_%28cropped%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Jacques_Barrot",
+    "description": "Jacques Barrot, n\u00e9 le 3 f\u00e9vrier 1937 \u00e0 Yssingeaux (Haute-Loire) et mort le 3 d\u00e9cembre 2014 \u00e0 Neuilly-sur-Seine (Hauts-de-Seine), est un homme politique fran\u00e7ais.\nAncien secr\u00e9taire g\u00e9n\u00e9ral du Centre des d\u00e9mocrates sociaux (CDS), composante de l'UDF, il a longtemps \u00e9t\u00e9 une des principales figures de la d\u00e9mocratie chr\u00e9tienne en France.\nIl occupe plusieurs fonctions minist\u00e9rielles, dont celles de ministre du Commerce, de la Sant\u00e9, du Travail. Jacques Barrot est aussi vice-pr\u00e9sident de la Commission europ\u00e9enne de 2004 \u00e0 2009, initialement charg\u00e9 des Transports, puis de la Justice et des Affaires int\u00e9rieures.\nDe 2010 \u00e0 sa mort, il est membre du Conseil constitutionnel.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "start": "1976-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "start": "1978-01-01",
+            "end": "2007-01-01"
+        }
+    ],
+    "wiki_sections": "",
+    "affaires": [
+        {
+            "date_condamnation": "2000-06-23",
+            "infraction": "abus de confiance",
+            "titre": "Affaire des emplois fictifs du RPR",
+            "description": "Condamnation pour abus de confiance dans le cadre de l'affaire des emplois fictifs du RPR.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 18,
+            "amende_total": 100000,
+            "amende_sursis": 100000,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 5,
+            "ineligibilite_sursis_months": 5,
+            "autre_peine": "interdiction d'exercer toute fonction publique",
+            "etat_recours": "definitif",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party_sure": false
+        }
+    ]
+}

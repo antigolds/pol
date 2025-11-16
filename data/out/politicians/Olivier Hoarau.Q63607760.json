@@ -1,0 +1,35 @@
+{
+    "id": "Q63607760",
+    "name": "Olivier Hoarau",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Olivier_Hoarau",
+    "description": "Olivier Hoarau, n\u00e9 le 31 mars 1975, est un homme politique fran\u00e7ais.\nMembre de Pour La R\u00e9union (PLR) jusqu\u2019en 2021, il est maire du Port depuis 2014 et \u00e9ph\u00e9m\u00e8re d\u00e9put\u00e9 de La R\u00e9union en 2020.",
+    "memberships": [
+        {
+            "party_id": "Q3326782",
+            "party_label": "Pour La R\u00e9union",
+            "start": "2012-05-13",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Olivier Hoarau\n\n## Biographie\n\nSuppl\u00e9ant d\u2019Huguette Bello lors des \u00e9lections l\u00e9gislatives de 2012 puis de 2017, Olivier Hoarau est \u00e9lu maire du Port (La R\u00e9union) pour la premi\u00e8re fois le 4 avril 2014, apr\u00e8s que sa liste, \u00ab Cap vers le renouveau \u00bb, a obtenu 55,3 % des suffrages au second tour des \u00e9lections municipales.\nCandidat en 18e position sur la liste d\u2019Huguette Bello aux \u00e9lections r\u00e9gionales de 2015 \u00e0 La R\u00e9union, il entre au conseil r\u00e9gional en d\u00e9cembre 2018, en remplacement de Monique B\u00e9nard, d\u00e9missionnaire.\nLors des \u00e9lections municipales de 2020, sa liste l\u2019emporte d\u00e8s le premier tour avec 58,3 % des voix, ce qui lui permet d\u2019\u00eatre r\u00e9\u00e9lu maire le 26 mai. \u00c0 la suite de la d\u00e9mission de l\u2019Assembl\u00e9e nationale d\u2019Huguette Bello, \u00e9lue maire de Saint-Paul, il devient d\u00e9put\u00e9 de la deuxi\u00e8me circonscription de La R\u00e9union le 8 juillet 2020 mais d\u00e9missionne imm\u00e9diatement afin de demeurer maire du Port. Toutefois, la loi pr\u00e9cisant que le dernier mandat obtenu (dans son cas, celui de d\u00e9put\u00e9) prime, Olivier Hoarau d\u00e9missionne dans le m\u00eame temps son mandat de maire et se fait r\u00e9\u00e9lire par le conseil municipal du Port le 15 juillet.\nEn octobre 2020, Olivier Hoarau annonce sa candidature aux \u00e9lections r\u00e9gionales de 2021 \u00e0 La R\u00e9union. Le 4 f\u00e9vrier 2021, il est mis en examen pour corruption et blanchiment d'argent li\u00e9s au projet d'extension du centre commercial Cap Sacr\u00e9-C\u0153ur. Il quitte parall\u00e8lement le parti Pour La R\u00e9union et annonce le maintien de sa candidature aux \u00e9lections r\u00e9gionales. Il arrive en sixi\u00e8me position au premier tour avec 4,2 % des voix. Le 17 d\u00e9cembre 2024, il est condamn\u00e9 par le tribunal correctionnel de Saint-Denis \u00e0 quinze mois de prison avec suris, 50 000 euros d'amende et cinq ans d'in\u00e9ligibilit\u00e9 dans l'affaire du centre commercial Cap Sacr\u00e9-C\u0153ur, condamnation dont il fait imm\u00e9diatement appel.",
+    "affaires": [
+        {
+            "date_condamnation": "2024-12-17",
+            "infraction": "corruption et blanchiment d'argent",
+            "titre": "Affaire du centre commercial Cap Sacr\u00e9-C\u0153ur",
+            "description": "Condamnation li\u00e9e \u00e0 des faits de corruption et blanchiment d'argent dans le cadre du projet d'extension du centre commercial Cap Sacr\u00e9-C\u0153ur.",
+            "prison_total_months": 15,
+            "prison_sursis_months": 15,
+            "amende_total": 50000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "aucune",
+            "etat_recours": "appel",
+            "party_label": "Pour La R\u00e9union",
+            "party_sure": true
+        }
+    ]
+}

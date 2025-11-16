@@ -1,0 +1,41 @@
+{
+    "id": "Q2851160",
+    "name": "Anne Laperrouze",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Anne_Laperrouze.jpg/400px-Anne_Laperrouze.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Anne_Laperrouze",
+    "description": "Anne Laperrouze, n\u00e9e le 4 juillet 1956 \u00e0 Puylaurens (Tarn), est une femme politique fran\u00e7aise.\nElle est maire de Puylaurens de 2001 \u00e0 2018, conseill\u00e8re d\u00e9partementale du Tarn de 2001 \u00e0 2021 et d\u00e9put\u00e9e europ\u00e9enne de 2004 \u00e0 2009.",
+    "memberships": [
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "start": "1978-01-01",
+            "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q587370",
+            "party_label": "Mouvement d\u00e9mocrate",
+            "start": "2007-12-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Anne Laperrouze\n\n## Affaire judiciaire\n\nDans le cadre de l'affaire des assistants parlementaires du Mouvement d\u00e9mocrate au Parlement europ\u00e9en, Anne Laperrouze est jug\u00e9e en octobre 2023, devant les juges de la 11e chambre du tribunal correctionnel de Paris, pour \u00ab complicit\u00e9 \u00bb ou \u00ab recel de d\u00e9tournement de fonds publics \u00bb. En effet son ancienne assistante europ\u00e9enne affirme n'avoir jamais travaill\u00e9 sous les ordres d'Anne Laperrouze mais qu'elle \u00e9tait l'assistante de direction de Fran\u00e7ois Bayrou.\nElle est condamn\u00e9e \u00e0 douze mois d\u2019emprisonnement avec sursis, 15 000 euros d\u2019amende et deux ans d\u2019in\u00e9ligibilit\u00e9 avec sursis.",
+    "affaires": [
+        {
+            "date_condamnation": "2023-10-01",
+            "infraction": "complicit\u00e9 ou recel de d\u00e9tournement de fonds publics",
+            "titre": "Affaire des assistants parlementaires du Mouvement d\u00e9mocrate au Parlement europ\u00e9en",
+            "description": "Anne Laperrouze est jug\u00e9e pour avoir b\u00e9n\u00e9fici\u00e9 d'une assistante europ\u00e9enne qui n'a jamais travaill\u00e9 pour elle mais pour Fran\u00e7ois Bayrou.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 15000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 24,
+            "ineligibilite_sursis_months": 24,
+            "autre_peine": "",
+            "etat_recours": "appel",
+            "party_label": "Mouvement d\u00e9mocrate",
+            "party_sure": true
+        }
+    ]
+}

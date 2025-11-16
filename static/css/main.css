@@ -1,0 +1,112 @@
+.nicegui-content {
+    padding: 0 !important;
+    margin: 0 !important;
+    display: block !important;
+}
+
+.thumb {
+    max-width: 150px;
+    border-radius: 8px;
+}
+
+h1 {
+    font-size:4em;
+    font-weight:400;
+    color:#1d3557;
+}
+
+.subtitle {
+    font-size:1.5em;
+    color: rgba(29, 53, 87, 0.7);
+}
+
+
+h1 .icon {
+  height: 1.2em;   /* image ajustée à la taille du texte */
+    display: inline;
+}
+
+.main-content {
+    margin: 1em;
+    max-width: 700px;
+    margin:auto;
+}
+
+html {
+    /**background-color: #e9c46a;*/
+}
+
+.header {
+    flex: 0 0 100%;
+    text-align: center;
+    padding: 3em;
+    /** background-color: #ffd500; */
+    background-color: lightgoldenrodyellow;
+}
+
+.footer {
+    background-color: #ffd500;
+    margin-top:100px;
+    padding:5em;
+}
+
+.politician-name {
+    font-size: x-large;
+    font-weight: bold;
+}
+
+
+.citation {
+    margin: 3em;
+    padding: 1em;
+    font-size:larger;
+    background-color: lightyellow;
+    border-radius:1em;
+}
+
+blockquote {
+    font-style: italic;
+    color:#222;
+}
+
+.realrow {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.realrow img {
+    height: auto;
+    flex-shrink: 0;
+}
+
+.realrow .content {
+    flex: 1;
+}
+
+
+/** CUSTOM ICONS */
+
+.prison-icon::before {
+  content: "";
+  display: inline-block;
+  width: 1em;    /* largeur de l’icône */
+  height: 1em;   /* hauteur de l’icône */
+  background-image: url('/static/icons/prison-cell.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-right:0.2em;
+}
+
+.no-vote::before {
+  content: "";
+  display: inline-block;
+  width: 1em;    /* largeur de l’icône */
+  height: 1em;   /* hauteur de l’icône */
+  background-image: url('/static/icons/no-vote.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-right:0.2em;
+}

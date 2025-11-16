@@ -1,0 +1,53 @@
+{
+    "id": "Q12931",
+    "name": "Bernard Perrut",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bernard_Perrut%2C_palais_de_l%27Elys%C3%A9e%2C_2018.jpg/500px-Bernard_Perrut%2C_palais_de_l%27Elys%C3%A9e%2C_2018.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Bernard_Perrut",
+    "description": "Bernard Perrut, n\u00e9 le 24 janvier 1957 \u00e0 Villefranche-sur-Sa\u00f4ne (Rh\u00f4ne), est un homme politique fran\u00e7ais, d\u00e9put\u00e9 de la 9e circonscription du Rh\u00f4ne de 1997 \u00e0 2022 et maire de Villefranche-sur-Sa\u00f4ne de 2008 \u00e0 2017.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "start": "1976-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q686372",
+            "party_label": "D\u00e9mocratie lib\u00e9rale",
+            "start": "1997-06-24",
+            "end": "2002-11-17"
+        },
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "start": "1978-01-01",
+            "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q3366676",
+            "party_label": "Parti r\u00e9publicain",
+            "start": "1977-05-20",
+            "end": "1997-06-24"
+        }
+    ],
+    "wiki_sections": "\n# Bernard Perrut\n\n## D\u00e9tournement de fonds publics\n\nBernard Perrut est accus\u00e9 d'avoir d\u00e9pens\u00e9 ill\u00e9galement une partie de son indemnit\u00e9 repr\u00e9sentative de frais de mandat (IRFM), \u00e0 hauteur d'environ 100 000 euros, entre 2015 et 2017. Il aurait utilis\u00e9 cet argent pour des d\u00e9penses sans rapport avec l'exercice de son mandat, comme des d\u00e9penses en bijouterie et en biens immobiliers, et des placements dont des assurances vie. \nIl est \u00e9galement poursuivi pour manquement \u00e0 ses obligations d\u00e9claratives vis-\u00e0-vis de la Haute Autorit\u00e9 pour la transparence de la vie publique (HATVP). Selon le parquet national financier, il lui est reproch\u00e9 une \u00ab \u00e9valuation mensong\u00e8re de son patrimoine par minoration \u00bb et une \u00ab omission de d\u00e9claration d\u2019une partie substantielle de son patrimoine \u00bb. Un proc\u00e8s pour d\u00e9tournement de fonds publics, initialement pr\u00e9vu pour septembre 2023, est finalement renvoy\u00e9 \u00e0 f\u00e9vrier 2024 pour raisons de sant\u00e9.\nDurant le proc\u00e8s, l'avocat g\u00e9n\u00e9ral requiert contre Bernard Perrut une peine de quatre mois de prison avec sursis, 80 000 euros d'amende et trois ans d'in\u00e9ligibilit\u00e9.\nLe 13 mai 2024, Bernard Perrut est reconnu coupable de d\u00e9tournement de fonds publics par utilisation abusive de son indemnit\u00e9 repr\u00e9sentative de frais de mandat et pour manquements \u00e0 ses obligations d\u00e9claratives vis-\u00e0-vis de la Haute Autorit\u00e9 pour la transparence de la vie publique. Il est condamn\u00e9 \u00e0 un an de prison avec sursis, 60 000 euros d'amende et cinq ans d'in\u00e9ligibilit\u00e9. Il juge la d\u00e9cision d\u00e9mesur\u00e9e et d\u00e9cide de faire appel.",
+    "affaires": [
+        {
+            "date_condamnation": "2024-05-13",
+            "infraction": "D\u00e9tournement de fonds publics et manquements d\u00e9claratifs \u00e0 la HATVP",
+            "titre": "D\u00e9tournement de fonds publics",
+            "description": "Utilisation abusive de l'indemnit\u00e9 repr\u00e9sentative de frais de mandat (IRFM) pour des d\u00e9penses personnelles et non d\u00e9claratives de patrimoine \u00e0 la HATVP.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 60000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "null",
+            "etat_recours": "appel",
+            "party_label": "Les R\u00e9publicains",
+            "party_sure": true
+        }
+    ]
+}

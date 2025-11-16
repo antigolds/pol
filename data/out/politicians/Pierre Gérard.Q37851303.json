@@ -1,0 +1,35 @@
+{
+    "id": "Q37851303",
+    "name": "Pierre G\u00e9rard",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/G%C3%A9rard%2C_Pierre_%28France_encha%C3%AEn%C3%A9e%2C_1938-10-01%29_-_Copie.jpg/500px-G%C3%A9rard%2C_Pierre_%28France_encha%C3%AEn%C3%A9e%2C_1938-10-01%29_-_Copie.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_G%C3%A9rard",
+    "description": "Pierre G\u00e9rard, n\u00e9 24 mai 1915 \u00e0 Paris o\u00f9 il est mort le 13 octobre 1989, est un homme politique fran\u00e7ais. Engag\u00e9 \u00e0 l'extr\u00eame droite, il occupe des responsabilit\u00e9s au Commissariat g\u00e9n\u00e9ral aux questions juives (CGQJ) pendant la Seconde Guerre mondiale, puis au Front national (FN).",
+    "memberships": [
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "start": "1972-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Pierre G\u00e9rard\n\n## Biographie\n\n### Au Commissariat g\u00e9n\u00e9ral aux questions juives\n\nEn novembre 1941, il entre au Commissariat g\u00e9n\u00e9ral aux questions juives (CGQJ) alors dirig\u00e9 par Xavier Vallat. Il devient directeur adjoint de l'Aryanisation \u00e9conomique en mai 1942. \u00c0 ce poste, il d\u00e9nonce dans un rapport la corruption de Pierre Galien, directeur de cabinet du nouveau commissaire g\u00e9n\u00e9ral Darquier de Pellepoix ; cependant, comme le note Laurent Joly, \u00ab le chef de la Sipo-SD en France, Helmut Knochen, intervient en personne pour qu\u2019il soit maintenu. Darquier obtient finalement le renvoi de son directeur de cabinet, mais doit sacrifier Pierre G\u00e9rard, qui est \u00ab mis \u00e0 pied \u00bb. Ce dernier aide alors Darquier \u00e0 monter l\u2019UFDR [Union fran\u00e7aise pour la d\u00e9fense de la race] et, en d\u00e9cembre 1942, devient directeur de la Propagande du CGQJ, conservant ainsi le salaire \u00e9lev\u00e9 que sa fulgurante ascension lui avait octroy\u00e9 \u00bb. Laurent Joly le pr\u00e9sente comme le \u00ab v\u00e9ritable th\u00e9oricien de la propagande du CGQJ puis de l'UFDR , auteur de nombreuses notes th\u00e9oriques sur l'antis\u00e9mitisme \u00bb. Membre du comit\u00e9 directeur de l'UFDR, il en est exclu en raison de l'\u00e9mergence de Louis Prax, \u00e0 qui il s'oppose, pour devenir chef de la section de Documentation g\u00e9n\u00e9rale, cr\u00e9\u00e9e pour lui le 28 avril 1943.\nEn 1949, il est condamn\u00e9 \u00e0 l'indignit\u00e9 nationale \u00e0 vie par la cour de justice de la Seine. Val\u00e9rie Igounet avance qu'\u00ab il a certainement b\u00e9n\u00e9fici\u00e9 d'une amnistie pendant les ann\u00e9es cinquante \u00bb.",
+    "affaires": [
+        {
+            "date_condamnation": "1949-01-01",
+            "infraction": "Indignit\u00e9 nationale",
+            "titre": "Affaire du Commissariat g\u00e9n\u00e9ral aux questions juives",
+            "description": "Condamnation pour son r\u00f4le au sein du Commissariat g\u00e9n\u00e9ral aux questions juives pendant l'Occupation.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 1200,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Indignit\u00e9 nationale \u00e0 vie",
+            "etat_recours": "definitif",
+            "party_label": "Rassemblement national",
+            "party_sure": true
+        }
+    ]
+}

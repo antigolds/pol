@@ -1,0 +1,41 @@
+{
+    "id": "Q1238345",
+    "name": "Dominique Tian",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Dominique_Tian_lors_du_premier_tour_de_l%27%C3%A9lection_pr%C3%A9sidentielle_2012.JPG/500px-Dominique_Tian_lors_du_premier_tour_de_l%27%C3%A9lection_pr%C3%A9sidentielle_2012.JPG",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Dominique_Tian",
+    "description": "Dominique Tian, n\u00e9 le 14 d\u00e9cembre 1959 \u00e0 Marseille, est un homme d'affaires et politique fran\u00e7ais, d\u00e9put\u00e9 des Bouches-du-Rh\u00f4ne de 2002 \u00e0 2017 et premier adjoint au maire de Marseille de 2014 \u00e0 2020. Comme d\u00e9put\u00e9, il est remarqu\u00e9 pour son engagement contre la fraude sociale. En 2019, il est condamn\u00e9 d\u00e9finitivement en appel pour \u00ab d\u00e9claration mensong\u00e8re de patrimoine \u00bb et \u00ab blanchiment de fraude fiscale \u00bb.",
+    "memberships": [
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "start": "1978-01-01",
+            "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Dominique Tian\n\n## Biographie\n\n### Compte \u00e0 l'\u00e9tranger non d\u00e9clar\u00e9\n\nLe 17 avril 2015, la presse fait \u00e9tat d'une irr\u00e9gularit\u00e9 sur la d\u00e9claration de patrimoine du d\u00e9put\u00e9 : il poss\u00e9dait en effet un compte en Suisse, aliment\u00e9 d'au moins un million et demi d'euros comme il le reconna\u00eet lui-m\u00eame, ainsi qu'un h\u00f4tel en Belgique. La Haute Autorit\u00e9 pour la transparence de la vie publique transmet le dossier au parquet de Paris alors qu'il doit \u00eatre jug\u00e9 pour \u00ab blanchiment de fraude fiscale \u00bb.\nEn janvier 2018, la cour le condamne pour blanchiment de fraude fiscale \u00e0 un an de prison avec sursis, 1,45 million d'euros d'amende et trois ans d'in\u00e9ligibilit\u00e9, mais il fait appel. Personne dans la majorit\u00e9 LR marseillaise ni dans l'opposition ne demande sa d\u00e9mission et il reste en poste.\nEn appel, en octobre 2019, sa peine est port\u00e9e \u00e0 18 mois de prison avec sursis, cinq ans d'in\u00e9ligibilit\u00e9 et 900 000 \u20ac d'amende. Un pourvoi en cassation lui permet de conserver son mandat, mais il ne se repr\u00e9sente pas en 2020. Son pourvoi est rejet\u00e9 le 21 octobre 2020 et sa condamnation devient d\u00e9finitive.",
+    "affaires": [
+        {
+            "date_condamnation": "2020-10-21",
+            "infraction": "blanchiment de fraude fiscale",
+            "titre": "Compte \u00e0 l'\u00e9tranger non d\u00e9clar\u00e9",
+            "description": "Possession d'un compte en Suisse aliment\u00e9 d'au moins 1,5 million d'euros et d'un h\u00f4tel en Belgique, non d\u00e9clar\u00e9s, entra\u00eenant une condamnation pour blanchiment de fraude fiscale.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 18,
+            "amende_total": 900000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Pourvoi en cassation rejet\u00e9, condamnation d\u00e9finitive",
+            "etat_recours": "definitif",
+            "party_label": "Les R\u00e9publicains",
+            "party_sure": true
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "id": "Q30334210",
+    "name": "Mustapha Laabid",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Photo_Mustapha_Laabid_Portrait_%28cropped%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Mustapha_Laabid",
+    "description": "Mustapha Laabid, n\u00e9 le 29 mars 1969 \u00e0 Rennes (France), est un homme politique fran\u00e7ais.\nD'abord membre du Parti socialiste, il est \u00e9lu d\u00e9put\u00e9 sous l'\u00e9tiquette de La R\u00e9publique en marche (LREM) dans la premi\u00e8re circonscription d'Ille-et-Vilaine lors des \u00e9lections l\u00e9gislatives de 2017. En 2021, il d\u00e9missionne apr\u00e8s avoir \u00e9t\u00e9 condamn\u00e9 en appel \u00e0 trois ans d'in\u00e9ligibilit\u00e9 et \u00e0 huit mois de prison avec sursis pour abus de confiance.",
+    "memberships": [
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "start": "2016-04-06",
+            "end": null
+        },
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "start": "1969-05-04",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Mustapha Laabid\n\n## Affaires judiciaires\n\nLe 1er f\u00e9vrier 2019, le parquet de Rennes annonce poursuivre Mustapha Laabid pour abus de confiance en raison de d\u00e9tournements de fonds constat\u00e9s au cours des trois derni\u00e8res ann\u00e9es non prescrites. Il est accus\u00e9 d'avoir d\u00e9tourn\u00e9 \u00e0 des fins personnelles 22 000 euros de l'association Collectif Interm\u00e8de, qu'il pr\u00e9sidait ; sur cette somme, plus de 15 000 euros auraient \u00e9t\u00e9 d\u00e9bours\u00e9s pour des frais de bouche, des r\u00e9servations d'h\u00f4tel, des achats personnels et des frais de t\u00e9l\u00e9phonie.\nLe 4 novembre 2020, il est condamn\u00e9 en appel \u00e0 trois ans d'in\u00e9ligibilit\u00e9 et \u00e0 huit mois de prison avec sursis et 10 000 euros d'amende.\nLe 16 juin 2021, la cour de cassation rejette le pourvoi de Laabid et le condamne d\u00e9finitivement pour abus de confiance.\nAuparavant membre du groupe LREM, il s'y apparente le 9 juillet 2021. Le 21 juillet 2021, le garde des Sceaux, ministre de la Justice \u00c9ric Dupond-Moretti a demand\u00e9 au Conseil constitutionnel de prononcer la d\u00e9ch\u00e9ance de son mandat mais il d\u00e9missionne avant la prise de d\u00e9cision.",
+    "affaires": [
+        {
+            "date_condamnation": "2021-06-16",
+            "infraction": "Abus de confiance",
+            "titre": "Affaire Collectif Interm\u00e8de",
+            "description": "D\u00e9tournement de 22 000 euros de l'association Collectif Interm\u00e8de \u00e0 des fins personnelles (frais de bouche, h\u00f4tels, achats personnels, t\u00e9l\u00e9phonie).",
+            "prison_total_months": 8,
+            "prison_sursis_months": 8,
+            "amende_total": 10000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "D\u00e9ch\u00e9ance de mandat (d\u00e9mission avant d\u00e9cision)",
+            "etat_recours": "definitif",
+            "party_label": "Parti socialiste",
+            "party_sure": false
+        }
+    ]
+}

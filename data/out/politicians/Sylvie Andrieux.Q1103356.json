@@ -1,0 +1,35 @@
+{
+    "id": "Q1103356",
+    "name": "Sylvie Andrieux",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Sylvie_Andrieux",
+    "description": "Sylvie Andrieux ou Sylvie Andrieux-Bacquet, n\u00e9e le 15 d\u00e9cembre 1961 \u00e0 Marseille (Bouches-du-Rh\u00f4ne), est une femme politique fran\u00e7aise.\nMembre du Parti socialiste, elle est d\u00e9put\u00e9e de 1997 \u00e0 2016, \u00e9lue dans la 7e puis dans la 3e circonscription des Bouches-du-Rh\u00f4ne, \u00e0 Marseille. Elle est exclue du groupe parlementaire socialiste en 2013, \u00e0 la suite d'une condamnation judiciaire pour d\u00e9tournement de fonds publics, et d\u00e9missionne en 2016 alors que le Conseil constitutionnel allait statuer sur la d\u00e9ch\u00e9ance de son mandat apr\u00e8s sa condamnation judiciaire.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "start": "1969-05-04",
+            "end": "2013-12-31"
+        }
+    ],
+    "wiki_sections": "\n# Sylvie Andrieux\n\n## Biographie\n\n### Parcours politique\n\nRevendiquant son appartenance au courant fabiusien, elle obtient son premier mandat de conseiller r\u00e9gional \u00e0 trente et un ans (1992).\nElle quitte son emploi \u00e0 la SOCOMA en 1997 (mais y conserve des parts) apr\u00e8s avoir \u00e9t\u00e9 \u00e9lue pour la premi\u00e8re fois d\u00e9put\u00e9e de la 7e circonscription des Bouches-du-Rh\u00f4ne (quartiers nord populaires de la ville de Marseille), \u00e0 trente-six ans, face \u00e0 un d\u00e9put\u00e9 de droite qui se repr\u00e9sentait. Elle y est r\u00e9\u00e9lue en 2002 et en 2007.\nLe 17 juin 2012, elle est \u00e9lue de justesse d\u00e9put\u00e9e de la 3e circonscription des Bouches-du-Rh\u00f4ne face au candidat du Front national. L'ann\u00e9e suivante, apr\u00e8s sa condamnation pour d\u00e9tournements de fonds publics, elle est exclue du groupe socialiste, et si\u00e8ge alors chez les d\u00e9put\u00e9s non inscrits de l'Assembl\u00e9e nationale. En d\u00e9cembre 2016, soumise \u00e0 une proc\u00e9dure de d\u00e9ch\u00e9ance devant le Conseil constitutionnel du fait de sa condamnation d\u00e9finitive, elle d\u00e9missionne de son mandat de d\u00e9put\u00e9.\n### Condamnation pour d\u00e9tournement de fonds publics\n\n#### Am\u00e9nagement de la peine\n\nSa peine de un an d'emprisonnement ferme a \u00e9t\u00e9 am\u00e9nag\u00e9e ab initio (lors du prononc\u00e9 m\u00eame de la condamnation) par la Cour d'appel. Cette derni\u00e8re a ainsi accord\u00e9 \u00e0 la condamn\u00e9e le b\u00e9n\u00e9fice d'un placement sous surveillance \u00e9lectronique (PSE), plus connu sous le nom de \u00ab bracelet \u00e9lectronique \u00bb. Elle est la premi\u00e8re femme politique fran\u00e7aise \u00e0 porter un bracelet \u00e9lectronique.\n#### Affaire de la villa Mari Jo\n\nL'affaire administrative de la villa de Sylvie Andrieux pose une probl\u00e9matique singuli\u00e8re pour le dispositif de surveillance \u00e9lectronique. En l'esp\u00e8ce, l'ancienne \u00e9lue poss\u00e8de un ancien cabanon (en r\u00e9alit\u00e9 devenu une villa de bord de mer) situ\u00e9 \u00e0 Marseille. La villa Mari Jo de l'ancienne \u00e9lue est une habitation suppos\u00e9e ill\u00e9gale, car elle empi\u00e8te sur le domaine public maritime (DPM). La condamn\u00e9e, qui est administrativement \u00ab sans titre ni droit \u00bb de propri\u00e9t\u00e9 devrait donc \u00eatre surveill\u00e9e \u00e9lectroniquement dans une habitation ill\u00e9gale, cens\u00e9e \u00eatre d\u00e9truite. Des articles de presse publi\u00e9s les 6 et 7 d\u00e9cembre 2016 ne manquent pas  d'en faire \u00e9tat.",
+    "affaires": [
+        {
+            "date_condamnation": "2013-06-28",
+            "infraction": "d\u00e9tournement de fonds publics",
+            "titre": "Affaire de d\u00e9tournement de fonds publics",
+            "description": "Condamnation pour d\u00e9tournement de fonds publics li\u00e9e \u00e0 l'utilisation de fonds publics pour des d\u00e9penses personnelles.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 5,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "placement sous surveillance \u00e9lectronique (bracelet \u00e9lectronique)",
+            "etat_recours": "definitif",
+            "party_label": "Parti socialiste",
+            "party_sure": true
+        }
+    ]
+}
