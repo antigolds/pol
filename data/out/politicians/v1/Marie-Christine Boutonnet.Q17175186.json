@@ -1,0 +1,35 @@
+{
+    "id": "Q17175186",
+    "name": "Marie-Christine Boutonnet",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Marie-Christine_Boutonnet",
+    "description": "Marie-Christine Boutonnet , n\u00e9e le 10 f\u00e9vrier 1949 \u00e0 Albi dans le d\u00e9partement du Tarn, est une femme politique fran\u00e7aise. Membre du Front national (FN), elle est d\u00e9put\u00e9e europ\u00e9enne de 2014 \u00e0 2019.",
+    "memberships": [
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "start": "1972-01-01",
+            "end": "2018-12-31"
+        }
+    ],
+    "wiki_sections": "\n# Marie-Christine Boutonnet\n\n## Biographie\n\n### Parcours politique\n\n#### Affaire des assistants parlementaires du FN\n\nDans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en, son assistant parlementaire Charles Hourcade est mis en examen en mars 2017. \u00c0 la suite de son refus de r\u00e9pondre aux convocations des juges d'instruction, ces derniers demandent la lev\u00e9e de l'immunit\u00e9 parlementaire de Marine Le Pen et de Marie-Christine Boutonnet en avril 2017. Le 20 juin 2017, Marie-Christine Boutonnet est \u00e0 son tour mise en examen pour abus de confiance concernant l'emploi comme assistant parlementaire de Charles Hourcade. Le 31 mars 2025, elle est condamn\u00e9e \u00e0 dix-huit mois de prison avec sursis et trois ans d\u2019in\u00e9ligibilit\u00e9 avec sursis.",
+    "affaires": [
+        {
+            "date_condamnation": "2025-03-31",
+            "infraction": "Abus de confiance",
+            "titre": "Affaire des assistants parlementaires du FN",
+            "description": "Condamnation pour abus de confiance concernant l'emploi comme assistant parlementaire de Charles Hourcade.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 18,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 36,
+            "autre_peine": "",
+            "etat_recours": "appel",
+            "party_label": "Rassemblement national",
+            "party_sure": true
+        }
+    ]
+}

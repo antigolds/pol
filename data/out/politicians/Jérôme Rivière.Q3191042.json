@@ -8,53 +8,60 @@
         {
             "party_id": "Q109932430",
             "party_label": "Reconqu\u00eate",
+            "party": null,
             "start": "2022-01-01",
             "end": "2023-12-31"
         },
         {
             "party_id": "Q205150",
             "party_label": "Rassemblement national",
+            "party": null,
             "start": "1972-01-01",
             "end": "2022-12-31"
         },
         {
             "party_id": "Q827415",
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
             "start": "1978-01-01",
             "end": "2007-01-01"
         },
         {
             "party_id": "Q870654",
             "party_label": "Mouvement pour la France",
+            "party": null,
             "start": "1994-11-20",
             "end": "2018-06-28"
         },
         {
             "party_id": "Q686372",
             "party_label": "D\u00e9mocratie lib\u00e9rale",
+            "party": null,
             "start": "1997-06-24",
             "end": "2002-11-17"
         },
         {
             "party_id": "Q3366676",
             "party_label": "Parti r\u00e9publicain",
+            "party": null,
             "start": "1977-05-20",
             "end": "1997-06-24"
         },
         {
             "party_id": "Q20012759",
             "party_label": "Les R\u00e9publicains",
+            "party": null,
             "start": "1976-12-05",
             "end": "2007-12-31"
         }
     ],
-    "wiki_sections": "\n# J\u00e9r\u00f4me Rivi\u00e8re\n\n## Parcours politique\n\n### D\u00e9part de l\u2019UMP\n\nLors de la campagne pr\u00e9sidentielle de 2007, il soutient Philippe de Villiers, ce qui est analys\u00e9 comme une cause de son exclusion de l'UMP.\nEn parall\u00e8le, pour les \u00e9lections l\u00e9gislatives de juin 2007, il n'obtient pas l'investiture de l'UMP, qui choisit \u00c9ric Ciotti.[r\u00e9f. n\u00e9cessaire] J\u00e9r\u00f4me Rivi\u00e8re annonce toutefois qu'il se repr\u00e9sentera dans la premi\u00e8re circonscription des Alpes-Maritimes, m\u00eame sans l'investiture UMP, sous l'\u00e9tiquette \u00ab d\u00e9put\u00e9 UMP sortant et candidat de la majorit\u00e9 pr\u00e9sidentielle \u00bb[source insuffisante]. Le 10 juin 2007, il obtient environ 10 % des suffrages exprim\u00e9s, est exclu du second tour et appelle \u00e0 voter pour \u00c9ric Ciotti.[r\u00e9f. n\u00e9cessaire]. Le maintien de sa candidature est une autre cause annonc\u00e9 comme \u00e0 l'origine de son exclusion de l'UMP.\nIl adh\u00e8re ensuite au Mouvement pour la France de Philippe de Villiers, et devient directeur de campagne pour les \u00e9lections europ\u00e9ennes de juin 2009 du mouvement associ\u00e9 Libertas, tout en \u00e9tant t\u00eate de liste dans la circonscription d'\u00cele-de-France.\n## Affaire de fraude fiscale\n\nEn septembre 2025, il est condamn\u00e9 \u00e0 trois ans de prison avec sursis, \u00e0 90 000 euros d\u2019amende et \u00e0 cinq ans d'in\u00e9ligibilit\u00e9 pour \u00ab fraude fiscale aggrav\u00e9e et blanchiment de fraude fiscale aggrav\u00e9e \u00bb par l\u2019interm\u00e9diaire de soci\u00e9t\u00e9s-\u00e9crans domicili\u00e9es \u00e0 Hong Kong, pour un pr\u00e9judice total pour les finances publiques de pr\u00e8s de 400 000 \u20ac.",
+    "wiki_sections": "\n### D\u00e9part de l\u2019UMP\n\nLors de la campagne pr\u00e9sidentielle de 2007, il soutient Philippe de Villiers, ce qui est analys\u00e9 comme une cause de son exclusion de l'UMP.\nEn parall\u00e8le, pour les \u00e9lections l\u00e9gislatives de juin 2007, il n'obtient pas l'investiture de l'UMP, qui choisit \u00c9ric Ciotti.[r\u00e9f. n\u00e9cessaire] J\u00e9r\u00f4me Rivi\u00e8re annonce toutefois qu'il se repr\u00e9sentera dans la premi\u00e8re circonscription des Alpes-Maritimes, m\u00eame sans l'investiture UMP, sous l'\u00e9tiquette \u00ab d\u00e9put\u00e9 UMP sortant et candidat de la majorit\u00e9 pr\u00e9sidentielle \u00bb[source insuffisante]. Le 10 juin 2007, il obtient environ 10 % des suffrages exprim\u00e9s, est exclu du second tour et appelle \u00e0 voter pour \u00c9ric Ciotti.[r\u00e9f. n\u00e9cessaire]. Le maintien de sa candidature est une autre cause annonc\u00e9 comme \u00e0 l'origine de son exclusion de l'UMP.\nIl adh\u00e8re ensuite au Mouvement pour la France de Philippe de Villiers, et devient directeur de campagne pour les \u00e9lections europ\u00e9ennes de juin 2009 du mouvement associ\u00e9 Libertas, tout en \u00e9tant t\u00eate de liste dans la circonscription d'\u00cele-de-France.\n## Affaire de fraude fiscale\n\nEn septembre 2025, il est condamn\u00e9 \u00e0 trois ans de prison avec sursis, \u00e0 90 000 euros d\u2019amende et \u00e0 cinq ans d'in\u00e9ligibilit\u00e9 pour \u00ab fraude fiscale aggrav\u00e9e et blanchiment de fraude fiscale aggrav\u00e9e \u00bb par l\u2019interm\u00e9diaire de soci\u00e9t\u00e9s-\u00e9crans domicili\u00e9es \u00e0 Hong Kong, pour un pr\u00e9judice total pour les finances publiques de pr\u00e8s de 400 000 \u20ac.",
     "affaires": [
         {
             "date_condamnation": "2025-09-01",
             "infraction": "fraude fiscale aggrav\u00e9e et blanchiment de fraude fiscale aggrav\u00e9e",
             "titre": "Affaire de fraude fiscale",
-            "description": "Condamnation pour fraude fiscale via des soci\u00e9t\u00e9s-\u00e9crans \u00e0 Hong Kong, pr\u00e9judice de pr\u00e8s de 400 000 \u20ac aux finances publiques.",
+            "description": "Condamnation pour fraude fiscale aggrav\u00e9e et blanchiment via des soci\u00e9t\u00e9s-\u00e9crans \u00e0 Hong Kong, pr\u00e9judice de 400 000 \u20ac aux finances publiques.",
             "prison_total_months": 36,
             "prison_sursis_months": 36,
             "amende_total": 90000,
@@ -62,10 +69,16 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 60,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "interdiction d'exercer une fonction publique",
-            "etat_recours": "appel",
+            "autre_peine": "interdiction d'exercer une fonction publique ou un mandat \u00e9lectif",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q109932430",
             "party_label": "Reconqu\u00eate",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Fraude fiscale"
+            ]
         }
     ]
 }

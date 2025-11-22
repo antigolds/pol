@@ -8,28 +8,35 @@
         {
             "party_id": "Q20012759",
             "party_label": "Les R\u00e9publicains",
+            "party": null,
             "start": "1976-12-05",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Th\u00e9r\u00e8se Aillaud\n\n## Biographie\n\nChef de cabinet du sous-pr\u00e9fet d'Arles, elle a notamment eu la responsabilit\u00e9 de l'accueil des communaut\u00e9s Harkies au lendemain de la guerre d'Alg\u00e9rie. Elle d\u00e9missionne de la fonction publique pour se pr\u00e9senter aux \u00e9lections municipales de 1983 \u00e0 Tarascon. Elle est contrainte d'abandonner ses fonctions en 2002 apr\u00e8s une condamnation pour d\u00e9tournements de fonds publics.\n## Condamnation\n\nEn 2002, malgr\u00e9 un pourvoi en cassation, Th\u00e9r\u00e8se Aillaud est condamn\u00e9e \u00e0 18 mois de prison avec sursis et cinq ans d'in\u00e9ligibilit\u00e9 pour d\u00e9tournement de fonds publics (pour un montant de 454 000 francs, soit environ 70 000 euros).",
+    "wiki_sections": "\n## Biographie\n\nChef de cabinet du sous-pr\u00e9fet d'Arles, elle a notamment eu la responsabilit\u00e9 de l'accueil des communaut\u00e9s Harkies au lendemain de la guerre d'Alg\u00e9rie. Elle d\u00e9missionne de la fonction publique pour se pr\u00e9senter aux \u00e9lections municipales de 1983 \u00e0 Tarascon. Elle est contrainte d'abandonner ses fonctions en 2002 apr\u00e8s une condamnation pour d\u00e9tournements de fonds publics.\n## Condamnation\n\nEn 2002, malgr\u00e9 un pourvoi en cassation, Th\u00e9r\u00e8se Aillaud est condamn\u00e9e \u00e0 18 mois de prison avec sursis et cinq ans d'in\u00e9ligibilit\u00e9 pour d\u00e9tournement de fonds publics (pour un montant de 454 000 francs, soit environ 70 000 euros).",
     "affaires": [
         {
             "date_condamnation": "2002-01-01",
-            "infraction": "d\u00e9tournement de fonds publics",
-            "titre": "Affaire des d\u00e9tournements de fonds publics \u00e0 Tarascon",
-            "description": "Condamnation pour d\u00e9tournement de fonds publics d'un montant de 454 000 francs (environ 70 000 euros) lors de son mandat municipal \u00e0 Tarascon.",
+            "infraction": "D\u00e9tournement de fonds publics",
+            "titre": "Affaire de d\u00e9tournement de fonds publics",
+            "description": "Condamnation pour d\u00e9tournement de fonds publics d'un montant de 454 000 francs (environ 70 000 euros).",
             "prison_total_months": 18,
             "prison_sursis_months": 18,
-            "amende_total": 70000,
+            "amende_total": 0,
             "amende_sursis": 0,
             "amende_devise": "euro",
             "ineligibilite_total_months": 60,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "null",
+            "autre_peine": "Aucune autre peine mentionn\u00e9e",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
             "party_label": "Les R\u00e9publicains",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ]
         }
     ]
 }

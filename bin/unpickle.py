@@ -9,6 +9,7 @@ for filename in sys.argv[1:]:
         obj = load(f)
 
         try:
-            json.dump(obj, sys.stdout, indent=2, sort_keys=True)
+            print(obj)
+            #json.dump(obj, sys.stdout, indent=2, sort_keys=True)
         except:
             print(obj)

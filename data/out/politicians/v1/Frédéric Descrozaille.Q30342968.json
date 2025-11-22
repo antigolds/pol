@@ -1,0 +1,35 @@
+{
+    "id": "Q30342968",
+    "name": "Fr\u00e9d\u00e9ric Descrozaille",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Fr%C3%A9d%C3%A9ric_Descrozaille_%28photographie_officielle%29.jpg/500px-Fr%C3%A9d%C3%A9ric_Descrozaille_%28photographie_officielle%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Descrozaille",
+    "description": "Fr\u00e9d\u00e9ric Descrozaille, n\u00e9 le 16 avril 1967 \u00e0 Neuilly-sur-Seine, est un homme politique fran\u00e7ais. Il est membre de La R\u00e9publique en marche et d\u00e9put\u00e9 entre 2017 et 2024 de la premi\u00e8re circonscription du Val-de-Marne.\nLe 11 juillet 2025 le Conseil constitutionnel le d\u00e9clare in\u00e9ligible jusqu'au 11 juillet 2028 pour n'avoir pas publi\u00e9 ses comptes de campagne.",
+    "memberships": [
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "start": "2016-04-06",
+            "end": null
+        },
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "start": "2002-01-01",
+            "end": "2003-12-31"
+        },
+        {
+            "party_id": "Q587370",
+            "party_label": "Mouvement d\u00e9mocrate",
+            "start": "2007-01-01",
+            "end": "2013-12-31"
+        },
+        {
+            "party_id": "Q104212739",
+            "party_label": "Les Nouveaux D\u00e9mocrates",
+            "start": "2013-01-01",
+            "end": "2016-12-31"
+        }
+    ],
+    "wiki_sections": "",
+    "affaires": []
+}

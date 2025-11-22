@@ -8,23 +8,32 @@
         {
             "party_id": "Q3366676",
             "party_label": "Parti r\u00e9publicain",
+            "party": null,
             "start": "1977-05-20",
             "end": "1997-06-24"
         },
         {
             "party_id": "Q827415",
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
             "start": "1978-01-01",
             "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q45149423",
+            "party_label": "Mouvement radical",
+            "party": null,
+            "start": "1972-01-01",
+            "end": null
         }
     ],
-    "wiki_sections": "\n# Michel Mouillot\n\n## Condamnations\n\nMichel Mouillot est condamn\u00e9 le 4 f\u00e9vrier 2005 par le tribunal correctionnel de Nice \u00e0 six ans d'emprisonnement ferme pour \u00ab corruption, prise ill\u00e9gale d'int\u00e9r\u00eats, abus de biens sociaux, faux et usage de faux, et emplois fictifs \u00bb.\nIl avait r\u00e9clam\u00e9 d'importantes sommes d'argent \u00e0 des casinos cannois en \u00e9change de l'autorisation d'installer des machines \u00e0 sous.\nLe 4 f\u00e9vrier 2005, le tribunal correctionnel de Nice le condamne  \u00e0 six ans de prison ferme, 100 000 euros d\u2019amende et cinq ans de privations de droit civils et civiques, peine confondue avec celle inflig\u00e9e dans le dossier d\u2019urbanisme du Gonnet de la Reine de quatre ans d'emprisonnement ferme auxquels l'ex-maire avait \u00e9t\u00e9 condamn\u00e9 par la cour d'appel d'Aix-en-Provence. Michel Mouillot avait obtenu un non-lieu dans une autre affaire immobili\u00e8re, li\u00e9e \u00e0 l\u2019am\u00e9nagement du Palm-Beach et d\u2019autres enqu\u00eates lanc\u00e9es en 1996 n\u2019ont jamais abouti. Il est lib\u00e9r\u00e9 apr\u00e8s 48 mois de d\u00e9tention, p\u00e9riode de d\u00e9tention la plus longue pour un homme politique de la Cinqui\u00e8me R\u00e9publique.\nAuparavant, Michel Mouillot avait d\u00e9j\u00e0 \u00e9t\u00e9 condamn\u00e9 dans le cadre des d\u00e9m\u00eal\u00e9s judiciaires impliquant l'homme d'affaires Pierre Botton, gendre du maire RPR de Lyon Michel Noir.",
+    "wiki_sections": "\n## Condamnations\n\nMichel Mouillot est condamn\u00e9 le 4 f\u00e9vrier 2005 par le tribunal correctionnel de Nice \u00e0 six ans d'emprisonnement ferme pour \u00ab corruption, prise ill\u00e9gale d'int\u00e9r\u00eats, abus de biens sociaux, faux et usage de faux, et emplois fictifs \u00bb.\nIl avait r\u00e9clam\u00e9 d'importantes sommes d'argent \u00e0 des casinos cannois en \u00e9change de l'autorisation d'installer des machines \u00e0 sous.\nLe 4 f\u00e9vrier 2005, le tribunal correctionnel de Nice le condamne  \u00e0 six ans de prison ferme, 100 000 euros d\u2019amende et cinq ans de privations de droit civils et civiques, peine confondue avec celle inflig\u00e9e dans le dossier d\u2019urbanisme du Gonnet de la Reine de quatre ans d'emprisonnement ferme auxquels l'ex-maire avait \u00e9t\u00e9 condamn\u00e9 par la cour d'appel d'Aix-en-Provence. Michel Mouillot avait obtenu un non-lieu dans une autre affaire immobili\u00e8re, li\u00e9e \u00e0 l\u2019am\u00e9nagement du Palm-Beach et d\u2019autres enqu\u00eates lanc\u00e9es en 1996 n\u2019ont jamais abouti. Il est lib\u00e9r\u00e9 apr\u00e8s 48 mois de d\u00e9tention, p\u00e9riode de d\u00e9tention la plus longue pour un homme politique de la Cinqui\u00e8me R\u00e9publique.\nAuparavant, Michel Mouillot avait d\u00e9j\u00e0 \u00e9t\u00e9 condamn\u00e9 dans le cadre des d\u00e9m\u00eal\u00e9s judiciaires impliquant l'homme d'affaires Pierre Botton, gendre du maire RPR de Lyon Michel Noir.",
     "affaires": [
         {
             "date_condamnation": "2005-02-04",
-            "infraction": "corruption, prise ill\u00e9gale d'int\u00e9r\u00eats, abus de biens sociaux, faux et usage de faux, emplois fictifs",
-            "titre": "Affaire des machines \u00e0 sous \u00e0 Cannes",
-            "description": "Michel Mouillot a r\u00e9clam\u00e9 des sommes d'argent \u00e0 des casinos cannois en \u00e9change de l'autorisation d'installer des machines \u00e0 sous.",
+            "infraction": "Corruption, prise ill\u00e9gale d'int\u00e9r\u00eats, abus de biens sociaux, faux et usage de faux, emplois fictifs",
+            "titre": "Affaire des casinos cannois et urbanisme du Gonnet de la Reine",
+            "description": "Condamnation pour corruption li\u00e9e \u00e0 l'autorisation d'installation de machines \u00e0 sous dans des casinos cannois, combin\u00e9e \u00e0 une peine ant\u00e9rieure pour urbanisme.",
             "prison_total_months": 72,
             "prison_sursis_months": 0,
             "amende_total": 100000,
@@ -32,27 +41,20 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 60,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "privation de droits civils et civiques",
+            "autre_peine": "Privations de droits civils et civiques",
             "etat_recours": "definitif",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party_sure": true
-        },
-        {
-            "date_condamnation": "2005-02-04",
-            "infraction": "dossier d\u2019urbanisme du Gonnet de la Reine",
-            "titre": "Affaire du Gonnet de la Reine",
-            "description": "Condamnation par la cour d'appel d'Aix-en-Provence pour des faits li\u00e9s \u00e0 l'urbanisme.",
-            "prison_total_months": 48,
-            "prison_sursis_months": 0,
-            "amende_total": 0,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 0,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "peine confondue avec celle de l'affaire des machines \u00e0 sous",
-            "etat_recours": "definitif",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party_sure": true
+            "author": null,
+            "party_id": "Q45149423",
+            "party_label": "Mouvement radical",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "Faux et usage de faux",
+                "Emploi fictif",
+                "Corruption",
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Abus de bien sociaux"
+            ]
         }
     ]
 }

@@ -8,17 +8,18 @@
         {
             "party_id": "Q20012759",
             "party_label": "Les R\u00e9publicains",
+            "party": null,
             "start": "1976-12-05",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Alain Marsaud\n\n## Condamnations\n\nLe 18 d\u00e9cembre 2018, dans le cadre d'une proc\u00e9dure de comparution avec reconnaissance pr\u00e9alable de culpabilit\u00e9, il est condamn\u00e9 \u00e0 un an de prison avec sursis, 300 000 \u20ac d'amende et trois ans d'in\u00e9ligibilit\u00e9, pour avoir r\u00e9mun\u00e9r\u00e9 sa fille pour un emploi fictif de collaboratrice parlementaire.\nLe 3 mai 2020, par deux d\u00e9crets dat\u00e9s du 30 avril 2020, l'un relatif \u00e0 la discipline des membres de la L\u00e9gion d'honneur, et l'autre relatif \u00e0 la discipline des membres de l'ordre du M\u00e9rite, il est sanctionn\u00e9 d'une suspension de dix ans de l'exercice des droits et pr\u00e9rogatives attach\u00e9s \u00e0 ces deux d\u00e9corations.",
+    "wiki_sections": "\n## Condamnations\n\nLe 18 d\u00e9cembre 2018, dans le cadre d'une proc\u00e9dure de comparution avec reconnaissance pr\u00e9alable de culpabilit\u00e9, il est condamn\u00e9 \u00e0 un an de prison avec sursis, 300 000 \u20ac d'amende et trois ans d'in\u00e9ligibilit\u00e9, pour avoir r\u00e9mun\u00e9r\u00e9 sa fille pour un emploi fictif de collaboratrice parlementaire.\nLe 3 mai 2020, par deux d\u00e9crets dat\u00e9s du 30 avril 2020, l'un relatif \u00e0 la discipline des membres de la L\u00e9gion d'honneur, et l'autre relatif \u00e0 la discipline des membres de l'ordre du M\u00e9rite, il est sanctionn\u00e9 d'une suspension de dix ans de l'exercice des droits et pr\u00e9rogatives attach\u00e9s \u00e0 ces deux d\u00e9corations.",
     "affaires": [
         {
             "date_condamnation": "2018-12-18",
-            "infraction": "emploi fictif de collaboratrice parlementaire",
+            "infraction": "Emploi fictif",
             "titre": "Affaire de l'emploi fictif de sa fille",
-            "description": "Condamnation pour r\u00e9mun\u00e9ration d'une fille pour un emploi fictif de collaboratrice parlementaire.",
+            "description": "Condamn\u00e9 pour avoir r\u00e9mun\u00e9r\u00e9 sa fille pour un emploi fictif de collaboratrice parlementaire.",
             "prison_total_months": 12,
             "prison_sursis_months": 12,
             "amende_total": 300000,
@@ -28,8 +29,14 @@
             "ineligibilite_sursis_months": 0,
             "autre_peine": "Suspension de dix ans de l'exercice des droits et pr\u00e9rogatives attach\u00e9s \u00e0 la L\u00e9gion d'honneur et \u00e0 l'ordre du M\u00e9rite (d\u00e9crets du 30 avril 2020)",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
             "party_label": "Les R\u00e9publicains",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Emploi fictif"
+            ]
         }
     ]
 }

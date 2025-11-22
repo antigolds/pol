@@ -1,3 +1,6 @@
 /.env
+data/out/politicians/v*
 data/cache/*
-/tmp/NOTES.md
+/tmp/*
+tokenstore.json
+

@@ -1,12 +1,9 @@
 import re
 import calendar
 from datetime import date
-from unidecode import unidecode
 
-# --- utilitaires généraux ----------------------------------------------
+from base_utils import strip_accents
 
-def strip_accents(s):
-    return unidecode(s)
 
 def norm(s):
     # normalise les tirets
@@ -114,7 +111,7 @@ def parse_relative(expr):
 def parse_parenthesis(content):
     c = content.strip()
 
-    for parser in (parse_range, parse_month_year, parse_relative, parse_simple_year):
+    for parser in (parse_range, parse_relative, parse_month_year, parse_simple_year):
         r = parser(c)
         if r:
             return r

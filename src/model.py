@@ -88,10 +88,7 @@ class Affaire(BaseModel):
     ineligibilite_sursis_months: int = Field(description="Inélégibilité totale, sursis uniquement, en mois", default=0)
     autre_peine: str = Field(description="Autre type de peine", default=None)
     etat_recours : EtatRecours = Field(description="Eventuel recours en cours", default=None)
-    author:Optional["Politician"] = None
-    party_id : str = None
-    party_label : str = None
-    party_sure: bool = False
+
 
     def format_prison(self):
         return format_time_sursis(self.prison_total_months, self.prison_sursis_months)
@@ -116,6 +113,16 @@ class Affaire(BaseModel):
         fsur = str(self.amende_sursis) + devise
 
         return f"{ftot} (dont {fsur} avec sursis)"
+
+class EnrichedAffaire(Affaire) :
+    """Affaire after post process"""
+
+    author:Optional["Politician"] = None
+    party_id: Optional[str] = None
+    party_label: Optional[str] = None
+    party : Optional["Party"] = None
+    party_sure: Optional[bool] = False
+    norm_infractions : List[str] = field(default_factory=list)
 
 
 class Affaires(BaseModel):
@@ -155,6 +162,7 @@ class Party:
     end: Optional[datetime] = field(metadata=dt_config)
     logo: Optional[str]=None
     wikipedia : List[str] = field(default_factory=list)
+    positions: List[str] = field(default_factory=list)
     other_ids: list[str] = field(default_factory=list)
 
 
@@ -166,8 +174,13 @@ class Party:
         all_wiki = self.wikipedia + prev_party.wikipedia
         self.wikipedia =list(set(all_wiki))
 
+        all_positions = self.positions + prev_party.positions
+        self.positions = list(set(all_positions))
+
         self.end = max_date(self.end, prev_party.end)
         self.start = min(self.start, prev_party.start)
+
+        #self.shortname = prev_party.shortname + " / " + self.shortname
 
         self.other_ids.append(prev_party.id)
 
@@ -178,6 +191,7 @@ class Party:
 class PartyMemberShip:
     party_id:str = None
     party_label:str = None
+    party: Party = None
     start:date = None
     end:date = None
 
@@ -199,10 +213,16 @@ class Politician:
     description : Optional[str] = None
     memberships: List[PartyMemberShip] = field(default_factory=list)
     wiki_sections : str = None
-    affaires : List[Affaire] = field(default_factory=list)
+    affaires : List[EnrichedAffaire] = field(default_factory=list)
 
     @staticmethod
     def parse_dict(data):
+
+        affaires = list(EnrichedAffaire.model_validate(item) for item in data["affaires"])
+
+        # sort by date
+        affaires  = sorted(affaires, key=lambda affaire: affaire.date_condamnation)
+
         return Politician(
             id=data["id"],
             name=data["name"],
@@ -211,7 +231,7 @@ class Politician:
             description=data["description"],
             memberships=list(PartyMemberShip(**item) for item in data["memberships"]),
             wiki_sections=data["wiki_sections"],
-            affaires=list(Affaire.model_validate(item) for item in data["affaires"]))
+            affaires=affaires)
 
 
     def short_description(self, nb_sentences= 3):
@@ -259,45 +279,54 @@ def load_politicians() -> Dict[str, Politician]:
         polit = load_politician(filename)
 
         # Remove affaires without sanctions
-        polit.affaires = list(affaire for affaire in polit.affaires if has_sanction(affaire))
+        affaires = list(affaire for affaire in polit.affaires if has_sanction(affaire))
+
+        # Sort by date
+        polit.affaires = sorted(affaires, key=lambda affaire: affaire.date_condamnation, reverse=True)
+
 
         # Skip politicians without remaining affaires
         if len(polit.affaires) == 0:
             info(f"Empty affaires for {polit.name}. Skipping")
             continue
 
-        res[polit.name] = polit
+        res[polit.id] = polit
 
     return res
 
 
-def load_condamn_as_df():
+def load_affaires(min_year=1958) -> list[EnrichedAffaire]:
+    res = list(affaire for polit in load_politicians().values() for affaire in polit.affaires)
+    if min_year :
+        res = list(affaire for affaire in res if affaire.date_condamnation.year >= min_year)
+    return res
 
+
+def load_affaires_as_df(min_year=1958):
+
+    affaires = load_affaires(min_year=min_year)
     res = []
-    data = load_politicians()
 
-    for polit in data.values():
+    for affaire in affaires :
 
-        for affaire in polit.affaires :
+        item = dict()
+        res.append(item)
 
-            item = dict()
-            res.append(item)
+        item["politician"] = affaire.author.name
+        item["affaire"] = affaire.titre
+        item["annee"] = affaire.date_condamnation.year
+        item["prison_total"] = affaire.prison_total_months
+        item["prison_sursis"] = affaire.prison_sursis_months
+        item["amende_total"] = affaire.amende_total
+        item["amende_sursis"] = affaire.amende_sursis
+        item["ineligibilite_total"] = affaire.ineligibilite_total_months
+        item["ineligibilite_sursis"] = affaire.ineligibilite_sursis_months
+        item["party"] = affaire.party_label
+        item["party_sure"] = affaire.party_sure
 
-            item["politician"] = polit.name
-            item["affaire"] = affaire.titre
-            item["annee"] = affaire.date_condamnation.year
-            item["prison_total"] = affaire.prison_total_months
-            item["prison_sursis"] = affaire.prison_sursis_months
-            item["amende_total"] = affaire.amende_total
-            item["amende_sursis"] = affaire.amende_sursis
-            item["ineligibilite_total"] = affaire.ineligibilite_total_months
-            item["ineligibilite_sursis"] = affaire.ineligibilite_sursis_months
-            item["party"] = affaire.party_label
-            item["party_sure"] = affaire.party_sure
-
-    res =  DataFrame.from_dict(res)
+    res = DataFrame.from_dict(res)
     res["prison_ferme"] = res.prison_total - res.prison_sursis
-    res["amende_ferme"] = res.amende_total - res.amende_total
+    res["amende_ferme"] = res.amende_total - res.amende_sursis
     res["ineligibilite_ferme"] = res.ineligibilite_total - res.ineligibilite_sursis
 
     return res

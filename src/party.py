@@ -5,7 +5,7 @@ from urllib.parse import unquote
 from log import info, warning
 from sparql import sparql
 from base_utils import _parse_id, _parse_date, _remove_parenthesis
-from config import DATA_PATH, ADD_LABELS, PARTY_REPLACED
+from config import DATA_PATH, ADD_LABELS, PARTY_REPLACED, PARTY_SHORTNAMES
 from model import Party
 import os
 import json
@@ -53,8 +53,15 @@ def fetch_parties() -> dict[str, Party]:
             wikipedias = [unquote(item['wikipedia'])]
 
 
-        sorted_labels = list(sorted(labels, key=lambda val: -len(val)))
+        sorted_labels = list(sorted(labels, key=lambda val: len(val)))
         shortname = sorted_labels[0]
+
+        # Positions
+        positions = item["positions"]
+        if positions:
+            positions = list(position.strip() for position in item["positions"].split(","))
+        else:
+            positions = []
 
         party = Party(
             id=id,
@@ -64,6 +71,7 @@ def fetch_parties() -> dict[str, Party]:
             end=end,
             labels=labels,
             logo=logo,
+            positions=positions,
             wikipedia=wikipedias)
 
         res[party.id] = party
@@ -95,6 +103,10 @@ def fetch_parties() -> dict[str, Party]:
 
             del res[replaced_party.id]
 
+
+    # Manually override shortnames
+    for id, shortname in PARTY_SHORTNAMES.items() :
+        res[id].shortname = shortname
 
     return res
 
@@ -136,6 +148,10 @@ def load_parties() -> Parties:
         data = json.load(f)
         res = {id: Party.from_dict(item) for id, item in data.items()}
         return Parties(res)
+
+
+if __name__ == '__main__':
+    process_parties()
 
 
 

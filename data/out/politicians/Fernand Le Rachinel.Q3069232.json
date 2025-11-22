@@ -8,23 +8,25 @@
         {
             "party_id": "Q205150",
             "party_label": "Rassemblement national",
+            "party": null,
             "start": "1972-01-01",
             "end": "2008-12-31"
         },
         {
             "party_id": "Q736406",
             "party_label": "Parti de la France",
+            "party": null,
             "start": "2008-01-01",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Fernand Le Rachinel\n\n## Biographie\n\n### Parcours politique au Front national\n\nIl s'engage d'abord \u00e0 l'UDF.\nPar la suite, il adh\u00e8re au Front national, dont il devient responsable dans la Manche et en Basse-Normandie, puis membre du bureau politique, o\u00f9 il est responsable de la collecte des parrainages pour la candidature de Jean-Marie Le Pen \u00e0 l\u2019\u00e9lection pr\u00e9sidentielle de 2007. Il est \u00e9galement d\u00e9l\u00e9gu\u00e9 du FN \u00e0 la propagande et administrateur du Mouvement normand.\nIl si\u00e8ge au conseil g\u00e9n\u00e9ral de la Manche entre 1979 et 2001 (\u00e9lu dans le canton de Canisy), et au conseil r\u00e9gional de Basse-Normandie entre 1986 et 2006.\nIl entre une premi\u00e8re fois au Parlement europ\u00e9en lors de la 4e l\u00e9gislature (1994-1999), apr\u00e8s avoir \u00e9t\u00e9 \u00e9lu sur la liste FN ; il si\u00e8ge en tant que non inscrit. Il exerce un second mandat de d\u00e9put\u00e9 europ\u00e9en \u00e0 partir de 2004, en remplacement de Chantal Simonot, d\u00e9missionnaire. Il s\u2019inscrit au groupe Identit\u00e9, tradition, souverainet\u00e9 (ITS) en 2007.\nLors des \u00e9lections l\u00e9gislatives de 2002, il se pr\u00e9sente dans la 1re circonscription de la Manche. Il obtient 12,1 % des suffrages au premier tour. Pour celles de 2007, il recueille dans la m\u00eame circonscription 6,8 % des voix exprim\u00e9es.\n\u00c0 l'\u00e9chelle nationale, Fernand Le Rachinel est un important bailleur de fonds du Front national. Lors des \u00e9lections l\u00e9gislatives, pr\u00e9sidentielle, et municipales de 2007-2008, il apporte au parti quelque huit millions d'euros, somme qu'il a lui-m\u00eame refinanc\u00e9e par de l'emprunt bancaire. Face au refus de rembourser de la direction du parti, il entame une proc\u00e9dure de saisie conservatoire sur le montant de la vente du Paquebot, le si\u00e8ge historique du FN \u00e0 Saint-Cloud. La cour d'appel de Versailles condamne le FN \u00e0 lui rembourser 6,3 millions d'euros et \u00e0 lui verser 600 000 euros d'int\u00e9r\u00eats.\n## Affaire judiciaire\n\nEntendu en 2024 par le tribunal correctionnel de Paris dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en, il reconnait que ses assistants parlementaires, Micheline Bruna et Thierry L\u00e9gier, occupaient un emploi fictif et travaillaient en r\u00e9alit\u00e9 pour Jean-Marie Le Pen, en qualit\u00e9 de secr\u00e9taire et de chauffeur. \u202fSelon lui, ces pratiques \u00e9taient courantes au Parlement europ\u00e9en et l'institution en avait connaissance.\nLe 13 novembre 2024, le parquet requiert contre Fernand Le Rachinel deux ans de prison dont un an avec sursis, 100 000 euros d\u2019amende et cinq ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution provisoire. Il est condamn\u00e9 le 31 mars 2025 \u00e0 deux ans de prison avec sursis, 15 000 euros d\u2019amende et trois ans d'in\u00e9ligibilit\u00e9.",
+    "wiki_sections": "\n### Parcours politique au Front national\n\nIl s'engage d'abord \u00e0 l'UDF.\nPar la suite, il adh\u00e8re au Front national, dont il devient responsable dans la Manche et en Basse-Normandie, puis membre du bureau politique, o\u00f9 il est responsable de la collecte des parrainages pour la candidature de Jean-Marie Le Pen \u00e0 l\u2019\u00e9lection pr\u00e9sidentielle de 2007. Il est \u00e9galement d\u00e9l\u00e9gu\u00e9 du FN \u00e0 la propagande et administrateur du Mouvement normand.\nIl si\u00e8ge au conseil g\u00e9n\u00e9ral de la Manche entre 1979 et 2001 (\u00e9lu dans le canton de Canisy), et au conseil r\u00e9gional de Basse-Normandie entre 1986 et 2006.\nIl entre une premi\u00e8re fois au Parlement europ\u00e9en lors de la 4e l\u00e9gislature (1994-1999), apr\u00e8s avoir \u00e9t\u00e9 \u00e9lu sur la liste FN ; il si\u00e8ge en tant que non inscrit. Il exerce un second mandat de d\u00e9put\u00e9 europ\u00e9en \u00e0 partir de 2004, en remplacement de Chantal Simonot, d\u00e9missionnaire. Il s\u2019inscrit au groupe Identit\u00e9, tradition, souverainet\u00e9 (ITS) en 2007.\nLors des \u00e9lections l\u00e9gislatives de 2002, il se pr\u00e9sente dans la 1re circonscription de la Manche. Il obtient 12,1 % des suffrages au premier tour. Pour celles de 2007, il recueille dans la m\u00eame circonscription 6,8 % des voix exprim\u00e9es.\n\u00c0 l'\u00e9chelle nationale, Fernand Le Rachinel est un important bailleur de fonds du Front national. Lors des \u00e9lections l\u00e9gislatives, pr\u00e9sidentielle, et municipales de 2007-2008, il apporte au parti quelque huit millions d'euros, somme qu'il a lui-m\u00eame refinanc\u00e9e par de l'emprunt bancaire. Face au refus de rembourser de la direction du parti, il entame une proc\u00e9dure de saisie conservatoire sur le montant de la vente du Paquebot, le si\u00e8ge historique du FN \u00e0 Saint-Cloud. La cour d'appel de Versailles condamne le FN \u00e0 lui rembourser 6,3 millions d'euros et \u00e0 lui verser 600 000 euros d'int\u00e9r\u00eats.\n## Affaire judiciaire\n\nEntendu en 2024 par le tribunal correctionnel de Paris dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en, il reconnait que ses assistants parlementaires, Micheline Bruna et Thierry L\u00e9gier, occupaient un emploi fictif et travaillaient en r\u00e9alit\u00e9 pour Jean-Marie Le Pen, en qualit\u00e9 de secr\u00e9taire et de chauffeur. \u202fSelon lui, ces pratiques \u00e9taient courantes au Parlement europ\u00e9en et l'institution en avait connaissance.\nLe 13 novembre 2024, le parquet requiert contre Fernand Le Rachinel deux ans de prison dont un an avec sursis, 100 000 euros d\u2019amende et cinq ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution provisoire. Il est condamn\u00e9 le 31 mars 2025 \u00e0 deux ans de prison avec sursis, 15 000 euros d\u2019amende et trois ans d'in\u00e9ligibilit\u00e9.",
     "affaires": [
         {
             "date_condamnation": "2025-03-31",
-            "infraction": "Emploi fictif d'assistants parlementaires",
+            "infraction": "Employment fictif d'assistants parlementaires",
             "titre": "Affaire des assistants parlementaires du Front national au Parlement europ\u00e9en",
-            "description": "Fernand Le Rachinel a reconnu que ses assistants parlementaires travaillaient en r\u00e9alit\u00e9 pour Jean-Marie Le Pen en qualit\u00e9 de secr\u00e9taire et de chauffeur, constituant un emploi fictif au Parlement europ\u00e9en.",
+            "description": "Fernand Le Rachinel a reconnu que ses assistants parlementaires travaillaient en r\u00e9alit\u00e9 pour Jean-Marie Le Pen, en qualit\u00e9 de secr\u00e9taire et de chauffeur, au lieu d'assurer des fonctions parlementaires.",
             "prison_total_months": 24,
             "prison_sursis_months": 24,
             "amende_total": 15000,
@@ -32,10 +34,16 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 36,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "Ex\u00e9cution provisoire de l'in\u00e9ligibilit\u00e9 (selon le parquet, mais non confirm\u00e9 dans la condamnation finale)",
+            "autre_peine": "Ex\u00e9cution provisoire de l'in\u00e9ligibilit\u00e9",
             "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q736406",
             "party_label": "Parti de la France",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Emploi fictif"
+            ]
         }
     ]
 }

@@ -1,0 +1,35 @@
+{
+    "id": "Q64031647",
+    "name": "Catherine Griset",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/1718294517117_20240613_GRISET_Catherine_FR_012.jpg/500px-1718294517117_20240613_GRISET_Catherine_FR_012.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Catherine_Griset",
+    "description": "Catherine Griset, n\u00e9e le 20 ao\u00fbt 1972 \u00e0 Boulogne-sur-Mer, est une femme politique fran\u00e7aise. Membre du Rassemblement national, elle est d\u00e9put\u00e9e europ\u00e9enne depuis 2019, r\u00e9\u00e9lue en 2024.",
+    "memberships": [
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "start": "1972-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Catherine Griset\n\n## Affaire judiciaire\n\nElle est mise en examen en 2017 dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en. Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, pour un salaire total de 300 000 euros, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti et ainsi occup\u00e9 un emploi fictif au Parlement europ\u00e9en. \nLe 31 mars 2025, elle est condamn\u00e9e \u00e0 12 mois de prison avec sursis et deux ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution imm\u00e9diate.",
+    "affaires": [
+        {
+            "date_condamnation": "2025-03-31",
+            "infraction": "Emploi fictif au Parlement europ\u00e9en",
+            "titre": "Affaire des assistants parlementaires du Front national au Parlement europ\u00e9en",
+            "description": "Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, pour un salaire total de 300 000 euros, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 24,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "ex\u00e9cution imm\u00e9diate de l'in\u00e9ligibilit\u00e9",
+            "etat_recours": "appel",
+            "party_label": "Rassemblement national",
+            "party_sure": true
+        }
+    ]
+}

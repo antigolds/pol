@@ -1,0 +1,35 @@
+{
+    "id": "Q3291630",
+    "name": "Marie-Christine Arnautu",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Marie-Christine_Arnautu",
+    "description": "Marie-Christine Arnautu, n\u00e9e le 19 octobre 1952 \u00e0 Paris, est une femme politique fran\u00e7aise.\nProche de Jean-Marie Le Pen, elle est membre \u00e0 partir de 1987 du Front national (FN), dont elle est vice-pr\u00e9sidente de 2011 \u00e0 2018. Sur le plan \u00e9lectif, elle est conseill\u00e8re r\u00e9gionale d'\u00cele-de-France de 1998 \u00e0 2010, d\u00e9put\u00e9e europ\u00e9enne de 2014 \u00e0 2019 et conseill\u00e8re municipale de Nice de 2014 \u00e0 2020.",
+    "memberships": [
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "start": "1972-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Marie-Christine Arnautu\n\n## Affaire judiciaire\n\nMarie-Christine Arnautu est \u00e9lue d\u00e9put\u00e9e au Parlement europ\u00e9en de 2014 \u00e0 2019. Elle prend alors comme assistant G\u00e9rald G\u00e9rin, majordome de Jean-Marie Le Pen. G\u00e9rald G\u00e9rin n\u2019a gard\u00e9 aucune preuve de son travail et avance avoir fait pour elle des revues de presse. En novembre 2024, le parquet requiert contre Marie Christine Arnautu, 18 mois de prison dont 12 avec sursis, 50 000 euros d\u2019amende, 3 ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution provisoire. Le jugement, pr\u00e9vu pour \u00eatre rendu le 31 mars 2025, la condamne \u00e0 dix-huit mois de prison avec sursis, 800 euros d'amende et trois ans d'in\u00e9ligibilit\u00e9.",
+    "affaires": [
+        {
+            "date_condamnation": "2025-03-31",
+            "infraction": "Emploi fictif d'assistant parlementaire",
+            "titre": "Affaire des assistants parlementaires du RN au Parlement europ\u00e9en",
+            "description": "Marie-Christine Arnautu est condamn\u00e9e pour avoir employ\u00e9 G\u00e9rald G\u00e9rin comme assistant parlementaire sans preuve de travail effectif, notamment pour des revues de presse non justifi\u00e9es.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 18,
+            "amende_total": 800,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "ex\u00e9cution provisoire de l'in\u00e9ligibilit\u00e9",
+            "etat_recours": "appel",
+            "party_label": "Rassemblement national",
+            "party_sure": true
+        }
+    ]
+}

@@ -8,17 +8,18 @@
         {
             "party_id": "Q111606973",
             "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+            "party": null,
             "start": "2003-01-01",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Madeleine Marzin\n\n## Biographie\n\n### R\u00e9sistance\n\nPendant l'Occupation, Madeleine Marzin s'engage activement dans la R\u00e9sistance, participant notamment \u00e0 la constitution du Front national universitaire. Deux de ses fr\u00e8res sont \u00e9galement engag\u00e9s dans la R\u00e9sistance et l'un d'eux sera d\u00e9port\u00e9.\nLe 31 mai 1942, elle dirige, avec d'autres femmes, la manifestation de la rue de Buci organis\u00e9e par le Parti communiste et est arr\u00eat\u00e9e le lendemain par un inspecteur des Brigades sp\u00e9ciales (BS2). Condamn\u00e9e \u00e0 mort, puis graci\u00e9e, elle parvient \u00e0 s'\u00e9chapper lors de son transf\u00e8rement \u00e0 la prison de Rennes.\nElle poursuit la lutte, cr\u00e9ant des comit\u00e9s de femmes dans l\u2019Est, sous la responsabilit\u00e9 de Maria Rabat\u00e9. Elle participe \u00e0 l\u2019organisation de l\u2019\u00e9vasion de r\u00e9sistants incarc\u00e9r\u00e9s \u00e0 la prison de la Sant\u00e9 puis prend part \u00e0 l\u2019insurrection pour lib\u00e9rer Paris.",
+    "wiki_sections": "\n### R\u00e9sistance\n\nPendant l'Occupation, Madeleine Marzin s'engage activement dans la R\u00e9sistance, participant notamment \u00e0 la constitution du Front national universitaire. Deux de ses fr\u00e8res sont \u00e9galement engag\u00e9s dans la R\u00e9sistance et l'un d'eux sera d\u00e9port\u00e9.\nLe 31 mai 1942, elle dirige, avec d'autres femmes, la manifestation de la rue de Buci organis\u00e9e par le Parti communiste et est arr\u00eat\u00e9e le lendemain par un inspecteur des Brigades sp\u00e9ciales (BS2). Condamn\u00e9e \u00e0 mort, puis graci\u00e9e, elle parvient \u00e0 s'\u00e9chapper lors de son transf\u00e8rement \u00e0 la prison de Rennes.\nElle poursuit la lutte, cr\u00e9ant des comit\u00e9s de femmes dans l\u2019Est, sous la responsabilit\u00e9 de Maria Rabat\u00e9. Elle participe \u00e0 l\u2019organisation de l\u2019\u00e9vasion de r\u00e9sistants incarc\u00e9r\u00e9s \u00e0 la prison de la Sant\u00e9 puis prend part \u00e0 l\u2019insurrection pour lib\u00e9rer Paris.",
     "affaires": [
         {
             "date_condamnation": "1942-05-31",
-            "infraction": "Participation \u00e0 la R\u00e9sistance",
+            "infraction": "Participation \u00e0 une manifestation ill\u00e9gale et activit\u00e9 de r\u00e9sistance contre l'occupant",
             "titre": "Affaire de la manifestation de la rue de Buci",
-            "description": "Madeleine Marzin est arr\u00eat\u00e9e apr\u00e8s avoir dirig\u00e9 une manifestation organis\u00e9e par le Parti communiste. Condamn\u00e9e \u00e0 mort, elle est graci\u00e9e et s'\u00e9chappe lors de son transfert.",
+            "description": "Madeleine Marzin a \u00e9t\u00e9 arr\u00eat\u00e9e apr\u00e8s avoir dirig\u00e9 une manifestation organis\u00e9e par le Parti communiste. Condamn\u00e9e \u00e0 mort, elle a \u00e9t\u00e9 graci\u00e9e et s'est \u00e9chapp\u00e9e lors de son transfert.",
             "prison_total_months": 0,
             "prison_sursis_months": 0,
             "amende_total": 0,
@@ -28,8 +29,12 @@
             "ineligibilite_sursis_months": 0,
             "autre_peine": "Condamn\u00e9e \u00e0 mort, graci\u00e9e",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q111606973",
             "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": []
         }
     ]
 }

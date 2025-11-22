@@ -1,0 +1,35 @@
+{
+    "id": "Q3086616",
+    "name": "Fran\u00e7oise Vallet",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_Vallet",
+    "description": "Fran\u00e7oise Vallet, n\u00e9e Fran\u00e7oise Jouanne le 3 juin 1949 \u00e0 Luisant (Eure-et-Loir), est une femme politique fran\u00e7aise. Membre du Parti socialiste, elle a d\u00e9missionn\u00e9 de son mandat de conseill\u00e8re municipale de Chartres (Eure-et-Loir) \u00e0 la suite de sa d\u00e9faite aux municipales de mars 2008. Le 26 juin 2008, elle perd son si\u00e8ge de d\u00e9put\u00e9e de la 1re circonscription d'Eure-et-Loir \u00e0 la suite de la d\u00e9cision du Conseil constitutionnel d'invalider son \u00e9lection, et de la condamner pour la seconde fois \u00e0 une peine d'un an d'in\u00e9ligibilit\u00e9.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "start": "1969-05-04",
+            "end": "2011-12-31"
+        }
+    ],
+    "wiki_sections": "\n# Fran\u00e7oise Vallet\n\n## Parcours politique\n\n### \u00c9lections l\u00e9gislatives de 2007 et 2008\n\n#### Scrutin partiel de f\u00e9vrier 2008\n\n\u00c0 la suite du nouveau scrutin alors organis\u00e9 les 27 janvier 2008 et 3 f\u00e9vrier 2008, elle est \u00e9lue d\u00e9put\u00e9e de la premi\u00e8re circonscription d'Eure-et-Loir par 55,26 % des voix face \u00e0 Jean-Pierre Gorges.\nPlusieurs recours sont alors d\u00e9pos\u00e9s contre l'\u00e9lection de Fran\u00e7oise Vallet, le 13 f\u00e9vrier 2008. Ainsi, cinq recours viennent d'\u00e9lecteurs de la premi\u00e8re circonscription, dont 35 \u00e9lus ; le sixi\u00e8me provient du maire de Chartres, Jean-Pierre Gorges. Ces recours d\u00e9noncent l\u2019intrusion de l\u2019hypermarch\u00e9 Leclerc de Luisant et de son PDG Olivier Ducatel dans la campagne \u00e9lectorale. Ce dernier d\u00e9non\u00e7ant les agissements de Jean-Pierre Gorges qui veut l\u2019emp\u00eacher d\u2019installer son supermarch\u00e9 dans la zone de Barjouville. Jean-Pierre Gorges affirme pr\u00e9f\u00e9rer ainsi d\u00e9fendre le petit commerce. \nLa distribution de tracts appelant \u00e0 voter contre le maire de Chartres, le fait que Fran\u00e7oise Vallet se soit rendue dans cet hypermarch\u00e9 en compagnie de S\u00e9gol\u00e8ne Royal et qu\u2019elle ait \u00e9t\u00e9 pr\u00e9sente quelques minutes devant la mairie de Chartres lors de la manifestation des salari\u00e9s du supermarch\u00e9 sont les raisons invoqu\u00e9es pour expliquer ces recours.\nLe 26 juin 2008, le Conseil constitutionnel, une semaine apr\u00e8s son audience du 19 juin, annule l'\u00e9lection de Fran\u00e7oise Vallet et la d\u00e9clare in\u00e9ligible pour avoir \u00ab b\u00e9n\u00e9fici\u00e9 d'avantages directs ou indirects d'une personne morale en contradiction avec les dispositions (...) de l'article L. 52-8 du code \u00e9lectoral \u00bb. C'est sur le seul scrutin des l\u00e9gislatives que porte son in\u00e9ligibilit\u00e9 durant un an. De ce fait, elle est emp\u00each\u00e9e de se pr\u00e9senter \u00e0 nouveau face \u00e0 son opposant l'UMP Jean-Pierre Gorges qui est r\u00e9\u00e9lu le 15 septembre 2008.",
+    "affaires": [
+        {
+            "date_condamnation": "2008-06-26",
+            "infraction": "B\u00e9n\u00e9fice d'avantages directs ou indirects d'une personne morale en contradiction avec l'article L. 52-8 du code \u00e9lectoral",
+            "titre": "Affaire de l'hypermarch\u00e9 Leclerc de Luisant",
+            "description": "Annulation de l'\u00e9lection de Fran\u00e7oise Vallet pour avoir b\u00e9n\u00e9fici\u00e9 d'avantages li\u00e9s \u00e0 l'hypermarch\u00e9 Leclerc de Luisant, notamment via la pr\u00e9sence de S\u00e9gol\u00e8ne Royal et la distribution de tracts.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 12,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Annulation de l'\u00e9lection",
+            "etat_recours": "definitif",
+            "party_label": "Parti socialiste",
+            "party_sure": true
+        }
+    ]
+}

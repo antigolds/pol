@@ -1,14 +1,14 @@
 from webapp.data import get_data
 from webapp.template import main_template
-from nicegui import ui, app
+from nicegui import ui
 
-from webapp.utils import format_sanctions
+from webapp.utils import format_affaire, format_parties
 
 
 @ui.page("/p/{name}")
 def politician_page(name) :
 
-    politician = get_data().politicians[name]
+    politician = get_data().politicians_by_name[name]
 
     with main_template()  :
 
@@ -20,23 +20,24 @@ def politician_page(name) :
         with ui.element('div').classes('realrow'):
 
             # Colonne gauche : photo
-            ui.image(politician.image).classes("thumb")
+            if politician.image :
+                ui.image(politician.image).classes("thumb")
 
             # Colonne droite : titre + description
             with ui.element('div').classes('content'):
                 ui.label(name).classes("politician-name")
+
+                format_parties(politician)
+
                 ui.markdown(politician.short_description())
                 ui.link("🌐 Page Wikipédia", politician.wikipedia)
 
 
         with ui.row():
-            ui.markdown("## Condamnations")
+            ui.markdown("### Condamnations")
 
         for affaire in politician.affaires:
-            ui.markdown(f"### {affaire.titre} ({affaire.date_condamnation.year}) ")
 
-            format_sanctions(affaire)
-
-            ui.markdown(f"""{affaire.description}""")
+            format_affaire(affaire)
 
 

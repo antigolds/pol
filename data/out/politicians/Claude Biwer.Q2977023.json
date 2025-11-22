@@ -8,22 +8,24 @@
         {
             "party_id": "Q827415",
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
             "start": "1978-01-01",
             "end": "2007-01-01"
         },
         {
             "party_id": "Q853418",
             "party_label": "Les Centristes",
+            "party": null,
             "start": "2007-05-29",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Claude Biwer\n\n## Biographie\n\n### Condamnations et d\u00e9faites \u00e9lectorales\n\nEn 2006, Claude Biwer est condamn\u00e9 \u00e0 4 000 \u20ac d'amende pour \u00ab atteinte \u00e0 la libert\u00e9 d'acc\u00e8s ou \u00e0 l'\u00e9galit\u00e9 des candidats dans les march\u00e9s publics \u00bb.\nEn 2008, il est condamn\u00e9 \u00e0 10 000 \u20ac d'amende pour \u00ab escroquerie, faux en \u00e9criture, d\u00e9tournement de fonds publics et complicit\u00e9 de travail dissimul\u00e9 \u00bb.\nEn mars 2010, poursuivi pour \u00ab prise ill\u00e9gale d'int\u00e9r\u00eats \u00bb, il est condamn\u00e9 \u00e0 six mois de prison avec sursis et 10 000 euros d'amende par le tribunal de Verdun. Il fait appel aupr\u00e8s de la Cour d'appel de Nancy, qui confirme le jugement et le condamne \u00e0 deux mois de prison avec sursis, 10 000 euros d'amende et cinq ans d\u2019in\u00e9ligibilit\u00e9. Le jugement est confirm\u00e9 par la cour de cassation en mai 2012. Il est d\u00e9missionn\u00e9 d'office de son poste de maire de Marville par le pr\u00e9fet, le 25 mai 2012.\nIl est nettement battu lors des \u00e9lections s\u00e9natoriales de septembre 2011 et des \u00e9lections municipales de 2020.",
+    "wiki_sections": "\n### Condamnations et d\u00e9faites \u00e9lectorales\n\nEn 2006, Claude Biwer est condamn\u00e9 \u00e0 4 000 \u20ac d'amende pour \u00ab atteinte \u00e0 la libert\u00e9 d'acc\u00e8s ou \u00e0 l'\u00e9galit\u00e9 des candidats dans les march\u00e9s publics \u00bb.\nEn 2008, il est condamn\u00e9 \u00e0 10 000 \u20ac d'amende pour \u00ab escroquerie, faux en \u00e9criture, d\u00e9tournement de fonds publics et complicit\u00e9 de travail dissimul\u00e9 \u00bb.\nEn mars 2010, poursuivi pour \u00ab prise ill\u00e9gale d'int\u00e9r\u00eats \u00bb, il est condamn\u00e9 \u00e0 six mois de prison avec sursis et 10 000 euros d'amende par le tribunal de Verdun. Il fait appel aupr\u00e8s de la Cour d'appel de Nancy, qui confirme le jugement et le condamne \u00e0 deux mois de prison avec sursis, 10 000 euros d'amende et cinq ans d\u2019in\u00e9ligibilit\u00e9. Le jugement est confirm\u00e9 par la cour de cassation en mai 2012. Il est d\u00e9missionn\u00e9 d'office de son poste de maire de Marville par le pr\u00e9fet, le 25 mai 2012.\nIl est nettement battu lors des \u00e9lections s\u00e9natoriales de septembre 2011 et des \u00e9lections municipales de 2020.",
     "affaires": [
         {
             "date_condamnation": "2006-01-01",
             "infraction": "Atteinte \u00e0 la libert\u00e9 d'acc\u00e8s ou \u00e0 l'\u00e9galit\u00e9 des candidats dans les march\u00e9s publics",
-            "titre": "Affaire des march\u00e9s publics (2006)",
+            "titre": "Affaire des march\u00e9s publics 2006",
             "description": "Condamnation pour atteinte \u00e0 la libert\u00e9 d'acc\u00e8s ou \u00e0 l'\u00e9galit\u00e9 des candidats dans les march\u00e9s publics.",
             "prison_total_months": 0,
             "prison_sursis_months": 0,
@@ -32,15 +34,19 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 0,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "",
+            "autre_peine": "Amende",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q827415",
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": []
         },
         {
             "date_condamnation": "2008-01-01",
             "infraction": "Escroquerie, faux en \u00e9criture, d\u00e9tournement de fonds publics et complicit\u00e9 de travail dissimul\u00e9",
-            "titre": "Affaire des fonds publics et travail dissimul\u00e9 (2008)",
+            "titre": "Affaire des fonds publics 2008",
             "description": "Condamnation pour escroquerie, faux en \u00e9criture, d\u00e9tournement de fonds publics et complicit\u00e9 de travail dissimul\u00e9.",
             "prison_total_months": 0,
             "prison_sursis_months": 0,
@@ -49,16 +55,23 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 0,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "",
+            "autre_peine": "Amende",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q853418",
             "party_label": "Les Centristes",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics",
+                "Escroquerie"
+            ]
         },
         {
             "date_condamnation": "2012-05-01",
             "infraction": "Prise ill\u00e9gale d'int\u00e9r\u00eats",
-            "titre": "Affaire de prise ill\u00e9gale d'int\u00e9r\u00eats (2010-2012)",
-            "description": "Condamnation pour prise ill\u00e9gale d'int\u00e9r\u00eats, confirm\u00e9e en appel et en cassation, entra\u00eenant la d\u00e9mission d'office du poste de maire.",
+            "titre": "Affaire de prise ill\u00e9gale d'int\u00e9r\u00eats",
+            "description": "Condamnation pour prise ill\u00e9gale d'int\u00e9r\u00eats, confirm\u00e9e par la Cour de cassation.",
             "prison_total_months": 2,
             "prison_sursis_months": 2,
             "amende_total": 10000,
@@ -68,8 +81,14 @@
             "ineligibilite_sursis_months": 0,
             "autre_peine": "D\u00e9mission d'office de maire de Marville",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q853418",
             "party_label": "Les Centristes",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Prise ill\u00e9gale d'int\u00e9ret"
+            ]
         }
     ]
 }

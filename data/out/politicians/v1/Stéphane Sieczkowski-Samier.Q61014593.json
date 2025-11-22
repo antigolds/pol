@@ -1,0 +1,56 @@
+{
+    "id": "Q61014593",
+    "name": "St\u00e9phane Sieczkowski-Samier",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/St%C3%A9phane_Sieczkowski-Samier",
+    "description": "St\u00e9phane Sieczkowski-Samier, n\u00e9 le 15 mars 1992 \u00e0 Saint-Pol-sur-Ternoise, est un homme politique Divers droite fran\u00e7ais.\nIl est \u00e9lu maire de Hesdin (Pas-de-Calais) en 2014 et devient le plus jeune maire de France \u00e0 l'\u00e2ge de 22 ans. Le 21 ao\u00fbt 2019, il est r\u00e9voqu\u00e9 de ses fonctions en Conseil des ministres \u00e0 la suite de plusieurs enqu\u00eates judiciaires et une mise en examen pour complicit\u00e9 de faux et usage de faux en \u00e9criture publique.",
+    "memberships": [],
+    "wiki_sections": "\n# St\u00e9phane Sieczkowski-Samier\n\n## Biographie\n\n### Affaires judiciaires\n\nEn janvier 2017, il est mis en examen pour prise ill\u00e9gale d\u2019int\u00e9r\u00eats, complicit\u00e9 de faux et usage de faux en \u00e9criture publique pour avoir \u00e9mis une \u00ab fausse d\u00e9lib\u00e9ration \u00bb validant l\u2019octroi de la gestion de logements communaux \u00e0 l\u2019agence immobili\u00e8re dirig\u00e9e par sa m\u00e8re sans vote par le conseil municipal.\nIl est pr\u00e9sent \u00e0 son proc\u00e8s le mardi 29 octobre 2019 au tribunal de grande instance de Boulogne-sur-Mer : il lui est reproch\u00e9 d\u2019avoir d\u00e9tourn\u00e9 114 343 euros au d\u00e9triment de la ville ; le minist\u00e8re public requiert deux ans de prison avec sursis et une peine de cinq ans d\u2019in\u00e9ligibilit\u00e9\n. Le 21 janvier 2020, il est condamn\u00e9 \u00e0 \u00ab trois ans de prison avec sursis et cinq ans in\u00e9ligibilit\u00e9 pour d\u00e9tournement de fonds publics \u00bb. Le tribunal retient la somme de 76 767 euros de d\u00e9tournements au d\u00e9triment de la ville ; cette somme couvre des frais de repr\u00e9sentation, de missions, de carburants, de locations de voiture et le parquet retrouv\u00e9 chez l\u2019ancien \u00e9lu. Les sommes confisqu\u00e9es pendant la proc\u00e9dure, notamment l\u2019assurance vie et le plan d\u2019\u00e9pargne logement permettent de compenser une grande partie des d\u00e9tournements. St\u00e9phane Sieczkowski-Samier est condamn\u00e9 une seconde fois pour \u00ab d\u00e9tournement de biens saisis \u00bb car il avait essay\u00e9 d'emp\u00eacher la confiscation de ces biens. Quant \u00e0 sa m\u00e8re, complice des faits, elle est condamn\u00e9e \u00e0 \u00ab six mois de prison avec sursis \u00bb.\nApr\u00e8s avoir interjet\u00e9 appel de sa premi\u00e8re condamnation, son jugement est confirm\u00e9 le 12 avril 2021 par la cour d'appel de Douai qui le condamne \u00e0 deux ans de prison avec sursis, cinq ans d'in\u00e9ligibilit\u00e9 et 15 000 \u20ac d'amende. Il annonce son intention de se pourvoir devant la Cour de cassation. Le 07 septembre 2022, celle-ci rejette son pourvoi : il est donc d\u00e9finitivement condamn\u00e9 pour d\u00e9tournement de fonds publics est donc d\u00e9finitivement condamn\u00e9 \u00e0 deux ans de prison avec sursis et six ans d'in\u00e9ligibilit\u00e9 pour avoir d\u00e9tourn\u00e9 77.000 euros.\nSa m\u00e8re Christiane Samier a \u00e9t\u00e9 condamn\u00e9e pour complicit\u00e9 \u00e0 six mois de prison avec sursis et 5.000 euros d'amende. Ils doivent tous les deux verser 1.250 euros \u00e0 la commune d'Hesdin.\nLui qui avait pour ambition de devenir notaire doit faire une croix sur sa carri\u00e8re puisqu'il a d\u00e9sormais un casier judiciaire. En 2023, il est condamn\u00e9 pour favoritisme \u00e0 6 mois de prison avec sursis et \u00e0 l\u2019in\u00e9ligibilit\u00e9 durant 4 ans. De plus, il doit payer 10000 euros \u00e0 la commune d\u2019Hesdin pour le pr\u00e9judice moral, 1800 euros pour le pr\u00e9judice moral et 4000 euros pour les frais d\u2019avocat. Le 5 d\u00e9cembre 2024, l'ancien maire d'Hesdin est condamn\u00e9 par le tribunal de Boulogne-sur-Mer \u00e0 30 mois de prison, dont 22 avec sursis  pour prise ill\u00e9gale d'int\u00e9r\u00eats, faux et usage de faux et subornation de t\u00e9moins dans le cadre d'une d\u00e9lib\u00e9ration concernant un march\u00e9 public lors d'un conseil municipal, en 2016.",
+    "affaires": [
+        {
+            "date_condamnation": "2022-09-07",
+            "infraction": "d\u00e9tournement de fonds publics",
+            "titre": "Affaire des d\u00e9tournements de fonds publics \u00e0 Hesdin",
+            "description": "D\u00e9tournement de 77 000 euros au d\u00e9triment de la commune d'Hesdin, via frais de repr\u00e9sentation, missions, carburants, locations de voiture et parquet retrouv\u00e9 chez l'\u00e9lu. Inclusion d'une condamnation pour d\u00e9tournement de biens saisis.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 24,
+            "amende_total": 15000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 72,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Condamation \u00e0 verser 1 250 \u20ac \u00e0 la commune d'Hesdin",
+            "etat_recours": "definitif"
+        },
+        {
+            "date_condamnation": "2023-01-01",
+            "infraction": "favoritisme",
+            "titre": "Affaire de favoritisme dans l'attribution de march\u00e9s publics",
+            "description": "Favoritisme dans l'attribution de march\u00e9s publics \u00e0 la commune d'Hesdin.",
+            "prison_total_months": 6,
+            "prison_sursis_months": 6,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 48,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Versement de 10 000 \u20ac pour pr\u00e9judice moral, 1 800 \u20ac pour pr\u00e9judice moral (probablement erreur de r\u00e9daction dans la source), et 4 000 \u20ac pour frais d'avocat \u00e0 la commune d'Hesdin",
+            "etat_recours": "definitif"
+        },
+        {
+            "date_condamnation": "2024-12-05",
+            "infraction": "prise ill\u00e9gale d'int\u00e9r\u00eats, faux et usage de faux, subornation de t\u00e9moins",
+            "titre": "Affaire de la d\u00e9lib\u00e9ration frauduleuse sur un march\u00e9 public en 2016",
+            "description": "\u00c9mission d'une fausse d\u00e9lib\u00e9ration pour valider l'octroi d'un march\u00e9 public, avec subornation de t\u00e9moins, lors d'un conseil municipal en 2016.",
+            "prison_total_months": 30,
+            "prison_sursis_months": 22,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Aucune mention d'amende ou d'in\u00e9ligibilit\u00e9 dans cette condamnation",
+            "etat_recours": "appel"
+        }
+    ]
+}

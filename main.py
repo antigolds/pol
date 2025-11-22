@@ -1,3 +1,8 @@
+#!/usr/bin/env python
+import sys
+sys.path.insert(0, "./src")
+
+import argparse
 import json
 from concurrent.futures.process import ProcessPoolExecutor
 from concurrent.futures.thread import ThreadPoolExecutor
@@ -25,7 +30,7 @@ def process_single(parties:Parties, politician : Politician):
 
 
 
-def main(parallel=False):
+def main(parallel=False, id=None):
 
     # Get from wikidata
     data_dict = get_convicted_list_from_wikidata()
@@ -35,6 +40,9 @@ def main(parallel=False):
 
     # Merge them
     politicians = merge_politicians(data_dict, wiki_dict)
+
+    if id :
+        politicians = list(polit for polit in politicians if polit.id == id)
 
     # Fetch list of parties
     parties = process_parties()
@@ -50,4 +58,10 @@ def main(parallel=False):
             process_single(parties, polit)
 
 if __name__ == '__main__':
-    main()
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--id', type=str)
+
+    args = parser.parse_args()
+
+    main(id=args.id)

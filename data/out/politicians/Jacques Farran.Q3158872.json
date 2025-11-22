@@ -8,21 +8,23 @@
         {
             "party_id": "Q827415",
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
             "start": "1978-01-01",
             "end": "2007-01-01"
         },
         {
             "party_id": "Q3366676",
             "party_label": "Parti r\u00e9publicain",
+            "party": null,
             "start": "1977-05-20",
             "end": "1997-06-24"
         }
     ],
-    "wiki_sections": "\n# Jacques Farran\n\n## Biographie\n\nPr\u00e9sident de la Chambre de commerce et d'industrie de Perpignan (1970-1991), Jacques Farran est un proche de Paul Alduy responsable du Parti r\u00e9publicain dans son d\u00e9partement.\nJacques Farran est nomm\u00e9 chevalier de la L\u00e9gion d'honneur le 17 novembre 1980.\nEn 1995, il est d\u00e9chu de ses droits civiques et civils par la cour d'appel de Montpellier, qui le condamne \u00e0 deux ans de prison avec sursis et 1,2 million de francs d'amende pour avoir d\u00e9tourn\u00e9 plus de 500 000 francs sur les recettes de l'a\u00e9roport de Perpignan-Rivesaltes.\nEn 1999, il est condamn\u00e9 pour \u00ab abus de confiance et ing\u00e9rence \u00bb \u00e0 deux ans de prison (dont quinze mois avec sursis), \u00e0 une amende d'un million de francs et \u00e0 une interdiction d'exercer toute fonction publique durant 5 ann\u00e9es dans l'affaire du ch\u00e2teau de Corb\u00e8re, achet\u00e9 dans des conditions litigieuses en 1988 par la CCI de Perpignan.\n\u00c0 la suite de ces condamnations, il est \u00e9cart\u00e9 de la vie politique. Il est aussi exclu de l'ordre de la l\u00e9gion d'honneur par un d\u00e9cret du 16 juillet 1996.",
+    "wiki_sections": "\n## Biographie\n\nPr\u00e9sident de la Chambre de commerce et d'industrie de Perpignan (1970-1991), Jacques Farran est un proche de Paul Alduy responsable du Parti r\u00e9publicain dans son d\u00e9partement.\nJacques Farran est nomm\u00e9 chevalier de la L\u00e9gion d'honneur le 17 novembre 1980.\nEn 1995, il est d\u00e9chu de ses droits civiques et civils par la cour d'appel de Montpellier, qui le condamne \u00e0 deux ans de prison avec sursis et 1,2 million de francs d'amende pour avoir d\u00e9tourn\u00e9 plus de 500 000 francs sur les recettes de l'a\u00e9roport de Perpignan-Rivesaltes.\nEn 1999, il est condamn\u00e9 pour \u00ab abus de confiance et ing\u00e9rence \u00bb \u00e0 deux ans de prison (dont quinze mois avec sursis), \u00e0 une amende d'un million de francs et \u00e0 une interdiction d'exercer toute fonction publique durant 5 ann\u00e9es dans l'affaire du ch\u00e2teau de Corb\u00e8re, achet\u00e9 dans des conditions litigieuses en 1988 par la CCI de Perpignan.\n\u00c0 la suite de ces condamnations, il est \u00e9cart\u00e9 de la vie politique. Il est aussi exclu de l'ordre de la l\u00e9gion d'honneur par un d\u00e9cret du 16 juillet 1996.",
     "affaires": [
         {
             "date_condamnation": "1995-01-01",
-            "infraction": "d\u00e9tournement de fonds",
+            "infraction": "D\u00e9tournement de fonds publics",
             "titre": "Affaire de l'a\u00e9roport de Perpignan-Rivesaltes",
             "description": "D\u00e9tournement de plus de 500 000 francs sur les recettes de l'a\u00e9roport de Perpignan-Rivesaltes.",
             "prison_total_months": 24,
@@ -34,12 +36,18 @@
             "ineligibilite_sursis_months": 0,
             "autre_peine": "D\u00e9ch\u00e9ance des droits civiques et civils",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q3366676",
             "party_label": "Parti r\u00e9publicain",
-            "party_sure": false
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ]
         },
         {
             "date_condamnation": "1999-01-01",
-            "infraction": "abus de confiance et ing\u00e9rence",
+            "infraction": "Abus de confiance et ing\u00e9rence",
             "titre": "Affaire du ch\u00e2teau de Corb\u00e8re",
             "description": "Achat litigieux du ch\u00e2teau de Corb\u00e8re en 1988 par la CCI de Perpignan.",
             "prison_total_months": 24,
@@ -51,8 +59,14 @@
             "ineligibilite_sursis_months": 0,
             "autre_peine": "Interdiction d'exercer toute fonction publique",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q827415",
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Abus de confiance"
+            ]
         }
     ]
 }

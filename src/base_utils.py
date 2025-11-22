@@ -1,6 +1,8 @@
 import re
 from datetime import datetime
 
+from unidecode import unidecode
+
 from log import warning
 
 
@@ -24,3 +26,7 @@ def _parse_date(d):
 def _remove_parenthesis(strval) :
     res= re.sub(r'\([^)]*\)', '', strval)
     return res.strip()
+
+
+def strip_accents(s):
+    return unidecode(s)

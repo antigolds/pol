@@ -8,10 +8,35 @@
         {
             "party_id": "Q205150",
             "party_label": "Rassemblement national",
+            "party": null,
             "start": "1972-01-01",
             "end": null
         }
     ],
-    "wiki_sections": "",
-    "affaires": []
+    "wiki_sections": "\n## Affaire judiciaire\n\n\nEn juin 2016, le Parlement europ\u00e9en d\u00e9cide qu\u2019un montant de 56 554 \u20ac (67 641,24 \u20ac2024) lui avait \u00e9t\u00e9 ind\u00fbment vers\u00e9 au titre d\u2019assistance parlementaire et que ce montant devait \u00eatre recouvr\u00e9. Par la suite, le Parlement proc\u00e8de \u00e0 un recouvrement par compensation en pr\u00e9levant mensuellement 50 % de l\u2019indemnit\u00e9 parlementaire de Myl\u00e8ne Troszczynski. Elle fait, ainsi que cinq autres d\u00e9put\u00e9s europ\u00e9ens, dont Marine Le Pen, l'objet d'une enqu\u00eate \u00e0 la fois europ\u00e9enne et fran\u00e7aise sur l'emploi suppos\u00e9 fictif d'assistants parlementaires.\nEn novembre 2024, le parquet requiert contre Myl\u00e8ne Troszczynski, 18 mois d\u2019emprisonnement dont 12 avec sursis, 30 000 euros d\u2019amende et 3 ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution provisoire. Le jugement rendu le 31 mars 2025, la condamne \u00e0 dix-huit mois de prison avec sursis, 800 euros d'amende et trois ans d'in\u00e9ligibilit\u00e9 pour avoir employ\u00e9 fictivement Julien Odoul entre octobre 2014 et juillet 2015, alors qu\u2019il est conseiller sp\u00e9cial de Marine Le Pen.",
+    "affaires": [
+        {
+            "date_condamnation": "2025-03-31",
+            "infraction": "Emploi fictif d'assistant parlementaire",
+            "titre": "Affaire des assistants parlementaires du FN",
+            "description": "Condamnation pour emploi fictif de Julien Odoul comme assistant parlementaire alors qu'il \u00e9tait conseiller sp\u00e9cial de Marine Le Pen.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 18,
+            "amende_total": 800,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Ex\u00e9cution provisoire de l'in\u00e9ligibilit\u00e9",
+            "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Emploi fictif"
+            ]
+        }
+    ]
 }

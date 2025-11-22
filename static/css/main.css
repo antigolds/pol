@@ -39,9 +39,14 @@ html {
 .header {
     flex: 0 0 100%;
     text-align: center;
-    padding: 3em;
+    overflow: hidden;
+    padding: 2em;
     /** background-color: #ffd500; */
     background-color: lightgoldenrodyellow;
+}
+
+.searchbox {
+    float:right
 }
 
 .footer {
@@ -92,7 +97,7 @@ blockquote {
   display: inline-block;
   width: 1em;    /* largeur de l’icône */
   height: 1em;   /* hauteur de l’icône */
-  background-image: url('/static/icons/prison-cell.png');
+  background-image: url('/static/icons/ball-chain.png');
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;

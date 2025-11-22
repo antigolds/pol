@@ -1,0 +1,69 @@
+{
+    "id": "Q33280111",
+    "name": "Alain Griset",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Alain_Griset_%28cropped%29.jpg/500px-Alain_Griset_%28cropped%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Alain_Griset",
+    "description": "Alain Griset, n\u00e9 le 30 mai 1953 \u00e0 Faches-Thumesnil (Nord), est un chef d'entreprise et homme politique fran\u00e7ais. \nIl est ministre d\u00e9l\u00e9gu\u00e9 aux Petites et Moyennes Entreprises du 6 juillet 2020 au 8 d\u00e9cembre 2021, dans le gouvernement Castex. Il d\u00e9missionne \u00e0 la suite de sa condamnation \u00e0 six mois de prison avec sursis, et trois ans d'in\u00e9ligibilit\u00e9 avec sursis, pour \u00ab d\u00e9claration incompl\u00e8te ou mensong\u00e8re \u00bb de sa situation patrimoniale.",
+    "memberships": [
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "start": "2016-04-06",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Alain Griset\n\n## Affaires judiciaires\n\n### Condamnation pour d\u00e9claration incompl\u00e8te ou mensong\u00e8re de situation patrimoniale\n\nLe 8 d\u00e9cembre 2021, il est condamn\u00e9 pour \u00ab d\u00e9claration incompl\u00e8te ou mensong\u00e8re de sa situation patrimoniale \u00bb \u00e0 six mois de prison avec sursis et une peine d'in\u00e9ligibilit\u00e9 de trois ans avec sursis, il fait appel de ce jugement. Alain Griset d\u00e9missionne du gouvernement le jour m\u00eame.\n### Condamnation pour abus de confiance, faux et usage de faux\n\nIl est ensuite \u00e9galement reconnu coupable \u00ab d\u2019abus de confiance et de faux et usage de faux \u00bb en mai 2022, et condamn\u00e9 \u00e0 un an d\u2019emprisonnement avec sursis, trois ans d\u2019in\u00e9ligibilit\u00e9 et 5 000 \u20ac d\u2019amende. Il a fait appel des deux condamnations.\n### Condamnation pour minoration de patrimoine\n\nLe 4 janvier 2023, la cour d'appel de Paris le condamne, pour le chef de minoration de la valeur de son patrimoine, \u00e0 quatre mois de prison avec sursis, avec in\u00e9ligibilit\u00e9 pour trois ans, avec sursis.",
+    "affaires": [
+        {
+            "date_condamnation": "2021-12-08",
+            "infraction": "d\u00e9claration incompl\u00e8te ou mensong\u00e8re de situation patrimoniale",
+            "titre": "Affaire de d\u00e9claration patrimoniale",
+            "description": "Condamnation pour d\u00e9claration incompl\u00e8te ou mensong\u00e8re de sa situation patrimoniale.",
+            "prison_total_months": 6,
+            "prison_sursis_months": 6,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 36,
+            "autre_peine": "",
+            "etat_recours": "appel",
+            "party_label": "Renaissance",
+            "party_sure": true
+        },
+        {
+            "date_condamnation": "2022-05-01",
+            "infraction": "abus de confiance, faux et usage de faux",
+            "titre": "Affaire d'abus de confiance et faux",
+            "description": "Condamnation pour abus de confiance et faux et usage de faux.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 5000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "",
+            "etat_recours": "appel",
+            "party_label": "Renaissance",
+            "party_sure": true
+        },
+        {
+            "date_condamnation": "2023-01-04",
+            "infraction": "minoration de patrimoine",
+            "titre": "Affaire de minoration de patrimoine",
+            "description": "Condamnation pour minoration de la valeur de son patrimoine.",
+            "prison_total_months": 4,
+            "prison_sursis_months": 4,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 36,
+            "autre_peine": "",
+            "etat_recours": "definitif",
+            "party_label": "Renaissance",
+            "party_sure": true
+        }
+    ]
+}

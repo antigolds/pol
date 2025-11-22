@@ -1,6 +1,14 @@
 # Partis politiques français depuis la Ve République (1958)
 # avec leurs alias, dates, fusions et logo
-SELECT DISTINCT ?party ?partyLabel ?partyAltLabel ?logo ?inception ?dissolution ?replacedBy ?replaces ?wikipedia WHERE {
+SELECT
+  ?party ?partyLabel ?partyAltLabel
+  ?logo ?inception ?dissolution
+  ?replacedBy ?replaces
+  (GROUP_CONCAT(DISTINCT ?positionLabel; separator=", ") AS ?positions)
+  ?wikipedia
+
+WHERE {
+
   ?party wdt:P31 wd:Q7278;                # instance de parti politique
          wdt:P17 wd:Q142.                 # pays : France
 
@@ -36,4 +44,6 @@ SELECT DISTINCT ?party ?partyLabel ?partyAltLabel ?logo ?inception ?dissolution 
     ?position rdfs:label ?positionLabel.
   }
 }
+
+GROUP BY ?party ?partyLabel ?partyAltLabel ?logo ?inception ?dissolution ?replacedBy ?replaces ?wikipedia
 ORDER BY ?inception

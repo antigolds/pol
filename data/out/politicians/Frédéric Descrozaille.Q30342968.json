@@ -8,24 +8,28 @@
         {
             "party_id": "Q23731823",
             "party_label": "Renaissance",
+            "party": null,
             "start": "2016-04-06",
             "end": null
         },
         {
             "party_id": "Q170972",
             "party_label": "Parti socialiste",
+            "party": null,
             "start": "2002-01-01",
             "end": "2003-12-31"
         },
         {
             "party_id": "Q587370",
             "party_label": "Mouvement d\u00e9mocrate",
+            "party": null,
             "start": "2007-01-01",
             "end": "2013-12-31"
         },
         {
             "party_id": "Q104212739",
             "party_label": "Les Nouveaux D\u00e9mocrates",
+            "party": null,
             "start": "2013-01-01",
             "end": "2016-12-31"
         }

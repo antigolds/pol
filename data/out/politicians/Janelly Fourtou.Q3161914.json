@@ -8,17 +8,18 @@
         {
             "party_id": "Q827415",
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
             "start": "1978-01-01",
             "end": "2007-01-01"
         }
     ],
-    "wiki_sections": "\n# Janelly Fourtou\n\n## Affaire judiciaire\n\nDans le cadre de l\u2019affaire des assistants parlementaires du Mouvement d\u00e9mocrate au Parlement europ\u00e9en, l'une de ses anciennes assistantes parlementaires reconna\u00eet avoir occup\u00e9 un emploi fictif et avoir \u00e9t\u00e9 employ\u00e9e comme permanente de l'UDF tout en \u00e9tant r\u00e9mun\u00e9r\u00e9e frauduleusement par le Parlement europ\u00e9en.\nApr\u00e8s six ans d\u2019instruction, le proc\u00e8s s'ouvre le 16 octobre 2023, devant les juges de la 11e chambre du tribunal correctionnel de Paris, pour \u00ab complicit\u00e9 \u00bb ou \u00ab recel de d\u00e9tournement de fonds publics \u00bb. Outre Janelly Fourtou, sont concern\u00e9s en tant que personnes morales, le MoDem et son pr\u00e9d\u00e9cesseur, l\u2019Union pour la d\u00e9mocratie fran\u00e7aise. Mais aussi Fran\u00e7ois Bayrou, Jean-Luc Bennahmias, Michel Mercier et trois cadres du parti .\nElle est condamn\u00e9e \u00e0 un an de prison avec sursis, 50 000 euros d\u2019amende et deux ans d\u2019in\u00e9ligibilit\u00e9 avec sursis, une peine sup\u00e9rieure aux r\u00e9quisitions du le parquet qui avait requis huit mois avec sursis et 10 000 euros d\u2019amende.",
+    "wiki_sections": "\n## Affaire judiciaire\n\nDans le cadre de l\u2019affaire des assistants parlementaires du Mouvement d\u00e9mocrate au Parlement europ\u00e9en, l'une de ses anciennes assistantes parlementaires reconna\u00eet avoir occup\u00e9 un emploi fictif et avoir \u00e9t\u00e9 employ\u00e9e comme permanente de l'UDF tout en \u00e9tant r\u00e9mun\u00e9r\u00e9e frauduleusement par le Parlement europ\u00e9en.\nApr\u00e8s six ans d\u2019instruction, le proc\u00e8s s'ouvre le 16 octobre 2023, devant les juges de la 11e chambre du tribunal correctionnel de Paris, pour \u00ab complicit\u00e9 \u00bb ou \u00ab recel de d\u00e9tournement de fonds publics \u00bb. Outre Janelly Fourtou, sont concern\u00e9s en tant que personnes morales, le MoDem et son pr\u00e9d\u00e9cesseur, l\u2019Union pour la d\u00e9mocratie fran\u00e7aise. Mais aussi Fran\u00e7ois Bayrou, Jean-Luc Bennahmias, Michel Mercier et trois cadres du parti .\nElle est condamn\u00e9e \u00e0 un an de prison avec sursis, 50 000 euros d\u2019amende et deux ans d\u2019in\u00e9ligibilit\u00e9 avec sursis, une peine sup\u00e9rieure aux r\u00e9quisitions du le parquet qui avait requis huit mois avec sursis et 10 000 euros d\u2019amende.",
     "affaires": [
         {
             "date_condamnation": "2023-10-16",
-            "infraction": "complicit\u00e9 ou recel de d\u00e9tournement de fonds publics",
+            "infraction": "Complicit\u00e9 ou recel de d\u00e9tournement de fonds publics",
             "titre": "Affaire des assistants parlementaires du Mouvement d\u00e9mocrate au Parlement europ\u00e9en",
-            "description": "Condamnation pour complicit\u00e9 ou recel de d\u00e9tournement de fonds publics li\u00e9e \u00e0 l'emploi fictif d'une assistante parlementaire r\u00e9mun\u00e9r\u00e9e frauduleusement par le Parlement europ\u00e9en.",
+            "description": "Condamnation pour complicit\u00e9 ou recel de d\u00e9tournement de fonds publics dans le cadre d'emplois fictifs d'assistants parlementaires.",
             "prison_total_months": 12,
             "prison_sursis_months": 12,
             "amende_total": 50000,
@@ -26,10 +27,17 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 24,
             "ineligibilite_sursis_months": 24,
-            "autre_peine": "aucune mention",
+            "autre_peine": "aucune",
             "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q827415",
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Emploi fictif",
+                "D\u00e9tournement de fonds publics"
+            ]
         }
     ]
 }

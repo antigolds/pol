@@ -4,6 +4,8 @@ from langchain_openai import ChatOpenAI
 from cache import cache
 from config import AI_TOKEN, AI_ENDPOINT, AI_MODEL
 from langchain.agents.structured_output import ToolStrategy
+
+from log import debug
 from model import Affaires, Affaire
 
 _llm = None
@@ -83,6 +85,8 @@ def extract_wiki_condamnation(who, text) -> Affaires:
     print(f"Extracting affaires with AI for {who}")
 
     prompt = PROMPT_WIKI.format(WHO=who)
+
+    debug(prompt)
     return call_agent(prompt=prompt, out_format=Affaires, text=text)
 
 @cache()

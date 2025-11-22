@@ -8,35 +8,39 @@
         {
             "party_id": "Q104212739",
             "party_label": "Les Nouveaux D\u00e9mocrates",
+            "party": null,
             "start": "2020-01-01",
             "end": "2021-12-31"
         },
         {
             "party_id": "Q762083",
             "party_label": "Alliance centriste",
+            "party": null,
             "start": "2015-01-01",
             "end": "2017-01-01"
         },
         {
             "party_id": "Q23731823",
             "party_label": "Renaissance",
+            "party": null,
             "start": "2017-01-01",
             "end": "2019-12-31"
         },
         {
             "party_id": "Q587370",
             "party_label": "Mouvement d\u00e9mocrate",
+            "party": null,
             "start": "2021-01-01",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Sandrine Josso\n\n## Biographie\n\n### \u00c9lections municipales de 2020\n\nEn 2020, elle se pr\u00e9sente aux \u00e9lections municipales \u00e0 La Baule-Escoublac. Sa liste obtient 4,2 % des voix au premier tour. Le scrutin est remport\u00e9 par la liste men\u00e9e par Franck Louvrier, qu'elle avait battu en 2017 aux \u00e9lections l\u00e9gislatives.\nEn janvier 2021, elle est condamn\u00e9e par le tribunal administratif de Nantes \u00e0 une peine d'in\u00e9ligibilit\u00e9 d'un an pour ne pas avoir pr\u00e9sent\u00e9 dans les temps ses comptes de campagne dans le cadre de ces \u00e9lections municipales. Elle ne fait pas appel de cette condamnation.\n## Affaires judiciaires\n\n### Comptes de campagne pour les \u00e9lections municipales de 2020\n\nEn f\u00e9vrier 2021, Sandrine Josso est condamn\u00e9e par le tribunal administratif de Nantes \u00e0 une peine d'in\u00e9ligibilit\u00e9 d'un an pour avoir tard\u00e9 \u00e0 rendre ses comptes de campagne pour les \u00e9lections municipales de 2020.",
+    "wiki_sections": "\n### \u00c9lections municipales de 2020\n\nEn 2020, elle se pr\u00e9sente aux \u00e9lections municipales \u00e0 La Baule-Escoublac. Sa liste obtient 4,2 % des voix au premier tour. Le scrutin est remport\u00e9 par la liste men\u00e9e par Franck Louvrier, qu'elle avait battu en 2017 aux \u00e9lections l\u00e9gislatives.\nEn janvier 2021, elle est condamn\u00e9e par le tribunal administratif de Nantes \u00e0 une peine d'in\u00e9ligibilit\u00e9 d'un an pour ne pas avoir pr\u00e9sent\u00e9 dans les temps ses comptes de campagne dans le cadre de ces \u00e9lections municipales. Elle ne fait pas appel de cette condamnation.\n### Comptes de campagne pour les \u00e9lections municipales de 2020\n\nEn f\u00e9vrier 2021, Sandrine Josso est condamn\u00e9e par le tribunal administratif de Nantes \u00e0 une peine d'in\u00e9ligibilit\u00e9 d'un an pour avoir tard\u00e9 \u00e0 rendre ses comptes de campagne pour les \u00e9lections municipales de 2020.",
     "affaires": [
         {
             "date_condamnation": "2021-01-01",
             "infraction": "Non pr\u00e9sentation dans les d\u00e9lais des comptes de campagne",
-            "titre": "Comptes de campagne pour les \u00e9lections municipales de 2020",
-            "description": "Condamnation pour non-respect du d\u00e9lai de d\u00e9p\u00f4t des comptes de campagne des \u00e9lections municipales de 2020 \u00e0 La Baule-Escoublac.",
+            "titre": "Comptes de campagne \u00e9lections municipales 2020",
+            "description": "Condamnation pour non pr\u00e9sentation dans les d\u00e9lais des comptes de campagne lors des \u00e9lections municipales de 2020 \u00e0 La Baule-Escoublac.",
             "prison_total_months": 0,
             "prison_sursis_months": 0,
             "amende_total": 0,
@@ -44,10 +48,16 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 12,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "",
+            "autre_peine": "In\u00e9ligibilit\u00e9",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q587370",
             "party_label": "Mouvement d\u00e9mocrate",
-            "party_sure": false
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "Irr\u00e9gularit\u00e9 compte campagne"
+            ]
         }
     ]
 }

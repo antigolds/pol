@@ -1,0 +1,35 @@
+{
+    "id": "Q29343915",
+    "name": "Thierry L\u00e9gier",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Thierry_L%C3%A9gier_lors_d%27un_hommage_%C3%A0_Sainte_Jeanne_d%27Arc_%281er_mai_2010%29.jpg/500px-Thierry_L%C3%A9gier_lors_d%27un_hommage_%C3%A0_Sainte_Jeanne_d%27Arc_%281er_mai_2010%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Thierry_L%C3%A9gier",
+    "description": "Thierry L\u00e9gier, n\u00e9 le 15 juillet 1965 \u00e0 Saint-Valery-en-Caux, est un garde du corps et homme politique fran\u00e7ais.\nIl est notamment le garde du corps de Jean-Marie Le Pen (1992-2010), puis de Marine Le Pen (depuis 2010).",
+    "memberships": [
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "start": "1972-01-01",
+            "end": "6137-12-31"
+        }
+    ],
+    "wiki_sections": "\n# Thierry L\u00e9gier\n\n## Biographie\n\n### Au Front national\n\nIl rejoint Jean-Marie Le Pen en ao\u00fbt 1992, et remplace Freddy Moreau \u00e0 son service.\nPlus tard, il r\u00e9v\u00e9lera la rencontre du leader du Front national avec des repr\u00e9sentants de la communaut\u00e9 juive au restaurant Fouquet's (apr\u00e8s son d\u00e9rapage r\u00e9visionniste, l'affaire du \u00ab d\u00e9tail \u00bb),\nSaddam Hussein, Val\u00e9ry Giscard d'Estaing, Jean-Edern Hallier, \u00c9ric Tabarly, Radovan Karad\u017ei\u0107 avant sa capture, Vladimir Krioutchkov du KGB, Tarek Aziz, le \u00ab num\u00e9ro deux \u00bb du Parti Baas en Irak, ou Amine Gemayel au Liban. Il pratique le tir, avenue Foch, dans un club cr\u00e9\u00e9 par l'ancien garde du corps de Charles de Gaulle, Raymond Sasia. En 1999, \u00ab le pr\u00e9fet des Hauts-de-Seine, refuse sa demande de renouvellement d'autorisation de port d'arme en raison de son attitude [...] En juin 2001, le tribunal administratif de Paris cassait cette d\u00e9cision. \u00bb\n\nEn janvier 2010, il passe au service de Marine Le Pen.\nIl si\u00e8ge de mars 2010 \u00e0 2015 au conseil r\u00e9gional de Haute-Normandie. Lors des \u00e9lections cantonales de 2011, il est candidat malheureux dans le canton de Saint-Valery-en-Caux.\nEn 2012, il fait para\u00eetre Mission Le Pen, son autobiographie \u00e9crite avec Rapha\u00ebl Stainville.\nLors des \u00e9lections municipales de 2014, il est candidat \u00e0 Rouen, non \u00e9lu.\nEn 2017, il est impliqu\u00e9 dans l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en, il est mis en examen le 18 avril 2018 pour \u00ab recel d'abus de confiance \u00bb et est condamn\u00e9 le 31 mars 2025 \u00e0 douze mois avec sursis et deux ans d'in\u00e9ligibilit\u00e9 ; il a \u00e9t\u00e9 fait droit \u00e0 sa demande de non-inscription de condamnation sur le casier.\nLe 11 mars 2018, il est \u00e9lu au Conseil national du Front national.\nDepuis que Jordan Bardella est \u00e0 la t\u00eate du Rassemblement national apr\u00e8s septembre 2021, il passe \u00e9galement \u00e0 son service.",
+    "affaires": [
+        {
+            "date_condamnation": "2025-03-31",
+            "infraction": "recel d'abus de confiance",
+            "titre": "Affaire des assistants parlementaires du Front national au Parlement europ\u00e9en",
+            "description": "Condamnation dans le cadre de l'affaire des assistants parlementaires du FN au Parlement europ\u00e9en.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 24,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "non-inscription de la condamnation sur le casier judiciaire",
+            "etat_recours": "appel",
+            "party_label": "Rassemblement national",
+            "party_sure": true
+        }
+    ]
+}

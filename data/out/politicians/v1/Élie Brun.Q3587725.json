@@ -1,0 +1,58 @@
+{
+    "id": "Q3587725",
+    "name": "\u00c9lie Brun",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89lie_Brun",
+    "description": "\u00c9lie Brun, n\u00e9 le 15 octobre 1948 \u00e0 P\u00e9rigueux (Dordogne), est un homme politique fran\u00e7ais.",
+    "memberships": [
+        {
+            "party_id": "Q3366676",
+            "party_label": "Parti r\u00e9publicain",
+            "start": "1977-05-20",
+            "end": "1997-06-24"
+        },
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# \u00c9lie Brun\n\n## Biographie\n\nAvocat de profession, franc-ma\u00e7on, \u00c9lie Brun devient maire de Fr\u00e9jus \u00e0 la suite de la d\u00e9mission de Fran\u00e7ois L\u00e9otard. Il d\u00e9tient \u00e9galement les mandats de conseiller g\u00e9n\u00e9ral du Var pour le canton de Fr\u00e9jus et de premier vice-pr\u00e9sident de la Communaut\u00e9 d'agglom\u00e9ration Var Est\u00e9rel M\u00e9diterran\u00e9e. Il devient s\u00e9nateur du Var le 19 avril 2008, \u00e0 la suite de la nomination d'Hubert Falco au gouvernement. Membre de la commission des lois et du groupe UMP, il quitte le S\u00e9nat le 13 d\u00e9cembre 2010, lorsque Hubert Falco, sorti du gouvernement un mois plus t\u00f4t, retrouve automatiquement son si\u00e8ge.\nIl est plac\u00e9 en garde \u00e0 vue en mars 2013, puis jug\u00e9 fin 2013 pour prise ill\u00e9gale d'int\u00e9r\u00eats dans une affaire de concession de plage priv\u00e9e et condamn\u00e9 par le tribunal correctionnel de Draguignan le 30 janvier 2014 \u00e0 cinq ans d'interdiction des droits civiques et \u00e0 20 000 euros d'amende. Il a \u00e9t\u00e9 jug\u00e9 coupable d'avoir attribu\u00e9 la plage de l'Alba \u00e0 S\u00e9bastien Scaglia, l'ex-mari de son \u00e9pouse, Annabelle Pieri, en 2011. Ces derniers ont \u00e9t\u00e9 condamn\u00e9s pour recel de prise ill\u00e9gale d'int\u00e9r\u00eats. \u00c9lie Brun fait appel afin de pouvoir se pr\u00e9senter aux \u00e9lections municipales de mars 2014. \nIl se pr\u00e9sente sous l'\u00e9tiquette divers droite, l'UMP lui ayant refus\u00e9 l'investiture. Avec 24,01 % des voix il est battu au second tour par David Rachline (FN) arriv\u00e9 en t\u00eate avec 45,55 % et par Philippe Mougin (UMP) arriv\u00e9 second avec 30,43 % des suffrages exprim\u00e9s. \nAyant finalement renonc\u00e9 \u00e0 faire appel de sa condamnation, Elie Brun est d\u00e9clar\u00e9 d\u00e9missionnaire de son mandat de conseiller g\u00e9n\u00e9ral du canton de Fr\u00e9jus par arr\u00eat\u00e9 pr\u00e9fectoral le 28 juillet 2014. Cet arr\u00eat\u00e9 met un terme a sa carri\u00e8re politique, entach\u00e9e par de nombreux scandales, laissant la ville de Fr\u00e9jus avec un fort endettement.\nIl est \u00e0 nouveau condamn\u00e9 en f\u00e9vrier 2016 \u00e0 une peine de dix-huit mois de prison avec sursis pour d\u00e9livrance frauduleuse du permis de construire de la mosqu\u00e9e de Fr\u00e9jus.",
+    "affaires": [
+        {
+            "date_condamnation": "2014-01-30",
+            "infraction": "Prise ill\u00e9gale d'int\u00e9r\u00eats",
+            "titre": "Affaire de la plage de l'Alba",
+            "description": "Attribution de la plage de l'Alba \u00e0 S\u00e9bastien Scaglia, ex-mari de son \u00e9pouse, en 2011.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 20000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "D\u00e9mission forc\u00e9e de son mandat de conseiller g\u00e9n\u00e9ral du canton de Fr\u00e9jus (arr\u00eat\u00e9 pr\u00e9fectoral du 28 juillet 2014)",
+            "etat_recours": "definitif",
+            "party_label": "Les R\u00e9publicains",
+            "party_sure": true
+        },
+        {
+            "date_condamnation": "2016-02-01",
+            "infraction": "D\u00e9livrance frauduleuse de permis de construire",
+            "titre": "Affaire de la mosqu\u00e9e de Fr\u00e9jus",
+            "description": "D\u00e9livrance frauduleuse du permis de construire de la mosqu\u00e9e de Fr\u00e9jus.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 18,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Aucune mention d'autre peine",
+            "etat_recours": "definitif",
+            "party_label": "Les R\u00e9publicains",
+            "party_sure": true
+        }
+    ]
+}

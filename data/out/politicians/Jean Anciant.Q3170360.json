@@ -8,28 +8,58 @@
         {
             "party_id": "Q170972",
             "party_label": "Parti socialiste",
+            "party": null,
             "start": "1969-05-04",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Jean Anciant\n\n## Condamnation\n\nEn octobre 1995, il est mis en examen pour \u00ab d\u00e9tournements de fonds publics \u00bb de l\u2019Office intercommunal HLM du bassin creillois \"Oise habitat\" dont il pr\u00e9side le conseil d\u2019administration. Il est condamn\u00e9 le 17 f\u00e9vrier 2000 \u00e0 huit mois de prison avec sursis. Apr\u00e8s avoir \u00e9t\u00e9 relax\u00e9 de tous les chefs de mises en examen qui ont \u00e9t\u00e9 requalifi\u00e9s en d\u00e9tournement de fonds publics, il a \u00e9t\u00e9 condamn\u00e9 le 13 avril 2001 \u00e0 une amende de 30 000 francs.",
+    "wiki_sections": "\n## Condamnation\n\nEn octobre 1995, il est mis en examen pour \u00ab d\u00e9tournements de fonds publics \u00bb de l\u2019Office intercommunal HLM du bassin creillois \"Oise habitat\" dont il pr\u00e9side le conseil d\u2019administration. Il est condamn\u00e9 le 17 f\u00e9vrier 2000 \u00e0 huit mois de prison avec sursis. Apr\u00e8s avoir \u00e9t\u00e9 relax\u00e9 de tous les chefs de mises en examen qui ont \u00e9t\u00e9 requalifi\u00e9s en d\u00e9tournement de fonds publics, il a \u00e9t\u00e9 condamn\u00e9 le 13 avril 2001 \u00e0 une amende de 30 000 francs.",
     "affaires": [
         {
             "date_condamnation": "2000-02-17",
-            "infraction": "d\u00e9tournement de fonds publics",
+            "infraction": "D\u00e9tournement de fonds publics",
             "titre": "Affaire Oise habitat",
-            "description": "Condamnation pour d\u00e9tournement de fonds publics li\u00e9s \u00e0 l'Office intercommunal HLM du bassin creillois 'Oise habitat'.",
+            "description": "Condamnation pour d\u00e9tournement de fonds publics li\u00e9s \u00e0 l'Office intercommunal HLM du bassin creillois.",
             "prison_total_months": 8,
             "prison_sursis_months": 8,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Relax\u00e9 de tous les chefs de mises en examen requalifi\u00e9s",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ]
+        },
+        {
+            "date_condamnation": "2001-04-13",
+            "infraction": "D\u00e9tournement de fonds publics",
+            "titre": "Affaire Oise habitat",
+            "description": "Condamnation \u00e0 une amende suite \u00e0 la requalification des chefs de mises en examen.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
             "amende_total": 30000,
             "amende_sursis": 0,
             "amende_devise": "franc",
             "ineligibilite_total_months": 0,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "",
+            "autre_peine": "Relax\u00e9 de tous les chefs de mises en examen requalifi\u00e9s",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q170972",
             "party_label": "Parti socialiste",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ]
         }
     ]
 }

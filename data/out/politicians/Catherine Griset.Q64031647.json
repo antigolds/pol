@@ -8,17 +8,18 @@
         {
             "party_id": "Q205150",
             "party_label": "Rassemblement national",
+            "party": null,
             "start": "1972-01-01",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Catherine Griset\n\n## Affaire judiciaire\n\nElle est mise en examen en 2017 dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en. Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, pour un salaire total de 300 000 euros, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti et ainsi occup\u00e9 un emploi fictif au Parlement europ\u00e9en. \nLe 31 mars 2025, elle est condamn\u00e9e \u00e0 12 mois de prison avec sursis et deux ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution imm\u00e9diate.",
+    "wiki_sections": "\n## Affaire judiciaire\n\nElle est mise en examen en 2017 dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en. Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, pour un salaire total de 300 000 euros, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti et ainsi occup\u00e9 un emploi fictif au Parlement europ\u00e9en. \nLe 31 mars 2025, elle est condamn\u00e9e \u00e0 12 mois de prison avec sursis et deux ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution imm\u00e9diate.",
     "affaires": [
         {
             "date_condamnation": "2025-03-31",
             "infraction": "Emploi fictif au Parlement europ\u00e9en",
             "titre": "Affaire des assistants parlementaires du Front national au Parlement europ\u00e9en",
-            "description": "Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, pour un salaire total de 300 000 euros, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti.",
+            "description": "Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti, constituant ainsi un emploi fictif.",
             "prison_total_months": 12,
             "prison_sursis_months": 12,
             "amende_total": 0,
@@ -27,9 +28,15 @@
             "ineligibilite_total_months": 24,
             "ineligibilite_sursis_months": 0,
             "autre_peine": "ex\u00e9cution imm\u00e9diate de l'in\u00e9ligibilit\u00e9",
-            "etat_recours": "appel",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q205150",
             "party_label": "Rassemblement national",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Emploi fictif"
+            ]
         }
     ]
 }

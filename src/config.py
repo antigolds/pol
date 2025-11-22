@@ -8,7 +8,7 @@ load_dotenv()
 
 WIKI_AGENT = "Crapulopedia (raph@rjo.name)"
 ROOT_CAT = "Catégorie:Personnalité_politique_condamnée_à_une_peine_d'inéligibilité_en_France"
-CONDEMN_WORDS = ['condamn', 'appel', 'cassation', 'relax']
+CONDEMN_WORDS = ['condamn', 'appel', 'cassation', 'relax', 'ligibilit', 'prison', 'sanction']
 
 AI_ENDPOINT = os.environ.get("AI_ENDPOINT")
 AI_TOKEN = os.environ.get("AI_TOKEN")
@@ -40,4 +40,13 @@ PARTY_REPLACED = {
 
     # PC
     "Q104186796" : "Q111606973"
+}
+
+
+# Override shortnames manually
+PARTY_SHORTNAMES = {
+    "Q205150": "FN/RN",
+    "Q20012759" : "RPR/UMP/LR",
+    "Q613786" : "EELV",
+    "Q109932430" : "R!"
 }

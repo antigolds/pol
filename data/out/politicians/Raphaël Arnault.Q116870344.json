@@ -8,27 +8,30 @@
         {
             "party_id": "Q1045425",
             "party_label": "Nouveau Parti anticapitaliste",
+            "party": null,
             "start": "2009-02-05",
             "end": null
         },
         {
-            "party_id": "Q125771262",
-            "party_label": "Nouveau Parti anticapitaliste \u2013 L'Anticapitaliste",
-            "start": "2022-12-01",
+            "party_id": "Q115965423",
+            "party_label": "Nouveau Parti anticapitaliste \u2013 R\u00e9volutionnaires",
+            "party": null,
+            "start": "2022-12-11",
             "end": "2024-12-31"
         },
         {
             "party_id": "Q27978402",
             "party_label": "La France insoumise",
+            "party": null,
             "start": "2024-01-01",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Rapha\u00ebl Arnault\n\n## Affaires judiciaires\n\n### Condamnation non d\u00e9finitive\n\nAccus\u00e9 d'avoir particip\u00e9 \u00e0 une agression dans une rue de Lyon, Rapha\u00ebl Arnault est condamn\u00e9 en f\u00e9vrier 2022 \u00e0 quatre mois de prison avec sursis par le tribunal correctionnel de Lyon pour violences en r\u00e9union. Il interjette appel.",
+    "wiki_sections": "\n### Condamnation non d\u00e9finitive\n\nAccus\u00e9 d'avoir particip\u00e9 \u00e0 une agression dans une rue de Lyon, Rapha\u00ebl Arnault est condamn\u00e9 en f\u00e9vrier 2022 \u00e0 quatre mois de prison avec sursis par le tribunal correctionnel de Lyon pour violences en r\u00e9union. Il interjette appel.",
     "affaires": [
         {
             "date_condamnation": "2022-02-01",
-            "infraction": "violences en r\u00e9union",
+            "infraction": "Violences en r\u00e9union",
             "titre": "Agression dans une rue de Lyon",
             "description": "Condamnation pour participation \u00e0 une agression dans une rue de Lyon",
             "prison_total_months": 4,
@@ -40,8 +43,14 @@
             "ineligibilite_sursis_months": 0,
             "autre_peine": "",
             "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q1045425",
             "party_label": "Nouveau Parti anticapitaliste",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Violences"
+            ]
         }
     ]
 }

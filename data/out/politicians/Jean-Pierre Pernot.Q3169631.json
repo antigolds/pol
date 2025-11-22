@@ -8,24 +8,28 @@
         {
             "party_id": "Q170972",
             "party_label": "Parti socialiste",
+            "party": null,
             "start": "1969-05-04",
             "end": null
         },
         {
             "party_id": "Q1951112",
             "party_label": "Mouvement des citoyens",
+            "party": null,
             "start": "1993-05-02",
             "end": "2002-01-01"
         },
         {
             "party_id": "Q1321802",
             "party_label": "Mouvement r\u00e9publicain et citoyen",
+            "party": null,
             "start": "1993-01-01",
             "end": null
         },
         {
             "party_id": "Q23731823",
             "party_label": "Renaissance",
+            "party": null,
             "start": "2016-04-06",
             "end": null
         }

@@ -8,8 +8,9 @@ from dataclasses_json import dataclass_json
 from ai import extract_wiki_condamnation
 from base_utils import _parse_id, _parse_date
 from cache import cache
-from log import warning, info
-from model import Party, Politician, Conviction, Position, PartyMemberShip
+from infraction import classify_infraction
+from log import warning, info, debug
+from model import Party, Politician, Conviction, Position, PartyMemberShip, EnrichedAffaire
 import json
 import wikipedia
 import re
@@ -288,13 +289,20 @@ def merge_politicians(wikidata, wikipedia) -> List[Politician]:
 
     return res
 
-@cache()
+
 def fetch_affaires(name):
 
     text = extract_sections(name)
-    affaires = extract_wiki_condamnation(name, text)
+    res = extract_wiki_condamnation(name, text)
 
-    return text, affaires.affaires
+    # Upgrade to enriched affaire
+    affaires = list(EnrichedAffaire(**affaire.model_dump()) for affaire in res.affaires)
+
+    # Classify all infractions
+    for affaire in affaires:
+        classify_infraction(affaire)
+
+    return text, affaires
 
 
 def months_difference(start_date, end_date, curr_date):
@@ -342,9 +350,13 @@ def assign_affaires(parties: Parties, polit:Politician):
         party_id, sure = get_party(politician=polit, date=affaire.date_condamnation)
 
         if party_id is None:
+            affaire.party_id = None
+            affaire.party_label = None
+            affaire.party_sure = True
             continue
 
         party = parties.party_by_id[party_id]
+        affaire.party_id = party.id
         affaire.party_label = party.name
         affaire.party_sure = sure
 
@@ -358,6 +370,7 @@ def add_metadata(parties:Parties, politician : Politician):
 
     politician.wikipedia = get_url(politician.name)
     text, affaires = fetch_affaires(politician.name)
+
     politician.wiki_sections = text
     politician.affaires = affaires
 
@@ -494,6 +507,9 @@ def fetch_memberships_from_infoboxes(all_parties: Parties, name) :
     partis_str = close_parenthesis(partis_str)
 
     memberships = parse_line(partis_str)
+
+    debug(f"Memberships :{memberships}")
+
     for qid, start, end in memberships:
         membership = PartyMemberShip(
             start=start,

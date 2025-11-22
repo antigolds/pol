@@ -1,0 +1,47 @@
+{
+    "id": "Q3014681",
+    "name": "Daniel Simonpieri",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Daniel_Simonpieri",
+    "description": "Daniel Simonpieri est un homme politique fran\u00e7ais.\nMembre successivement du FN, du MNR et de l'UMP, il est maire de Marignane de 1995 \u00e0 2008.",
+    "memberships": [
+        {
+            "party_id": "Q1469596",
+            "party_label": "Mouvement national r\u00e9publicain",
+            "start": "1999-01-01",
+            "end": "2006-12-31"
+        },
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "start": "1972-01-01",
+            "end": "1999-12-31"
+        },
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "start": "1976-12-05",
+            "end": "2006-12-31"
+        }
+    ],
+    "wiki_sections": "\n# Daniel Simonpieri\n\n## Condamnation\n\nLe 9 novembre 2011, Daniel Simonpieri est condamn\u00e9 \u00e0 un an de prison avec sursis et \u00e0 cinq ans d'in\u00e9ligibilit\u00e9 pour favoritisme, fausses factures et emploi fictif. D\u00e9mis d'office de son mandat \u00e9lectif par le pr\u00e9fet, il a attaqu\u00e9 cette d\u00e9cision en justice, en vain. Par arr\u00eat du 20 juin 2012 - no 356865 -  le Conseil d\u2019\u00c9tat a rejet\u00e9 son recours contre le jugement du tribunal administratif de Marseille, validant l\u2019arr\u00eat\u00e9 du pr\u00e9fet des Bouches-du-Rh\u00f4ne.",
+    "affaires": [
+        {
+            "date_condamnation": "2011-11-09",
+            "infraction": "favoritisme, fausses factures et emploi fictif",
+            "titre": "Affaire de favoritisme et emplois fictifs",
+            "description": "Condamnation pour favoritisme, fausses factures et emploi fictif dans le cadre de son mandat \u00e9lectif.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "D\u00e9mission d'office du mandat \u00e9lectif",
+            "etat_recours": "definitif",
+            "party_label": "Les R\u00e9publicains",
+            "party_sure": false
+        }
+    ]
+}

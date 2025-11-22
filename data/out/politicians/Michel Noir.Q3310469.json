@@ -8,17 +8,18 @@
         {
             "party_id": "Q20012759",
             "party_label": "Les R\u00e9publicains",
+            "party": null,
             "start": "1976-12-05",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Michel Noir\n\n## Biographie\n\n### Fin de carri\u00e8re politique\n\nEn mars 1993, Michel Noir est mis en examen par le juge Philippe Courroye, dans le cadre de l\u2019affaire Botton, son gendre Pierre Botton ayant \u00e9t\u00e9 son directeur de campagne.\nEn 1996, il doit quitter la vie politique apr\u00e8s sa condamnation en appel, le 10 janvier 1996, \u00e0 dix-huit mois de prison avec sursis et cinq ans d'in\u00e9ligibilit\u00e9 pour recel d\u2019abus de biens sociaux.\nEn 2003, il est d\u00e9finitivement condamn\u00e9 dans l'affaire dite des \u00ab comptes suisses \u00bb \u00e0 dix-huit mois de prison avec sursis et quinze mille euros d'amende pour abus et recel de biens sociaux.",
+    "wiki_sections": "\n# Michel Noir\n\n\nMichel Noir, n\u00e9 le 19 mai 1944 dans le 2e arrondissement de Lyon (Rh\u00f4ne), est un homme politique fran\u00e7ais, ancien d\u00e9put\u00e9 du Rh\u00f4ne et maire de Lyon. Condamn\u00e9 dans l'affaire Pierre Botton, il doit abandonner la politique et rejoint le monde des affaires en cr\u00e9ant une startup d'informatique.\n\n### Fin de carri\u00e8re politique\n\nEn mars 1993, Michel Noir est mis en examen par le juge Philippe Courroye, dans le cadre de l\u2019affaire Botton, son gendre Pierre Botton ayant \u00e9t\u00e9 son directeur de campagne.\nEn 1996, il doit quitter la vie politique apr\u00e8s sa condamnation en appel, le 10 janvier 1996, \u00e0 dix-huit mois de prison avec sursis et cinq ans d'in\u00e9ligibilit\u00e9 pour recel d\u2019abus de biens sociaux.\nEn 2003, il est d\u00e9finitivement condamn\u00e9 dans l'affaire dite des \u00ab comptes suisses \u00bb \u00e0 dix-huit mois de prison avec sursis et quinze mille euros d'amende pour abus et recel de biens sociaux.",
     "affaires": [
         {
             "date_condamnation": "1996-01-10",
-            "infraction": "recel d\u2019abus de biens sociaux",
+            "infraction": "Recel d'abus de biens sociaux",
             "titre": "Affaire Botton",
-            "description": "Condamn\u00e9 pour recel d\u2019abus de biens sociaux li\u00e9 \u00e0 son gendre Pierre Botton, directeur de campagne.",
+            "description": "Condamnation li\u00e9e \u00e0 son gendre Pierre Botton, directeur de campagne, dans le cadre d'abus de biens sociaux.",
             "prison_total_months": 18,
             "prison_sursis_months": 18,
             "amende_total": 0,
@@ -26,16 +27,22 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 60,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "D\u00e9part de la vie politique",
+            "autre_peine": "Abandon de la vie politique",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
             "party_label": "Les R\u00e9publicains",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Abus de bien sociaux"
+            ]
         },
         {
             "date_condamnation": "2003-01-01",
-            "infraction": "abus et recel de biens sociaux",
+            "infraction": "Abus et recel de biens sociaux",
             "titre": "Affaire des comptes suisses",
-            "description": "Condamn\u00e9 pour abus et recel de biens sociaux li\u00e9s \u00e0 des comptes bancaires en Suisse.",
+            "description": "Condamnation d\u00e9finitive pour abus et recel de biens sociaux dans le cadre de comptes bancaires en Suisse.",
             "prison_total_months": 18,
             "prison_sursis_months": 18,
             "amende_total": 15000,
@@ -43,10 +50,16 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 0,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "aucune mention",
+            "autre_peine": "None",
             "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
             "party_label": "Les R\u00e9publicains",
-            "party_sure": true
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Abus de bien sociaux"
+            ]
         }
     ]
 }

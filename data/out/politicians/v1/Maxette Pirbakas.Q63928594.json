@@ -1,0 +1,58 @@
+{
+    "id": "Q63928594",
+    "name": "Maxette Pirbakas",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Maxette_Pirbakas_photo_officielle.png/500px-Maxette_Pirbakas_photo_officielle.png",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Maxette_Pirbakas",
+    "description": "Maxette Pirbakas [maks\u025bt pi\u0281bakas], n\u00e9e le 14 avril 1975 \u00e0 Pointe-\u00e0-Pitre (Guadeloupe), est une femme politique fran\u00e7aise, ultramarine, agricultrice et ancienne syndicaliste agricole.\nCandidate sur la liste soutenue par le Rassemblement national aux \u00e9lections europ\u00e9ennes de 2019 sans \u00eatre encart\u00e9e au parti, elle est \u00e9lue d\u00e9put\u00e9e au Parlement europ\u00e9en. Elle soutient ensuite la campagne pr\u00e9sidentielle d'\u00c9ric Zemmour, toujours sans \u00eatre encart\u00e9e au parti Reconqu\u00eate, puis prend ses distances avec l'\u00e9quipe de campagne pr\u00e9sidentielle \u00e0 l'issue du premier tour, avant de prendre la pr\u00e9sidence du Rassemblement Pour les Fran\u00e7ais d'Outre-mer et de l'\u00c9tranger (RPF-OME) en octobre 2022, devenu le Rassemblement pour la France et les Outre-Mer (RPFOM) le 18 novembre 2023.\nElle est condamn\u00e9e \u00e0 5 ans d\u2019in\u00e9ligibilit\u00e9 et 1 an de prison avec sursis en 2024 pour d\u00e9tournement de fonds \u00e0 la FNSEA.",
+    "memberships": [
+        {
+            "party_id": "Q3419936",
+            "party_label": "Rassemblement pour la France",
+            "start": "1992-01-01",
+            "end": null
+        },
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "start": "1972-01-01",
+            "end": "2022-12-31"
+        }
+    ],
+    "wiki_sections": "\n# Maxette Pirbakas\n\n## Affaires judiciaires\n\n### Condamnations aux prud'hommes\n\nEn octobre 2022, elle fait l\u2019objet de plaintes devant les Prud\u2019hommes d\u00e9pos\u00e9es par l'un de ses attach\u00e9s parlementaires, embauch\u00e9 de 2021 \u00e0 2023, pour le non-paiement d'au moins seize mois de salaires. Elle est condamn\u00e9e le 30 avril \u00e0 lui verser 160 000 \u20ac pour non-paiement de salaire, travail dissimul\u00e9 et licenciement abusif.\nEn f\u00e9vrier 2024, une autre ancienne assistante parlementaire affirme que son salaire a \u00e9t\u00e9 bloqu\u00e9 sur d\u00e9cision de l'eurod\u00e9put\u00e9e, depuis qu\u2019elle a refus\u00e9 d\u2019en r\u00e9troc\u00e9der une partie \u00e0 cette derni\u00e8re, qui lui aurait r\u00e9clam\u00e9 1 000 euros par mois. Maxette Pirbakas ne s\u2019est pas pr\u00e9sent\u00e9e aux convocations du Conseil des Prud\u2019hommes de Pointe-\u00e0-Pitre, expliquant, a posteriori, ne pas avoir re\u00e7u la convocation. L'avocat de la partie civile informe que l'\u00e9lue ne s'est pas pr\u00e9sent\u00e9e pour chercher son recommand\u00e9.\n### Non-paiement de pension alimentaire\n\nEn septembre 2023, l'\u00e9lue est condamn\u00e9e \u00e0 six mois de prison avec sursis pour le non-paiement de pension alimentaire \u00e0 son ex-mari pour la p\u00e9riode de 2019 \u00e0 2022. Son ex-mari d\u00e9nonce avoir fait l\u2019objet de harc\u00e8lement et avoir \u00e9t\u00e9 la cible de menaces de mort de la part de l\u2019\u00e9lue. Maxette Pirbakas fait appel de sa condamnation.\n### D\u00e9tournement de fonds \u00e0 la FNSEA\n\nMaxette Pirbakas est soup\u00e7onn\u00e9e d'avoir d\u00e9tourn\u00e9 \u00e0 son profit pr\u00e8s de 57 000 \u20ac des caisses de l\u2019antenne guadeloup\u00e9enne de la F\u00e9d\u00e9ration nationale des syndicats d'exploitants agricoles (FNSEA) entre 2017 et 2019 ainsi que d'avoir \u00e9tabli des fausses signatures sur des proc\u00e8s-verbaux de r\u00e9unions. La section guadeloup\u00e9enne de la FNSEA aurait aussi couvert ses frais de transport a\u00e9rien, vestimentaires, cosm\u00e9tiques et de coiffure. Selon Mediapart, elle ne se pr\u00e9sente pas aux convocations judiciaires. \u00c0 la suite de la publication de cet article, Maxette Pirbakas r\u00e9agit dans un communiqu\u00e9, contestant les faits qui lui sont reproch\u00e9s.\nElle est reconnue coupable d\u2019abus de confiance, faux et usage de faux lors de son proc\u00e8s en juin 2024. Elle est condamn\u00e9e \u00e0 1 an de prison avec sursis, 8 000 euros d'amende et 5 ans d'in\u00e9ligibilit\u00e9. Elle a fait appel de cette d\u00e9cision. Le proc\u00e8s est toujours en cours.[r\u00e9f. n\u00e9cessaire]",
+    "affaires": [
+        {
+            "date_condamnation": "2023-09-01",
+            "infraction": "Non-paiement de pension alimentaire",
+            "titre": "Non-paiement de pension alimentaire \u00e0 l'ex-mari",
+            "description": "Condamnation pour non-paiement de pension alimentaire \u00e0 son ex-mari pour la p\u00e9riode 2019-2022, accompagn\u00e9e de harc\u00e8lement et menaces de mort.",
+            "prison_total_months": 6,
+            "prison_sursis_months": 6,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Harc\u00e8lement et menaces de mort (non sanctionn\u00e9s par peine distincte)",
+            "etat_recours": "appel",
+            "party_label": "Rassemblement pour la France",
+            "party_sure": true
+        },
+        {
+            "date_condamnation": "2024-06-01",
+            "infraction": "Abus de confiance, faux et usage de faux",
+            "titre": "D\u00e9tournement de fonds \u00e0 la FNSEA Guadeloupe",
+            "description": "Condamnation pour d\u00e9tournement de pr\u00e8s de 57 000 \u20ac des caisses de la FNSEA Guadeloupe entre 2017 et 2019, et falsification de proc\u00e8s-verbaux.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 8000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Remboursement des fonds d\u00e9tourn\u00e9s (non sp\u00e9cifi\u00e9 dans le texte)",
+            "etat_recours": "appel",
+            "party_label": "Rassemblement pour la France",
+            "party_sure": true
+        }
+    ]
+}

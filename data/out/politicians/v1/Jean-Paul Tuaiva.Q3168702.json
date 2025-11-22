@@ -1,0 +1,41 @@
+{
+    "id": "Q3168702",
+    "name": "Jean-Paul Tuaiva",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Paul_Tuaiva",
+    "description": "Jean-Paul Tuaiva, n\u00e9 le 30 octobre 1972 \u00e0 Papeete, est un homme politique fran\u00e7ais. Il est \u00e9lu d\u00e9put\u00e9 lors des l\u00e9gislatives de 2012 dans la troisi\u00e8me circonscription de la Polyn\u00e9sie fran\u00e7aise. Soutien d'Alain Jupp\u00e9 pour la primaire pr\u00e9sidentielle des R\u00e9publicains de 2016, il ne se repr\u00e9sente pas lors des \u00e9lections l\u00e9gislatives de 2017.",
+    "memberships": [
+        {
+            "party_id": "Q82892",
+            "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
+            "start": "2012-09-18",
+            "end": null
+        },
+        {
+            "party_id": "Q23691290",
+            "party_label": "Tapura Huiraatira",
+            "start": "2016-02-20",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Jean-Paul Tuaiva\n\n## Affaire Team Lead\n\nLe 16 juin 2016, il est condamn\u00e9 \u00e0 2 ans de prison avec sursis et 5 ans d'in\u00e9ligibilit\u00e9 pour avoir financ\u00e9 avec sa r\u00e9serve parlementaire \u00e0 hauteur de 22 millions de francs Pacifique l\u2019association \u2013 sans activit\u00e9 \u2013 Team Lead, avant d'en toucher une partie. Apr\u00e8s avoir reconnu les faits de d\u00e9tournement de fonds publics et annonc\u00e9 publiquement qu'il arr\u00eatait la politique, il fait appel le 27 juin 2016, jugeant la peine trop lourde et estimant avoir des dossiers en cours \u00e0 traiter.",
+    "affaires": [
+        {
+            "date_condamnation": "2016-06-16",
+            "infraction": "D\u00e9tournement de fonds publics",
+            "titre": "Affaire Team Lead",
+            "description": "Financement avec sa r\u00e9serve parlementaire \u00e0 hauteur de 22 millions de francs Pacifique d'une association sans activit\u00e9, Team Lead, dont il a touch\u00e9 une partie.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 24,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Aucune autre peine mentionn\u00e9e",
+            "etat_recours": "appel",
+            "party_label": "Tapura Huiraatira",
+            "party_sure": false
+        }
+    ]
+}

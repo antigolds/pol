@@ -1,6 +1,9 @@
+from model import EnrichedAffaire
 from webapp.data import get_data
 from webapp.template import main_template
 from nicegui import ui, app
+
+from webapp.utils import format_affaire, format_parties, link_to_polit
 
 ITEMS_PER_PAGE = 10
 
@@ -8,7 +11,7 @@ ITEMS_PER_PAGE = 10
 def main_page():
     with main_template():
 
-        politicians = list(get_data().politicians.values())
+        affaires = get_data().affaires
 
         ui.markdown("""
 
@@ -24,19 +27,15 @@ def main_page():
         """).classes("citation")
 
         # Paramètres
-        total_pages = (len(politicians) + ITEMS_PER_PAGE - 1) // ITEMS_PER_PAGE  # arrondi vers le haut
+        total_pages = (len(affaires) + ITEMS_PER_PAGE - 1) // ITEMS_PER_PAGE  # arrondi vers le haut
 
         def show_page(page):
             cards_container.clear()
             start = page * ITEMS_PER_PAGE
             end = start + ITEMS_PER_PAGE
-            for politician in politicians[start:end]:
+            for affaire in affaires[start:end]:
                 with cards_container:
-                    with ui.card().classes('m-2'):
-                        if politician.image:
-                            ui.image(politician.image).classes("thumb")
-                        ui.link(politician.name, f"/p/{politician.name}")
-                        ui.markdown(f"{politician.short_description()}")
+                    format_item(affaire)
 
         def on_page_change(event):
             page_number = event.value  # récupérer le numéro de page
@@ -59,3 +58,30 @@ def main_page():
 
         # Afficher la première page
         show_page(0)
+
+def format_item(affaire:EnrichedAffaire):
+
+        with ui.card().classes('m-2'):
+            # if politician.image:
+            #    ui.image(politician.image).classes("thumb")
+            # ui.link(politician.name, f"/p/{politician.name}")
+            # ui.markdown(f"{politician.short_description()}")
+
+            with ui.element('div').classes('realrow affaire-item'):
+
+                # Colonne droite : titre + description
+                with ui.element('div').classes('author'):
+
+                    # Colonne gauche : photo
+                    with ui.column():
+                        with ui.link(target=link_to_polit(affaire.author)):
+                            with ui.element("b"):
+                                ui.link(text=affaire.author.name, target=link_to_polit(affaire.author)).classes("author-name")
+
+                            if affaire.author.image:
+                                ui.image(affaire.author.image).classes("thumb")
+
+                        format_parties(affaire.author, label=False)
+
+                with ui.element('div').classes('content'):
+                    format_affaire(affaire)

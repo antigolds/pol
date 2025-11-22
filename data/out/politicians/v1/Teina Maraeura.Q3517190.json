@@ -1,0 +1,35 @@
+{
+    "id": "Q3517190",
+    "name": "Teina Maraeura",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Teina_Maraeura",
+    "description": "Teina Maraeura, n\u00e9 le 11 ao\u00fbt 1950 \u00e0 Rangiroa et mort le 11 mai 2023 \u00e0 Pirae, est un homme politique de la Polyn\u00e9sie fran\u00e7aise.",
+    "memberships": [
+        {
+            "party_id": "Q23691290",
+            "party_label": "Tapura Huiraatira",
+            "start": "2016-02-20",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Teina Maraeura\n\n## Biographie\n\nIl commence sa carri\u00e8re politique en 1986 par une pr\u00e9sence en seconde position sur la liste \u00ab Tapura Napo des Tuamotu-Gambier \u00bb lors des \u00e9lections territoriales et fait son entr\u00e9e \u00e0 l'Assembl\u00e9e de la Polyn\u00e9sie fran\u00e7aise. Trois ans plus tard, il devient maire de Rangiroa.\nConstamment r\u00e9\u00e9lu \u00e0 la t\u00eate de sa commune et \u00e0 l'Assembl\u00e9e, il a \u00e9t\u00e9 ministre de la Culture, charg\u00e9 de la promotion des langues polyn\u00e9siennes, du 26 octobre 2004 au 3 mars 2005.\nPr\u00e9sident-fondateur du Te niu hau manahune, il disposa entre 2008 et 2013 d'un groupe parlementaire (Te Mana o te Mau Motu). Il n'est pas r\u00e9\u00e9lu au scrutin suivant mais retrouve son si\u00e8ge en 2018 et int\u00e8gre le groupe Tapura, majoritaire. Il devient par ailleurs 2e vice-pr\u00e9sident de l'Assembl\u00e9e.\nP\u00eacheur de profession, il est veuf et a quatre enfants.\nLe 14 avril 2021, il est condamn\u00e9 pour favoritisme et de d\u00e9tournement de fonds publics par le tribunal correctionnel de Papeete \u00e0 un an de prison ferme et un an avec sursis, cinq millions de francs Pacifique d'amende et cinq ans d'in\u00e9ligibilit\u00e9 dans l'affaire du Fonds de d\u00e9veloppement des archipels (FDA). Ainsi, il est d\u00e9missionn\u00e9 d'office de ses fonctions de maire de Rangiroa mais conserve son mandat de repr\u00e9sentant \u00e0 l'Assembl\u00e9e, sa condamnation n'\u00e9tant pas d\u00e9finitive.\nSon fils Tahuhu lui succ\u00e8de le 30 avril 2021.",
+    "affaires": [
+        {
+            "date_condamnation": "2021-04-14",
+            "infraction": "favoritisme et d\u00e9tournement de fonds publics",
+            "titre": "Affaire du Fonds de d\u00e9veloppement des archipels (FDA)",
+            "description": "Condamnation pour favoritisme et d\u00e9tournement de fonds publics li\u00e9s au Fonds de d\u00e9veloppement des archipels.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 12,
+            "amende_total": 5000000,
+            "amende_sursis": 0,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "D\u00e9mission d'office de ses fonctions de maire de Rangiroa",
+            "etat_recours": "appel",
+            "party_label": "Tapura Huiraatira",
+            "party_sure": true
+        }
+    ]
+}

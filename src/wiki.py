@@ -1,4 +1,6 @@
 import wikipediaapi
+from wikipediaapi import WikipediaPageSection
+
 from config import WIKI_AGENT, ROOT_CAT, CONDEMN_WORDS
 from cache import cache
 import requests
@@ -25,6 +27,53 @@ def get_cat_members(cat_name):
     cat = wapi.page(cat_name)
     return rec(cat)
 
+
+
+def _get_section_text(section: WikipediaPageSection) :
+    """There's a bug in Wikipedia API that it in section.text the congtent of the subsections """
+    if len(section.sections) == 0:
+        return section.text
+    lines = section.text.split("\n")
+    first_title = section.sections[0].title
+    res = ""
+    for line in lines:
+        if line == first_title:
+            break
+        res += "\n" + line
+    return res
+
+def _extract_text(section : WikipediaPageSection, words, whole_section = True, level=0):
+    """Extract text for given section only"""
+    result = ""
+
+    text = _get_section_text(section)
+
+    if whole_section:
+        match = False
+        for word in words:
+            if word.lower() in text.lower():
+                match = True
+        if match:
+            result += "\n" + text
+
+    else:
+        lines = text.split("\n")
+        for line in lines:
+            match = False
+            for word in words:
+                if word.lower() in line.lower():
+                    match = True
+            if match:
+                result += "\n" + line
+
+    if len(result) > 0:
+        title = "\n" + ("#" * level) + " " + section.title
+        return title + "\n" + result
+    else:
+        return ""
+
+
+
 @cache()
 def extract_sections(title, words=CONDEMN_WORDS, whole_section=True) :
 
@@ -35,42 +84,17 @@ def extract_sections(title, words=CONDEMN_WORDS, whole_section=True) :
     if isinstance(words, str):
         words = [words]
 
-    def sec_rec(section, level=1) :
+    def _rec(section, level=1) :
 
-        result = ""
+        result = _extract_text(section, words, whole_section=whole_section, level=level)
 
-        # Has subsection ? Then don't perse the text
-        if len(section.sections) > 0 :
-            for sub_sec in section.sections:
-                result += sec_rec(sub_sec, level + 1)
+        # Has subsection ? Then don't parse the text
+        for sub_sec in section.sections:
+            result += _rec(sub_sec, level + 1)
 
-        else:
+        return result
 
-            if whole_section :
-                match = False
-                for word in words:
-                    if word.lower() in section.text.lower() :
-                        match = True
-                if match:
-                    result += "\n" + section.text
-
-            else:
-                lines = section.text.split("\n")
-                for line in lines :
-                    match= False
-                    for word in words:
-                        if word.lower() in line.lower() :
-                            match = True
-                    if match :
-                        result += "\n" + line
-
-        if len(result) > 0 :
-            title = "\n" + ("#" * level) + " " + section.title
-            return title + "\n" + result
-        else:
-            return ""
-
-    return sec_rec(page, 1)
+    return _rec(page, 1)
 
 
 @cache()

@@ -8,23 +8,25 @@
         {
             "party_id": "Q82892",
             "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
+            "party": null,
             "start": "2012-09-18",
             "end": null
         },
         {
             "party_id": "Q23691290",
             "party_label": "Tapura Huiraatira",
+            "party": null,
             "start": "2016-02-20",
             "end": null
         }
     ],
-    "wiki_sections": "\n# Jean-Paul Tuaiva\n\n## Affaire Team Lead\n\nLe 16 juin 2016, il est condamn\u00e9 \u00e0 2 ans de prison avec sursis et 5 ans d'in\u00e9ligibilit\u00e9 pour avoir financ\u00e9 avec sa r\u00e9serve parlementaire \u00e0 hauteur de 22 millions de francs Pacifique l\u2019association \u2013 sans activit\u00e9 \u2013 Team Lead, avant d'en toucher une partie. Apr\u00e8s avoir reconnu les faits de d\u00e9tournement de fonds publics et annonc\u00e9 publiquement qu'il arr\u00eatait la politique, il fait appel le 27 juin 2016, jugeant la peine trop lourde et estimant avoir des dossiers en cours \u00e0 traiter.",
+    "wiki_sections": "\n## Affaire Team Lead\n\nLe 16 juin 2016, il est condamn\u00e9 \u00e0 2 ans de prison avec sursis et 5 ans d'in\u00e9ligibilit\u00e9 pour avoir financ\u00e9 avec sa r\u00e9serve parlementaire \u00e0 hauteur de 22 millions de francs Pacifique l\u2019association \u2013 sans activit\u00e9 \u2013 Team Lead, avant d'en toucher une partie. Apr\u00e8s avoir reconnu les faits de d\u00e9tournement de fonds publics et annonc\u00e9 publiquement qu'il arr\u00eatait la politique, il fait appel le 27 juin 2016, jugeant la peine trop lourde et estimant avoir des dossiers en cours \u00e0 traiter.",
     "affaires": [
         {
             "date_condamnation": "2016-06-16",
             "infraction": "D\u00e9tournement de fonds publics",
             "titre": "Affaire Team Lead",
-            "description": "Financement avec sa r\u00e9serve parlementaire \u00e0 hauteur de 22 millions de francs Pacifique d'une association sans activit\u00e9, Team Lead, dont il a touch\u00e9 une partie.",
+            "description": "Financement avec la r\u00e9serve parlementaire de l'association Team Lead, sans activit\u00e9, \u00e0 hauteur de 22 millions de francs Pacifique, avec perception d'une partie des fonds.",
             "prison_total_months": 24,
             "prison_sursis_months": 24,
             "amende_total": 0,
@@ -32,10 +34,16 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 60,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "Aucune autre peine mentionn\u00e9e",
+            "autre_peine": "aucune",
             "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q23691290",
             "party_label": "Tapura Huiraatira",
-            "party_sure": false
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ]
         }
     ]
 }

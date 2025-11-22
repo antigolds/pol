@@ -1,0 +1,26 @@
+{
+    "id": "Q251884",
+    "name": "Enguerrand de Marigny",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Enguerrand_de_Marigny_death.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Enguerrand_de_Marigny",
+    "description": "Enguerrand de Marigny, n\u00e9 \u00e0 Lyons-la-For\u00eat en Normandie vers 1260 et mort pendu au gibet de Montfaucon \u00e0 Paris le 30 avril 1315, est chambellan et ministre du roi Philippe IV le Bel, ainsi que comte de Longueville.",
+    "memberships": [],
+    "wiki_sections": "\n# Enguerrand de Marigny\n\n## Origines\n\nN\u00e9 dans une vieille famille de petit baronnage appel\u00e9e \u00ab Le Portier \u00bb, fieff\u00e9e \u00e0 Lyons et \u00e0 Rosay, la famille n\u2019avait pris le nom de Marigny (ou Margny, hameau de Dampierre-en-Bray) que vers 1200, lors du mariage d\u2019Hugues Le Portier, le grand-p\u00e8re d'Enguerrand, avec Mahaut de Marigny. \nEnguerrand entra comme \u00e9cuyer au service de Hugues II de Bouville, chambellan et secr\u00e9taire de Philippe le Bel, puis en 1295 fut attach\u00e9 comme panetier \u00e0 la maison de la reine Jeanne de Navarre, \u00e9pouse de Philippe IV le Bel, qui fit de lui un de ses ex\u00e9cuteurs testamentaires. Enguerrand \u00e9pousa la filleule de celle-ci, Jeanne de Saint-Martin. En 1298, il re\u00e7ut la garde du ch\u00e2teau d\u2019Issoudun.\n## Disgr\u00e2ce et mort\n\nLa mort de Philippe le Bel, le 29 novembre 1314, fut le signal de la r\u00e9action contre sa politique. Le parti f\u00e9odal, dont le roi avait consid\u00e9rablement limit\u00e9 le pouvoir, se retourna contre ses ministres et surtout contre le principal d'entre eux, le coadjuteur.\nEnguerrand fut arr\u00eat\u00e9 sur l\u2019ordre de Louis X, r\u00e9pondant \u00e0 la demande de Charles de Valois ; on porta sur lui quarante et un chefs d\u2019accusation (la totalit\u00e9 de ceux-ci sont r\u00e9pertori\u00e9s dans les Grandes Chroniques de France). On refusa de l\u2019entendre ; mais comme ses comptes \u00e9taient en ordre et ne pr\u00e9sentaient aucune irr\u00e9gularit\u00e9, Louis X le Hutin souhaitait seulement condamner l'ancien bras droit de son p\u00e8re au bannissement dans l\u2019\u00eele de Chypre.\n\nCharles de Valois pr\u00e9senta alors une accusation de sorcellerie qui, bien que totalement fausse, fut plus efficace. Enguerrand refusa de se d\u00e9fendre face \u00e0 un tribunal o\u00f9 l\u2019accusateur principal n\u2019\u00e9tait autre que son propre fr\u00e8re cadet, l\u2019\u00e9v\u00eaque Jean de Marigny. Cette trahison, selon toute vraisemblance, le rendit tr\u00e8s amer. La seule d\u00e9claration de l'accus\u00e9 fut d'affirmer avec \u00e9nergie que, dans tous ses actes, il n\u2019avait fait que servir son roi, Philippe le Bel. Il fut condamn\u00e9 et pendu le 30 avril 1315 au gibet de Montfaucon.\n## Post\u00e9rit\u00e9\n\nSon corps resta expos\u00e9 au gibet pendant deux ans, jusqu\u2019en 1317, quand un second proc\u00e8s, demand\u00e9 par le nouveau roi Philippe V le Long, le disculpa des m\u00e9faits qu'on lui imputait et r\u00e9habilita sa m\u00e9moire. Ses restes furent alors inhum\u00e9s dans l\u2019\u00e9glise des chartreux de Vauvert, puis transf\u00e9r\u00e9s en 1325 ou 1326 dans la coll\u00e9giale d\u2019\u00c9couis, qu\u2019il avait lui-m\u00eame fond\u00e9e en 1312-1313, et o\u00f9 se trouve toujours un ensemble de statues qu\u2019il avait command\u00e9es.\nMalgr\u00e9 la condamnation d\u2019Enguerrand de Marigny, Louis X laissa ses enfants prendre possession de l\u2019h\u00e9ritage de leur p\u00e8re. Sur son lit de mort, en 1325, son ennemi jur\u00e9, Charles de Valois, fut pris de remords et ordonna qu\u2019on distribu\u00e2t des aum\u00f4nes aux pauvres de Paris en leur demandant de prier conjointement pour son \u00e2me et pour celle d\u2019Enguerrand de Marigny.",
+    "affaires": [
+        {
+            "date_condamnation": "1315-04-30",
+            "infraction": "Sorcellerie (fausse accusation)",
+            "titre": "Proc\u00e8s d'Enguerrand de Marigny",
+            "description": "Condamn\u00e9 \u00e0 mort par pendaison sur accusation de sorcellerie, orchestr\u00e9e par Charles de Valois, apr\u00e8s avoir refus\u00e9 de se d\u00e9fendre devant un tribunal o\u00f9 son fr\u00e8re Jean de Marigny \u00e9tait accusateur principal.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Pendaison au gibet de Montfaucon",
+            "etat_recours": "definitif"
+        }
+    ]
+}

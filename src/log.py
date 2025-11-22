@@ -18,8 +18,6 @@ def in_jupyter_env():
     return any(k in os.environ for k in ['JPY_PARENT_PID', 'JUPYTERHUB_USER', 'JUPYTER_PATH'])
 
 
-
-
 # Récupérer le niveau de log depuis la variable d'environnement KLOGLEVEL
 level_name = os.getenv("LOGLEVEL", "INFO").upper()
 level = getattr(logging, level_name, logging.INFO)
@@ -116,4 +114,5 @@ def _print(*args, print_func=info, **kwargs):
 
 
 # Patch the builtinb "print"
-builtins.print = _print
+if not in_jupyter_env():
+    builtins.print = _print
