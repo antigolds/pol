@@ -49,9 +49,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de bien sociaux",
-                "Abus de confiance"
-            ]
+                "Abus de confiance",
+                "Abus de bien sociaux"
+            ],
+            "score": 80.0
         }
-    ]
+    ],
+    "position": -0.43124999999999997
 }

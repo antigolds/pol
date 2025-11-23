@@ -42,10 +42,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
+                "D\u00e9tournement de fonds publics",
                 "Prise ill\u00e9gale d'int\u00e9ret",
-                "D\u00e9tournement de fonds publics"
-            ]
+                "Faux et usage de faux"
+            ],
+            "score": 120.0
         },
         {
             "date_condamnation": "2008-04-07",
@@ -68,7 +69,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 18.514
         }
-    ]
+    ],
+    "position": NaN
 }

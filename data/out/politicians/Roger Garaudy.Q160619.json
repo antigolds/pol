@@ -35,9 +35,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Contestation de crime contre l'humanit\u00e9",
-                "Diffamation"
-            ]
+                "Diffamation",
+                "Contestation de crime contre l'humanit\u00e9"
+            ],
+            "score": 0.0
         },
         {
             "date_condamnation": "1998-12-16",
@@ -60,7 +61,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Provocation \u00e0 la haine raciale"
-            ]
+            ],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": -1.0
 }

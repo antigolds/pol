@@ -43,7 +43,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 0.0
         },
         {
             "date_condamnation": "2018-02-15",
@@ -66,7 +67,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Harc\u00e9lement"
-            ]
+            ],
+            "score": 0.0
         },
         {
             "date_condamnation": "2019-01-01",
@@ -87,7 +89,8 @@
             "party_label": "Mouvement d\u00e9mocrate",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.0
         },
         {
             "date_condamnation": "2018-07-06",
@@ -108,7 +111,8 @@
             "party_label": "Mouvement d\u00e9mocrate",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 36.0
         },
         {
             "date_condamnation": "2022-12-01",
@@ -131,7 +135,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": 0.11249999999999999
 }

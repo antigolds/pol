@@ -37,7 +37,9 @@
             "norm_infractions": [
                 "Diffamation",
                 "Violences"
-            ]
+            ],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": 0.8333333333333334
 }

@@ -37,7 +37,9 @@
             "norm_infractions": [
                 "Emploi fictif",
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 16.666666666666668
         }
-    ]
+    ],
+    "position": 0.5625
 }

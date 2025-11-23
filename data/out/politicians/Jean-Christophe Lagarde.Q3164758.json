@@ -13,6 +13,13 @@
             "end": "2007-12-31"
         },
         {
+            "party_id": "Q18744486",
+            "party_label": "Front d\u00e9mocrate",
+            "party": null,
+            "start": "1995-01-01",
+            "end": "1998-12-31"
+        },
+        {
             "party_id": "Q853418",
             "party_label": "Les Centristes",
             "party": null,
@@ -48,7 +55,8 @@
             "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
             "party": null,
             "party_sure": false,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.5
         },
         {
             "date_condamnation": "2022-12-07",
@@ -72,7 +80,8 @@
             "norm_infractions": [
                 "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 33.333333333333336
         },
         {
             "date_condamnation": "2021-03-17",
@@ -93,7 +102,9 @@
             "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": 0.018750000000000003
 }

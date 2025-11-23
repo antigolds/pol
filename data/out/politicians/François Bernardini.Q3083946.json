@@ -35,10 +35,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Abus de confiance",
                 "Abus de bien sociaux",
-                "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
-            ]
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 106.0
         },
         {
             "date_condamnation": "2002-09-04",
@@ -60,9 +61,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
-            ]
+                "Abus de confiance",
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 6.098
         }
-    ]
+    ],
+    "position": -0.4125
 }

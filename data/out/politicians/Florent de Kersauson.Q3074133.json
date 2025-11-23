@@ -34,7 +34,8 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 63.0
         },
         {
             "date_condamnation": "2024-12-01",
@@ -55,7 +56,8 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 1.0135
         },
         {
             "date_condamnation": "2025-09-10",
@@ -77,9 +79,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "Abus de confiance"
-            ]
+                "Abus de confiance",
+                "Faux et usage de faux"
+            ],
+            "score": 73.0
         }
-    ]
+    ],
+    "position": 0.8333333333333334
 }

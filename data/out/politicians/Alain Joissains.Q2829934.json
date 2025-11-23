@@ -50,7 +50,8 @@
             "party_sure": false,
             "norm_infractions": [
                 "Abus de bien sociaux"
-            ]
+            ],
+            "score": 23.0
         },
         {
             "date_condamnation": "2015-02-02",
@@ -71,7 +72,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": false,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 47.5778
         }
-    ]
+    ],
+    "position": 0.15916666666666665
 }

@@ -17,6 +17,7 @@ import re
 
 from parse_membership import parse_line
 from party import load_parties, Parties
+from positions import compute_politician_position
 from sparql import sparql
 from wiki import get_thumbnail, get_summary, extract_sections, get_url
 from wme_utils import get_infobox
@@ -360,6 +361,21 @@ def assign_affaires(parties: Parties, polit:Politician):
         affaire.party_label = party.name
         affaire.party_sure = sure
 
+def assign_scores(politician: Politician):
+    for affaire in politician.affaires:
+        affaire.score = compute_score(affaire)
+
+def compute_score(affaire: EnrichedAffaire):
+    ineligibilite_ferme = affaire.ineligibilite_total_months - affaire.ineligibilite_sursis_months
+    prison_ferme = affaire.prison_total_months - affaire.prison_sursis_months
+    amende_ferme = affaire.amende_total - affaire.amende_sursis
+
+    score_ineligibilite = ineligibilite_ferme + affaire.ineligibilite_sursis_months / 3
+    score_prison = prison_ferme+ affaire.prison_sursis_months / 3
+    score_amende = amende_ferme + affaire.amende_sursis / 3
+
+    return score_amende / 10000 + score_prison + score_ineligibilite
+
 
 def add_metadata(parties:Parties, politician : Politician):
 
@@ -368,6 +384,8 @@ def add_metadata(parties:Parties, politician : Politician):
 
     add_party_memberships(parties, politician)
 
+    compute_politician_position(politician, parties.parties)
+
     politician.wikipedia = get_url(politician.name)
     text, affaires = fetch_affaires(politician.name)
 
@@ -375,7 +393,7 @@ def add_metadata(parties:Parties, politician : Politician):
     politician.affaires = affaires
 
     assign_affaires(parties, politician)
-
+    assign_scores(politician)
 
 
 @dataclass_json

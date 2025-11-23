@@ -35,11 +35,13 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "Corruption",
                 "Favoritisme",
-                "D\u00e9tournement de fonds publics"
-            ]
+                "Corruption",
+                "D\u00e9tournement de fonds publics",
+                "Faux et usage de faux"
+            ],
+            "score": 45.0
         }
-    ]
+    ],
+    "position": -0.4125
 }

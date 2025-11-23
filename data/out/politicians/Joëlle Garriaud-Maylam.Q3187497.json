@@ -18,6 +18,13 @@
             "party": null,
             "start": "1978-01-01",
             "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q18744486",
+            "party_label": "Front d\u00e9mocrate",
+            "party": null,
+            "start": "1995-01-01",
+            "end": "1998-12-31"
         }
     ],
     "wiki_sections": "\n## Prises de position\n\nJo\u00eblle Garriaud-Maylam s'est exprim\u00e9e en faveur de l'accessibilit\u00e9 des \u00e9coles fran\u00e7aises \u00e0 l\u2019\u00e9tranger et en opposition \u00e0 une double-imposition des Fran\u00e7ais de l\u2019\u00e9tranger\nEn 2005, elle d\u00e9pose une proposition de loi visant \u00e0 porter \u00e0 18 ans l'\u00e2ge l\u00e9gal du mariage pour les jeunes filles afin de les prot\u00e9ger des mariages forc\u00e9s. En 2006, elle est charg\u00e9e, par la commission des affaires \u00e9trang\u00e8res, avec son coll\u00e8gue Jean-Pierre Plancade d'un rapport sur les armes \u00e0 sous-munitions. Le texte doit faire face aux r\u00e9ticences du gouvernement qui ne souhaitait pas que le rapport concl\u00fbt \u00e0 la n\u00e9cessit\u00e9 d'interdire ces armes. Elle se rend \u00e0 Oslo avec le ministre Bernard Kouchner en f\u00e9vrier 2007 pour la signature de la Convention. En 2012, elle lance un appel parlementaire soutenant la nomination de Malala Yousafzai, une jeune Pakistanaise militante des droits des femmes, au prix Nobel de la paix. En novembre 2018, elle lance un appel parlementaire, cosign\u00e9 par 47 s\u00e9nateurs de tous bords politiques pour que la France offre l\u2019asile \u00e0 Asia Bibi, jeune Pakistanaise condamn\u00e9e \u00e0 mort pour avoir refus\u00e9 de renier sa foi chr\u00e9tienne.[r\u00e9f. n\u00e9cessaire] \nEn janvier 2019, elle propose un comit\u00e9 bilat\u00e9ral de suivi pour faire avancer des n\u00e9gociations Brexit en stagnation.\n### Condamnation pour harc\u00e8lement moral\n\nDepuis son \u00e9lection en 2004, la s\u00e9natrice a employ\u00e9 plus d'une quarantaine de collaborateurs diff\u00e9rents. Plusieurs de ses collaborateurs parlementaires d\u00e9noncent un environnement de travail malsain ayant conduit \u00e0 des souffrances psychologiques. L'un d'eux porte plainte devant les prud'hommes de Paris d\u00e9but 2020 pour harc\u00e8lement moral. Il d\u00e9nonce \u00ab des exigences irr\u00e9alisables, en donnant des ordres et contre-ordres incessants et lui faisant des reproches constants. [\u2026] La s\u00e9natrice n\u2019h\u00e9site pas non plus \u00e0 insulter ses collaborateurs, \u00e0 d\u00e9nigrer leur travail, \u00e0 leur faire des reproches indus ou \u00e0 les rabaisser \u00bb. Une autre assistante parlementaire t\u00e9moigne des m\u00eames comportements qui lui auraient provoqu\u00e9 un malaise en d\u00e9cembre 2016. La premi\u00e8re assistante parlementaire de la s\u00e9natrice, de 2004 \u00e0 2008, Fran\u00e7oise Delagrave, pourtant exp\u00e9riment\u00e9e, dit \u00e9galement avoir \u00e9t\u00e9 \u00ab lamin\u00e9e, jour apr\u00e8s jour \u00bb, ce qui l'amena \u00e0 n\u00e9gocier un d\u00e9part en rupture conventionnelle. Jo\u00eblle Garriaud-Maylam a apport\u00e9 une r\u00e9ponse \u00e0 cet article.\nElle est condamn\u00e9e pour harc\u00e8lement moral le 31 janvier 2022. Le journal La Lettre A pointe des frais d'avocat \u00ab exorbitants \u00bb de la s\u00e9natrice dans son conflit avec son collaborateur parlementaire : 63 000 euros en 2020 pris en charge par l'indemnit\u00e9 repr\u00e9sentative de frais de mandat.",
@@ -43,7 +50,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Harc\u00e9lement"
-            ]
+            ],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": 0.11249999999999999
 }

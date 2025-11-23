@@ -51,7 +51,8 @@
             "norm_infractions": [
                 "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 77.0
         },
         {
             "date_condamnation": "2024-02-01",
@@ -74,7 +75,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 16.0
         }
-    ]
+    ],
+    "position": 0.125
 }

@@ -14,7 +14,8 @@
       "https://fr.wikipedia.org/wiki/Parti_socialiste_autonome_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3550144": {
     "id": "Q3550144",
@@ -32,7 +33,8 @@
       "https://fr.wikipedia.org/wiki/Union_des_forces_d\u00e9mocratiques_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2575147": {
     "id": "Q2575147",
@@ -48,7 +50,8 @@
       "https://fr.wikipedia.org/wiki/Parti_communiste_guadeloup\u00e9en"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q944000": {
     "id": "Q944000",
@@ -66,7 +69,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3326762": {
     "id": "Q3326762",
@@ -85,7 +89,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q7223378": {
     "id": "Q7223378",
@@ -103,7 +108,8 @@
       "https://fr.wikipedia.org/wiki/Union_pour_la_nouvelle_R\u00e9publique"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366546": {
     "id": "Q3366546",
@@ -122,7 +128,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q3091692": {
     "id": "Q3091692",
@@ -140,7 +147,8 @@
       "https://fr.wikipedia.org/wiki/Parti_de_la_nation_occitane"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2680115": {
     "id": "Q2680115",
@@ -156,7 +164,8 @@
       "https://fr.wikipedia.org/wiki/Union_d\u00e9mocratique_du_travail"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q110607053": {
     "id": "Q110607053",
@@ -173,7 +182,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q862828": {
     "id": "Q862828",
@@ -191,7 +201,8 @@
       "https://fr.wikipedia.org/wiki/Parti_socialiste_unifi\u00e9_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366504": {
     "id": "Q3366504",
@@ -208,7 +219,8 @@
       "https://fr.wikipedia.org/wiki/Parti_lib\u00e9ral_europ\u00e9en"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1754053": {
     "id": "Q1754053",
@@ -225,7 +237,8 @@
       "https://fr.wikipedia.org/wiki/Front_Alg\u00e9rie_fran\u00e7aise"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q54769213": {
     "id": "Q54769213",
@@ -242,7 +255,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q3366241": {
     "id": "Q3366241",
@@ -262,7 +276,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q16632068": {
     "id": "Q16632068",
@@ -278,7 +293,8 @@
       "https://fr.wikipedia.org/wiki/Enbata_(parti_politique)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3400792": {
     "id": "Q3400792",
@@ -294,7 +310,8 @@
       "https://fr.wikipedia.org/wiki/Pouvoir_ouvrier"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2406201": {
     "id": "Q2406201",
@@ -312,7 +329,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3550156": {
     "id": "Q3550156",
@@ -330,7 +348,8 @@
       "https://fr.wikipedia.org/wiki/Union_des_jeunes_pour_le_progr\u00e8s"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3133988": {
     "id": "Q3133988",
@@ -350,7 +369,8 @@
       "https://fr.wikipedia.org/wiki/Here_ai'a"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q17768655": {
     "id": "Q17768655",
@@ -370,7 +390,8 @@
       "https://fr.wikipedia.org/wiki/E'a_Api"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2019158": {
     "id": "Q2019158",
@@ -389,7 +410,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3091523": {
     "id": "Q3091523",
@@ -411,7 +433,8 @@
       "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_d'action_nationale_et_europ\u00e9enne"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2037506": {
     "id": "Q2037506",
@@ -429,7 +452,8 @@
     "positions": [
       "centrisme"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q2915458": {
     "id": "Q2915458",
@@ -445,7 +469,8 @@
       "https://fr.wikipedia.org/wiki/Union_des_clubs_pour_le_renouveau_de_la_gauche"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q49648647": {
     "id": "Q49648647",
@@ -465,7 +490,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q3326745": {
     "id": "Q3326745",
@@ -485,7 +511,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q2300622": {
     "id": "Q2300622",
@@ -506,7 +533,8 @@
       "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_nationale_des_r\u00e9publicains_ind\u00e9pendants"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3419911": {
     "id": "Q3419911",
@@ -526,7 +554,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q3326697": {
     "id": "Q3326697",
@@ -544,22 +573,23 @@
       "https://fr.wikipedia.org/wiki/Mouvement_jeune_r\u00e9volution"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366229": {
     "id": "Q3366229",
     "name": "Parti communiste marxiste-l\u00e9niniste de France",
     "shortname": "PAC",
     "labels": [
-      "Parti communiste marxiste-l\u00e9niniste de France",
-      "Mouvement communiste fran\u00e7ais",
-      "Parti pour une alternative communiste",
-      "PCML",
-      "Mouvement communiste fran\u00e7ais marxiste-l\u00e9niniste",
-      "MCF",
-      "PCMLF",
       "Parti communiste marxiste-l\u00e9niniste",
-      "PAC"
+      "PCMLF",
+      "Mouvement communiste fran\u00e7ais",
+      "PAC",
+      "Parti communiste marxiste-l\u00e9niniste de France",
+      "MCF",
+      "PCML",
+      "Parti pour une alternative communiste",
+      "Mouvement communiste fran\u00e7ais marxiste-l\u00e9niniste"
     ],
     "start": "1966-01-01",
     "end": null,
@@ -573,7 +603,8 @@
     ],
     "other_ids": [
       "Q3326535"
-    ]
+    ],
+    "position": -1.0
   },
   "Q56310810": {
     "id": "Q56310810",
@@ -589,7 +620,8 @@
       "https://fr.wikipedia.org/wiki/Action_r\u00e9gionaliste_corse"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1904825": {
     "id": "Q1904825",
@@ -607,7 +639,8 @@
       "https://fr.wikipedia.org/wiki/Union_des_d\u00e9mocrates_pour_la_R\u00e9publique"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3099339": {
     "id": "Q3099339",
@@ -626,7 +659,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q17354339": {
     "id": "Q17354339",
@@ -643,7 +677,8 @@
       "https://fr.wikipedia.org/wiki/Comit\u00e9s_pour_la_d\u00e9fense_de_la_R\u00e9publique"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q15985205": {
     "id": "Q15985205",
@@ -661,7 +696,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q3117408": {
     "id": "Q3117408",
@@ -681,7 +717,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q2838199": {
     "id": "Q2838199",
@@ -701,7 +738,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q2945578": {
     "id": "Q2945578",
@@ -720,19 +758,20 @@
       "https://fr.wikipedia.org/wiki/Centre_d\u00e9mocratie_et_progr\u00e8s"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q170972": {
     "id": "Q170972",
     "name": "Parti socialiste",
     "shortname": "PS",
     "labels": [
-      "Parti socialiste fran\u00e7ais",
       "Secr\u00e9tariat national du Parti socialiste",
+      "Parti socialiste",
       "PS France",
       "PS",
-      "Parti socialiste",
-      "Parti socialiste de Nouvelle-Cal\u00e9donie"
+      "Parti socialiste de Nouvelle-Cal\u00e9donie",
+      "Parti socialiste fran\u00e7ais"
     ],
     "start": "1969-05-04",
     "end": null,
@@ -743,13 +782,14 @@
       "https://fr.wikipedia.org/wiki/Les_Progressistes"
     ],
     "positions": [
-      "centre gauche",
-      "gauche"
+      "gauche",
+      "centre gauche"
     ],
     "other_ids": [
       "Q3366726",
       "Q3366743"
-    ]
+    ],
+    "position": -0.4125
   },
   "Q493404": {
     "id": "Q493404",
@@ -766,7 +806,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_normand"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3088574": {
     "id": "Q3088574",
@@ -784,7 +825,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q3366315": {
     "id": "Q3366315",
@@ -805,7 +847,8 @@
       "centrisme",
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.15
   },
   "Q11914923": {
     "id": "Q11914923",
@@ -819,7 +862,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q6748471": {
     "id": "Q6748471",
@@ -838,7 +882,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3142484": {
     "id": "Q3142484",
@@ -855,7 +900,8 @@
       "https://fr.wikipedia.org/wiki/Parti_communiste_breton"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326707": {
     "id": "Q3326707",
@@ -873,7 +919,8 @@
     "positions": [
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.3
   },
   "Q924501": {
     "id": "Q924501",
@@ -890,7 +937,8 @@
       "https://fr.wikipedia.org/wiki/Sabaudia_-_Mouvement_R\u00e9gion_Savoie"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3117914": {
     "id": "Q3117914",
@@ -907,7 +955,8 @@
       "https://fr.wikipedia.org/wiki/Groupe_r\u00e9volution_socialiste"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326823": {
     "id": "Q3326823",
@@ -927,7 +976,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_r\u00e9formateur_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3782309": {
     "id": "Q3782309",
@@ -943,7 +993,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q11904073": {
     "id": "Q11904073",
@@ -957,7 +1008,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q427965": {
     "id": "Q427965",
@@ -985,7 +1037,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q3023497": {
     "id": "Q3023497",
@@ -1001,7 +1054,8 @@
       "https://fr.wikipedia.org/wiki/Strollad_ar_Vro"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3055016": {
     "id": "Q3055016",
@@ -1019,18 +1073,20 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q205150": {
     "id": "Q205150",
     "name": "Rassemblement national",
     "shortname": "FN/RN",
     "labels": [
+      "Front national",
+      "Jeanne",
+      "FNUF",
       "FN",
       "Rassemblement national",
       "RN",
-      "FNUF",
-      "Front national",
       "Front national pour l'unit\u00e9 fran\u00e7aise"
     ],
     "start": "1972-01-01",
@@ -1039,17 +1095,20 @@
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Front_national_(parti_fran\u00e7ais)",
       "https://fr.wikipedia.org/wiki/Rassemblement_national",
+      "https://fr.wikipedia.org/wiki/Jeanne_(micro-parti)",
       "https://fr.wikipedia.org/wiki/Rassemblement_national_(Nouvelle-Cal\u00e9donie)"
     ],
     "positions": [
-      "extr\u00eame droite",
       "droite radicale",
-      "droite"
+      "droite",
+      "extr\u00eame droite"
     ],
     "other_ids": [
       "Q107877569",
-      "Q3088504"
-    ]
+      "Q3088504",
+      "Q20666713"
+    ],
+    "position": 0.8333333333333334
   },
   "Q2985453": {
     "id": "Q2985453",
@@ -1071,19 +1130,20 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q862627": {
     "id": "Q862627",
     "name": "Ligue communiste r\u00e9volutionnaire",
     "shortname": "LCR",
     "labels": [
-      "Ligue communiste r\u00e9volutionnaire",
-      "LCR",
-      "LC",
       "Front communiste r\u00e9volutionnaire",
+      "Ligue communiste revolutionnaire",
+      "LCR",
       "Ligue communiste",
-      "Ligue communiste revolutionnaire"
+      "Ligue communiste r\u00e9volutionnaire",
+      "LC"
     ],
     "start": "1969-01-01",
     "end": "2009-02-05",
@@ -1095,7 +1155,8 @@
     "positions": [],
     "other_ids": [
       "Q3240305"
-    ]
+    ],
+    "position": NaN
   },
   "Q3550460": {
     "id": "Q3550460",
@@ -1114,7 +1175,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q9003283": {
     "id": "Q9003283",
@@ -1128,7 +1190,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q111142231": {
     "id": "Q111142231",
@@ -1144,7 +1207,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q119626692": {
     "id": "Q119626692",
@@ -1158,7 +1222,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q60847144": {
     "id": "Q60847144",
@@ -1176,7 +1241,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3366359": {
     "id": "Q3366359",
@@ -1195,7 +1261,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q3366347": {
     "id": "Q3366347",
@@ -1215,7 +1282,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q6778654": {
     "id": "Q6778654",
@@ -1229,7 +1297,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3088580": {
     "id": "Q3088580",
@@ -1249,7 +1318,8 @@
       "https://fr.wikipedia.org/wiki/Front_socialiste_autogestionnaire_breton"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3240649": {
     "id": "Q3240649",
@@ -1268,7 +1338,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q3366735": {
     "id": "Q3366735",
@@ -1286,7 +1357,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q1618280": {
     "id": "Q1618280",
@@ -1310,7 +1382,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q849847": {
     "id": "Q849847",
@@ -1326,7 +1399,8 @@
       "https://fr.wikipedia.org/wiki/Unione_di_u_Populu_Corsu"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3419935": {
     "id": "Q3419935",
@@ -1350,7 +1424,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q3513932": {
     "id": "Q3513932",
@@ -1371,7 +1446,8 @@
       "https://fr.wikipedia.org/wiki/Amuitahiraa_o_te_nuna'a_Maohi"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3226266": {
     "id": "Q3226266",
@@ -1390,7 +1466,8 @@
       "https://fr.wikipedia.org/wiki/Le_Rassemblement"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q11696853": {
     "id": "Q11696853",
@@ -1404,7 +1481,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2985649": {
     "id": "Q2985649",
@@ -1424,7 +1502,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q2746044": {
     "id": "Q2746044",
@@ -1440,7 +1519,8 @@
       "https://fr.wikipedia.org/wiki/Tavini_huiraatira"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366676": {
     "id": "Q3366676",
@@ -1459,28 +1539,29 @@
       "https://fr.wikipedia.org/wiki/Parti_r\u00e9publicain_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q827415": {
     "id": "Q827415",
     "name": "Union pour la d\u00e9mocratie fran\u00e7aise",
     "shortname": "UDF",
     "labels": [
-      "UDF-FD",
-      "U.D.F.",
-      "FD",
-      "UDF",
-      "Union pour la d\u00e9mocratie fran\u00e7aise",
       "Force d\u00e9mocrate",
-      "Union democratie francaise",
-      "Union pour la democratie francaise"
+      "UDF",
+      "U.D.F.",
+      "Union pour la democratie francaise",
+      "Union pour la d\u00e9mocratie fran\u00e7aise",
+      "UDF-FD",
+      "FD",
+      "Union democratie francaise"
     ],
     "start": "1978-01-01",
     "end": "2007-01-01",
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/UDF%20logo%2C%201978.jpg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Force_d\u00e9mocrate_(France)",
-      "https://fr.wikipedia.org/wiki/Union_pour_la_d\u00e9mocratie_fran\u00e7aise"
+      "https://fr.wikipedia.org/wiki/Union_pour_la_d\u00e9mocratie_fran\u00e7aise",
+      "https://fr.wikipedia.org/wiki/Force_d\u00e9mocrate_(France)"
     ],
     "positions": [
       "centrisme",
@@ -1488,7 +1569,8 @@
     ],
     "other_ids": [
       "Q3076886"
-    ]
+    ],
+    "position": 0.075
   },
   "Q3064795": {
     "id": "Q3064795",
@@ -1504,7 +1586,8 @@
       "https://fr.wikipedia.org/wiki/Union_populaire_pour_la_lib\u00e9ration_de_la_Guadeloupe"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3550207": {
     "id": "Q3550207",
@@ -1523,7 +1606,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q3327506": {
     "id": "Q3327506",
@@ -1542,7 +1626,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3142671": {
     "id": "Q3142671",
@@ -1559,7 +1644,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_ind\u00e9pendantiste_martiniquais"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1145020": {
     "id": "Q1145020",
@@ -1578,7 +1664,8 @@
       "https://fr.wikipedia.org/wiki/Union_d\u00e9mocratique_bretonne"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3092163": {
     "id": "Q3092163",
@@ -1596,7 +1683,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q3326836": {
     "id": "Q3326836",
@@ -1614,7 +1702,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q3366206": {
     "id": "Q3366206",
@@ -1633,7 +1722,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q3092111": {
     "id": "Q3092111",
@@ -1651,7 +1741,8 @@
     "positions": [
       "centrisme"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q3238003": {
     "id": "Q3238003",
@@ -1674,7 +1765,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q111133745": {
     "id": "Q111133745",
@@ -1691,7 +1783,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q2639582": {
     "id": "Q2639582",
@@ -1712,7 +1805,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q3086449": {
     "id": "Q3086449",
@@ -1732,7 +1826,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q2827744": {
     "id": "Q2827744",
@@ -1749,7 +1844,8 @@
       "https://fr.wikipedia.org/wiki/Ai'a_Api"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2985652": {
     "id": "Q2985652",
@@ -1767,7 +1863,8 @@
       "https://fr.wikipedia.org/wiki/Comit\u00e9s_d'action_r\u00e9publicaine"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326766": {
     "id": "Q3326766",
@@ -1783,7 +1880,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_populaire_franciscain"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2994179": {
     "id": "Q2994179",
@@ -1800,7 +1898,8 @@
       "https://fr.wikipedia.org/wiki/Conseil_national_des_comit\u00e9s_populaires"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3082926": {
     "id": "Q3082926",
@@ -1817,7 +1916,8 @@
       "https://fr.wikipedia.org/wiki/Frankiz_Breizh"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366231": {
     "id": "Q3366231",
@@ -1835,7 +1935,8 @@
       "https://fr.wikipedia.org/wiki/Parti_communiste_pour_l'ind\u00e9pendance_et_le_socialisme"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326810": {
     "id": "Q3326810",
@@ -1854,7 +1955,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q2860223": {
     "id": "Q2860223",
@@ -1873,7 +1975,8 @@
     "positions": [
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.3
   },
   "Q922179": {
     "id": "Q922179",
@@ -1891,7 +1994,8 @@
     "positions": [
       "centrisme"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q3755102": {
     "id": "Q3755102",
@@ -1906,7 +2010,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1125061": {
     "id": "Q1125061",
@@ -1922,7 +2027,8 @@
       "https://fr.wikipedia.org/wiki/Eusko_Alkartasuna"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366552": {
     "id": "Q3366552",
@@ -1941,7 +2047,8 @@
       "https://fr.wikipedia.org/wiki/Parti_nationaliste_fran\u00e7ais_et_europ\u00e9en"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1754290": {
     "id": "Q1754290",
@@ -1959,7 +2066,8 @@
       "https://fr.wikipedia.org/wiki/A_Cuncolta_Naziunalista"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1539236": {
     "id": "Q1539236",
@@ -1976,7 +2084,8 @@
       "https://fr.wikipedia.org/wiki/Partit_occitan"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3107400": {
     "id": "Q3107400",
@@ -1992,7 +2101,8 @@
       "https://fr.wikipedia.org/wiki/Union_du_peuple_alsacien"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2746868": {
     "id": "Q2746868",
@@ -2008,7 +2118,8 @@
       "https://fr.wikipedia.org/wiki/Abertzaleen_Batasuna"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1070371": {
     "id": "Q1070371",
@@ -2038,7 +2149,8 @@
       "https://fr.wikipedia.org/wiki/Le_Mouvement_de_la_ruralit\u00e9"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1865275": {
     "id": "Q1865275",
@@ -2055,7 +2167,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q2838215": {
     "id": "Q2838215",
@@ -2075,7 +2188,8 @@
       "https://fr.wikipedia.org/wiki/Alliance_nationaliste_corse"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1400150": {
     "id": "Q1400150",
@@ -2095,7 +2209,8 @@
       "extr\u00eame droite",
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.8
   },
   "Q2840414": {
     "id": "Q2840414",
@@ -2116,7 +2231,8 @@
       "https://fr.wikipedia.org/wiki/Alternative_rouge_et_verte"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326777": {
     "id": "Q3326777",
@@ -2134,7 +2250,8 @@
       "https://fr.wikipedia.org/wiki/Muvimentu_per_l'Autodeterminazione"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q628594": {
     "id": "Q628594",
@@ -2153,7 +2270,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q2937918": {
     "id": "Q2937918",
@@ -2169,7 +2287,8 @@
       "https://fr.wikipedia.org/wiki/Cara\u00efbe_\u00c9cologie_Les_Verts_Guadeloupe"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366640": {
     "id": "Q3366640",
@@ -2188,7 +2307,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q3077017": {
     "id": "Q3077017",
@@ -2204,7 +2324,8 @@
       "https://fr.wikipedia.org/wiki/Forces_d\u00e9mocratiques_de_Guyane"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326619": {
     "id": "Q3326619",
@@ -2225,7 +2346,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_des_d\u00e9mocrates_et_\u00e9cologistes_pour_une_Martinique_souveraine"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2840413": {
     "id": "Q2840413",
@@ -2240,7 +2362,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3099352": {
     "id": "Q3099352",
@@ -2257,7 +2380,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3419936": {
     "id": "Q3419936",
@@ -2272,7 +2396,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2998048": {
     "id": "Q2998048",
@@ -2291,7 +2416,8 @@
       "https://fr.wikipedia.org/wiki/Corsica_Nazione"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326640": {
     "id": "Q3326640",
@@ -2310,7 +2436,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_des_r\u00e9formateurs"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3091641": {
     "id": "Q3091641",
@@ -2326,7 +2453,8 @@
       "https://fr.wikipedia.org/wiki/Walwari"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3227883": {
     "id": "Q3227883",
@@ -2352,7 +2480,8 @@
       "https://fr.wikipedia.org/wiki/Le_Tr\u00e8fle_-_Les_nouveaux_\u00e9cologistes"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1321802": {
     "id": "Q1321802",
@@ -2372,7 +2501,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_r\u00e9publicain_et_citoyen"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1951112": {
     "id": "Q1951112",
@@ -2391,7 +2521,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_des_citoyens_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3419905": {
     "id": "Q3419905",
@@ -2411,7 +2542,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q959435": {
     "id": "Q959435",
@@ -2425,7 +2557,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2182920": {
     "id": "Q2182920",
@@ -2444,7 +2577,8 @@
       "https://fr.wikipedia.org/wiki/Guadeloupe_unie,_solidaire_et_responsable"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2996341": {
     "id": "Q2996341",
@@ -2462,7 +2596,8 @@
       "https://fr.wikipedia.org/wiki/Convention_pour_une_alternative_progressiste"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q870654": {
     "id": "Q870654",
@@ -2482,7 +2617,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q3058074": {
     "id": "Q3058074",
@@ -2504,7 +2640,8 @@
       "https://fr.wikipedia.org/wiki/R\u00e9gions_et_peuples_solidaires"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366468": {
     "id": "Q3366468",
@@ -2522,7 +2659,8 @@
       "https://fr.wikipedia.org/wiki/Parti_f\u00e9d\u00e9raliste_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2639023": {
     "id": "Q2639023",
@@ -2538,7 +2676,8 @@
       "https://fr.wikipedia.org/wiki/Ligue_savoisienne"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3549297": {
     "id": "Q3549297",
@@ -2556,7 +2695,8 @@
     "positions": [
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.3
   },
   "Q3326916": {
     "id": "Q3326916",
@@ -2577,7 +2717,8 @@
       "https://fr.wikipedia.org/wiki/Rassemblement_saint-martinois"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q97995879": {
     "id": "Q97995879",
@@ -2597,7 +2738,8 @@
       "extr\u00eame droite",
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.8
   },
   "Q3489438": {
     "id": "Q3489438",
@@ -2615,7 +2757,8 @@
       "https://fr.wikipedia.org/wiki/Solidarit\u00e9_et_progr\u00e8s"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q686372": {
     "id": "Q686372",
@@ -2633,7 +2776,8 @@
     "positions": [
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.3
   },
   "Q3077029": {
     "id": "Q3077029",
@@ -2651,7 +2795,8 @@
       "https://fr.wikipedia.org/wiki/Forces_martiniquaises_de_progr\u00e8s"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3091620": {
     "id": "Q3091620",
@@ -2672,7 +2817,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q2929327": {
     "id": "Q2929327",
@@ -2692,7 +2838,8 @@
       "https://fr.wikipedia.org/wiki/B\u00e2tir_le_pays_Martinique"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1976709": {
     "id": "Q1976709",
@@ -2714,7 +2861,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q3412217": {
     "id": "Q3412217",
@@ -2731,7 +2879,8 @@
       "https://fr.wikipedia.org/wiki/P\u00f4le_r\u00e9publicain,_ind\u00e9pendant_et_lib\u00e9ral"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q579601": {
     "id": "Q579601",
@@ -2749,7 +2898,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q3236041": {
     "id": "Q3236041",
@@ -2765,7 +2915,8 @@
       "https://fr.wikipedia.org/wiki/Les_Verts_Pacifique"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366621": {
     "id": "Q3366621",
@@ -2785,7 +2936,8 @@
       "https://fr.wikipedia.org/wiki/Parti_pour_la_lib\u00e9ration_de_la_Martinique"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3419884": {
     "id": "Q3419884",
@@ -2805,7 +2957,8 @@
       "https://fr.wikipedia.org/wiki/Rassemblement_des_contribuables_fran\u00e7ais"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q616463": {
     "id": "Q616463",
@@ -2821,7 +2974,8 @@
       "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_France"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q12962": {
     "id": "Q12962",
@@ -2844,7 +2998,8 @@
       "extr\u00eame droite",
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.8333333333333334
   },
   "Q3326671": {
     "id": "Q3326671",
@@ -2865,7 +3020,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_pour_le_d\u00e9veloppement_de_Mayotte"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1469596": {
     "id": "Q1469596",
@@ -2888,7 +3044,8 @@
       "extr\u00eame droite",
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.8333333333333334
   },
   "Q2837983": {
     "id": "Q2837983",
@@ -2906,7 +3063,8 @@
     "positions": [
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.3
   },
   "Q2184595": {
     "id": "Q2184595",
@@ -2924,7 +3082,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q2937151": {
     "id": "Q2937151",
@@ -2942,7 +3101,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q5613281": {
     "id": "Q5613281",
@@ -2958,7 +3118,8 @@
       "https://fr.wikipedia.org/wiki/Objectif_Guadeloupe"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366387": {
     "id": "Q3366387",
@@ -2975,7 +3136,8 @@
       "https://fr.wikipedia.org/wiki/Parti_du_plaisir"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q611469": {
     "id": "Q611469",
@@ -2992,7 +3154,8 @@
       "https://fr.wikipedia.org/wiki/Alliance_royale"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q693622": {
     "id": "Q693622",
@@ -3016,7 +3179,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q2906723": {
     "id": "Q2906723",
@@ -3035,7 +3199,8 @@
     "positions": [
       "centrisme"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q3068452": {
     "id": "Q3068452",
@@ -3051,7 +3216,8 @@
       "https://fr.wikipedia.org/wiki/Fer's_Elsass"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q251300": {
     "id": "Q251300",
@@ -3068,7 +3234,8 @@
     "positions": [
       "centrisme"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q3550193": {
     "id": "Q3550193",
@@ -3088,7 +3255,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q2996312": {
     "id": "Q2996312",
@@ -3107,7 +3275,8 @@
       "https://fr.wikipedia.org/wiki/Convention_d\u00e9mocrate_\u2013_F\u00e9d\u00e9ration_des_Clubs_Perspectives_et_R\u00e9alit\u00e9s"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q50380967": {
     "id": "Q50380967",
@@ -3124,7 +3293,8 @@
       "https://fr.wikipedia.org/wiki/Parti_de_l'in-nocence"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1418625": {
     "id": "Q1418625",
@@ -3141,7 +3311,8 @@
       "https://fr.wikipedia.org/wiki/Partitu_di_a_Nazione_Corsa"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q708392": {
     "id": "Q708392",
@@ -3163,7 +3334,8 @@
       "https://fr.wikipedia.org/wiki/Europe_D\u00e9mocratie_Esp\u00e9ranto"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3576675": {
     "id": "Q3576675",
@@ -3179,7 +3351,8 @@
       "https://fr.wikipedia.org/wiki/\u00c0_gauche_en_Guyane"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326813": {
     "id": "Q3326813",
@@ -3198,21 +3371,22 @@
       "https://fr.wikipedia.org/wiki/Mouvement_pour_une_alternative_r\u00e9publicaine_et_sociale"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q111606973": {
     "id": "Q111606973",
     "name": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
     "shortname": "PC",
     "labels": [
-      "PCm",
-      "Parti communiste mao\u00efste",
-      "PC",
-      "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
       "PCMLM",
+      "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+      "Parti communiste mao\u00efste",
+      "PCm",
+      "PCM",
       "Parti communiste marxiste-l\u00e9niniste mao\u00efste",
       "PCF",
-      "PCM"
+      "PC"
     ],
     "start": "2003-01-01",
     "end": null,
@@ -3223,7 +3397,8 @@
     ],
     "other_ids": [
       "Q104186796"
-    ]
+    ],
+    "position": -1.0
   },
   "Q116456095": {
     "id": "Q116456095",
@@ -3241,7 +3416,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q868850": {
     "id": "Q868850",
@@ -3263,7 +3439,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q3419928": {
     "id": "Q3419928",
@@ -3287,7 +3464,8 @@
       "https://fr.wikipedia.org/wiki/Rassemblement_pour_l'ind\u00e9pendance_et_la_souverainet\u00e9_de_la_France"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3550671": {
     "id": "Q3550671",
@@ -3305,7 +3483,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3202705": {
     "id": "Q3202705",
@@ -3325,7 +3504,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q3752423": {
     "id": "Q3752423",
@@ -3339,7 +3519,8 @@
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Herritarren%20Zerrenda.jpg",
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3150477": {
     "id": "Q3150477",
@@ -3369,7 +3550,8 @@
       "https://fr.wikipedia.org/wiki/Indig\u00e8nes_de_la_R\u00e9publique"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3342154": {
     "id": "Q3342154",
@@ -3387,7 +3569,8 @@
       "https://fr.wikipedia.org/wiki/Nissa_Rebela"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366608": {
     "id": "Q3366608",
@@ -3401,7 +3584,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3054907": {
     "id": "Q3054907",
@@ -3418,7 +3602,8 @@
       "https://fr.wikipedia.org/wiki/Ensemble_pour_construire"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326471": {
     "id": "Q3326471",
@@ -3435,7 +3620,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_Franche-Comt\u00e9"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3419904": {
     "id": "Q3419904",
@@ -3454,7 +3640,8 @@
       "https://fr.wikipedia.org/wiki/Rassemblement_d\u00e9mocratique_pour_la_Martinique"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q111465633": {
     "id": "Q111465633",
@@ -3475,7 +3662,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q1154768": {
     "id": "Q1154768",
@@ -3493,7 +3681,8 @@
       "https://fr.wikipedia.org/wiki/Alternative_lib\u00e9rale"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366612": {
     "id": "Q3366612",
@@ -3511,7 +3700,8 @@
       "https://fr.wikipedia.org/wiki/Parti_pour_la_d\u00e9croissance"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q5291": {
     "id": "Q5291",
@@ -3527,7 +3717,8 @@
       "https://fr.wikipedia.org/wiki/Parti_pirate_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3550234": {
     "id": "Q3550234",
@@ -3543,7 +3734,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3345132": {
     "id": "Q3345132",
@@ -3562,7 +3754,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q3347799": {
     "id": "Q3347799",
@@ -3580,7 +3773,8 @@
       "https://fr.wikipedia.org/wiki/O_Porinetia_to_tatou_ai'a"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2742126": {
     "id": "Q2742126",
@@ -3594,7 +3788,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2984612": {
     "id": "Q2984612",
@@ -3613,7 +3808,8 @@
       "extr\u00eame gauche",
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.8
   },
   "Q3326629": {
     "id": "Q3326629",
@@ -3631,7 +3827,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q283184": {
     "id": "Q283184",
@@ -3648,7 +3845,8 @@
       "https://fr.wikipedia.org/wiki/Parti_travailliste_(Nouvelle-Cal\u00e9donie)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q584558": {
     "id": "Q584558",
@@ -3666,7 +3864,8 @@
       "https://fr.wikipedia.org/wiki/La_Gauche_moderne"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3272709": {
     "id": "Q3272709",
@@ -3684,7 +3883,8 @@
       "https://fr.wikipedia.org/wiki/MARS_-_Gauche_r\u00e9publicaine"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q7030472": {
     "id": "Q7030472",
@@ -3706,7 +3906,8 @@
       "extr\u00eame droite",
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.8333333333333334
   },
   "Q853418": {
     "id": "Q853418",
@@ -3732,7 +3933,8 @@
       "centrisme",
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.15
   },
   "Q587370": {
     "id": "Q587370",
@@ -3752,7 +3954,8 @@
       "centrisme",
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.15
   },
   "Q3088446": {
     "id": "Q3088446",
@@ -3769,7 +3972,8 @@
       "https://fr.wikipedia.org/wiki/Front_comtois"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3092109": {
     "id": "Q3092109",
@@ -3788,7 +3992,8 @@
       "https://fr.wikipedia.org/wiki/F\u00e9d\u00e9ration_pour_une_alternative_sociale_et_\u00e9cologique"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q922707": {
     "id": "Q922707",
@@ -3807,7 +4012,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3326518": {
     "id": "Q3326518",
@@ -3825,7 +4031,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q3326585": {
     "id": "Q3326585",
@@ -3843,7 +4050,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q3345203": {
     "id": "Q3345203",
@@ -3860,7 +4068,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q111142481": {
     "id": "Q111142481",
@@ -3876,7 +4085,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2838038": {
     "id": "Q2838038",
@@ -3898,7 +4108,8 @@
     "positions": [
       "centrisme"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q107360580": {
     "id": "Q107360580",
@@ -3916,7 +4127,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q2934607": {
     "id": "Q2934607",
@@ -3934,7 +4146,8 @@
     "positions": [
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.3
   },
   "Q3326849": {
     "id": "Q3326849",
@@ -3955,7 +4168,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3456455": {
     "id": "Q3456455",
@@ -3970,7 +4184,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q6541459": {
     "id": "Q6541459",
@@ -3984,7 +4199,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q111606177": {
     "id": "Q111606177",
@@ -4001,7 +4217,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q1568745": {
     "id": "Q1568745",
@@ -4017,7 +4234,8 @@
       "https://fr.wikipedia.org/wiki/Unser_Land"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1995268": {
     "id": "Q1995268",
@@ -4035,7 +4253,8 @@
       "https://fr.wikipedia.org/wiki/Corsica_Libera"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q1045425": {
     "id": "Q1045425",
@@ -4054,7 +4273,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q736406": {
     "id": "Q736406",
@@ -4073,7 +4293,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q1495924": {
     "id": "Q1495924",
@@ -4090,7 +4311,8 @@
       "https://fr.wikipedia.org/wiki/Gauche_unitaire"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3178046": {
     "id": "Q3178046",
@@ -4107,7 +4329,8 @@
       "https://fr.wikipedia.org/wiki/Jeunes_chr\u00e9tiens-d\u00e9mocrates"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q762083": {
     "id": "Q762083",
@@ -4128,7 +4351,8 @@
     "positions": [
       "centrisme"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q41438511": {
     "id": "Q41438511",
@@ -4147,7 +4371,8 @@
       "https://fr.wikipedia.org/wiki/Alliance_solidaire_des_Fran\u00e7ais_de_l'\u00e9tranger"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3240530": {
     "id": "Q3240530",
@@ -4166,7 +4391,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q3326461": {
     "id": "Q3326461",
@@ -4182,7 +4408,8 @@
       "https://fr.wikipedia.org/wiki/Pour_la_Bretagne_!"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3366664": {
     "id": "Q3366664",
@@ -4198,7 +4425,8 @@
       "https://fr.wikipedia.org/wiki/Parti_r\u00e9gionaliste_martiniquais"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q111187255": {
     "id": "Q111187255",
@@ -4213,7 +4441,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q265926": {
     "id": "Q265926",
@@ -4229,7 +4458,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_de_d\u00e9colonisation_et_d'\u00e9mancipation_sociale"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q923401": {
     "id": "Q923401",
@@ -4247,23 +4477,8 @@
       "https://fr.wikipedia.org/wiki/R\u00e9publique_solidaire"
     ],
     "positions": [],
-    "other_ids": []
-  },
-  "Q20666713": {
-    "id": "Q20666713",
-    "name": "Jeanne",
-    "shortname": "Jeanne",
-    "labels": [
-      "Jeanne"
-    ],
-    "start": "2010-11-09",
-    "end": null,
-    "logo": null,
-    "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Jeanne_(micro-parti)"
-    ],
-    "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q613786": {
     "id": "Q613786",
@@ -4288,7 +4503,8 @@
       "centre gauche",
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.44999999999999996
   },
   "Q3550422": {
     "id": "Q3550422",
@@ -4304,7 +4520,8 @@
       "https://fr.wikipedia.org/wiki/Union_pour_la_d\u00e9mocratie_(Saint-Martin)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3550447": {
     "id": "Q3550447",
@@ -4321,7 +4538,8 @@
       "https://fr.wikipedia.org/wiki/Union_pour_un_destin_cal\u00e9donien"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2740895": {
     "id": "Q2740895",
@@ -4340,7 +4558,8 @@
       "gauche",
       "ind\u00e9pendance"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q2053544": {
     "id": "Q2053544",
@@ -4361,7 +4580,8 @@
     "positions": [
       "centrisme"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q3041979": {
     "id": "Q3041979",
@@ -4379,7 +4599,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q3099321": {
     "id": "Q3099321",
@@ -4396,7 +4617,8 @@
       "https://fr.wikipedia.org/wiki/Gauche_anticapitaliste_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3326782": {
     "id": "Q3326782",
@@ -4413,7 +4635,8 @@
       "https://fr.wikipedia.org/wiki/Pour_La_R\u00e9union"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3208379": {
     "id": "Q3208379",
@@ -4432,7 +4655,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q530916": {
     "id": "Q530916",
@@ -4451,7 +4675,8 @@
       "centrisme",
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.15
   },
   "Q82892": {
     "id": "Q82892",
@@ -4475,7 +4700,8 @@
       "centrisme",
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.15
   },
   "Q13406421": {
     "id": "Q13406421",
@@ -4494,7 +4720,8 @@
       "https://fr.wikipedia.org/wiki/La_Manif_pour_tous"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q19276426": {
     "id": "Q19276426",
@@ -4513,7 +4740,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q15985227": {
     "id": "Q15985227",
@@ -4528,7 +4756,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q87070507": {
     "id": "Q87070507",
@@ -4547,7 +4776,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q112805929": {
     "id": "Q112805929",
@@ -4567,7 +4797,8 @@
       "https://fr.wikipedia.org/wiki/Le_Progr\u00e8s_(parti_politique)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3080554": {
     "id": "Q3080554",
@@ -4586,7 +4817,8 @@
       "https://fr.wikipedia.org/wiki/Force_r\u00e9publicaine"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q18188987": {
     "id": "Q18188987",
@@ -4603,7 +4835,8 @@
       "https://fr.wikipedia.org/wiki/Nous_Citoyens_\u2013_France"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q135875402": {
     "id": "Q135875402",
@@ -4617,7 +4850,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q107360566": {
     "id": "Q107360566",
@@ -4631,7 +4865,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q15985232": {
     "id": "Q15985232",
@@ -4652,7 +4887,8 @@
     "positions": [
       "gauche radicale"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.9
   },
   "Q15629523": {
     "id": "Q15629523",
@@ -4672,7 +4908,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q71978544": {
     "id": "Q71978544",
@@ -4680,10 +4917,10 @@
     "shortname": "OF",
     "labels": [
       "PARTI LIBERAL DEMOCRATE",
-      "Parti lib\u00e9ral d\u00e9mocrate",
-      "PLD",
       "Objectif France",
-      "OF"
+      "OF",
+      "PLD",
+      "Parti lib\u00e9ral d\u00e9mocrate"
     ],
     "start": "2008-01-01",
     "end": null,
@@ -4696,7 +4933,8 @@
     ],
     "other_ids": [
       "Q3366506"
-    ]
+    ],
+    "position": 0.3
   },
   "Q18744486": {
     "id": "Q18744486",
@@ -4716,7 +4954,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q21055512": {
     "id": "Q21055512",
@@ -4734,7 +4973,8 @@
       "https://fr.wikipedia.org/wiki/Union_des_d\u00e9mocrates_et_des_\u00e9cologistes"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q21647579": {
     "id": "Q21647579",
@@ -4752,7 +4992,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q21290708": {
     "id": "Q21290708",
@@ -4769,7 +5010,8 @@
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/NGS%20Logo%202022.jpg",
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q116059218": {
     "id": "Q116059218",
@@ -4783,7 +5025,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q107301552": {
     "id": "Q107301552",
@@ -4802,7 +5045,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q30278715": {
     "id": "Q30278715",
@@ -4821,31 +5065,32 @@
       "https://fr.wikipedia.org/wiki/Parti_\u00e9galit\u00e9_et_justice"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q20012759": {
     "id": "Q20012759",
     "name": "Les R\u00e9publicains",
     "shortname": "RPR/UMP/LR",
     "labels": [
-      "Union pour la majorit\u00e9 pr\u00e9sidentielle",
-      "Rassemblement pour la R\u00e9publique",
-      "Rassemblement pour la republique",
       "Union pour un mouvement populaire",
-      "UMP",
-      "UNION POUR UN MOUVEMENT POPULAIRE",
-      "U.M.P.",
+      "Les R\u00e9publicains",
+      "Rassemblement pour la republique",
       "Union en mouvement",
       "LR",
-      "Les R\u00e9publicains",
-      "RPR"
+      "U.M.P.",
+      "UMP",
+      "RPR",
+      "Union pour la majorit\u00e9 pr\u00e9sidentielle",
+      "Rassemblement pour la R\u00e9publique",
+      "UNION POUR UN MOUVEMENT POPULAIRE"
     ],
     "start": "1976-12-05",
     "end": null,
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Les%20R%C3%A9publicains%20-%20logo%20%28France%2C%202023%29.svg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_R\u00e9publique",
       "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains",
+      "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_R\u00e9publique",
       "https://fr.wikipedia.org/wiki/Union_pour_un_mouvement_populaire"
     ],
     "positions": [
@@ -4855,20 +5100,21 @@
     "other_ids": [
       "Q173152",
       "Q1052584"
-    ]
+    ],
+    "position": 0.5625
   },
   "Q2989703": {
     "id": "Q2989703",
     "name": "Parti r\u00e9volutionnaire Communistes",
     "shortname": "PRC",
     "labels": [
-      "CommunisteS",
-      "Parti r\u00e9volutionnaire Communistes",
-      "Parti communiste r\u00e9volutionnaire de France",
       "PR-C",
+      "Parti communiste r\u00e9volutionnaire de France",
+      "Parti r\u00e9volutionnaire Communistes",
+      "PCRF",
       "Communistes",
-      "PRC",
-      "PCRF"
+      "CommunisteS",
+      "PRC"
     ],
     "start": "2000-05-13",
     "end": null,
@@ -4880,7 +5126,8 @@
     "other_ids": [
       "Q116456156",
       "Q63483685"
-    ]
+    ],
+    "position": -1.0
   },
   "Q106899676": {
     "id": "Q106899676",
@@ -4898,7 +5145,8 @@
     "positions": [
       "centrisme"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q24939885": {
     "id": "Q24939885",
@@ -4917,7 +5165,8 @@
       "https://fr.wikipedia.org/wiki/Parti_des_travailleurs_(France,_2015)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q2638999": {
     "id": "Q2638999",
@@ -4937,7 +5186,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q133696143": {
     "id": "Q133696143",
@@ -4955,23 +5205,24 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q30041450": {
     "id": "Q30041450",
     "name": "577 Les ind\u00e9pendants",
     "shortname": "577",
     "labels": [
-      "TeM",
-      "577 Les Ind\u00e9pendants",
-      "Les Ind\u00e9pendants de la droite et du centre",
-      "577 Pour la France",
-      "577 pour la France",
-      "577 Les ind\u00e9pendants",
       "TEM",
+      "577",
+      "577 Pour la France",
       "577 Les Ind\u00e9pendants de la droite et du centre",
+      "Les Ind\u00e9pendants de la droite et du centre",
+      "577 pour la France",
       "Territoires en mouvement",
-      "577"
+      "577 Les Ind\u00e9pendants",
+      "577 Les ind\u00e9pendants",
+      "TeM"
     ],
     "start": "2011-09-05",
     "end": null,
@@ -4985,7 +5236,8 @@
     ],
     "other_ids": [
       "Q3518826"
-    ]
+    ],
+    "position": 0.5249999999999999
   },
   "Q105084759": {
     "id": "Q105084759",
@@ -5005,7 +5257,8 @@
     "positions": [
       "droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.6
   },
   "Q30591536": {
     "id": "Q30591536",
@@ -5021,7 +5274,8 @@
       "https://fr.wikipedia.org/wiki/Parti_de_la_solidarit\u00e9_de_la_patrie"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q30741057": {
     "id": "Q30741057",
@@ -5043,7 +5297,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q27978402": {
     "id": "Q27978402",
@@ -5064,7 +5319,8 @@
     "positions": [
       "gauche radicale"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.9
   },
   "Q23691290": {
     "id": "Q23691290",
@@ -5080,7 +5336,8 @@
       "https://fr.wikipedia.org/wiki/Tapura_huiraatira"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q39052782": {
     "id": "Q39052782",
@@ -5102,7 +5359,8 @@
     "positions": [
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.3
   },
   "Q30728539": {
     "id": "Q30728539",
@@ -5120,7 +5378,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q23731823": {
     "id": "Q23731823",
@@ -5148,7 +5407,8 @@
       "centre droit",
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.0
   },
   "Q107366687": {
     "id": "Q107366687",
@@ -5168,7 +5428,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q27867942": {
     "id": "Q27867942",
@@ -5186,7 +5447,8 @@
     "positions": [
       "attrape-tout"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q29885064": {
     "id": "Q29885064",
@@ -5200,7 +5462,8 @@
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/D%C3%A8s%20Demain%20logo.svg",
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q111187258": {
     "id": "Q111187258",
@@ -5214,7 +5477,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q120630018": {
     "id": "Q120630018",
@@ -5228,7 +5492,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q111225168": {
     "id": "Q111225168",
@@ -5247,7 +5512,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q111630131": {
     "id": "Q111630131",
@@ -5262,7 +5528,8 @@
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/PACTE%20Logo.png",
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q47001428": {
     "id": "Q47001428",
@@ -5280,7 +5547,8 @@
       "https://fr.wikipedia.org/wiki/Parti_national-lib\u00e9ral_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q31400965": {
     "id": "Q31400965",
@@ -5307,7 +5575,8 @@
       "centre gauche",
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.44999999999999996
   },
   "Q64503948": {
     "id": "Q64503948",
@@ -5322,7 +5591,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q65128542": {
     "id": "Q65128542",
@@ -5341,7 +5611,8 @@
       "https://fr.wikipedia.org/wiki/Soyons_libres"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q106689968": {
     "id": "Q106689968",
@@ -5357,7 +5628,8 @@
       "https://fr.wikipedia.org/wiki/La_France_audacieuse"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q3068323": {
     "id": "Q3068323",
@@ -5374,7 +5646,8 @@
       "https://fr.wikipedia.org/wiki/Femu_a_Corsica"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q43807777": {
     "id": "Q43807777",
@@ -5395,7 +5668,8 @@
     "positions": [
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.3
   },
   "Q39075176": {
     "id": "Q39075176",
@@ -5412,22 +5686,23 @@
       "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains_cal\u00e9doniens"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q45149423": {
     "id": "Q45149423",
     "name": "Mouvement radical",
     "shortname": "MR",
     "labels": [
-      "parti radical socialiste",
-      "MR",
-      "parti r\u00e9publicain radical",
+      "social et lib\u00e9ral",
       "radical et radical-socialiste",
       "parti radical valoisien",
       "Parti r\u00e9publicain",
-      "social et lib\u00e9ral",
-      "Parti radical",
+      "MR",
       "Mouvement radical",
+      "parti r\u00e9publicain radical",
+      "Parti radical",
+      "parti radical socialiste",
       "Parti radical-socialiste"
     ],
     "start": "1972-01-01",
@@ -5438,15 +5713,16 @@
       "https://fr.wikipedia.org/wiki/Mouvement_radical"
     ],
     "positions": [
-      "centrisme",
-      "centre gauche",
       "gauche",
       "centre droit",
-      "extr\u00eame gauche"
+      "extr\u00eame gauche",
+      "centre gauche",
+      "centrisme"
     ],
     "other_ids": [
       "Q1542710"
-    ]
+    ],
+    "position": -0.16
   },
   "Q55597872": {
     "id": "Q55597872",
@@ -5463,7 +5739,8 @@
       "https://fr.wikipedia.org/wiki/Les_Radicaux_de_gauche"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q100989633": {
     "id": "Q100989633",
@@ -5482,7 +5759,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q109019177": {
     "id": "Q109019177",
@@ -5503,7 +5781,8 @@
       "https://fr.wikipedia.org/wiki/Core_in_Fronte"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q51844819": {
     "id": "Q51844819",
@@ -5523,7 +5802,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q58329311": {
     "id": "Q58329311",
@@ -5545,7 +5825,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q58366009": {
     "id": "Q58366009",
@@ -5564,7 +5845,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q124653728": {
     "id": "Q124653728",
@@ -5580,7 +5862,8 @@
       "https://fr.wikipedia.org/wiki/Occitanie_Pa\u00eds_N\u00f2stre"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q127272169": {
     "id": "Q127272169",
@@ -5598,7 +5881,8 @@
       "https://fr.wikipedia.org/wiki/Pour_une_\u00e9cologie_populaire_et_sociale"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q61992223": {
     "id": "Q61992223",
@@ -5616,7 +5900,8 @@
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Valeur%20absolue%20Logo.png",
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q65143318": {
     "id": "Q65143318",
@@ -5634,7 +5919,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q62056504": {
     "id": "Q62056504",
@@ -5648,7 +5934,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q63978533": {
     "id": "Q63978533",
@@ -5665,7 +5952,8 @@
       "https://fr.wikipedia.org/wiki/R\u00e9publique_souveraine"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q65123851": {
     "id": "Q65123851",
@@ -5682,7 +5970,8 @@
       "https://fr.wikipedia.org/wiki/L'\u00c9veil_oc\u00e9anien"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q80196524": {
     "id": "Q80196524",
@@ -5698,7 +5987,8 @@
       "https://fr.wikipedia.org/wiki/G\u00e9n\u00e9rations_NC"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q96803616": {
     "id": "Q96803616",
@@ -5716,7 +6006,8 @@
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Nous%20Demain%20Logo.png",
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q107463085": {
     "id": "Q107463085",
@@ -5732,7 +6023,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q97015296": {
     "id": "Q97015296",
@@ -5752,7 +6044,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q86998495": {
     "id": "Q86998495",
@@ -5778,7 +6071,8 @@
       "https://fr.wikipedia.org/wiki/Libert\u00e9_\u00c9cologie_Fraternit\u00e9"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q105616754": {
     "id": "Q105616754",
@@ -5793,15 +6087,16 @@
     "end": null,
     "logo": null,
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Mouvement_national-d\u00e9mocrate",
-      "https://fr.wikipedia.org/wiki/Dissidence_fran\u00e7aise"
+      "https://fr.wikipedia.org/wiki/Dissidence_fran\u00e7aise",
+      "https://fr.wikipedia.org/wiki/Mouvement_national-d\u00e9mocrate"
     ],
     "positions": [
       "extr\u00eame droite"
     ],
     "other_ids": [
       "Q63456377"
-    ]
+    ],
+    "position": 1.0
   },
   "Q109023546": {
     "id": "Q109023546",
@@ -5819,7 +6114,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q98970272": {
     "id": "Q98970272",
@@ -5833,7 +6129,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q110903754": {
     "id": "Q110903754",
@@ -5849,7 +6146,8 @@
       "https://fr.wikipedia.org/wiki/A_here_ia_Porinetia"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q104212739": {
     "id": "Q104212739",
@@ -5868,7 +6166,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q108315594": {
     "id": "Q108315594",
@@ -5886,7 +6185,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q112117108": {
     "id": "Q112117108",
@@ -5903,7 +6203,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q115925919": {
     "id": "Q115925919",
@@ -5917,7 +6218,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q106920710": {
     "id": "Q106920710",
@@ -5934,7 +6236,8 @@
       "https://fr.wikipedia.org/wiki/Union_des_centristes_et_des_\u00e9cologistes_(France)"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q105728238": {
     "id": "Q105728238",
@@ -5949,7 +6252,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q22981822": {
     "id": "Q22981822",
@@ -5969,7 +6273,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q126485197": {
     "id": "Q126485197",
@@ -5983,7 +6288,8 @@
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/%C3%89quinoxe%20Logo.png",
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q108846587": {
     "id": "Q108846587",
@@ -6001,7 +6307,8 @@
     "positions": [
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.3
   },
   "Q109932430": {
     "id": "Q109932430",
@@ -6023,7 +6330,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q114245689": {
     "id": "Q114245689",
@@ -6037,7 +6345,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q113500977": {
     "id": "Q113500977",
@@ -6054,7 +6363,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q111780068": {
     "id": "Q111780068",
@@ -6069,7 +6379,8 @@
     "logo": null,
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q126899229": {
     "id": "Q126899229",
@@ -6091,7 +6402,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q125771262": {
     "id": "Q125771262",
@@ -6110,7 +6422,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q115965423": {
     "id": "Q115965423",
@@ -6131,7 +6444,8 @@
     "positions": [
       "extr\u00eame gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -1.0
   },
   "Q123528596": {
     "id": "Q123528596",
@@ -6148,7 +6462,8 @@
       "https://fr.wikipedia.org/wiki/Nouvelle_\u00c9nergie"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q135755468": {
     "id": "Q135755468",
@@ -6167,7 +6482,8 @@
     "positions": [
       "centre gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.3
   },
   "Q110627877": {
     "id": "Q110627877",
@@ -6183,7 +6499,8 @@
       "https://fr.wikipedia.org/wiki/L'Avenir_fran\u00e7ais"
     ],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q127413320": {
     "id": "Q127413320",
@@ -6203,7 +6520,8 @@
     "positions": [
       "gauche"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": -0.6
   },
   "Q132734039": {
     "id": "Q132734039",
@@ -6218,7 +6536,8 @@
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20du%20parti%20politique%20fran%C3%A7ais%20Solution%20D%C3%A9mocratique.png",
     "wikipedia": [],
     "positions": [],
-    "other_ids": []
+    "other_ids": [],
+    "position": NaN
   },
   "Q127038760": {
     "id": "Q127038760",
@@ -6246,7 +6565,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q130517388": {
     "id": "Q130517388",
@@ -6265,7 +6585,8 @@
     "positions": [
       "extr\u00eame droite"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 1.0
   },
   "Q135035384": {
     "id": "Q135035384",
@@ -6284,6 +6605,7 @@
       "centrisme",
       "centre droit"
     ],
-    "other_ids": []
+    "other_ids": [],
+    "position": 0.15
   }
 }

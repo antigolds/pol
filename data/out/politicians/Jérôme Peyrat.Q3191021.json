@@ -43,7 +43,9 @@
             "party_sure": false,
             "norm_infractions": [
                 "Violences"
-            ]
+            ],
+            "score": 0.1
         }
-    ]
+    ],
+    "position": 0.28125
 }

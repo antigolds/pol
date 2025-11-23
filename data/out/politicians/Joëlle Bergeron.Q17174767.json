@@ -41,7 +41,9 @@
             "party_label": "Parti chr\u00e9tien-d\u00e9mocrate",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 12.0
         }
-    ]
+    ],
+    "position": 0.9166666666666667
 }

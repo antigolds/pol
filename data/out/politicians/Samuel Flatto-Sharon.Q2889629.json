@@ -27,9 +27,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Fraude fiscale",
-                "Abus de confiance"
-            ]
+                "Abus de confiance",
+                "Fraude fiscale"
+            ],
+            "score": 120.0
         },
         {
             "date_condamnation": "1984-08-08",
@@ -50,7 +51,8 @@
             "party_label": null,
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 3.0
         },
         {
             "date_condamnation": "2000-02-01",
@@ -71,7 +73,9 @@
             "party_label": null,
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": -13.0
         }
-    ]
+    ],
+    "position": NaN
 }

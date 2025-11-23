@@ -42,10 +42,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
+                "Abus de confiance",
                 "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
-            ]
+                "Faux et usage de faux"
+            ],
+            "score": 64.8
         },
         {
             "date_condamnation": "2023-09-01",
@@ -68,7 +69,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Harc\u00e9lement"
-            ]
+            ],
+            "score": 2.0
         },
         {
             "date_condamnation": "2024-04-30",
@@ -89,7 +91,9 @@
             "party_label": "Rassemblement pour la France",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 16.0
         }
-    ]
+    ],
+    "position": 0.8333333333333334
 }

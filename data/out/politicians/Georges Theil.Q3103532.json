@@ -36,7 +36,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Contestation de crime contre l'humanit\u00e9"
-            ]
+            ],
+            "score": 2.666666666666667
         },
         {
             "date_condamnation": "2006-01-03",
@@ -59,7 +60,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Contestation de crime contre l'humanit\u00e9"
-            ]
+            ],
+            "score": 6.0
         },
         {
             "date_condamnation": "2005-10-07",
@@ -82,7 +84,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Contestation de crime contre l'humanit\u00e9"
-            ]
+            ],
+            "score": 9.0
         }
-    ]
+    ],
+    "position": 0.8333333333333334
 }

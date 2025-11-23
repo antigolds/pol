@@ -37,7 +37,8 @@
             "norm_infractions": [
                 "Abus de bien sociaux",
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 192.0
         },
         {
             "date_condamnation": "2018-03-27",
@@ -60,7 +61,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Fraude fiscale"
-            ]
+            ],
+            "score": 44.0
         }
-    ]
+    ],
+    "position": -0.4125
 }

@@ -3,6 +3,7 @@ from typing import Dict
 from urllib.parse import unquote
 
 from log import info, warning
+from positions import compute_party_position
 from sparql import sparql
 from base_utils import _parse_id, _parse_date, _remove_parenthesis
 from config import DATA_PATH, ADD_LABELS, PARTY_REPLACED, PARTY_SHORTNAMES
@@ -84,6 +85,10 @@ def fetch_parties() -> dict[str, Party]:
     for key, val in replaced.items():
         replaces[val].append(key)
 
+    # Compute position
+    for party in res.values():
+        compute_party_position(party)
+
     # Merge parties
     for party in list(res.values()) :
 
@@ -102,6 +107,8 @@ def fetch_parties() -> dict[str, Party]:
             party.absorb(replaced_party)
 
             del res[replaced_party.id]
+
+
 
 
     # Manually override shortnames

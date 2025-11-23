@@ -42,10 +42,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Abus de confiance",
                 "Emploi fictif",
-                "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
-            ]
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 7.333333333333334
         },
         {
             "date_condamnation": "2001-04-01",
@@ -66,7 +67,11 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [
+                "Meurtre"
+            ],
+            "score": 65.0
         }
-    ]
+    ],
+    "position": 0.8333333333333334
 }

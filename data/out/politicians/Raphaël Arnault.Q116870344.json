@@ -13,10 +13,10 @@
             "end": null
         },
         {
-            "party_id": "Q115965423",
-            "party_label": "Nouveau Parti anticapitaliste \u2013 R\u00e9volutionnaires",
+            "party_id": "Q125771262",
+            "party_label": "Nouveau Parti anticapitaliste \u2013 L'Anticapitaliste",
             "party": null,
-            "start": "2022-12-11",
+            "start": "2022-12-01",
             "end": "2024-12-31"
         },
         {
@@ -50,7 +50,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Violences"
-            ]
+            ],
+            "score": 1.3333333333333333
         }
-    ]
+    ],
+    "position": -0.9666666666666667
 }

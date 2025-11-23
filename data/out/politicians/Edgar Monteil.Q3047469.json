@@ -26,7 +26,8 @@
             "party_label": null,
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 72.0
         },
         {
             "date_condamnation": "1874-02-05",
@@ -49,7 +50,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 36.2
         }
-    ]
+    ],
+    "position": NaN
 }

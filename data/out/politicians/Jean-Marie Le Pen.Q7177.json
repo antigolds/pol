@@ -48,7 +48,8 @@
             "party_label": "Front national pour l'Alg\u00e9rie fran\u00e7aise",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.0
         },
         {
             "date_condamnation": "1969-11-19",
@@ -69,7 +70,8 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 1.6666666666666665
         },
         {
             "date_condamnation": "1988-01-28",
@@ -90,7 +92,8 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.0
         },
         {
             "date_condamnation": "1991-03-18",
@@ -111,7 +114,8 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.0
         },
         {
             "date_condamnation": "1999-09-10",
@@ -132,7 +136,8 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.0
         },
         {
             "date_condamnation": "2018-03-27",
@@ -153,7 +158,8 @@
             "party_label": "Comit\u00e9s Jeanne",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 3.0
         },
         {
             "date_condamnation": "2009-01-01",
@@ -176,7 +182,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Contestation de crime contre l'humanit\u00e9"
-            ]
+            ],
+            "score": 2.0
         },
         {
             "date_condamnation": "2012-02-01",
@@ -199,7 +206,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Contestation de crime contre l'humanit\u00e9"
-            ]
+            ],
+            "score": 2.0
         },
         {
             "date_condamnation": "1986-07-09",
@@ -220,7 +228,8 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.0
         },
         {
             "date_condamnation": "1989-03-01",
@@ -242,10 +251,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Discrimination",
+                "Violences",
                 "Provocation \u00e0 la haine raciale",
-                "Violences"
-            ]
+                "Discrimination"
+            ],
+            "score": 0.0
         },
         {
             "date_condamnation": "2005-01-01",
@@ -268,7 +278,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Provocation \u00e0 la haine raciale"
-            ]
+            ],
+            "score": 0.0
         },
         {
             "date_condamnation": "2008-03-12",
@@ -290,10 +301,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Discrimination",
+                "Violences",
                 "Provocation \u00e0 la haine raciale",
-                "Violences"
-            ]
+                "Discrimination"
+            ],
+            "score": 1.0
         },
         {
             "date_condamnation": "2017-02-01",
@@ -316,7 +328,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Discrimination"
-            ]
+            ],
+            "score": 0.5
         },
         {
             "date_condamnation": "1993-06-03",
@@ -339,7 +352,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Injure publique"
-            ]
+            ],
+            "score": 1.0
         },
         {
             "date_condamnation": "1998-01-07",
@@ -362,7 +376,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Injure publique"
-            ]
+            ],
+            "score": 0.5
         },
         {
             "date_condamnation": "2019-10-01",
@@ -385,7 +400,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Injure publique"
-            ]
+            ],
+            "score": 0.24
         },
         {
             "date_condamnation": "1998-09-01",
@@ -408,7 +424,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Violences"
-            ]
+            ],
+            "score": 13.0
         }
-    ]
+    ],
+    "position": 0.9444444444444445
 }

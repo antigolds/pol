@@ -37,7 +37,9 @@
             "norm_infractions": [
                 "Abus de bien sociaux",
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 18.0
         }
-    ]
+    ],
+    "position": 0.8333333333333334
 }

@@ -28,7 +28,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 1.0
         },
         {
             "date_condamnation": "2005-06-01",
@@ -50,9 +51,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "Abus de bien sociaux"
-            ]
+                "Abus de bien sociaux",
+                "Prise ill\u00e9gale d'int\u00e9ret"
+            ],
+            "score": 54.0
         },
         {
             "date_condamnation": "2024-05-23",
@@ -75,7 +77,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 62.5
         }
-    ]
+    ],
+    "position": NaN
 }

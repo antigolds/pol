@@ -34,7 +34,8 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 2.0
         },
         {
             "date_condamnation": "1997-04-21",
@@ -55,7 +56,8 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 1.0
         },
         {
             "date_condamnation": "1998-01-01",
@@ -78,7 +80,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Corruption"
-            ]
+            ],
+            "score": 8.0
         },
         {
             "date_condamnation": "2009-06-08",
@@ -99,7 +102,8 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 12.0
         },
         {
             "date_condamnation": "2017-02-01",
@@ -120,7 +124,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 260.0
         }
-    ]
+    ],
+    "position": 0.5625
 }

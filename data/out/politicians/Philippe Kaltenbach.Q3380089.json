@@ -36,7 +36,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Corruption"
-            ]
+            ],
+            "score": 72.0
         }
-    ]
+    ],
+    "position": -0.4125
 }

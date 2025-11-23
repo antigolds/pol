@@ -23,13 +23,6 @@
             "party_id": "Q1904825",
             "party_label": "Union des d\u00e9mocrates pour la R\u00e9publique",
             "party": null,
-            "start": "1971-01-01",
-            "end": "1976-01-01"
-        },
-        {
-            "party_id": "Q127038760",
-            "party_label": "Union des droites pour la R\u00e9publique",
-            "party": null,
             "start": "1968-01-01",
             "end": "1976-12-31"
         }
@@ -56,11 +49,13 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Abus de confiance",
                 "Emploi fictif",
-                "Prise ill\u00e9gale d'int\u00e9ret",
                 "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
-            ]
+                "Prise ill\u00e9gale d'int\u00e9ret"
+            ],
+            "score": 8.0
         }
-    ]
+    ],
+    "position": 0.5625
 }

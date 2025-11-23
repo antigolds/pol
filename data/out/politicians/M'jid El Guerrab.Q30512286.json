@@ -50,7 +50,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Violences"
-            ]
+            ],
+            "score": 44.0
         }
-    ]
+    ],
+    "position": -0.19083333333333333
 }

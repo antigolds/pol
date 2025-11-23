@@ -28,7 +28,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Escroquerie"
-            ]
+            ],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": NaN
 }

@@ -6,6 +6,8 @@ import log
 
 load_dotenv()
 
+NAN = float('nan')
+
 WIKI_AGENT = "Crapulopedia (raph@rjo.name)"
 ROOT_CAT = "Catégorie:Personnalité_politique_condamnée_à_une_peine_d'inéligibilité_en_France"
 CONDEMN_WORDS = ['condamn', 'appel', 'cassation', 'relax', 'ligibilit', 'prison', 'sanction']
@@ -29,6 +31,7 @@ PARTY_REPLACED = {
     # FN => RN
     "Q107877569" : "Q205150", # Merge FN in RN
     "Q3088504" : "Q205150", # RN nouvelle calédonie
+    "Q20666713" : "Q205150", # Jeanne => RN
 
     # UMP, PRP => LR
     "Q173152" : "Q20012759", # UMP => LR
@@ -42,6 +45,23 @@ PARTY_REPLACED = {
     "Q104186796" : "Q111606973"
 }
 
+# Position sur l'hémicycle
+POSITIONS = {
+    "extrême gauche": -1.0,
+    'extrême droite': 1.0,
+    'droite radicale': 0.9,
+    'gauche radicale': -0.9,
+    'droite': 0.6,
+    'gauche': -0.6,
+    'centrisme': 0,
+    'centre gauche': -0.3,
+    'centre droit': 0.3,
+    'indépendance': NAN,
+    'attrape-tout': NAN,
+}
+
+MIN_YEAR = 1954
+
 
 # Override shortnames manually
 PARTY_SHORTNAMES = {
@@ -50,3 +70,5 @@ PARTY_SHORTNAMES = {
     "Q613786" : "EELV",
     "Q109932430" : "R!"
 }
+TITLE = "Crapulopédia"
+SUBTITLE= "Base de données des condamnations d'élu•e•s"

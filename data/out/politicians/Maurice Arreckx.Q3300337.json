@@ -50,7 +50,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Abus de confiance"
-            ]
+            ],
+            "score": 192.0
         },
         {
             "date_condamnation": "2000-06-02",
@@ -72,9 +73,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de bien sociaux",
-                "Abus de confiance"
-            ]
+                "Abus de confiance",
+                "Abus de bien sociaux"
+            ],
+            "score": 436.0
         }
-    ]
+    ],
+    "position": 0.075
 }

@@ -36,7 +36,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Discrimination"
-            ]
+            ],
+            "score": 0.03333333333333333
         },
         {
             "date_condamnation": "2018-05-03",
@@ -57,7 +58,8 @@
             "party_label": "Reconqu\u00eate",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.5
         },
         {
             "date_condamnation": "2022-01-17",
@@ -81,7 +83,8 @@
             "norm_infractions": [
                 "Injure publique",
                 "Provocation \u00e0 la haine raciale"
-            ]
+            ],
+            "score": 1.0
         },
         {
             "date_condamnation": "2022-03-04",
@@ -102,7 +105,8 @@
             "party_label": "Reconqu\u00eate",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.0
         },
         {
             "date_condamnation": "2023-01-12",
@@ -125,7 +129,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Injure publique"
-            ]
+            ],
+            "score": 0.4
         },
         {
             "date_condamnation": "2024-02-07",
@@ -148,7 +153,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 0.03333333333333333
         },
         {
             "date_condamnation": "2024-02-22",
@@ -172,7 +178,8 @@
             "norm_infractions": [
                 "Injure publique",
                 "Provocation \u00e0 la haine raciale"
-            ]
+            ],
+            "score": 1.5
         },
         {
             "date_condamnation": "2025-03-26",
@@ -195,7 +202,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Injure publique"
-            ]
+            ],
+            "score": 0.9
         },
         {
             "date_condamnation": "2025-04-02",
@@ -218,7 +226,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Contestation de crime contre l'humanit\u00e9"
-            ]
+            ],
+            "score": 1.0
         }
-    ]
+    ],
+    "position": 1.0
 }

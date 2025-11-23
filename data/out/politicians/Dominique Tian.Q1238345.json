@@ -43,7 +43,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Fraude fiscale"
-            ]
+            ],
+            "score": 156.0
         }
-    ]
+    ],
+    "position": 0.31875
 }

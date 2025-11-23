@@ -51,7 +51,9 @@
             "norm_infractions": [
                 "Emploi fictif",
                 "Favoritisme"
-            ]
+            ],
+            "score": 64.0
         }
-    ]
+    ],
+    "position": 0.7430555555555557
 }

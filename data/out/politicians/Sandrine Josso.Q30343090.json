@@ -57,7 +57,9 @@
             "party_sure": false,
             "norm_infractions": [
                 "Irr\u00e9gularit\u00e9 compte campagne"
-            ]
+            ],
+            "score": 12.0
         }
-    ]
+    ],
+    "position": -0.11249999999999999
 }

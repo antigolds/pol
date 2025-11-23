@@ -34,7 +34,8 @@
             "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.05
         },
         {
             "date_condamnation": "1929-06-09",
@@ -55,7 +56,8 @@
             "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 11.05
         },
         {
             "date_condamnation": "1939-11-28",
@@ -76,7 +78,8 @@
             "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 72.0
         },
         {
             "date_condamnation": "1940-04-03",
@@ -97,7 +100,9 @@
             "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 120.5
         }
-    ]
+    ],
+    "position": -1.0
 }

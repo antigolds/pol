@@ -16,13 +16,6 @@
             "party_id": "Q18744486",
             "party_label": "Front d\u00e9mocrate",
             "party": null,
-            "start": "2014-09-27",
-            "end": null
-        },
-        {
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party": null,
             "start": "2014-01-01",
             "end": "2017-12-31"
         },
@@ -62,7 +55,8 @@
             "party_label": "Mouvement d\u00e9mocrate",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.15
         },
         {
             "date_condamnation": "2023-10-16",
@@ -79,14 +73,16 @@
             "autre_peine": "Condamnation en tant que personne physique, avec le MoDem et l'UDF en tant que personnes morales",
             "etat_recours": "appel",
             "author": null,
-            "party_id": "Q18744486",
-            "party_label": "Front d\u00e9mocrate",
+            "party_id": "Q58366009",
+            "party_label": "Place publique",
             "party": null,
             "party_sure": true,
             "norm_infractions": [
                 "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 15.0
         }
-    ]
+    ],
+    "position": -0.25
 }

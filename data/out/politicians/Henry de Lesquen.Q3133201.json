@@ -57,7 +57,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 0.15
         },
         {
             "date_condamnation": "2017-01-01",
@@ -79,9 +80,10 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Contestation de crime contre l'humanit\u00e9",
-                "Provocation \u00e0 la haine raciale"
-            ]
+                "Provocation \u00e0 la haine raciale",
+                "Contestation de crime contre l'humanit\u00e9"
+            ],
+            "score": 0.6
         },
         {
             "date_condamnation": "2018-02-01",
@@ -103,9 +105,11 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Contestation de crime contre l'humanit\u00e9",
-                "Injure publique"
-            ]
+                "Injure publique",
+                "Contestation de crime contre l'humanit\u00e9"
+            ],
+            "score": 0.6
         }
-    ]
+    ],
+    "position": 0.58125
 }

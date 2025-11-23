@@ -43,7 +43,8 @@
             "party_sure": false,
             "norm_infractions": [
                 "Discrimination"
-            ]
+            ],
+            "score": 35.0
         },
         {
             "date_condamnation": "2008-04-17",
@@ -66,7 +67,9 @@
             "party_sure": false,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 6.166666666666666
         }
-    ]
+    ],
+    "position": 0.8333333333333334
 }

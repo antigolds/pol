@@ -1,4 +1,5 @@
 from dataclasses import dataclass, field
+from math import nan
 from typing import List, Optional, Dict
 from dataclasses_json import dataclass_json, config
 from datetime import datetime
@@ -13,6 +14,7 @@ import re
 
 from config import DB_PATH
 from log import info
+import numpy as np
 
 
 # Fonctions utilitaires pour sérialiser / désérialiser en ISO
@@ -123,6 +125,7 @@ class EnrichedAffaire(Affaire) :
     party : Optional["Party"] = None
     party_sure: Optional[bool] = False
     norm_infractions : List[str] = field(default_factory=list)
+    score:float = nan
 
 
 class Affaires(BaseModel):
@@ -164,6 +167,7 @@ class Party:
     wikipedia : List[str] = field(default_factory=list)
     positions: List[str] = field(default_factory=list)
     other_ids: list[str] = field(default_factory=list)
+    position : float = nan
 
 
     def absorb(self, prev_party):
@@ -181,6 +185,9 @@ class Party:
         self.start = min(self.start, prev_party.start)
 
         #self.shortname = prev_party.shortname + " / " + self.shortname
+
+        positions = np.array([self.position, prev_party.position])
+        self.position = float(np.nanmean(positions))
 
         self.other_ids.append(prev_party.id)
 
@@ -214,6 +221,7 @@ class Politician:
     memberships: List[PartyMemberShip] = field(default_factory=list)
     wiki_sections : str = None
     affaires : List[EnrichedAffaire] = field(default_factory=list)
+    position: float = nan
 
     @staticmethod
     def parse_dict(data):
@@ -231,6 +239,7 @@ class Politician:
             description=data["description"],
             memberships=list(PartyMemberShip(**item) for item in data["memberships"]),
             wiki_sections=data["wiki_sections"],
+            position=data["position"],
             affaires=affaires)
 
 
@@ -271,7 +280,7 @@ def load_politician(filename) :
         return res
 
 
-def load_politicians() -> Dict[str, Politician]:
+def load_politicians(min_year=None) -> Dict[str, Politician]:
     files = glob(f"{DB_PATH}/*.json")
     res = dict()
 
@@ -284,6 +293,9 @@ def load_politicians() -> Dict[str, Politician]:
         # Sort by date
         polit.affaires = sorted(affaires, key=lambda affaire: affaire.date_condamnation, reverse=True)
 
+        # Filter on year
+        if min_year :
+            polit.affaires = list(affaire for affaire in polit.affaires if affaire.date_condamnation.year >= min_year)
 
         # Skip politicians without remaining affaires
         if len(polit.affaires) == 0:
@@ -323,6 +335,8 @@ def load_affaires_as_df(min_year=1958):
         item["ineligibilite_sursis"] = affaire.ineligibilite_sursis_months
         item["party"] = affaire.party_label
         item["party_sure"] = affaire.party_sure
+        item["position"] = affaire.author.position
+        item["score"] = affaire.score
 
     res = DataFrame.from_dict(res)
     res["prison_ferme"] = res.prison_total - res.prison_sursis

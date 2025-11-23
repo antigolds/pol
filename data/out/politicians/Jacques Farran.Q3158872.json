@@ -43,7 +43,8 @@
             "party_sure": false,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 128.0
         },
         {
             "date_condamnation": "1999-01-01",
@@ -66,7 +67,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Abus de confiance"
-            ]
+            ],
+            "score": 174.0
         }
-    ]
+    ],
+    "position": 0.075
 }

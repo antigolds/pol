@@ -2,7 +2,7 @@ from nicegui import ui
 from prometheus_client.decorator import contextmanager
 
 from webapp.components.searchbox import searchbox
-
+from config import *
 
 @contextmanager
 def main_template():
@@ -11,7 +11,7 @@ def main_template():
 
     with ui.element("div").classes("header"):
         ui.html('<h1><a href="/"><img src="/static/img/logo.png" class="icon"/>CrapuloPédia</a></h1>', sanitize=False)
-        ui.label("""Base de de données des élu•e•s condamné•e•s""").classes("subtitle")
+        ui.label(SUBTITLE).classes("subtitle")
 
         searchbox()
 

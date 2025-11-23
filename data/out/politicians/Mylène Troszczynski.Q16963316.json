@@ -36,7 +36,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Emploi fictif"
-            ]
+            ],
+            "score": 42.08
         }
-    ]
+    ],
+    "position": 0.8333333333333334
 }

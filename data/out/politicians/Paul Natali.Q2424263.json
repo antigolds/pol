@@ -37,7 +37,9 @@
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret",
                 "Faux et usage de faux"
-            ]
+            ],
+            "score": 26.0
         }
-    ]
+    ],
+    "position": 0.5625
 }

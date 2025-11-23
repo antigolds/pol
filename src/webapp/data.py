@@ -1,5 +1,6 @@
 from typing import Dict
 
+from config import MIN_YEAR
 from model import load_politicians, Politician, Party
 from party import load_parties, Parties
 
@@ -29,7 +30,7 @@ class Data :
 def get_data():
     global _data
     if _data is None:
-        politicians = load_politicians()
+        politicians = load_politicians(min_year=MIN_YEAR)
         parties = load_parties()
 
         # Attach real party to memebership and affaire

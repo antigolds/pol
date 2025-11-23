@@ -26,7 +26,9 @@
             "party_label": null,
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 33.0
         }
-    ]
+    ],
+    "position": NaN
 }

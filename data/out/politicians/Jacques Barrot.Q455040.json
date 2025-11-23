@@ -18,6 +18,13 @@
             "party": null,
             "start": "1978-01-01",
             "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q18744486",
+            "party_label": "Front d\u00e9mocrate",
+            "party": null,
+            "start": "2014-09-27",
+            "end": null
         }
     ],
     "wiki_sections": "\n## Parcours politique\n\n\nIl est \u00e9lu d\u00e9put\u00e9 de la Haute-Loire en mars 1967 : port\u00e9 par le souvenir de No\u00ebl Barrot (CD), il d\u00e9fait le candidat de la fid\u00e9lit\u00e9 \u00e0 Charles de Gaulle, le r\u00e9publicain ind\u00e9pendant Jean Proriol, et conservera ce si\u00e8ge jusqu'en 2004. D\u00e9mocrate-chr\u00e9tien comme son p\u00e8re, il refuse cependant de soutenir la candidature Poher en 1969 et rejoint le Centre d\u00e9mocratie et progr\u00e8s (CDP) de Jacques Duhamel qui, dira-t-il, \u00ab a \u00e9clair\u00e9 toute ma vie politique \u00bb.\nPartisan du pr\u00e9sident Georges Pompidou comme le ministre des Finances Val\u00e9ry Giscard d'Estaing, il se rapproche de ce dernier, qui le nomme secr\u00e9taire d'\u00c9tat au Logement lorsqu'il acc\u00e8de \u00e0 la pr\u00e9sidence de la R\u00e9publique en 1974. \u00c0 ce poste durant pr\u00e8s de quatre ans, il lance le premier programme de r\u00e9novation de grands ensembles en France (\u00ab Habitat et vie sociale \u00bb). Raymond Barre l'appelle alors au minist\u00e8re du Commerce puis au minist\u00e8re de la Sant\u00e9 et de la S\u00e9curit\u00e9 sociale. \u00c0 ce titre, il soutient le d\u00e9veloppement d'une information ind\u00e9pendante au service des m\u00e9decins, en accordant une subvention \u00e0 la revue Prescrire.\nApr\u00e8s l\u2019\u00e9chec de 1981, il se consacre essentiellement \u00e0 ses fonctions locales et devient maire de sa commune natale en 1989, mairie que son p\u00e8re avait eu de grandes difficult\u00e9s \u00e0 conqu\u00e9rir. Pr\u00e9sident du conseil g\u00e9n\u00e9ral de la Haute-Loire apr\u00e8s le d\u00e9c\u00e8s de son ami le docteur Simon (1976), il se montre un ardent d\u00e9fenseur du d\u00e9senclavement, et notamment de l'am\u00e9nagement de la RN 88 ; il inaugure ainsi en 1994 le viaduc du Lignon qui rapproche la Haute-Loire de Rh\u00f4ne-Alpes. Par la suite, il lance le projet de restauration de l'h\u00f4pital g\u00e9n\u00e9ral du Puy-en-Velay, o\u00f9 s'installe l'h\u00f4tel du d\u00e9partement en 2001.\n\u00c0 l'Assembl\u00e9e nationale, il s'impose comme une des figures principales du centre, m\u00eame s'il ne parvient pas \u00e0 obtenir la pr\u00e9sidence du Centre des d\u00e9mocrates sociaux (CDS) face \u00e0 Pierre M\u00e9haignerie. Soutien de Raymond Barre lors de l'\u00e9lection pr\u00e9sidentielle de 1988, il pr\u00e9side par la suite le groupe parlementaire de l'Union du centre, \u00e9l\u00e9ment de l'ouverture voulue par Michel Rocard, entre 1988 et 1993. C'est au titre de ses fonctions de secr\u00e9taire g\u00e9n\u00e9ral du CDS qu'il sera condamn\u00e9, aux c\u00f4t\u00e9s de Pierre M\u00e9haignerie et de Bernard Bosson, \u00e0 huit mois de prison avec sursis pour \u00ab recel d'abus de confiance \u00bb, en raison du financement irr\u00e9gulier du CDS (s'agissant de faits ant\u00e9rieurs \u00e0 la loi de 1990 sur le financement des partis politiques, sa peine sera aussit\u00f4t annul\u00e9e du fait de l'amnistie du 3 ao\u00fbt 1995).\nSoutien de Jacques Chirac, il est ministre du Travail et des Affaires sociales entre 1995 et 1997 (et doit d\u00e9fendre le tr\u00e8s contest\u00e9 plan Jupp\u00e9 de 1995 pour les retraites) puis pr\u00e9sident du nouveau groupe UMP \u00e0 l'Assembl\u00e9e nationale, de 2002 \u00e0 2004.\nJacques Barrot est l'un des membres fondateurs, avec Jean-Pierre Raffarin, Michel Barnier et Dominique Perben, du club Dialogue & Initiative, cr\u00e9\u00e9 en 1999. Il a aussi \u00e9t\u00e9 vice-pr\u00e9sident du Cercle de l'industrie, de sa cr\u00e9ation en 1993 \u00e0 2004.\nEn 2004, il est nomm\u00e9 vice-pr\u00e9sident de la Commission europ\u00e9enne, pr\u00e9sid\u00e9e par Jos\u00e9 Manuel Dur\u00e3o Barroso, et abandonne son si\u00e8ge de d\u00e9put\u00e9 \u00e0 son jeune suppl\u00e9ant, Laurent Wauquiez. Charg\u00e9 des transports \u00e0 Bruxelles (DG TREN), il signe avec les \u00c9tats-Unis un accord d'ouverture des relations a\u00e9riennes transatlantiques, et doit trouver des financements pour le projet Galileo.\nEn avril 2008, il remplace Franco Frattini au poste de commissaire \u00e0 la Justice, \u00e0 la Libert\u00e9 et \u00e0 la S\u00e9curit\u00e9, mais ne poursuit pas ses fonctions au sein de la Commission Barroso II, qui prend ses fonctions en f\u00e9vrier 2010.",
@@ -42,9 +49,11 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Abus de bien sociaux",
-                "Abus de confiance"
-            ]
+                "Abus de confiance",
+                "Abus de bien sociaux"
+            ],
+            "score": 2.6666666666666665
         }
-    ]
+    ],
+    "position": 0.11249999999999999
 }

@@ -52,7 +52,8 @@
                 "Abus de confiance",
                 "D\u00e9tournement de fonds publics",
                 "Escroquerie"
-            ]
+            ],
+            "score": 51.0
         },
         {
             "date_condamnation": "2024-07-23",
@@ -75,7 +76,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": 0.31875
 }

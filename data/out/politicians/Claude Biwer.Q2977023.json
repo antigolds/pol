@@ -41,7 +41,8 @@
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.4
         },
         {
             "date_condamnation": "2008-01-01",
@@ -65,7 +66,8 @@
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics",
                 "Escroquerie"
-            ]
+            ],
+            "score": 1.0
         },
         {
             "date_condamnation": "2012-05-01",
@@ -88,7 +90,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 61.666666666666664
         }
-    ]
+    ],
+    "position": 0.11249999999999999
 }

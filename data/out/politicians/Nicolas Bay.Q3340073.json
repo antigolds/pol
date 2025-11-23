@@ -58,7 +58,9 @@
             "norm_infractions": [
                 "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 46.666666666666664
         }
-    ]
+    ],
+    "position": 0.9166666666666667
 }

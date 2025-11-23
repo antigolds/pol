@@ -50,7 +50,9 @@
             "party_sure": false,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 131.0
         }
-    ]
+    ],
+    "position": 0.2625
 }

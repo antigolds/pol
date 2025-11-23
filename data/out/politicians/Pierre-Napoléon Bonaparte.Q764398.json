@@ -26,7 +26,10 @@
             "party_label": null,
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [
+                "Meurtre"
+            ],
+            "score": 180.0
         },
         {
             "date_condamnation": "1870-03-21",
@@ -47,7 +50,11 @@
             "party_label": null,
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [
+                "Meurtre"
+            ],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": NaN
 }

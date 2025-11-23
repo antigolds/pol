@@ -36,7 +36,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Abus de confiance"
-            ]
+            ],
+            "score": 19.0
         }
-    ]
+    ],
+    "position": -0.4125
 }

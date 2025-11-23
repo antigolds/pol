@@ -48,7 +48,9 @@
             "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
             "party": null,
             "party_sure": false,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 48.0
         }
-    ]
+    ],
+    "position": 0.2625
 }

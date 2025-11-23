@@ -36,7 +36,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Abus de bien sociaux"
-            ]
+            ],
+            "score": 78.0
         },
         {
             "date_condamnation": "1999-06-01",
@@ -59,7 +60,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 68.0
         },
         {
             "date_condamnation": "2001-03-01",
@@ -82,7 +84,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Fraude fiscale"
-            ]
+            ],
+            "score": 8.0
         },
         {
             "date_condamnation": "2006-01-01",
@@ -105,7 +108,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Faux et usage de faux"
-            ]
+            ],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": 0.5625
 }

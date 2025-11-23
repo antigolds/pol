@@ -35,10 +35,12 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Prise ill\u00e9gale d'int\u00e9ret",
                 "Corruption",
-                "D\u00e9tournement de fonds publics"
-            ]
+                "D\u00e9tournement de fonds publics",
+                "Prise ill\u00e9gale d'int\u00e9ret"
+            ],
+            "score": 87.0
         }
-    ]
+    ],
+    "position": -0.4125
 }

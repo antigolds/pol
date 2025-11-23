@@ -57,7 +57,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 16.0
         },
         {
             "date_condamnation": "2020-11-30",
@@ -78,7 +79,9 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 1.0
         }
-    ]
+    ],
+    "position": 0.18020833333333336
 }

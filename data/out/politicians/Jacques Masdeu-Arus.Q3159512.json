@@ -37,7 +37,9 @@
             "norm_infractions": [
                 "Corruption",
                 "Abus de bien sociaux"
-            ]
+            ],
+            "score": 135.5
         }
-    ]
+    ],
+    "position": 0.5625
 }

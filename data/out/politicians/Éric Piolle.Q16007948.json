@@ -36,7 +36,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Favoritisme"
-            ]
+            ],
+            "score": 0.26666666666666666
         }
-    ]
+    ],
+    "position": -0.44999999999999996
 }

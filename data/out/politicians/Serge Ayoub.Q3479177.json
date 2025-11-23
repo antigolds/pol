@@ -28,7 +28,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Violences"
-            ]
+            ],
+            "score": 2.6666666666666665
         }
-    ]
+    ],
+    "position": NaN
 }

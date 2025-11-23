@@ -38,7 +38,8 @@
                 "Emploi fictif",
                 "Favoritisme",
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 28.666666666666664
         },
         {
             "date_condamnation": "2024-12-01",
@@ -61,7 +62,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 28.0
         }
-    ]
+    ],
+    "position": -0.4125
 }

@@ -36,7 +36,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 49.0
         },
         {
             "date_condamnation": "2004-03-31",
@@ -60,7 +61,8 @@
             "norm_infractions": [
                 "Diffamation",
                 "Injure publique"
-            ]
+            ],
+            "score": 0.15
         },
         {
             "date_condamnation": "2016-03-01",
@@ -83,7 +85,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 0.0
         },
         {
             "date_condamnation": "2020-03-04",
@@ -106,7 +109,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Fraude fiscale"
-            ]
+            ],
+            "score": 160.0
         }
-    ]
+    ],
+    "position": 0.5625
 }

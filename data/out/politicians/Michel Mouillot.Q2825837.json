@@ -49,12 +49,14 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Faux et usage de faux",
+                "Abus de bien sociaux",
                 "Emploi fictif",
-                "Corruption",
                 "Prise ill\u00e9gale d'int\u00e9ret",
-                "Abus de bien sociaux"
-            ]
+                "Corruption",
+                "Faux et usage de faux"
+            ],
+            "score": 142.0
         }
-    ]
+    ],
+    "position": -0.0425
 }

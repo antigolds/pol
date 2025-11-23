@@ -36,7 +36,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 66.0
         }
-    ]
+    ],
+    "position": 0.5625
 }

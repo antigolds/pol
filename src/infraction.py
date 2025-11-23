@@ -8,7 +8,7 @@ INFRACTIONS = {
     "Contestation de crime contre l'humanité" : "Contestation humanité",
     "Diffamation": "diffamation",
     "Discrimination" : "discrimination",
-    "Détournement de fonds publics" : "detournement fonds",
+    "Détournement de fonds publics" : "detournement fond",
     "Emploi fictif" : "fictif",
     "Faux et usage de faux" : "usage faux",
     "Favoritisme": "favoritisme",
@@ -21,6 +21,7 @@ INFRACTIONS = {
     "Subordination de témoins": "subordination",
     "Violences" : "violence",
     "Abus de confiance" : "abus confiance",
+    "Meurtre" : "meurtre"
 }
 
 

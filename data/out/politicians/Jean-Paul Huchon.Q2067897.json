@@ -44,7 +44,8 @@
             "norm_infractions": [
                 "Emploi fictif",
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 20.0
         },
         {
             "date_condamnation": "2024-06-26",
@@ -67,7 +68,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 15.666666666666666
         }
-    ]
+    ],
+    "position": -0.4125
 }

@@ -43,7 +43,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 1.0
         },
         {
             "date_condamnation": "2009-02-01",
@@ -66,7 +67,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 17.7
         },
         {
             "date_condamnation": "2013-03-21",
@@ -89,7 +91,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 0.33
         },
         {
             "date_condamnation": "2015-06-23",
@@ -112,7 +115,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
-            ]
+            ],
+            "score": 230.0
         },
         {
             "date_condamnation": "2013-01-15",
@@ -134,9 +138,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Corruption",
-                "Favoritisme"
-            ]
+                "Favoritisme",
+                "Corruption"
+            ],
+            "score": 128.4
         },
         {
             "date_condamnation": "2014-07-23",
@@ -159,9 +164,10 @@
             "party_sure": true,
             "norm_infractions": [
                 "Emploi fictif",
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "D\u00e9tournement de fonds publics"
-            ]
+                "D\u00e9tournement de fonds publics",
+                "Prise ill\u00e9gale d'int\u00e9ret"
+            ],
+            "score": 64.5
         },
         {
             "date_condamnation": "2016-10-11",
@@ -182,7 +188,8 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 1.67
         },
         {
             "date_condamnation": "2019-02-01",
@@ -205,7 +212,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 200.0
         },
         {
             "date_condamnation": "2020-12-10",
@@ -227,9 +235,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
-            ]
+                "Abus de confiance",
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 76.3
         },
         {
             "date_condamnation": "2021-10-13",
@@ -250,7 +259,8 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 10.5
         },
         {
             "date_condamnation": "2022-09-27",
@@ -271,7 +281,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 63.83
         }
-    ]
+    ],
+    "position": 0.5625
 }

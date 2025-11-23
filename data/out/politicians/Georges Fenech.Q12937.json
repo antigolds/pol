@@ -36,7 +36,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Irr\u00e9gularit\u00e9 compte campagne"
-            ]
+            ],
+            "score": 12.0
         },
         {
             "date_condamnation": "2012-06-07",
@@ -59,7 +60,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 0.03333333333333333
         },
         {
             "date_condamnation": "2018-11-18",
@@ -80,7 +82,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 0.0
         }
-    ]
+    ],
+    "position": 0.5625
 }

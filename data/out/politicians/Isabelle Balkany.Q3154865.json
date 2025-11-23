@@ -36,7 +36,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
-            ]
+            ],
+            "score": 16.738500000000002
         },
         {
             "date_condamnation": "2020-03-04",
@@ -59,7 +60,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Fraude fiscale"
-            ]
+            ],
+            "score": 156.0
         },
         {
             "date_condamnation": "2024-07-02",
@@ -80,7 +82,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 1.0
         }
-    ]
+    ],
+    "position": 0.5625
 }

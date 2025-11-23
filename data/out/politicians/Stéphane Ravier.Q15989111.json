@@ -42,10 +42,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Favoritisme",
                 "Corruption",
-                "Favoritisme"
-            ]
+                "Prise ill\u00e9gale d'int\u00e9ret"
+            ],
+            "score": 14.0
         },
         {
             "date_condamnation": "2024-02-23",
@@ -68,7 +69,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Diffamation"
-            ]
+            ],
+            "score": 0.3
         },
         {
             "date_condamnation": "2023-12-01",
@@ -91,7 +93,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Injure publique"
-            ]
+            ],
+            "score": 1.0
         }
-    ]
+    ],
+    "position": 0.9166666666666667
 }

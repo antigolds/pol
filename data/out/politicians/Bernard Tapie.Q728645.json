@@ -41,7 +41,8 @@
             "party_label": "Parti radical de gauche",
             "party": null,
             "party_sure": true,
-            "norm_infractions": []
+            "norm_infractions": [],
+            "score": 4.0
         },
         {
             "date_condamnation": "1995-05-15",
@@ -64,7 +65,8 @@
             "party_sure": false,
             "norm_infractions": [
                 "Corruption"
-            ]
+            ],
+            "score": 49.33333333333333
         },
         {
             "date_condamnation": "1996-07-01",
@@ -87,7 +89,8 @@
             "party_sure": false,
             "norm_infractions": [
                 "Abus de bien sociaux"
-            ]
+            ],
+            "score": 98.0
         },
         {
             "date_condamnation": "1997-06-04",
@@ -111,7 +114,8 @@
             "norm_infractions": [
                 "Fraude fiscale",
                 "Abus de bien sociaux"
-            ]
+            ],
+            "score": 28.0
         },
         {
             "date_condamnation": "2019-07-09",
@@ -135,7 +139,9 @@
             "norm_infractions": [
                 "Abus de confiance",
                 "Escroquerie"
-            ]
+            ],
+            "score": 50.0
         }
-    ]
+    ],
+    "position": 0.35
 }
