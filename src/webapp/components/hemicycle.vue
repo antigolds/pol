@@ -66,8 +66,10 @@ export default {
 
       const svg = d3.select(container)
         .append("svg")
-        .attr("width", width)
-        .attr("height", height)
+        .attr("viewBox", `0 0 ${width} ${height}`)
+        .attr("preserveAspectRatio", "xMidYMid meet")
+        .style("width", "100%")
+        .style("height", "100%")
 
       const cx = width / 2
       const cy = height * 0.95
@@ -81,6 +83,44 @@ export default {
       const yearRadius = d3.scaleLinear()
         .domain([minYear, maxYear])
         .range([R * this.minInnerRadiusFactor, R])
+
+      // calcul des décennies
+      const decades = []
+      for (let y = minYear - minYear % 10 + 10; y <= maxYear; y += 10) decades.push(y)
+
+      decades.forEach(y => {
+        const r = yearRadius(y)
+
+        // ---- arc semi-cercle
+        svg.append("path")
+          .attr("d", d3.arc()
+            .innerRadius(r-2)
+            .outerRadius(r+2)
+            .startAngle(-Math.PI/2)
+            .endAngle(Math.PI/2))
+          .attr("transform", `translate(${cx},${cy})`)
+          .attr("fill", "none")
+          .attr("stroke", "#333")
+          .attr("stroke-width", 1)
+          .attr("stroke-dasharray", "4,4") // pointillé
+
+        // ---- labels gauche et droite
+        svg.append("text")
+          .attr("x", cx - r)
+          .attr("y", cy + 14)
+          .attr("text-anchor", "middle")
+          .attr("font-size", "12px")
+          .text(y)
+
+        svg.append("text")
+          .attr("x", cx + r)
+          .attr("y", cy + 14)
+          .attr("text-anchor", "middle")
+          .attr("font-size", "12px")
+          .text(y)
+      })
+
+
 
       // ==== Size scale ====
       const scoreToR = d3.scaleSqrt()
@@ -109,33 +149,6 @@ export default {
         .attr("stroke", "#333")
         .attr("stroke-width", 2)
 
-        // ==== Year labels ====
-        const midYear = Math.round((minYear + maxYear)/2)
-
-        const labelData = [
-          {year: minYear, r: R * this.minInnerRadiusFactor},
-          {year: midYear, r: (R + R * this.minInnerRadiusFactor)/2},
-          {year: maxYear, r: R}
-        ]
-
-        // labels à gauche (-90°) et droite (90°)
-        labelData.forEach(d => {
-          // gauche
-          svg.append("text")
-            .attr("x", cx - Math.sin(Math.PI/2) * d.r)
-            .attr("y", cy + Math.cos(Math.PI/2) * d.r + 14) // 14px sous l'hémicycle
-            .attr("text-anchor", "middle")
-            .attr("font-size", "12px")
-            .text(d.year)
-
-          // droite
-          svg.append("text")
-            .attr("x", cx + Math.sin(Math.PI/2) * d.r)
-            .attr("y", cy + Math.cos(Math.PI/2) * d.r + 14)
-            .attr("text-anchor", "middle")
-            .attr("font-size", "12px")
-            .text(d.year)
-        })
 
       // ==== Prepare nodes ====
       const nodes = data.map((d, i) => {
@@ -170,22 +183,13 @@ export default {
         .append("circle")
         .attr("class", "node")
         .attr("r", d => d.r)
-        .attr("fill", d =>
-          d.hasPos
-            ? interp((d.position + 1) / 2)
-            : this.noPositionColor
-        )
+        .attr("fill", d => d.color)
         .attr("stroke", "#333")
         .attr("opacity", 0.9)
         .on("mouseover", (event, d) => {
           tooltip
             .classed("hidden", false)
-            .html(`
-              <strong>${d.nom}</strong><br>
-              Année : ${d.date}<br>
-              Score : ${d.score}<br>
-              Position : ${this.isna(d.position) ? "n/a" : d.position.toFixed(2)}
-            `)
+            .html(d.tooltip)
         })
         .on("mousemove", event => {
           tooltip
