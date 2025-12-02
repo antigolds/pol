@@ -27,7 +27,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 12.0
+            "score": 36.0
         },
         {
             "date_condamnation": "1916-02-11",
@@ -71,7 +71,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 24.0
+            "score": 72.0
         }
     ],
     "position": NaN

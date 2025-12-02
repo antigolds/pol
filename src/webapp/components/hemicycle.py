@@ -1,14 +1,17 @@
 from math import nan, isnan
 
 from charset_normalizer.utils import any_specified_encoding
-from nicegui import ui
+from nicegui import ui, app
 from nicegui.element import Element
 
-from config import PARTY_COLOR, OTHER_COLOR
-from log import info
+from config import PARTY_COLOR, OTHER_COLOR, PROJECT_PATH
+from log import info, warning
 from model import EnrichedAffaire
 from webapp.data import get_data
 import numpy as np
+import os
+from webapp.template import main_template
+
 
 class Hemicycle(Element, component='hemicycle.vue'):
 
@@ -50,10 +53,15 @@ class Hemicycle(Element, component='hemicycle.vue'):
                 tooltip +=f"<b>{name}:</b> {value}<br>\n"
 
 
-            item["tooltip"] = tooltip
+            if affaire.author.image :
+                item["tooltip"] = f"<div class='photo'><img src='{affaire.author.image}' class='thumb' /></div>"
+            else:
+                item["tooltip"] = ""
 
+            item["tooltip"] += f"<div class='content' >{tooltip}</div>"
 
             data.append(item)
+
 
         # Compute stats on score
         if max_score == 0.0 :
@@ -74,48 +82,53 @@ class Hemicycle(Element, component='hemicycle.vue'):
 
 if __name__ in {"__main__", "__mp_main__"}:
 
-    affaires = get_data().affaires
 
-    sliders = dict()
+    app.add_static_files('/static', os.path.join(PROJECT_PATH, "static/"))
 
-    def slider(name, min=0.0, max=1.0, default=0.0):
-        ui.label(name)
-        sliders[name] = ui.slider(min=min, max=max, step=(max-min)/20, value=default).props('label-always')
+    with main_template():
 
-    slider("prison", default=1.0)
-    slider("amende")
-    slider("inel")
-    slider("sursis", default=0.3)
-    slider("quantile", default=0.95, min=0.5, max=1.0)
-    slider("max_score", default=0.0, min=0.0, max=20)
-    slider("min_size", max=100, default=5)
-    slider("max_size", max=100, default=50)
+        affaires = get_data().affaires
+
+        warning(f"Affaires : {len(affaires)}")
+
+        sliders = dict()
+
+        def slider(name, min=0.0, max=1.0, default=0.0):
+            ui.label(name)
+            sliders[name] = ui.slider(min=min, max=max, step=(max-min)/20, value=default).props('label-always')
+
+        slider("prison", default=1.0)
+        slider("amende")
+        slider("inel")
+        slider("sursis", default=0.2)
+        slider("quantile", default=0.95, min=0.5, max=1.0)
+        slider("max_score", default=10.0, min=0.0, max=20)
+        slider("min_size", max=100, default=5)
+        slider("max_size", max=100, default=30)
 
 
+        container = ui.column()
 
-    container = ui.column()
+        def update_hemicycle(e=None):
+            container.clear()
+            sursis_val = sliders["sursis"].value
+            with container:
+                Hemicycle(
+                    affaires=affaires,
+                    score_mapping=dict(
+                        prison_ferme=sliders["prison"].value,
+                        prison_sursis=sliders["prison"].value * sursis_val,
+                        ineligibilite_ferme=sliders["inel"].value,
+                        ineligibilite_sursis=sliders["inel"].value * sursis_val,
+                        amende_ferme_eur=sliders["amende"].value,
+                        amende_sursis_eur=sliders["amende"].value * sursis_val,
+                    ),
+                    from_quantile=sliders["quantile"].value,
+                    max_score=sliders["max_score"].value,
+                    scale_to=[sliders["min_size"].value, sliders["max_size"].value]).style('width:100%')
 
-    def update_hemicycle(e=None):
-        container.clear()
-        sursis_val = sliders["sursis"].value
-        with container:
-            Hemicycle(
-                affaires=affaires,
-                score_mapping=dict(
-                    prison_ferme=sliders["prison"].value,
-                    prison_sursis=sliders["prison"].value * sursis_val,
-                    ineligibilite_ferme=sliders["inel"].value,
-                    ineligibilite_sursis=sliders["inel"].value * sursis_val,
-                    amende_ferme_eur=sliders["amende"].value,
-                    amende_sursis_eur=sliders["amende"].value * sursis_val,
-                ),
-                from_quantile=sliders["quantile"].value,
-                max_score=sliders["max_score"].value,
-                scale_to=[sliders["min_size"].value, sliders["max_size"].value]).style('width:100%')
+        for slider in sliders.values():
+            slider.on("update:model-value", update_hemicycle)
 
-    for slider in sliders.values():
-        print("Updating")
-        slider.on("update:model-value", update_hemicycle)
-
-    update_hemicycle()
-    ui.run()
+        update_hemicycle()
+        ui.run()

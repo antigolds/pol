@@ -29,7 +29,7 @@
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 81.5
+            "score": 90.0
         },
         {
             "date_condamnation": "2023-01-01",
@@ -53,7 +53,7 @@
             "norm_infractions": [
                 "Favoritisme"
             ],
-            "score": 50.0
+            "score": 52.5
         },
         {
             "date_condamnation": "2024-12-05",
@@ -75,10 +75,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "Faux et usage de faux"
+                "Faux et usage de faux",
+                "Prise ill\u00e9gale d'int\u00e9ret"
             ],
-            "score": 15.333333333333332
+            "score": 40.5
         }
     ],
     "position": NaN

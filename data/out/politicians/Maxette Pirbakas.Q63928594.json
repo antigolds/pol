@@ -42,11 +42,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
+                "Faux et usage de faux",
                 "D\u00e9tournement de fonds publics",
-                "Faux et usage de faux"
+                "Abus de confiance"
             ],
-            "score": 64.8
+            "score": 69.0
         },
         {
             "date_condamnation": "2023-09-01",
@@ -70,7 +70,7 @@
             "norm_infractions": [
                 "Harc\u00e9lement"
             ],
-            "score": 2.0
+            "score": 4.5
         },
         {
             "date_condamnation": "2024-04-30",
@@ -92,8 +92,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 16.0
+            "score": 0.0
         }
     ],
-    "position": 0.8333333333333334
+    "position": 0.9166666666666667
 }

@@ -89,6 +89,21 @@ blockquote {
     flex: 1;
 }
 
+.tooltip {
+    display: flex;
+    gap:0.5em;
+}
+
+.tooltip .photo {
+    height: auto;
+    flex-shrink: 0;
+}
+
+.tooltip .content {
+    display:block;
+    max-width: 60em;
+}
+
 
 /** CUSTOM ICONS */
 

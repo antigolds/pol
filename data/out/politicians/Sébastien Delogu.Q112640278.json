@@ -37,14 +37,14 @@
             "autre_peine": "1600 \u20ac d'indemnit\u00e9s aux deux fonctionnaires",
             "etat_recours": "appel",
             "author": null,
-            "party_id": "Q111606973",
-            "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+            "party_id": "Q27978402",
+            "party_label": "La France insoumise",
             "party": null,
             "party_sure": false,
             "norm_infractions": [
                 "Violences"
             ],
-            "score": 0.5
+            "score": 0.0
         }
     ],
     "position": -0.95

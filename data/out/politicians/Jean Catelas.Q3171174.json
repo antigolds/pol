@@ -9,7 +9,7 @@
             "party_id": "Q111606973",
             "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
             "party": null,
-            "start": "2003-01-01",
+            "start": "1920-01-01",
             "end": null
         }
     ],
@@ -35,7 +35,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 120.5
+            "score": 240.0
         },
         {
             "date_condamnation": "1941-09-21",

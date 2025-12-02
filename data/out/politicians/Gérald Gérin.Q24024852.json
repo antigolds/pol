@@ -35,10 +35,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Emploi fictif"
             ],
-            "score": 16.0
+            "score": 21.0
         },
         {
             "date_condamnation": "2025-01-01",
@@ -62,8 +62,8 @@
             "norm_infractions": [
                 "Fraude fiscale"
             ],
-            "score": 8.0
+            "score": 18.0
         }
     ],
-    "position": 0.8333333333333334
+    "position": 0.9166666666666667
 }

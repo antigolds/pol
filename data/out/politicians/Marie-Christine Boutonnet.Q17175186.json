@@ -10,7 +10,7 @@
             "party_label": "Rassemblement national",
             "party": null,
             "start": "1972-01-01",
-            "end": "2018-12-31"
+            "end": null
         }
     ],
     "wiki_sections": "\n#### Affaire des assistants parlementaires du FN\n\nDans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en, son assistant parlementaire Charles Hourcade est mis en examen en mars 2017. \u00c0 la suite de son refus de r\u00e9pondre aux convocations des juges d'instruction, ces derniers demandent la lev\u00e9e de l'immunit\u00e9 parlementaire de Marine Le Pen et de Marie-Christine Boutonnet en avril 2017. Le 20 juin 2017, Marie-Christine Boutonnet est \u00e0 son tour mise en examen pour abus de confiance concernant l'emploi comme assistant parlementaire de Charles Hourcade. Le 31 mars 2025, elle est condamn\u00e9e \u00e0 dix-huit mois de prison avec sursis et trois ans d\u2019in\u00e9ligibilit\u00e9 avec sursis.",
@@ -37,8 +37,8 @@
             "norm_infractions": [
                 "Abus de confiance"
             ],
-            "score": 18.0
+            "score": 22.5
         }
     ],
-    "position": 0.8333333333333334
+    "position": 0.9166666666666667
 }

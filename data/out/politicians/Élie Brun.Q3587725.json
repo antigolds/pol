@@ -44,7 +44,7 @@
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
             ],
-            "score": 62.0
+            "score": 60.0
         },
         {
             "date_condamnation": "2016-02-01",
@@ -66,7 +66,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 6.0
+            "score": 13.5
         }
     ],
     "position": 0.5625

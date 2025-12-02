@@ -27,11 +27,20 @@ ADD_LABELS = {
     "Q109932430" : "REC"
 }
 
+# Additional links
+PARTY_LINKS = {
+    "Q613786" : "https://fr.wikipedia.org/wiki/Europe_Écologie_Les_Verts",
+    "Q23731823" : "https://fr.wikipedia.org/wiki/La_République_en_marche",
+    "Q20012759" : "https://fr.wikipedia.org/wiki/Les_Républicains_(parti_français)",
+    "Q111606973": "https://fr.wikipedia.org/wiki/Parti_communiste_français"
+}
+
 PARTY_REPLACED = {
     # FN => RN
     "Q107877569" : "Q205150", # Merge FN in RN
     "Q3088504" : "Q205150", # RN nouvelle calédonie
     "Q20666713" : "Q205150", # Jeanne => RN
+    "Q30728539" : "Q205150", # Comité Jeanne => RN
 
     # UMP, PRP => LR
     "Q173152" : "Q20012759", # UMP => LR
@@ -59,6 +68,21 @@ POSITIONS = {
     'indépendance': NAN,
     'attrape-tout': NAN,
 }
+
+PARTY_COLOR = {
+    "Q205150" : "#663300", # RN
+    "Q109932430" : "black", # R!
+    "Q20012759" : "#000099", # LR
+    "Q170972" : "#ff6699", # PS
+    "Q27978402" :"#9933ff", # LFI
+    "Q613786" : "#339933", # EELV
+    "Q587370" : "#ff6600", # MODEM
+    "Q23731823" : "#99ccff", # LREM
+    "Q111606973": "red", # PC
+    "Q827415" : "#ff6600", # UDF
+}
+OTHER_COLOR = "#ffffcc"
+
 
 MIN_YEAR = 1954
 

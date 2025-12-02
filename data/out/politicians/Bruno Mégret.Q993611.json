@@ -17,7 +17,7 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "start": "1976-01-01",
-            "end": "1982-12-31"
+            "end": null
         },
         {
             "party_id": "Q1469596",
@@ -58,7 +58,7 @@
             "norm_infractions": [
                 "Provocation \u00e0 la haine raciale"
             ],
-            "score": 1.0
+            "score": 0.0
         },
         {
             "date_condamnation": "2006-09-01",
@@ -78,12 +78,12 @@
             "party_id": "Q1469596",
             "party_label": "Mouvement national r\u00e9publicain",
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 12.0
         }
     ],
-    "position": 0.7430555555555557
+    "position": 0.7708333333333334
 }

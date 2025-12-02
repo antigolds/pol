@@ -17,7 +17,7 @@
             "party_label": "Debout la France",
             "party": null,
             "start": "1999-02-03",
-            "end": "2017-12-31"
+            "end": null
         }
     ],
     "wiki_sections": "\n#### D\u00e9put\u00e9 de la Moselle\n\nSuppl\u00e9\u00e9 par Fabien Engelmann, le maire RN de Hayange, Laurent Jacobelli se pr\u00e9sente aux \u00e9lections l\u00e9gislatives de 2022 dans la huiti\u00e8me circonscription de la Moselle o\u00f9 il arrive en t\u00eate du premier tour avec 35,18 % des suffrages exprim\u00e9s avant de l'emporter au second avec 52,43 % des suffrages exprim\u00e9s face \u00e0 la candidate de La France insoumise C\u00e9line L\u00e9ger. Cependant, dans un contexte de forte abstention (64,99 %), seuls 16,64 % des inscrits lui ont accord\u00e9 leur voix, ce qui en fait le d\u00e9put\u00e9 le moins bien \u00e9lu de France m\u00e9tropolitaine lors de ces \u00e9lections. Il a pour assistant parlementaire Bastien Holingue, ancien responsable de G\u00e9n\u00e9ration identitaire Normandie. Il est nomm\u00e9 par la suite vice-pr\u00e9sident du groupe RN.\nEn octobre 2023, il alerte le ministre de l'Int\u00e9rieur G\u00e9rald Darmanin sur ce qu'il appelle \u00ab l\u2019impunit\u00e9 des mouvements antifas \u00bb. Le ministre indique alors que le mouvement ou groupement de fait D\u00e9fense collective fait partie de la mouvance d'extr\u00eame-gauche. Selon le ministre, la venue du pr\u00e9sident du Rassemblement national Jordan Bardella en septembre 2022 \u00e0 Bruz avait \u00e9t\u00e9 perturb\u00e9e par 200 manifestants d'extr\u00eame-gauche, parmi lesquels des membres de Defco se trouvaient potentiellement.\nEn mai 2024, il est nomm\u00e9 porte-parole de Jordan Bardella, t\u00eate de liste du Rassemblement national aux \u00e9lections europ\u00e9ennes.\nLe 7 juillet suivant, il est r\u00e9\u00e9lu d\u00e9put\u00e9 en obtenant 54,41 % des voix, de nouveau face \u00e0 C\u00e9line L\u00e9ger. Mediapart indique en 2025 qu'un grand nombre de ses interventions \u00e0 l'Assembl\u00e9e sont pol\u00e9miques.\n## Affaire judiciaire\n\nLe 13 octobre 2023, il est l'auteur de propos pol\u00e9miques, qualifi\u00e9es de racistes, \u00e0 l'encontre du d\u00e9put\u00e9 Renaissance Belkhir Belhaddad : en r\u00e9f\u00e9rence au fait que ce dernier a d\u00e9pos\u00e9 des fleurs en compagnie de Charlotte Leduc, qu'il consid\u00e8re complaisante envers le Hamas, dans le contexte de la guerre d\u00e9clar\u00e9e quelques jours plus t\u00f4t, il lui demande \u00ab Il va bien le Hamas ? \u00bb puis, quand ce dernier lui r\u00e9pond, Laurent Jacobelli r\u00e9plique \u00ab Joue pas ta racaille \u00bb. Le jour m\u00eame, le d\u00e9put\u00e9 RN reconna\u00eet avoir eu une \u00ab r\u00e9action maladroite \u00bb ; de son c\u00f4t\u00e9, Belkhir Belhaddad porte plainte.\nLaurent Jacobelli est mis en examen pour \u00ab injures et diffamation envers un membre du Parlement \u00bb le 8 avril 2024.\nIl est condamn\u00e9 en septembre 2025.",
@@ -37,10 +37,10 @@
             "autre_peine": "Condation p\u00e9nale (sans peine privative de libert\u00e9 ni amende ni in\u00e9ligibilit\u00e9)",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q205150",
-            "party_label": "Rassemblement national",
+            "party_id": "Q12962",
+            "party_label": "Debout la France",
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [
                 "Diffamation",
                 "Injure publique"
@@ -48,5 +48,5 @@
             "score": 0.0
         }
     ],
-    "position": 0.8333333333333334
+    "position": 0.875
 }

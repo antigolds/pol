@@ -32,13 +32,6 @@
             "party": null,
             "start": "2007-12-01",
             "end": null
-        },
-        {
-            "party_id": "Q45149423",
-            "party_label": "Mouvement radical",
-            "party": null,
-            "start": "1972-01-01",
-            "end": null
         }
     ],
     "wiki_sections": "\n## Affaire judiciaire\n\nDans le cadre de l'affaire des assistants parlementaires du Mouvement d\u00e9mocrate au Parlement europ\u00e9en, Bernard Lehideux est jug\u00e9 en octobre 2023, devant les juges de la 11e chambre du tribunal correctionnel de Paris, pour \u00ab complicit\u00e9 \u00bb ou \u00ab recel de d\u00e9tournement de fonds publics \u00bb. Bernard Lehideux aurait employ\u00e9 une assistante, entre 2005 et 2007, alors que celle-ci d\u00e9clare avoir \u00e9t\u00e9 exclusivement la secr\u00e9taire de direction de Fran\u00e7ois Bayrou, ainsi que deux autres collaboratrices pour un montant global de 70 147 euros.\nIl est condamn\u00e9 \u00e0 dix-huit mois de prison avec sursis, 50 000 euros d\u2019amende et deux ans d\u2019in\u00e9ligibilit\u00e9 avec sursis. Il fait appel de cette d\u00e9cision.",
@@ -58,15 +51,15 @@
             "autre_peine": "aucune",
             "etat_recours": "appel",
             "author": null,
-            "party_id": "Q45149423",
-            "party_label": "Mouvement radical",
+            "party_id": "Q587370",
+            "party_label": "Mouvement d\u00e9mocrate",
             "party": null,
-            "party_sure": false,
+            "party_sure": true,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 19.0
+            "score": 19.5
         }
     ],
-    "position": 0.021666666666666657
+    "position": 0.11249999999999999
 }

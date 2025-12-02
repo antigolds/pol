@@ -10,7 +10,7 @@
             "party_label": "Les Nouveaux D\u00e9mocrates",
             "party": null,
             "start": "2020-01-01",
-            "end": "2021-12-31"
+            "end": null
         },
         {
             "party_id": "Q762083",
@@ -51,10 +51,10 @@
             "autre_peine": "In\u00e9ligibilit\u00e9",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q587370",
-            "party_label": "Mouvement d\u00e9mocrate",
+            "party_id": "Q104212739",
+            "party_label": "Les Nouveaux D\u00e9mocrates",
             "party": null,
-            "party_sure": false,
+            "party_sure": true,
             "norm_infractions": [
                 "Irr\u00e9gularit\u00e9 compte campagne"
             ],

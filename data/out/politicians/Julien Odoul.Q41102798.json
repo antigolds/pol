@@ -58,7 +58,7 @@
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 16.0
+            "score": 21.0
         },
         {
             "date_condamnation": "2020-11-30",
@@ -80,8 +80,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 1.0
+            "score": 0.0
         }
     ],
-    "position": 0.18020833333333336
+    "position": 0.2010416666666667
 }

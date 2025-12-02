@@ -37,15 +37,15 @@
             "autre_peine": "D\u00e9ch\u00e9ance de mandat (d\u00e9mission avant d\u00e9cision)",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q170972",
-            "party_label": "Parti socialiste",
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Abus de confiance",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Abus de confiance"
             ],
-            "score": 39.666666666666664
+            "score": 42.0
         }
     ],
     "position": -0.20625

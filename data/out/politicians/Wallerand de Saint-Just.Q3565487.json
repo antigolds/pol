@@ -38,7 +38,7 @@
                 "Abus de bien sociaux",
                 "Escroquerie"
             ],
-            "score": 26.0
+            "score": 28.5
         },
         {
             "date_condamnation": "2025-03-31",
@@ -62,8 +62,8 @@
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 77.0
+            "score": 144.0
         }
     ],
-    "position": 0.8333333333333334
+    "position": 0.9166666666666667
 }

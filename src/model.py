@@ -116,6 +116,8 @@ class Affaire(BaseModel):
 
         return f"{ftot} (dont {fsur} avec sursis)"
 
+EUR_FR = 6.5
+
 class EnrichedAffaire(Affaire) :
     """Affaire after post process"""
 
@@ -126,6 +128,37 @@ class EnrichedAffaire(Affaire) :
     party_sure: Optional[bool] = False
     norm_infractions : List[str] = field(default_factory=list)
     score:float = nan
+
+    @property
+    def prison_ferme(self):
+        return (self.prison_total_months - self.prison_sursis_months) / 12
+
+    @property
+    def prison_sursis(self):
+        return (self.prison_sursis_months) / 12
+
+    @property
+    def ineligibilite_ferme(self):
+        return (self.ineligibilite_total_months - self.ineligibilite_sursis_months) / 12
+
+    @property
+    def ineligibilite_sursis(self):
+        return self.ineligibilite_sursis_months / 12
+
+    @property
+    def amende_ferme_eur(self):
+        res = self.amende_total - self.amende_sursis
+        if self.amende_devise == Devise.FRANC:
+            res /= EUR_FR
+        return res
+
+    @property
+    def amende_sursis_eur(self):
+        if self.amende_devise == Devise.FRANC:
+            return self.amende_sursis / EUR_FR
+        else:
+            return self.amende_sursis
+
 
 
 class Affaires(BaseModel):
@@ -268,7 +301,7 @@ def save_politician(politician:Politician, filename):
 def _remove_parenthesis(value) :
     return re.sub(r"\(.*?\)", "", value)
 
-def load_politician(filename) :
+def load_politician(filename, min_year=None) :
     with open(filename, "r") as f:
         data = json.load(f)
         res = Politician.parse_dict(data)
@@ -276,6 +309,19 @@ def load_politician(filename) :
         #Attach self as author in all affaires
         for affaire in res.affaires:
             affaire.author = res
+
+        # Remove affaires without sanctions
+        affaires = list(affaire for affaire in res.affaires if has_sanction(affaire))
+
+        # Sort by date
+        res.affaires = sorted(affaires, key=lambda affaire: affaire.date_condamnation, reverse=True)
+
+        # Filter on year
+        if min_year:
+            res.affaires = list(
+                affaire for affaire in res.affaires if affaire.date_condamnation.year >= min_year)
+
+        res.name = _remove_parenthesis(res.name)
 
         return res
 
@@ -285,17 +331,7 @@ def load_politicians(min_year=None) -> Dict[str, Politician]:
     res = dict()
 
     for filename in files:
-        polit = load_politician(filename)
-
-        # Remove affaires without sanctions
-        affaires = list(affaire for affaire in polit.affaires if has_sanction(affaire))
-
-        # Sort by date
-        polit.affaires = sorted(affaires, key=lambda affaire: affaire.date_condamnation, reverse=True)
-
-        # Filter on year
-        if min_year :
-            polit.affaires = list(affaire for affaire in polit.affaires if affaire.date_condamnation.year >= min_year)
+        polit = load_politician(filename, min_year=min_year)
 
         # Skip politicians without remaining affaires
         if len(polit.affaires) == 0:

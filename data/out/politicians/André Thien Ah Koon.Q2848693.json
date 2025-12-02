@@ -29,7 +29,7 @@
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
             ],
-            "score": 1.0
+            "score": 0.0
         },
         {
             "date_condamnation": "2005-06-01",
@@ -78,7 +78,7 @@
             "norm_infractions": [
                 "Prise ill\u00e9gale d'int\u00e9ret"
             ],
-            "score": 62.5
+            "score": 64.5
         }
     ],
     "position": NaN

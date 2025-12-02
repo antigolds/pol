@@ -35,10 +35,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Favoritisme",
-                "Corruption"
+                "Corruption",
+                "Favoritisme"
             ],
-            "score": 68.0
+            "score": 132.0
         },
         {
             "date_condamnation": "2018-12-13",
@@ -62,7 +62,7 @@
             "norm_infractions": [
                 "Abus de bien sociaux"
             ],
-            "score": 88.0
+            "score": 114.0
         }
     ],
     "position": 0.5625

@@ -7,7 +7,7 @@
 
 <script>
 export default {
-  name: 'Hemicycle',
+  name: "Hemicycle",
 
   props: {
     data: { type: Array, required: true },
@@ -15,12 +15,25 @@ export default {
     scaleRange: { type: Array, default: () => [4, 16] },
     minInnerRadiusFactor: { type: Number, default: 0.3 },
     gap: { type: Number, default: 1 },
-    colorInterpolation: { type: String, default: 'interpolateRdBu' },
-    noPositionColor: { type: String, default: '#888' }
+    colorInterpolation: { type: String, default: "interpolateRdBu" },
+    noPositionColor: { type: String, default: "#888" }
+  },
+
+  data() {
+    return {
+      tooltipPinned: false
+    }
   },
 
   mounted() {
     this.loadD3(() => this.draw(this.data))
+
+    // --- clic global pour fermer le tooltip ---
+    document.addEventListener("click", this.handleOutsideClick)
+  },
+
+  beforeUnmount() {
+    document.removeEventListener("click", this.handleOutsideClick)
   },
 
   watch: {
@@ -30,41 +43,84 @@ export default {
   },
 
   methods: {
-    isna(number) {
-       return (number === null) || isNaN(number);
+    //------------------------------------------------------------------
+    // Tooltip helpers
+    //------------------------------------------------------------------
+    showTooltip(event, d) {
+      const tooltip = window.d3.select("#tooltip")
+      tooltip.classed("hidden", false).html(d.tooltip)
+      this.moveTooltip(event)
     },
+
+    moveTooltip(event) {
+      const tooltip = window.d3.select("#tooltip")
+      tooltip
+        .style("left", event.pageX + 12 + "px")
+        .style("top", event.pageY - 20 + "px")
+    },
+
+    hideTooltip() {
+      window.d3.select("#tooltip").classed("hidden", true)
+    },
+
+    handleOutsideClick(event) {
+      const tooltip = document.getElementById("tooltip")
+
+      // clic DANS le tooltip → ne ferme pas
+      if (tooltip.contains(event.target)) return
+
+      // sinon fermeture
+      this.tooltipPinned = false
+      this.hideTooltip()
+    },
+
+    //------------------------------------------------------------------
+    // Utils
+    //------------------------------------------------------------------
+    isna(number) {
+      return number === null || isNaN(number)
+    },
+
+    //------------------------------------------------------------------
+    // Load D3
+    //------------------------------------------------------------------
     loadD3(callback) {
+
       if (window.d3) return callback()
 
-      if (document.getElementById('d3-loader')) {
+      if (document.getElementById("d3-loader")) {
         setTimeout(() => this.loadD3(callback), 50)
         return
       }
 
-      const script = document.createElement('script')
-      script.id = 'd3-loader'
-      script.src = 'https://d3js.org/d3.v7.min.js'
+      const script = document.createElement("script")
+      script.id = "d3-loader"
+      script.src = "https://d3js.org/d3.v7.min.js"
 
       script.onload = () => {
-        if (!window.d3 && typeof d3 !== 'undefined') window.d3 = d3
-        if (!window.d3) return console.error('❌ D3 not available')
+        if (!window.d3 && typeof d3 !== "undefined") window.d3 = d3
+        if (!window.d3) return console.error("❌ D3 not available")
         callback()
       }
 
       document.head.appendChild(script)
     },
 
+    //------------------------------------------------------------------
+    // Draw
+    //------------------------------------------------------------------
     draw(data) {
       const d3 = window.d3
       if (!d3) return
 
       const container = this.$refs.container
-      container.innerHTML = ''
+      container.innerHTML = ""
 
       const width = 900
       const height = 500
 
-      const svg = d3.select(container)
+      const svg = d3
+        .select(container)
         .append("svg")
         .attr("viewBox", `0 0 ${width} ${height}`)
         .attr("preserveAspectRatio", "xMidYMid meet")
@@ -75,18 +131,22 @@ export default {
       const cy = height * 0.95
       const R = Math.min(width, height * 2) * 0.45
 
-      // ==== Compute year scaling ====
+      //-------------------------
+      // Compute years
+      //-------------------------
       const years = data.map(d => d.date).filter(v => !this.isna(v))
       const minYear = Math.min(...years)
       const maxYear = Math.max(...years)
 
-      const yearRadius = d3.scaleLinear()
+      const yearRadius = d3
+        .scaleLinear()
         .domain([minYear, maxYear])
         .range([R * this.minInnerRadiusFactor, R])
 
-      // calcul des décennies
+      // decades
       const decades = []
-      for (let y = minYear - minYear % 10 + 10; y <= maxYear; y += 10) decades.push(y)
+      for (let y = minYear - (minYear % 10) + 10; y <= maxYear; y += 10)
+        decades.push(y)
 
       decades.forEach(y => {
         const r = yearRadius(y)
@@ -102,17 +162,18 @@ export default {
           .attr("fill", "none")
           .attr("stroke", "#333")
           .attr("stroke-width", 1)
-          .attr("stroke-dasharray", "4,4") // pointillé
+          .attr("stroke-dasharray", "4,4")
 
-        // ---- labels gauche et droite
-        svg.append("text")
+        svg
+          .append("text")
           .attr("x", cx - r)
           .attr("y", cy + 14)
           .attr("text-anchor", "middle")
           .attr("font-size", "12px")
           .text(y)
 
-        svg.append("text")
+        svg
+          .append("text")
           .attr("x", cx + r)
           .attr("y", cy + 14)
           .attr("text-anchor", "middle")
@@ -120,20 +181,28 @@ export default {
           .text(y)
       })
 
-
-
-      // ==== Size scale ====
-      const scoreToR = d3.scaleSqrt()
+      //-------------------------
+      // scoring scale
+      //-------------------------
+      const scoreToR = d3
+        .scaleSqrt()
         .domain(this.scaleDomain)
         .range(this.scaleRange)
 
-      // ==== Hemicycle fill ====
-      svg.append("path")
-        .attr("d", d3.arc()
-          .innerRadius(0)
-          .outerRadius(R)
-          .startAngle(-Math.PI/2)
-          .endAngle(Math.PI/2))
+      //-------------------------
+      // hemicycle background
+      //-------------------------
+      svg
+        .append("path")
+        .attr(
+          "d",
+          d3
+            .arc()
+            .innerRadius(0)
+            .outerRadius(R)
+            .startAngle(-Math.PI / 2)
+            .endAngle(Math.PI / 2)
+        )
         .attr("transform", `translate(${cx},${cy})`)
         .attr("fill", "#f4f7fb")
 
@@ -175,9 +244,11 @@ export default {
 
       const tooltip = d3.select("#tooltip")
 
-      const interp = d3[this.colorInterpolation]
-
-      const node = svg.selectAll("circle.node")
+      //-------------------------
+      // draw nodes
+      //-------------------------
+      const node = svg
+        .selectAll("circle.node")
         .data(nodes)
         .enter()
         .append("circle")
@@ -186,20 +257,31 @@ export default {
         .attr("fill", d => d.color)
         .attr("stroke", "#333")
         .attr("opacity", 0.9)
+
+        // hover
         .on("mouseover", (event, d) => {
-          tooltip
-            .classed("hidden", false)
-            .html(d.tooltip)
+          if (this.tooltipPinned) return
+          this.showTooltip(event, d)
         })
         .on("mousemove", event => {
-          tooltip
-            .style("left", (event.pageX + 12) + "px")
-            .style("top", (event.pageY - 20) + "px")
+          if (!this.tooltipPinned) this.moveTooltip(event)
         })
-        .on("mouseout", () => tooltip.classed("hidden", true))
+        .on("mouseout", () => {
+          if (!this.tooltipPinned) this.hideTooltip()
+        })
 
-      // ==== Physics ====
-      const simulation = d3.forceSimulation(nodes)
+        // click → sticky tooltip
+        .on("click", (event, d) => {
+          event.stopPropagation()
+          this.tooltipPinned = true
+          this.showTooltip(event, d)
+        })
+
+      //-------------------------
+      // physics / positioning
+      //-------------------------
+      const simulation = d3
+        .forceSimulation(nodes)
         .stop()
         .force("collide", d3.forceCollide().radius(d => d.r + this.gap))
         .force("x", d3.forceX(d => d.tx).strength(0.2))
@@ -230,10 +312,7 @@ export default {
           })
         }
 
-
-      node
-        .attr("cx", d => d.x)
-        .attr("cy", d => d.y)
+      node.attr("cx", d => d.x).attr("cy", d => d.y)
     }
   }
 }
@@ -246,9 +325,10 @@ export default {
   position: relative;
 }
 
+/* tooltip now clickable */
 .tooltip {
   position: absolute;
-  pointer-events: none;
+  pointer-events: auto;
   background: white;
   border: 1px solid #333;
   padding: 6px 10px;

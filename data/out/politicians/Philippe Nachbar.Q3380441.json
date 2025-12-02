@@ -25,6 +25,13 @@
             "party": null,
             "start": "1977-05-20",
             "end": "1997-06-24"
+        },
+        {
+            "party_id": "Q686372",
+            "party_label": "D\u00e9mocratie lib\u00e9rale",
+            "party": null,
+            "start": "1997-06-24",
+            "end": "2002-11-17"
         }
     ],
     "wiki_sections": "\n### Condamnation pour d\u00e9tournement de fonds publics\n\nAyant reconnu un d\u00e9tournement de son indemnit\u00e9 repr\u00e9sentative de frais de mandat (IRFM) entre 2015 et 2017, pour pr\u00e8s de 100 000 euros, il d\u00e9missionne de son mandat de s\u00e9nateur le 31 d\u00e9cembre 2022, apr\u00e8s 30 ans de mandats. Le 10 janvier 2023, il est condamn\u00e9 \u00e0 une amende de 100 000 euros et trois ans d\u2019in\u00e9ligibilit\u00e9.",
@@ -51,8 +58,8 @@
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 46.0
+            "score": 36.0
         }
     ],
-    "position": 0.31875
+    "position": 0.3125
 }

@@ -35,10 +35,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Emploi fictif"
             ],
-            "score": 3.191066666666667
+            "score": 3.75
         },
         {
             "date_condamnation": "2006-06-02",
@@ -63,7 +63,7 @@
                 "Abus de confiance",
                 "Emploi fictif"
             ],
-            "score": 4.0
+            "score": 4.5
         },
         {
             "date_condamnation": "2025-01-01",
@@ -87,7 +87,7 @@
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 26.666666666666664
+            "score": 21.0
         }
     ],
     "position": -0.4125

@@ -10,7 +10,7 @@
             "party_label": "Parti socialiste",
             "party": null,
             "start": "1969-01-01",
-            "end": "2012-12-31"
+            "end": null
         },
         {
             "party_id": "Q1321802",
@@ -42,7 +42,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 67.0
+            "score": 69.0
         },
         {
             "date_condamnation": "1997-01-01",

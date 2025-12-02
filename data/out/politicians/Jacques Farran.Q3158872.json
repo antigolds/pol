@@ -37,14 +37,14 @@
             "autre_peine": "D\u00e9ch\u00e9ance des droits civiques et civils",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q3366676",
-            "party_label": "Parti r\u00e9publicain",
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
             "party": null,
             "party_sure": false,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 128.0
+            "score": 18.0
         },
         {
             "date_condamnation": "1999-01-01",
@@ -68,7 +68,7 @@
             "norm_infractions": [
                 "Abus de confiance"
             ],
-            "score": 174.0
+            "score": 98.25
         }
     ],
     "position": 0.075

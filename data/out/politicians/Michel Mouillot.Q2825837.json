@@ -18,13 +18,6 @@
             "party": null,
             "start": "1978-01-01",
             "end": "2007-01-01"
-        },
-        {
-            "party_id": "Q45149423",
-            "party_label": "Mouvement radical",
-            "party": null,
-            "start": "1972-01-01",
-            "end": null
         }
     ],
     "wiki_sections": "\n## Condamnations\n\nMichel Mouillot est condamn\u00e9 le 4 f\u00e9vrier 2005 par le tribunal correctionnel de Nice \u00e0 six ans d'emprisonnement ferme pour \u00ab corruption, prise ill\u00e9gale d'int\u00e9r\u00eats, abus de biens sociaux, faux et usage de faux, et emplois fictifs \u00bb.\nIl avait r\u00e9clam\u00e9 d'importantes sommes d'argent \u00e0 des casinos cannois en \u00e9change de l'autorisation d'installer des machines \u00e0 sous.\nLe 4 f\u00e9vrier 2005, le tribunal correctionnel de Nice le condamne  \u00e0 six ans de prison ferme, 100 000 euros d\u2019amende et cinq ans de privations de droit civils et civiques, peine confondue avec celle inflig\u00e9e dans le dossier d\u2019urbanisme du Gonnet de la Reine de quatre ans d'emprisonnement ferme auxquels l'ex-maire avait \u00e9t\u00e9 condamn\u00e9 par la cour d'appel d'Aix-en-Provence. Michel Mouillot avait obtenu un non-lieu dans une autre affaire immobili\u00e8re, li\u00e9e \u00e0 l\u2019am\u00e9nagement du Palm-Beach et d\u2019autres enqu\u00eates lanc\u00e9es en 1996 n\u2019ont jamais abouti. Il est lib\u00e9r\u00e9 apr\u00e8s 48 mois de d\u00e9tention, p\u00e9riode de d\u00e9tention la plus longue pour un homme politique de la Cinqui\u00e8me R\u00e9publique.\nAuparavant, Michel Mouillot avait d\u00e9j\u00e0 \u00e9t\u00e9 condamn\u00e9 dans le cadre des d\u00e9m\u00eal\u00e9s judiciaires impliquant l'homme d'affaires Pierre Botton, gendre du maire RPR de Lyon Michel Noir.",
@@ -44,19 +37,19 @@
             "autre_peine": "Privations de droits civils et civiques",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q45149423",
-            "party_label": "Mouvement radical",
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
             "party": null,
-            "party_sure": false,
+            "party_sure": true,
             "norm_infractions": [
+                "Faux et usage de faux",
+                "Corruption",
                 "Abus de bien sociaux",
                 "Emploi fictif",
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "Corruption",
-                "Faux et usage de faux"
+                "Prise ill\u00e9gale d'int\u00e9ret"
             ],
-            "score": 142.0
+            "score": 276.0
         }
     ],
-    "position": -0.0425
+    "position": 0.075
 }

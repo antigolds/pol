@@ -35,10 +35,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "Prise ill\u00e9gale d'int\u00e9ret"
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Abus de confiance"
             ],
-            "score": 85.0
+            "score": 120.75
         },
         {
             "date_condamnation": "2023-05-01",
@@ -60,7 +60,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 75.0
+            "score": 98.25
         },
         {
             "date_condamnation": "2025-07-03",
@@ -84,7 +84,7 @@
             "norm_infractions": [
                 "Violences"
             ],
-            "score": 2.0
+            "score": 4.5
         }
     ],
     "position": -0.4125

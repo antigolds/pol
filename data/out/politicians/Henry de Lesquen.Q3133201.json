@@ -17,14 +17,14 @@
             "party_label": "Union des d\u00e9mocrates pour la R\u00e9publique",
             "party": null,
             "start": "1967-11-26",
-            "end": "1976-12-31"
+            "end": "1976-12-05"
         },
         {
             "party_id": "Q20012759",
             "party_label": "Les R\u00e9publicains",
             "party": null,
-            "start": "1977-01-01",
-            "end": "1985-12-31"
+            "start": "1976-12-05",
+            "end": null
         },
         {
             "party_id": "Q870654",
@@ -54,11 +54,11 @@
             "party_id": "Q870654",
             "party_label": "Mouvement pour la France",
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [
                 "Diffamation"
             ],
-            "score": 0.15
+            "score": 0.0
         },
         {
             "date_condamnation": "2017-01-01",
@@ -83,7 +83,7 @@
                 "Provocation \u00e0 la haine raciale",
                 "Contestation de crime contre l'humanit\u00e9"
             ],
-            "score": 0.6
+            "score": 0.0
         },
         {
             "date_condamnation": "2018-02-01",
@@ -100,15 +100,15 @@
             "autre_peine": "3 000 euros pour chacun des deux chefs",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q870654",
-            "party_label": "Mouvement pour la France",
+            "party_id": "Q47001428",
+            "party_label": "Parti national-lib\u00e9ral",
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Injure publique",
-                "Contestation de crime contre l'humanit\u00e9"
+                "Contestation de crime contre l'humanit\u00e9",
+                "Injure publique"
             ],
-            "score": 0.6
+            "score": 0.0
         }
     ],
     "position": 0.58125

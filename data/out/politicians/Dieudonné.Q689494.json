@@ -30,7 +30,7 @@
                 "Injure publique",
                 "Escroquerie"
             ],
-            "score": 0.3
+            "score": 0.0
         },
         {
             "date_condamnation": "2007-11-15",
@@ -52,11 +52,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Violences",
                 "Provocation \u00e0 la haine raciale",
-                "Discrimination"
+                "Discrimination",
+                "Violences"
             ],
-            "score": 0.5
+            "score": 0.0
         },
         {
             "date_condamnation": "2008-06-26",
@@ -80,7 +80,7 @@
             "norm_infractions": [
                 "Diffamation"
             ],
-            "score": 0.7
+            "score": 0.0
         },
         {
             "date_condamnation": "2009-10-27",
@@ -104,7 +104,7 @@
             "norm_infractions": [
                 "Injure publique"
             ],
-            "score": 1.0
+            "score": 0.0
         },
         {
             "date_condamnation": "2010-01-01",
@@ -128,7 +128,7 @@
             "norm_infractions": [
                 "Diffamation"
             ],
-            "score": 0.5
+            "score": 0.0
         },
         {
             "date_condamnation": "2012-11-28",
@@ -154,7 +154,7 @@
                 "Injure publique",
                 "Provocation \u00e0 la haine raciale"
             ],
-            "score": 0.8
+            "score": 0.0
         },
         {
             "date_condamnation": "2014-02-12",
@@ -176,10 +176,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Provocation \u00e0 la haine raciale",
                 "Diffamation",
+                "Contestation de crime contre l'humanit\u00e9",
                 "Injure publique",
-                "Contestation de crime contre l'humanit\u00e9"
+                "Provocation \u00e0 la haine raciale"
             ],
             "score": 0.0
         },
@@ -203,7 +203,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 0.5
+            "score": 0.0
         },
         {
             "date_condamnation": "2015-01-16",
@@ -225,7 +225,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 0.6
+            "score": 0.0
         },
         {
             "date_condamnation": "2015-03-18",
@@ -247,7 +247,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 1.6666666666666665
+            "score": 1.5
         },
         {
             "date_condamnation": "2015-03-19",
@@ -271,7 +271,7 @@
             "norm_infractions": [
                 "Diffamation"
             ],
-            "score": 2.25
+            "score": 0.0
         },
         {
             "date_condamnation": "2015-11-25",
@@ -293,7 +293,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 2.9
+            "score": 6.0
         },
         {
             "date_condamnation": "2015-12-10",
@@ -317,7 +317,7 @@
             "norm_infractions": [
                 "Injure publique"
             ],
-            "score": 0.3
+            "score": 0.0
         },
         {
             "date_condamnation": "2016-05-10",
@@ -341,7 +341,7 @@
             "norm_infractions": [
                 "Injure publique"
             ],
-            "score": 1.6666666666666665
+            "score": 1.5
         },
         {
             "date_condamnation": "2016-12-13",
@@ -363,7 +363,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 4.666666666666666
+            "score": 6.0
         },
         {
             "date_condamnation": "2019-07-05",
@@ -385,10 +385,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Fraude fiscale",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Fraude fiscale"
             ],
-            "score": 36.0
+            "score": 45.0
         },
         {
             "date_condamnation": "2019-11-27",
@@ -412,7 +412,7 @@
             "norm_infractions": [
                 "Injure publique"
             ],
-            "score": 0.9
+            "score": 0.0
         },
         {
             "date_condamnation": "2020-09-10",
@@ -434,7 +434,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 1.0
+            "score": 0.0
         },
         {
             "date_condamnation": "2021-06-25",
@@ -456,10 +456,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Fraude fiscale",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Fraude fiscale"
             ],
-            "score": 44.0
+            "score": 72.0
         },
         {
             "date_condamnation": "2021-07-02",
@@ -483,7 +483,7 @@
             "norm_infractions": [
                 "Injure publique"
             ],
-            "score": 0.5
+            "score": 0.0
         },
         {
             "date_condamnation": "2021-07-02",
@@ -507,7 +507,7 @@
             "norm_infractions": [
                 "Injure publique"
             ],
-            "score": 1.0
+            "score": 0.0
         },
         {
             "date_condamnation": "2021-07-02",
@@ -529,10 +529,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Injure publique",
-                "Contestation de crime contre l'humanit\u00e9"
+                "Contestation de crime contre l'humanit\u00e9",
+                "Injure publique"
             ],
-            "score": 4.0
+            "score": 12.0
         },
         {
             "date_condamnation": "2021-07-08",
@@ -557,7 +557,7 @@
                 "Diffamation",
                 "Injure publique"
             ],
-            "score": 3.06
+            "score": 0.0
         },
         {
             "date_condamnation": "2024-01-22",
@@ -581,7 +581,7 @@
             "norm_infractions": [
                 "Escroquerie"
             ],
-            "score": 0.8
+            "score": 0.0
         }
     ],
     "position": NaN

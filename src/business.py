@@ -1,5 +1,6 @@
 from collections import defaultdict
 from dataclasses import dataclass, field
+from datetime import date
 from typing import Dict, List
 from urllib.parse import unquote
 
@@ -10,7 +11,7 @@ from base_utils import _parse_id, _parse_date
 from cache import cache
 from infraction import classify_infraction
 from log import warning, info, debug
-from model import Party, Politician, Conviction, Position, PartyMemberShip, EnrichedAffaire
+from model import Party, Politician, Conviction, Position, PartyMemberShip, EnrichedAffaire, Devise
 import json
 import wikipedia
 import re
@@ -234,6 +235,11 @@ def fetch_party_memberships_from_wiki(parties:Parties, person_id:str) -> list[Pa
     return memberships
 
 
+def _max_date(date1, date2) :
+    if date1 is None or date2 is None :
+        return None
+    return max(date1, date2)
+
 def add_party_memberships(parties : Parties, politician:Politician):
     """Add memberships from wikidata and infoboxes"""
     memberships = fetch_party_memberships_from_wiki(parties, politician.id)
@@ -257,12 +263,12 @@ def add_party_memberships(parties : Parties, politician:Politician):
     for party_id, memberships in memberships_by_party.items():
 
         party = parties.party_by_id[party_id]
-        mindate, maxdate = None, None
+        mindate, maxdate = None, date(1900, 1, 1)
         for membership in memberships:
             if membership.start is not None and (mindate is None or membership.start < mindate):
                 mindate = membership.start
-            if membership.end is not None and (maxdate is None or membership.end > maxdate):
-                maxdate = membership.end
+
+            maxdate = _max_date(membership.end, maxdate)
 
         res.append(PartyMemberShip(
             start=mindate,
@@ -328,22 +334,23 @@ def months_difference(start_date, end_date, curr_date):
     return 0
 
 def get_party(politician, date):
-    distances = dict()
-    for membership in politician.memberships:
-         distances[membership.party_id] = months_difference(membership.start, membership.end, date)
 
-    if len(distances) == 0:
+    if len(politician.memberships) == 1:
+        return politician.memberships[0].party_id, True
+
+    candidates = list(member for member in politician.memberships if (member.start < date) and ((member.end is None) or (date < member.end)))
+
+    if len(candidates) == 0:
         return None, True
 
-    min_distance = min(distances.values())
-    candidates = [party_id for party_id, dist in distances.items() if dist == min_distance]
+    if len(candidates) == 1:
+        return candidates[0].party_id, True
 
-    if len(candidates) == 1 :
-        return candidates[0], True
-    else:
-        warning(f"Several matches found for membershgip of {politician.name} at {date} : {candidates}")
-        return candidates[-1], False
+    # Sort in start order
+    candidates = sorted(candidates, key=lambda member: member.start)
 
+    # Get latest one
+    return candidates[-1].party_id, False
 
 def assign_affaires(parties: Parties, polit:Politician):
 
@@ -370,11 +377,14 @@ def compute_score(affaire: EnrichedAffaire):
     prison_ferme = affaire.prison_total_months - affaire.prison_sursis_months
     amende_ferme = affaire.amende_total - affaire.amende_sursis
 
-    score_ineligibilite = ineligibilite_ferme + affaire.ineligibilite_sursis_months / 3
-    score_prison = prison_ferme+ affaire.prison_sursis_months / 3
-    score_amende = amende_ferme + affaire.amende_sursis / 3
+    score_ineligibilite = ineligibilite_ferme + affaire.ineligibilite_sursis_months / 4
+    score_prison = prison_ferme + affaire.prison_sursis_months / 4
+    score_amende = amende_ferme + affaire.amende_sursis / 4
 
-    return score_amende / 10000 + score_prison + score_ineligibilite
+    if affaire.amende_devise == Devise.FRANC:
+        score_amende /= 6.5
+
+    return score_prison * 3 + score_ineligibilite
 
 
 def add_metadata(parties:Parties, politician : Politician):
@@ -422,7 +432,7 @@ def add_links(part):
     if not "links" in part:
         return res
 
-    replacements = {link["url"]: link["text"] for link in part["links"] if "text" in link}
+    replacements = {link["text"]: link["url"] for link in part["links"] if "text" in link}
 
     for text, url in replacements.items():
         markdown = f"[{text}]{{{url}}}"
@@ -481,7 +491,7 @@ def fetch_memberships_from_infoboxes(all_parties: Parties, name) :
             return all_parties.party_by_wikipedia[url].id
         else:
             warning(f"Link not found in list of parties: {url}")
-            return text
+            return "NOT_FOUND"
 
     def replace_links(text) :
         return re.sub(MARKDOWN_LINK_RE, _replace_link, text)
@@ -536,6 +546,8 @@ def fetch_memberships_from_infoboxes(all_parties: Parties, name) :
             party_label=all_parties.parties[qid].name)
 
         res.append(membership)
+
+    info(f"Parsed parties for {name} : {res}")
 
     return res
 

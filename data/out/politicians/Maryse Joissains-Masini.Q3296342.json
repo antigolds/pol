@@ -51,7 +51,7 @@
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 38.666666666666664
+            "score": 42.0
         },
         {
             "date_condamnation": "2006-01-01",
@@ -68,14 +68,14 @@
             "autre_peine": "D\u00e9bout\u00e9e de sa plainte",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
             "party": null,
             "party_sure": false,
             "norm_infractions": [
                 "Diffamation"
             ],
-            "score": 0.15
+            "score": 0.0
         }
     ],
     "position": 0.15916666666666665

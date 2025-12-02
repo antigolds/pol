@@ -56,11 +56,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Emploi fictif"
             ],
-            "score": 46.666666666666664
+            "score": 67.5
         }
     ],
-    "position": 0.9166666666666667
+    "position": 0.9375
 }

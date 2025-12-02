@@ -13,13 +13,6 @@
             "end": null
         },
         {
-            "party_id": "Q125771262",
-            "party_label": "Nouveau Parti anticapitaliste \u2013 L'Anticapitaliste",
-            "party": null,
-            "start": "2022-12-01",
-            "end": "2024-12-31"
-        },
-        {
             "party_id": "Q27978402",
             "party_label": "La France insoumise",
             "party": null,
@@ -51,8 +44,8 @@
             "norm_infractions": [
                 "Violences"
             ],
-            "score": 1.3333333333333333
+            "score": 3.0
         }
     ],
-    "position": -0.9666666666666667
+    "position": -0.95
 }

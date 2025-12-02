@@ -11,6 +11,13 @@
             "party": null,
             "start": "1976-12-05",
             "end": null
+        },
+        {
+            "party_id": "Q3513932",
+            "party_label": "Tahoeraa huiraatira",
+            "party": null,
+            "start": "1977-01-01",
+            "end": null
         }
     ],
     "wiki_sections": "\n## Biographie\n\n\nIl est maire de Papara, a \u00e9t\u00e9 membre de l'Assembl\u00e9e de la Polyn\u00e9sie fran\u00e7aise (circonscription des \u00eeles du Vent) et du gouvernement de Polyn\u00e9sie fran\u00e7aise ; il fut d\u00e9put\u00e9 \u00e0 l'Assembl\u00e9e nationale pour la 2e circonscription de Polyn\u00e9sie (Est) durant la XIIIe l\u00e9gislature, de 2007 \u00e0 2012.\nEn d\u00e9cembre 2009, il fut condamn\u00e9 par la CTC \u00e0 rembourser la somme de 27,6 millions de francs CFP (conjointement et solidairement avec Gaston Flosse), pour le volet financier d'une affaire d'emplois fictifs.\nEn octobre 2011, il fut condamn\u00e9 \u00e0 trois mois de prison avec sursis et trois ans d'interdiction d'exercer une fonction publique pour d\u00e9tournement de fonds publics et prise ill\u00e9gale d'int\u00e9r\u00eats, ainsi que de rembourser 4 296 000\u20ac solidairement avec 56 autres condamn\u00e9s dans le volet p\u00e9nal de cette affaire d'emplois fictifs.",
@@ -30,15 +37,15 @@
             "autre_peine": "Remboursement solidaire",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": "Q3513932",
+            "party_label": "Tahoeraa huiraatira",
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [
-                "Emploi fictif",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Emploi fictif"
             ],
-            "score": 2760.0
+            "score": 0.0
         },
         {
             "date_condamnation": "2011-10-01",
@@ -55,16 +62,16 @@
             "autre_peine": "Remboursement solidaire",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": "Q3513932",
+            "party_label": "Tahoeraa huiraatira",
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [
-                "Emploi fictif",
                 "D\u00e9tournement de fonds publics",
-                "Prise ill\u00e9gale d'int\u00e9ret"
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Emploi fictif"
             ],
-            "score": 466.6
+            "score": 38.25
         }
     ],
     "position": 0.5625

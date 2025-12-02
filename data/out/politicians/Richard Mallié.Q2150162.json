@@ -17,7 +17,7 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "start": "1976-12-05",
-            "end": "2015-12-31"
+            "end": null
         },
         {
             "party_id": "Q3366676",
@@ -44,8 +44,8 @@
             "autre_peine": "Invalidation de l'\u00e9lection",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
             "party": null,
             "party_sure": false,
             "norm_infractions": [],

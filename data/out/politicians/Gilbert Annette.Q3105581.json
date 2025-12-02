@@ -37,7 +37,7 @@
             "norm_infractions": [
                 "Corruption"
             ],
-            "score": 102.0
+            "score": 123.0
         },
         {
             "date_condamnation": "2021-01-01",
@@ -59,7 +59,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 0.4
+            "score": 0.0
         }
     ],
     "position": -0.4125

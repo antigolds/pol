@@ -581,15 +581,15 @@
     "name": "Parti communiste marxiste-l\u00e9niniste de France",
     "shortname": "PAC",
     "labels": [
-      "Parti communiste marxiste-l\u00e9niniste",
-      "PCMLF",
-      "Mouvement communiste fran\u00e7ais",
-      "PAC",
-      "Parti communiste marxiste-l\u00e9niniste de France",
-      "MCF",
       "PCML",
+      "Mouvement communiste fran\u00e7ais",
+      "Parti communiste marxiste-l\u00e9niniste",
+      "Parti communiste marxiste-l\u00e9niniste de France",
+      "Mouvement communiste fran\u00e7ais marxiste-l\u00e9niniste",
+      "PAC",
       "Parti pour une alternative communiste",
-      "Mouvement communiste fran\u00e7ais marxiste-l\u00e9niniste"
+      "PCMLF",
+      "MCF"
     ],
     "start": "1966-01-01",
     "end": null,
@@ -766,11 +766,11 @@
     "name": "Parti socialiste",
     "shortname": "PS",
     "labels": [
-      "Secr\u00e9tariat national du Parti socialiste",
-      "Parti socialiste",
-      "PS France",
       "PS",
+      "PS France",
+      "Secr\u00e9tariat national du Parti socialiste",
       "Parti socialiste de Nouvelle-Cal\u00e9donie",
+      "Parti socialiste",
       "Parti socialiste fran\u00e7ais"
     ],
     "start": "1969-05-04",
@@ -778,12 +778,12 @@
     "logo": null,
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Parti_socialiste_de_Nouvelle-Cal\u00e9donie",
-      "https://fr.wikipedia.org/wiki/Parti_socialiste_(France)",
-      "https://fr.wikipedia.org/wiki/Les_Progressistes"
+      "https://fr.wikipedia.org/wiki/Les_Progressistes",
+      "https://fr.wikipedia.org/wiki/Parti_socialiste_(France)"
     ],
     "positions": [
-      "gauche",
-      "centre gauche"
+      "centre gauche",
+      "gauche"
     ],
     "other_ids": [
       "Q3366726",
@@ -1081,34 +1081,37 @@
     "name": "Rassemblement national",
     "shortname": "FN/RN",
     "labels": [
-      "Front national",
-      "Jeanne",
-      "FNUF",
-      "FN",
       "Rassemblement national",
+      "FN",
       "RN",
-      "Front national pour l'unit\u00e9 fran\u00e7aise"
+      "Front national",
+      "FNUF",
+      "Front national pour l'unit\u00e9 fran\u00e7aise",
+      "Comit\u00e9s Jeanne",
+      "Jeanne"
     ],
     "start": "1972-01-01",
     "end": null,
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Rassemblement%20National.svg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Front_national_(parti_fran\u00e7ais)",
-      "https://fr.wikipedia.org/wiki/Rassemblement_national",
+      "https://fr.wikipedia.org/wiki/Rassemblement_national_(Nouvelle-Cal\u00e9donie)",
       "https://fr.wikipedia.org/wiki/Jeanne_(micro-parti)",
-      "https://fr.wikipedia.org/wiki/Rassemblement_national_(Nouvelle-Cal\u00e9donie)"
+      "https://fr.wikipedia.org/wiki/Rassemblement_national",
+      "https://fr.wikipedia.org/wiki/Comit\u00e9s_Jeanne",
+      "https://fr.wikipedia.org/wiki/Front_national_(parti_fran\u00e7ais)"
     ],
     "positions": [
-      "droite radicale",
+      "extr\u00eame droite",
       "droite",
-      "extr\u00eame droite"
+      "droite radicale"
     ],
     "other_ids": [
       "Q107877569",
       "Q3088504",
-      "Q20666713"
+      "Q20666713",
+      "Q30728539"
     ],
-    "position": 0.8333333333333334
+    "position": 0.9166666666666667
   },
   "Q2985453": {
     "id": "Q2985453",
@@ -1138,19 +1141,19 @@
     "name": "Ligue communiste r\u00e9volutionnaire",
     "shortname": "LCR",
     "labels": [
-      "Front communiste r\u00e9volutionnaire",
-      "Ligue communiste revolutionnaire",
       "LCR",
       "Ligue communiste",
       "Ligue communiste r\u00e9volutionnaire",
+      "Ligue communiste revolutionnaire",
+      "Front communiste r\u00e9volutionnaire",
       "LC"
     ],
     "start": "1969-01-01",
     "end": "2009-02-05",
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20LCR%20rouge.png",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Ligue_communiste_(1969)",
-      "https://fr.wikipedia.org/wiki/Ligue_communiste_r\u00e9volutionnaire"
+      "https://fr.wikipedia.org/wiki/Ligue_communiste_r\u00e9volutionnaire",
+      "https://fr.wikipedia.org/wiki/Ligue_communiste_(1969)"
     ],
     "positions": [],
     "other_ids": [
@@ -1547,14 +1550,14 @@
     "name": "Union pour la d\u00e9mocratie fran\u00e7aise",
     "shortname": "UDF",
     "labels": [
+      "FD",
       "Force d\u00e9mocrate",
-      "UDF",
       "U.D.F.",
+      "Union democratie francaise",
       "Union pour la democratie francaise",
       "Union pour la d\u00e9mocratie fran\u00e7aise",
-      "UDF-FD",
-      "FD",
-      "Union democratie francaise"
+      "UDF",
+      "UDF-FD"
     ],
     "start": "1978-01-01",
     "end": "2007-01-01",
@@ -3379,19 +3382,21 @@
     "name": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
     "shortname": "PC",
     "labels": [
-      "PCMLM",
-      "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
-      "Parti communiste mao\u00efste",
-      "PCm",
+      "PC",
       "PCM",
       "Parti communiste marxiste-l\u00e9niniste mao\u00efste",
-      "PCF",
-      "PC"
+      "Parti communiste mao\u00efste",
+      "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+      "PCMLM",
+      "PCm",
+      "PCF"
     ],
     "start": "2003-01-01",
     "end": null,
     "logo": null,
-    "wikipedia": [],
+    "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Parti_communiste_fran\u00e7ais"
+    ],
     "positions": [
       "extr\u00eame gauche"
     ],
@@ -4497,7 +4502,8 @@
     "end": null,
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Europe%20Ecologie-Les%20Verts%20Logo.svg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Les_\u00c9cologistes"
+      "https://fr.wikipedia.org/wiki/Les_\u00c9cologistes",
+      "https://fr.wikipedia.org/wiki/Europe_\u00c9cologie_Les_Verts"
     ],
     "positions": [
       "centre gauche",
@@ -4916,11 +4922,11 @@
     "name": "Objectif France",
     "shortname": "OF",
     "labels": [
-      "PARTI LIBERAL DEMOCRATE",
-      "Objectif France",
+      "Parti lib\u00e9ral d\u00e9mocrate",
       "OF",
       "PLD",
-      "Parti lib\u00e9ral d\u00e9mocrate"
+      "PARTI LIBERAL DEMOCRATE",
+      "Objectif France"
     ],
     "start": "2008-01-01",
     "end": null,
@@ -5073,17 +5079,17 @@
     "name": "Les R\u00e9publicains",
     "shortname": "RPR/UMP/LR",
     "labels": [
+      "Rassemblement pour la republique",
+      "UNION POUR UN MOUVEMENT POPULAIRE",
+      "UMP",
       "Union pour un mouvement populaire",
       "Les R\u00e9publicains",
-      "Rassemblement pour la republique",
-      "Union en mouvement",
       "LR",
-      "U.M.P.",
-      "UMP",
       "RPR",
       "Union pour la majorit\u00e9 pr\u00e9sidentielle",
+      "U.M.P.",
       "Rassemblement pour la R\u00e9publique",
-      "UNION POUR UN MOUVEMENT POPULAIRE"
+      "Union en mouvement"
     ],
     "start": "1976-12-05",
     "end": null,
@@ -5091,11 +5097,12 @@
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains",
       "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_R\u00e9publique",
-      "https://fr.wikipedia.org/wiki/Union_pour_un_mouvement_populaire"
+      "https://fr.wikipedia.org/wiki/Union_pour_un_mouvement_populaire",
+      "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains_(parti_fran\u00e7ais)"
     ],
     "positions": [
-      "centre droit",
-      "droite"
+      "droite",
+      "centre droit"
     ],
     "other_ids": [
       "Q173152",
@@ -5108,13 +5115,13 @@
     "name": "Parti r\u00e9volutionnaire Communistes",
     "shortname": "PRC",
     "labels": [
-      "PR-C",
-      "Parti communiste r\u00e9volutionnaire de France",
+      "PRC",
       "Parti r\u00e9volutionnaire Communistes",
       "PCRF",
       "Communistes",
       "CommunisteS",
-      "PRC"
+      "PR-C",
+      "Parti communiste r\u00e9volutionnaire de France"
     ],
     "start": "2000-05-13",
     "end": null,
@@ -5213,16 +5220,16 @@
     "name": "577 Les ind\u00e9pendants",
     "shortname": "577",
     "labels": [
-      "TEM",
       "577",
-      "577 Pour la France",
+      "577 Les ind\u00e9pendants",
+      "Territoires en mouvement",
       "577 Les Ind\u00e9pendants de la droite et du centre",
       "Les Ind\u00e9pendants de la droite et du centre",
-      "577 pour la France",
-      "Territoires en mouvement",
       "577 Les Ind\u00e9pendants",
-      "577 Les ind\u00e9pendants",
-      "TeM"
+      "TEM",
+      "577 Pour la France",
+      "TeM",
+      "577 pour la France"
     ],
     "start": "2011-09-05",
     "end": null,
@@ -5231,8 +5238,8 @@
       "https://fr.wikipedia.org/wiki/Territoires_en_mouvement"
     ],
     "positions": [
-      "centre droit",
-      "droite"
+      "droite",
+      "centre droit"
     ],
     "other_ids": [
       "Q3518826"
@@ -5362,25 +5369,6 @@
     "other_ids": [],
     "position": 0.3
   },
-  "Q30728539": {
-    "id": "Q30728539",
-    "name": "Comit\u00e9s Jeanne",
-    "shortname": "Comit\u00e9s Jeanne",
-    "labels": [
-      "Comit\u00e9s Jeanne"
-    ],
-    "start": "2016-03-22",
-    "end": null,
-    "logo": null,
-    "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Comit\u00e9s_Jeanne"
-    ],
-    "positions": [
-      "extr\u00eame droite"
-    ],
-    "other_ids": [],
-    "position": 1.0
-  },
   "Q23731823": {
     "id": "Q23731823",
     "name": "Renaissance",
@@ -5400,7 +5388,8 @@
     "end": null,
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Renaissance-logotype-officiel.svg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Renaissance_(parti)"
+      "https://fr.wikipedia.org/wiki/Renaissance_(parti)",
+      "https://fr.wikipedia.org/wiki/La_R\u00e9publique_en_marche"
     ],
     "positions": [
       "centrisme",
@@ -5694,16 +5683,16 @@
     "name": "Mouvement radical",
     "shortname": "MR",
     "labels": [
-      "social et lib\u00e9ral",
-      "radical et radical-socialiste",
-      "parti radical valoisien",
       "Parti r\u00e9publicain",
       "MR",
-      "Mouvement radical",
       "parti r\u00e9publicain radical",
-      "Parti radical",
+      "Mouvement radical",
       "parti radical socialiste",
-      "Parti radical-socialiste"
+      "Parti radical",
+      "parti radical valoisien",
+      "Parti radical-socialiste",
+      "radical et radical-socialiste",
+      "social et lib\u00e9ral"
     ],
     "start": "1972-01-01",
     "end": null,
@@ -5713,11 +5702,11 @@
       "https://fr.wikipedia.org/wiki/Mouvement_radical"
     ],
     "positions": [
-      "gauche",
-      "centre droit",
       "extr\u00eame gauche",
+      "gauche",
       "centre gauche",
-      "centrisme"
+      "centrisme",
+      "centre droit"
     ],
     "other_ids": [
       "Q1542710"
@@ -6087,8 +6076,8 @@
     "end": null,
     "logo": null,
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Dissidence_fran\u00e7aise",
-      "https://fr.wikipedia.org/wiki/Mouvement_national-d\u00e9mocrate"
+      "https://fr.wikipedia.org/wiki/Mouvement_national-d\u00e9mocrate",
+      "https://fr.wikipedia.org/wiki/Dissidence_fran\u00e7aise"
     ],
     "positions": [
       "extr\u00eame droite"

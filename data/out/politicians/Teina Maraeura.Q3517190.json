@@ -35,10 +35,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Favoritisme",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Favoritisme"
             ],
-            "score": 576.0
+            "score": 105.0
         }
     ],
     "position": NaN

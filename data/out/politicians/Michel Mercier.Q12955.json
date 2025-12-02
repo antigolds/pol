@@ -10,7 +10,7 @@
             "party_label": "Mouvement d\u00e9mocrate",
             "party": null,
             "start": "2007-01-01",
-            "end": "2009-12-31"
+            "end": null
         },
         {
             "party_id": "Q827415",
@@ -44,15 +44,15 @@
             "autre_peine": "Interdiction d'exercer toute fonction publique pour 3 ans",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q82892",
-            "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
+            "party_id": "Q587370",
+            "party_label": "Mouvement d\u00e9mocrate",
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Emploi fictif"
             ],
-            "score": 77.0
+            "score": 87.0
         },
         {
             "date_condamnation": "2024-02-01",
@@ -69,14 +69,14 @@
             "autre_peine": "Aucune autre peine mentionn\u00e9e",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q82892",
-            "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
+            "party_id": "Q587370",
+            "party_label": "Mouvement d\u00e9mocrate",
             "party": null,
             "party_sure": true,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 16.0
+            "score": 19.5
         }
     ],
     "position": 0.125

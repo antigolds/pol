@@ -10,7 +10,7 @@
             "party_label": "Reconqu\u00eate",
             "party": null,
             "start": "2022-01-01",
-            "end": "2023-12-31"
+            "end": null
         },
         {
             "party_id": "Q205150",
@@ -37,8 +37,8 @@
             "party_id": "Q686372",
             "party_label": "D\u00e9mocratie lib\u00e9rale",
             "party": null,
-            "start": "1997-06-24",
-            "end": "2002-11-17"
+            "start": "1997-01-01",
+            "end": "2002-12-31"
         },
         {
             "party_id": "Q3366676",
@@ -79,8 +79,8 @@
             "norm_infractions": [
                 "Fraude fiscale"
             ],
-            "score": 81.0
+            "score": 87.0
         }
     ],
-    "position": 0.5618055555555556
+    "position": 0.5756944444444444
 }

@@ -35,10 +35,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "Corruption"
+                "Corruption",
+                "Abus de confiance"
             ],
-            "score": 102.0
+            "score": 144.0
         },
         {
             "date_condamnation": "2019-01-01",
@@ -60,7 +60,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 24.0
+            "score": 72.0
         }
     ],
     "position": -0.4125

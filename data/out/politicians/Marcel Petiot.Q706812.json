@@ -13,13 +13,6 @@
             "end": null
         },
         {
-            "party_id": "Q45149423",
-            "party_label": "Mouvement radical",
-            "party": null,
-            "start": "1972-01-01",
-            "end": null
-        },
-        {
             "party_id": "Q111606973",
             "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
             "party": null,
@@ -44,13 +37,13 @@
             "autre_peine": "Peine de mort",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q170972",
-            "party_label": "Parti socialiste",
+            "party_id": null,
+            "party_label": null,
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
             "score": 0.0
         }
     ],
-    "position": -0.5241666666666667
+    "position": -0.70625
 }

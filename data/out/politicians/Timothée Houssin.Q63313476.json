@@ -35,12 +35,12 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "D\u00e9tournement de fonds publics",
                 "Abus de confiance",
-                "Emploi fictif",
-                "D\u00e9tournement de fonds publics"
+                "Emploi fictif"
             ],
-            "score": 14.0
+            "score": 16.5
         }
     ],
-    "position": 0.8333333333333334
+    "position": 0.9166666666666667
 }

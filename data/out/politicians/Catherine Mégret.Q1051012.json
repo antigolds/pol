@@ -37,14 +37,14 @@
             "autre_peine": "Suspension de la sanction initiale en attente de cassation, confirm\u00e9e en janvier 2003.",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q205150",
-            "party_label": "Rassemblement national",
+            "party_id": "Q1469596",
+            "party_label": "Mouvement national r\u00e9publicain",
             "party": null,
             "party_sure": false,
             "norm_infractions": [
                 "Discrimination"
             ],
-            "score": 35.0
+            "score": 26.25
         },
         {
             "date_condamnation": "2008-04-17",
@@ -61,15 +61,15 @@
             "autre_peine": "Frais divers inclus dans l'amende.",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q205150",
-            "party_label": "Rassemblement national",
+            "party_id": "Q1469596",
+            "party_label": "Mouvement national r\u00e9publicain",
             "party": null,
             "party_sure": false,
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 6.166666666666666
+            "score": 6.0
         }
     ],
-    "position": 0.8333333333333334
+    "position": 0.875
 }

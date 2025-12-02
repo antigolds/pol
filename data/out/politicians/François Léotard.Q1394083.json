@@ -44,7 +44,7 @@
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 3.3333333333333335
+            "score": 7.5
         },
         {
             "date_condamnation": "2013-05-30",
@@ -61,12 +61,12 @@
             "autre_peine": "Aucune mention",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party_id": null,
+            "party_label": null,
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 0.375
+            "score": 0.0
         },
         {
             "date_condamnation": "2021-03-01",
@@ -83,8 +83,8 @@
             "autre_peine": "Aucune mention",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party_id": null,
+            "party_label": null,
             "party": null,
             "party_sure": true,
             "norm_infractions": [

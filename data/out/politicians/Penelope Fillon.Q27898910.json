@@ -35,11 +35,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "Abus de bien sociaux",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Emploi fictif"
             ],
-            "score": 69.5
+            "score": 42.0
         }
     ],
     "position": 0.5625

@@ -10,14 +10,14 @@
             "party_label": "Les \u00c9cologistes \u2013 Europe \u00c9cologie Les Verts",
             "party": null,
             "start": "2010-01-01",
-            "end": "2010-12-31"
+            "end": null
         },
         {
             "party_id": "Q170972",
             "party_label": "Parti socialiste",
             "party": null,
             "start": "1969-05-04",
-            "end": "2000-12-31"
+            "end": null
         },
         {
             "party_id": "Q1951112",
@@ -47,12 +47,13 @@
             "party_id": "Q613786",
             "party_label": "Les \u00c9cologistes \u2013 Europe \u00c9cologie Les Verts",
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [
-                "Abus de confiance",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "D\u00e9tournement de fonds publics",
+                "Abus de confiance"
             ],
-            "score": 80.0
+            "score": 87.0
         }
     ],
     "position": -0.43124999999999997

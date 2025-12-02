@@ -18,6 +18,13 @@
             "party": null,
             "start": "2007-12-01",
             "end": null
+        },
+        {
+            "party_id": "Q762083",
+            "party_label": "Alliance centriste",
+            "party": null,
+            "start": "2009-06-27",
+            "end": null
         }
     ],
     "wiki_sections": "\n## Affaire judiciaire\n\nDans le cadre de l'affaire des assistants parlementaires du Mouvement d\u00e9mocrate au Parlement europ\u00e9en, Anne Laperrouze est jug\u00e9e en octobre 2023, devant les juges de la 11e chambre du tribunal correctionnel de Paris, pour \u00ab complicit\u00e9 \u00bb ou \u00ab recel de d\u00e9tournement de fonds publics \u00bb. En effet son ancienne assistante europ\u00e9enne affirme n'avoir jamais travaill\u00e9 sous les ordres d'Anne Laperrouze mais qu'elle \u00e9tait l'assistante de direction de Fran\u00e7ois Bayrou.\nElle est condamn\u00e9e \u00e0 douze mois d\u2019emprisonnement avec sursis, 15 000 euros d\u2019amende et deux ans d\u2019in\u00e9ligibilit\u00e9 avec sursis.",
@@ -37,16 +44,16 @@
             "autre_peine": "aucune",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q587370",
-            "party_label": "Mouvement d\u00e9mocrate",
+            "party_id": "Q762083",
+            "party_label": "Alliance centriste",
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [
-                "Emploi fictif",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Emploi fictif"
             ],
-            "score": 13.5
+            "score": 15.0
         }
     ],
-    "position": 0.11249999999999999
+    "position": 0.075
 }

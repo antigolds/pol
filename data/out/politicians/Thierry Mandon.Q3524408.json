@@ -35,12 +35,12 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
+                "Faux et usage de faux",
                 "Abus de bien sociaux",
-                "Escroquerie",
-                "Faux et usage de faux"
+                "D\u00e9tournement de fonds publics",
+                "Escroquerie"
             ],
-            "score": 66.2
+            "score": 69.0
         }
     ],
     "position": -0.4125

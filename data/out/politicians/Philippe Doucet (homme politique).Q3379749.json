@@ -35,11 +35,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
+                "Prise ill\u00e9gale d'int\u00e9ret",
                 "Favoritisme",
-                "Prise ill\u00e9gale d'int\u00e9ret"
+                "Emploi fictif"
             ],
-            "score": 28.666666666666664
+            "score": 30.0
         },
         {
             "date_condamnation": "2024-12-01",
@@ -63,7 +63,7 @@
             "norm_infractions": [
                 "D\u00e9tournement de fonds publics"
             ],
-            "score": 28.0
+            "score": 33.0
         }
     ],
     "position": -0.4125

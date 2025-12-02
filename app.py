@@ -1,11 +1,15 @@
 #!/usr/bin/env python
 import sys
+
+from config import PROJECT_PATH
+import os
+
 sys.path.append("./src")
 
 from nicegui import ui, app
 
 def setup_and_run() :
-    app.add_static_files('/static', './static/')
+    app.add_static_files('/static', os.path.join(PROJECT_PATH, "static/"))
 
     # Import pages
     from webapp.pages import politician, main_page

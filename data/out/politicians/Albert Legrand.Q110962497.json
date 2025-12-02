@@ -27,10 +27,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "Escroquerie"
+                "Escroquerie",
+                "Abus de confiance"
             ],
-            "score": 24.0
+            "score": 72.0
         }
     ],
     "position": NaN

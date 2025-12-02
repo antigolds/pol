@@ -10,7 +10,7 @@
             "party_label": "Rassemblement national",
             "party": null,
             "start": "1972-01-01",
-            "end": "2008-12-31"
+            "end": null
         },
         {
             "party_id": "Q736406",
@@ -40,12 +40,12 @@
             "party_id": "Q736406",
             "party_label": "Parti de la France",
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [
                 "Emploi fictif"
             ],
-            "score": 45.5
+            "score": 54.0
         }
     ],
-    "position": 0.9166666666666667
+    "position": 0.9583333333333334
 }

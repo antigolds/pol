@@ -51,7 +51,7 @@
             "norm_infractions": [
                 "Abus de bien sociaux"
             ],
-            "score": 23.0
+            "score": 18.0
         },
         {
             "date_condamnation": "2015-02-02",
@@ -73,7 +73,7 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [],
-            "score": 47.5778
+            "score": 0.0
         }
     ],
     "position": 0.15916666666666665

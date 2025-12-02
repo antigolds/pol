@@ -10,14 +10,14 @@
             "party_label": "Mouvement d\u00e9mocrate",
             "party": null,
             "start": "2007-01-01",
-            "end": "2014-12-31"
+            "end": null
         },
         {
             "party_id": "Q18744486",
             "party_label": "Front d\u00e9mocrate",
             "party": null,
             "start": "2014-01-01",
-            "end": "2017-12-31"
+            "end": null
         },
         {
             "party_id": "Q21055512",
@@ -51,12 +51,12 @@
             "autre_peine": "Relaxe initiale annul\u00e9e par la Cour de cassation",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q587370",
-            "party_label": "Mouvement d\u00e9mocrate",
+            "party_id": null,
+            "party_label": null,
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 0.15
+            "score": 0.0
         },
         {
             "date_condamnation": "2023-10-16",
@@ -73,13 +73,13 @@
             "autre_peine": "Condamnation en tant que personne physique, avec le MoDem et l'UDF en tant que personnes morales",
             "etat_recours": "appel",
             "author": null,
-            "party_id": "Q58366009",
-            "party_label": "Place publique",
+            "party_id": "Q18744486",
+            "party_label": "Front d\u00e9mocrate",
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [
-                "Emploi fictif",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Emploi fictif"
             ],
             "score": 15.0
         }

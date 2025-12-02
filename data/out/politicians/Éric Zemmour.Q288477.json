@@ -37,7 +37,7 @@
             "norm_infractions": [
                 "Discrimination"
             ],
-            "score": 0.03333333333333333
+            "score": 0.0
         },
         {
             "date_condamnation": "2018-05-03",
@@ -59,7 +59,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [],
-            "score": 0.5
+            "score": 0.0
         },
         {
             "date_condamnation": "2022-01-17",
@@ -81,10 +81,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Injure publique",
-                "Provocation \u00e0 la haine raciale"
+                "Provocation \u00e0 la haine raciale",
+                "Injure publique"
             ],
-            "score": 1.0
+            "score": 0.0
         },
         {
             "date_condamnation": "2022-03-04",
@@ -130,7 +130,7 @@
             "norm_infractions": [
                 "Injure publique"
             ],
-            "score": 0.4
+            "score": 0.0
         },
         {
             "date_condamnation": "2024-02-07",
@@ -154,7 +154,7 @@
             "norm_infractions": [
                 "Diffamation"
             ],
-            "score": 0.03333333333333333
+            "score": 0.0
         },
         {
             "date_condamnation": "2024-02-22",
@@ -176,10 +176,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Injure publique",
-                "Provocation \u00e0 la haine raciale"
+                "Provocation \u00e0 la haine raciale",
+                "Injure publique"
             ],
-            "score": 1.5
+            "score": 0.0
         },
         {
             "date_condamnation": "2025-03-26",
@@ -203,7 +203,7 @@
             "norm_infractions": [
                 "Injure publique"
             ],
-            "score": 0.9
+            "score": 0.0
         },
         {
             "date_condamnation": "2025-04-02",
@@ -227,7 +227,7 @@
             "norm_infractions": [
                 "Contestation de crime contre l'humanit\u00e9"
             ],
-            "score": 1.0
+            "score": 0.0
         }
     ],
     "position": 1.0

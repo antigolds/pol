@@ -6,7 +6,7 @@ from log import info, warning
 from positions import compute_party_position
 from sparql import sparql
 from base_utils import _parse_id, _parse_date, _remove_parenthesis
-from config import DATA_PATH, ADD_LABELS, PARTY_REPLACED, PARTY_SHORTNAMES
+from config import DATA_PATH, ADD_LABELS, PARTY_REPLACED, PARTY_SHORTNAMES, PARTY_LINKS
 from model import Party
 import os
 import json
@@ -88,6 +88,10 @@ def fetch_parties() -> dict[str, Party]:
     # Compute position
     for party in res.values():
         compute_party_position(party)
+
+        # Add links
+        if party.id in PARTY_LINKS :
+            party.wikipedia.append(PARTY_LINKS[party.id])
 
     # Merge parties
     for party in list(res.values()) :

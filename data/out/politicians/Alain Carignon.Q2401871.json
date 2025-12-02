@@ -38,7 +38,7 @@
                 "Corruption",
                 "Abus de bien sociaux"
             ],
-            "score": 152.0
+            "score": 213.0
         },
         {
             "date_condamnation": "1999-07-13",
@@ -60,10 +60,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de bien sociaux",
-                "Faux et usage de faux"
+                "Faux et usage de faux",
+                "Abus de bien sociaux"
             ],
-            "score": 14.0
+            "score": 13.5
         }
     ],
     "position": 0.5625
