@@ -1,9 +1,9 @@
+import requests
 import wikipediaapi
 from wikipediaapi import WikipediaPageSection
 
-from config import WIKI_AGENT, ROOT_CAT, CONDEMN_WORDS
 from cache import cache
-import requests
+from config import WIKI_AGENT, CONDEMN_WORDS
 
 LANG = "fr"
 
@@ -16,16 +16,16 @@ wapi = wikipediaapi.Wikipedia(
 def get_cat_members(cat_name):
     """List all pages members of a Wikimedia category"""
 
-    def rec(cat):
+    def _rec(cat):
         res = []
         for c in cat.categorymembers.values():
             if c.ns == wikipediaapi.Namespace.CATEGORY :
-                res += get_cat_members(c)
+                res += _rec(c)
             else:
                 res += [c.title]
         return res
     cat = wapi.page(cat_name)
-    return rec(cat)
+    return _rec(cat)
 
 
 
@@ -97,14 +97,6 @@ def extract_sections(title, words=CONDEMN_WORDS, whole_section=True) :
     return _rec(page, 1)
 
 
-@cache()
-def get_convicted_list_from_wikipedia():
-    """
-    List pages from Wikipedia of the category ROOT_CAT.
-    Fetch their wikidata id and returns dict() if wikiid => wikipage
-    """
-    pages = get_cat_members(ROOT_CAT)
-    return {get_wikidata_id(page) : page for page in pages}
 
 
 @cache()

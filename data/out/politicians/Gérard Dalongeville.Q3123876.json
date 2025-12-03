@@ -36,8 +36,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Faux et usage de faux",
-                "Corruption",
                 "D\u00e9tournement de fonds publics",
+                "Corruption",
                 "Favoritisme"
             ],
             "score": 117.0

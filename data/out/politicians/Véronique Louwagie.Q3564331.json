@@ -1,0 +1,44 @@
+{
+    "id": "Q3564331",
+    "name": "V\u00e9ronique Louwagie",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/V%C3%A9ronique_Louwagie_%28cropped%29.jpg/500px-V%C3%A9ronique_Louwagie_%28cropped%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/V%C3%A9ronique_Louwagie",
+    "description": "V\u00e9ronique Louwagie, n\u00e9e Goderis le 20 mars 1961 \u00e0 Buis-sur-Damville (Eure), est une femme politique fran\u00e7aise.\nMembre des R\u00e9publicains, elle est \u00e9lue d\u00e9put\u00e9e dans la 2e circonscription de l'Orne lors des \u00e9lections l\u00e9gislatives de 2012, r\u00e9\u00e9lue en 2017, en 2022 puis en 2024 lors des \u00e9lections l\u00e9gislatives anticip\u00e9es. Elle si\u00e8ge au sein du groupe LR et est membre de la commission des Finances de l'Assembl\u00e9e nationale depuis 2014 et vice-pr\u00e9sidente de cette m\u00eame commission depuis 2022.\nAu niveau local, elle est aussi conseill\u00e8re d\u00e9partementale de l'Orne de 2011 \u00e0 2014, puis \u00e0 nouveau depuis 2021. Elle a \u00e9t\u00e9 maire de L'Aigle de 2014 \u00e0 2017.\nElle nomm\u00e9e ministre d\u00e9l\u00e9gu\u00e9e charg\u00e9e du Commerce, de l'Artisanat, des PME et de l'\u00c9conomie sociale et solidaire en d\u00e9cembre 2024 dans le gouvernement Bayrou jusqu'en octobre 2025.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Condamnation\n\nLe 13 d\u00e9cembre 2022, le conseil de prud\u2019hommes condamne V\u00e9ronique Louwagie \u00e0 verser la somme globale de 15 635,43 \u20ac (16 725,63 \u20ac2024) \u00e0 son ancienne femme de m\u00e9nage, dont 3 467,37 \u20ac (3 709,14 \u20ac2024) \u00e0 titre d\u2019indemnit\u00e9 l\u00e9gale de licenciement, 5 043,48 \u20ac (5 395,14 \u20ac2024) \u00e0 titre de dommages et int\u00e9r\u00eats pour licenciement nul et 5 000 \u20ac (5 348,63 \u20ac2024) euros \u00e0 titre de dommages et int\u00e9r\u00eats au titre du pr\u00e9judice li\u00e9 \u00e0 la discrimination. Elle avait employ\u00e9 cette femme de m\u00e9nage sans contrat de travail, sans dur\u00e9e de travail d\u00e9finie et sans planning d\u00e9termin\u00e9, puis l'avait licenci\u00e9e alors qu'elle \u00e9tait en arr\u00eat de travail reconnue travailleuse handicap\u00e9e, souffrant d'affections reconnues par la S\u00e9curit\u00e9 sociale comme accident du travail et maladie professionnelle. Selon le conseil, la d\u00e9marche de l'\u00e9lue pouvait s'apparenter \u00ab une tentative de se soustraire aux cons\u00e9quences d\u2019un possible licenciement pour inaptitude. Lequel implique de doubler l\u2019indemnit\u00e9 de licenciement et de verser une indemnit\u00e9 de pr\u00e9avis \u00bb.",
+    "affaires": [
+        {
+            "date_condamnation": "2022-12-13",
+            "infraction": "Licenciement nul et discrimination",
+            "titre": "Affaire de licenciement de la femme de m\u00e9nage",
+            "description": "V\u00e9ronique Louwagie a \u00e9t\u00e9 condamn\u00e9e pour avoir licenci\u00e9 une employ\u00e9e sans contrat, en arr\u00eat maladie et reconnue travailleuse handicap\u00e9e, ce qui constitue un licenciement nul et une discrimination.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 15635,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Indemnit\u00e9s l\u00e9gales et dommages et int\u00e9r\u00eats",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Discrimination"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": 0.5625
+}

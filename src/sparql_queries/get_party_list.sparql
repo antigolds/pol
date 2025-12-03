@@ -9,8 +9,11 @@ SELECT
 
 WHERE {
 
-  ?party wdt:P31 wd:Q7278;                # instance de parti politique
+  ?party wdt:P31 ?type;                # instance de parti politique
          wdt:P17 wd:Q142.                 # pays : France
+
+  # Filtrer pour partis ou mouvements politiques
+  VALUES ?type { wd:Q7278 wd:Q2738074 }
 
   # Logo du parti
   OPTIONAL { ?party wdt:P154 ?logo. }

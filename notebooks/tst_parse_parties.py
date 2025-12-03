@@ -1,8 +1,8 @@
 #!/usr/bin/env python
 
-from business import parse_memberships_from_infoboxes
+from business import parse_memberships_from_infoboxes, fetch_parties
 from model import load_politicians
-from party import fetch_parties, save_parties
+from party import save_parties
 
 parties = fetch_parties()
 save_parties(parties)

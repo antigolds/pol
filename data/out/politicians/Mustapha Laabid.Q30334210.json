@@ -42,8 +42,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
+                "Abus de confiance",
+                "D\u00e9tournement de fonds publics"
             ],
             "score": 42.0
         }

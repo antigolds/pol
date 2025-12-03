@@ -1,0 +1,45 @@
+{
+    "id": "Q3169756",
+    "name": "Jean-Pierre Schosteck",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Pierre_Schosteck",
+    "description": "Jean-Pierre Schosteck, n\u00e9 le 16 mars 1942 \u00e0 Paris, est un homme politique fran\u00e7ais, successivement membre du Rassemblement pour la R\u00e9publique, du Rassemblement pour la France, de l'Union pour un mouvement populaire, puis des R\u00e9publicains.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Biographie\n\nJean-Pierre Schosteck est maire de Ch\u00e2tillon, commune des Hauts-de-Seine, du 14 mars 1983 au 3 juillet 2020. Il est \u00e9lu conseiller g\u00e9n\u00e9ral du Canton de Ch\u00e2tillon en mars 1985 et r\u00e9\u00e9lu en 1992. Apr\u00e8s l'entr\u00e9e de Charles Pasqua au gouvernement, il lui succ\u00e8de au S\u00e9nat \u00e0 compter du 1er mai 1993 et, pour cause de cumul de mandats, il doit abandonner son si\u00e8ge au conseil g\u00e9n\u00e9ral. Il est r\u00e9\u00e9lu en septembre 1995 pour un mandat complet de neuf ans qui prend fin en septembre 2004.\nMembre du conseil de la communaut\u00e9 de communes de Ch\u00e2tillon-Montrouge depuis sa cr\u00e9ation en 2004, il en demeure son premier pr\u00e9sident jusqu'en 2008. Il est \u00e9galement pr\u00e9sident de la F\u00e9d\u00e9ration des entreprises publiques locales (ancienne F\u00e9d\u00e9ration nationale des soci\u00e9t\u00e9s d'\u00e9conomie mixte) de 2005 \u00e0 2008 et premier vice-pr\u00e9sident de l'Association des maires de France (AMF).\nLe 4 f\u00e9vrier 2008, il est \u00e9lu d\u00e9put\u00e9 de la 12e circonscription des Hauts-de-Seine, lors de l'\u00e9lection partielle organis\u00e9e \u00e0 la suite de l'invalidation de l'\u00e9lection de juin 2007 de Philippe Pemezec.\nDe d\u00e9cembre 2009 \u00e0 juin 2012, il est membre de la Commission locale d'information aupr\u00e8s du CEA de Fontenay-aux-Roses.\nAux \u00e9lections l\u00e9gislatives de 2012, il se pr\u00e9sente comme suppl\u00e9ant de Philippe Pemezec, mais le si\u00e8ge de d\u00e9put\u00e9 de la 12e circonscription revient au socialiste Jean-Marc Germain. \nLe 12 septembre 2013, il est condamn\u00e9 \u00e0 10 000 euros d'amende, un an d'emprisonnement avec sursis et un an d'in\u00e9ligibilit\u00e9 pour favoritisme et prise ill\u00e9gale d'int\u00e9r\u00eat dans l'attribution de deux march\u00e9s publics, jugement dont il fait appel. En appel, la condamnation est confirm\u00e9e, mais la peine est r\u00e9duite \u00e0 6 mois d\u2019emprisonnement avec sursis, et la peine d\u2019in\u00e9ligibilit\u00e9 est lev\u00e9e.\nEn janvier 2016, il est \u00e9lu 5e vice-pr\u00e9sident de l'\u00e9tablissement public territorial Vall\u00e9e Sud Grand Paris.\nLe 30 septembre 2019, il annonce qu'il ne sera pas candidat \u00e0 l'\u00e9lection municipale de 2020, apr\u00e8s 37 ans de mandat en tant que maire de Ch\u00e2tillon. \nLe 3 mars 2020, il est mis en garde \u00e0 vue par la brigade de r\u00e9pression de la d\u00e9linquance \u00e9conomique, dans le cadre d\u2019une enqu\u00eate pour d\u00e9tournement de fonds public et favoritisme. Il est mis en examen le 5 mars 2020 pour \u00ab favoritisme, d\u00e9tournement de fonds publics par personne d\u00e9positaire de l'autorit\u00e9 publique, recel de favoritisme et de d\u00e9tournement de fonds publics, prise ill\u00e9gale d'int\u00e9r\u00eat, corruption, trafic d'influence, financement illicite de parti politique, manquement aux obligations de d\u00e9clarations \u00e0 la Haute autorit\u00e9 pour la transparence de la vie publique, faux et usage de faux, et abus de biens sociaux \u00bb. Il est plac\u00e9 sous contr\u00f4le judiciaire avec interdiction de se rendre \u00e0 l'h\u00f4tel de ville.",
+    "affaires": [
+        {
+            "date_condamnation": "2013-09-12",
+            "infraction": "Favoritisme et prise ill\u00e9gale d'int\u00e9r\u00eat",
+            "titre": "Affaire des march\u00e9s publics de Ch\u00e2tillon",
+            "description": "Condamnation pour favoritisme et prise ill\u00e9gale d'int\u00e9r\u00eat dans l'attribution de deux march\u00e9s publics.",
+            "prison_total_months": 6,
+            "prison_sursis_months": 6,
+            "amende_total": 10000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "none",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Favoritisme"
+            ],
+            "score": 4.5
+        }
+    ],
+    "position": 0.5625
+}

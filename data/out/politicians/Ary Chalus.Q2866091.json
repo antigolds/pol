@@ -35,10 +35,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Emploi fictif",
                 "Irr\u00e9gularit\u00e9 compte campagne",
                 "D\u00e9tournement de fonds publics",
-                "Abus de confiance",
-                "Emploi fictif"
+                "Abus de confiance"
             ],
             "score": 35.25
         }

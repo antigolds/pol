@@ -1,0 +1,42 @@
+{
+    "id": "Q329044",
+    "name": "Edmond Herv\u00e9",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Rennes_-_6_mai_2012_E_Herv%C3%A9.JPG/500px-Rennes_-_6_mai_2012_E_Herv%C3%A9.JPG",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Edmond_Herv%C3%A9",
+    "description": "Edmond Herv\u00e9, n\u00e9 le 3 d\u00e9cembre 1942 \u00e0 La Bouillie (C\u00f4tes-du-Nord, aujourd'hui C\u00f4tes-d'Armor), est un homme politique fran\u00e7ais membre du Parti socialiste, maire de Rennes de 1977 \u00e0 2008 et s\u00e9nateur du d\u00e9partement d'Ille-et-Vilaine de 2008 \u00e0 2014. \nIl occupe plusieurs postes, dont celui de ministre de la Sant\u00e9 sous le premier septennat de Fran\u00e7ois Mitterrand. Son d\u00e9faut d'action \u00e0 ce poste pour pr\u00e9venir la contamination par le VIH via des transfusions de produits sanguins lui vaut d'\u00eatre condamn\u00e9 en 1999 par la Cour de justice de la R\u00e9publique pour manquement \u00e0 une obligation de s\u00e9curit\u00e9 ou de prudence.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "1969-05-04",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Edmond Herv\u00e9\n\n\nEdmond Herv\u00e9, n\u00e9 le 3 d\u00e9cembre 1942 \u00e0 La Bouillie (C\u00f4tes-du-Nord, aujourd'hui C\u00f4tes-d'Armor), est un homme politique fran\u00e7ais membre du Parti socialiste, maire de Rennes de 1977 \u00e0 2008 et s\u00e9nateur du d\u00e9partement d'Ille-et-Vilaine de 2008 \u00e0 2014. \nIl occupe plusieurs postes, dont celui de ministre de la Sant\u00e9 sous le premier septennat de Fran\u00e7ois Mitterrand. Son d\u00e9faut d'action \u00e0 ce poste pour pr\u00e9venir la contamination par le VIH via des transfusions de produits sanguins lui vaut d'\u00eatre condamn\u00e9 en 1999 par la Cour de justice de la R\u00e9publique pour manquement \u00e0 une obligation de s\u00e9curit\u00e9 ou de prudence.\n\n### Affaire du sang contamin\u00e9\n\nDans l'affaire du sang contamin\u00e9, Edmond Herv\u00e9 est acquitt\u00e9 pour cinq chefs d'inculpation sur sept, mais condamn\u00e9 pour les deux autres, par la Cour de justice de la R\u00e9publique : manquement \u00e0 une obligation de s\u00e9curit\u00e9 ou de prudence. Il est cependant dispens\u00e9 de peine, car, selon la Cour, il \u00ab n\u2019a pu b\u00e9n\u00e9ficier totalement de la pr\u00e9somption d\u2019innocence \u00bb et il a \u00e9t\u00e9 \u00ab soumis, avant jugement, \u00e0 des appr\u00e9ciations souvent excessives \u00bb. Edmond Herv\u00e9 est d\u00e9fendu par Patrick Maisonneuve.",
+    "affaires": [
+        {
+            "date_condamnation": "1999-01-01",
+            "infraction": "Manquement \u00e0 une obligation de s\u00e9curit\u00e9 ou de prudence",
+            "titre": "Affaire du sang contamin\u00e9",
+            "description": "Condamnation pour manquement \u00e0 une obligation de s\u00e9curit\u00e9 ou de prudence dans le cadre de l'affaire du sang contamin\u00e9, mais dispense de peine en raison de la pr\u00e9somption d'innocence et des appr\u00e9ciations excessives subies avant jugement.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Dispense de peine",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 0.0
+        }
+    ],
+    "position": -0.4125
+}

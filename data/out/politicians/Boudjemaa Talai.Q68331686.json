@@ -1,0 +1,60 @@
+{
+    "id": "Q68331686",
+    "name": "Boudjemaa Talai",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Boudjemaa_Talai",
+    "description": "Boudjemaa Talai, n\u00e9 le 17 mai 1952 \u00e0 Chefia, mort le 6 ao\u00fbt 2022 \u00e0 l'h\u00f4pital Mustapha Pacha \u00e0 Alger, est un homme politique alg\u00e9rien. Il est notamment ministre des Transports du 14 mai 2015 au 25 mai 2017.\nIl a \u00e9tudi\u00e9 \u00e0 l'universit\u00e9 d'Annaba, o\u00f9 il a obtenu en 1978 un dipl\u00f4me d'ing\u00e9nieur civil avec une sp\u00e9cialisation dans les mat\u00e9riaux de construction. De 1980 \u00e0 1984, Talai a \u00e9tudi\u00e9 \u00e0 l'universit\u00e9 de Karlsruhe, en Allemagne de l'Ouest, gr\u00e2ce \u00e0 une bourse d'\u00e9tudes, et a obtenu un certificat d'\u00e9tudes sup\u00e9rieures en infrastructures de construction\nDans le contexte des manifestations de 2019 en Alg\u00e9rie, il est arr\u00eat\u00e9 le 23 septembre. Dans le cadre de l'affaire Haddad, il est condamn\u00e9 \u00e0 trois ans d'emprisonnement pour corruption et, le 1er juin 2022, \u00e0 deux ans de prison dans l'affaire dite \u00ab du groupe Metidji \u00bb. Il meurt le 6 ao\u00fbt 2022 \u00e0 l'h\u00f4pital Mustapha Pacha \u00e0 Alger, peu apr\u00e8s avoir purg\u00e9 sa peine.",
+    "memberships": [],
+    "wiki_sections": "\n# Boudjemaa Talai\n\n\nBoudjemaa Talai, n\u00e9 le 17 mai 1952 \u00e0 Chefia, mort le 6 ao\u00fbt 2022 \u00e0 l'h\u00f4pital Mustapha Pacha \u00e0 Alger, est un homme politique alg\u00e9rien. Il est notamment ministre des Transports du 14 mai 2015 au 25 mai 2017.\nIl a \u00e9tudi\u00e9 \u00e0 l'universit\u00e9 d'Annaba, o\u00f9 il a obtenu en 1978 un dipl\u00f4me d'ing\u00e9nieur civil avec une sp\u00e9cialisation dans les mat\u00e9riaux de construction. De 1980 \u00e0 1984, Talai a \u00e9tudi\u00e9 \u00e0 l'universit\u00e9 de Karlsruhe, en Allemagne de l'Ouest, gr\u00e2ce \u00e0 une bourse d'\u00e9tudes, et a obtenu un certificat d'\u00e9tudes sup\u00e9rieures en infrastructures de construction\nDans le contexte des manifestations de 2019 en Alg\u00e9rie, il est arr\u00eat\u00e9 le 23 septembre. Dans le cadre de l'affaire Haddad, il est condamn\u00e9 \u00e0 trois ans d'emprisonnement pour corruption et, le 1er juin 2022, \u00e0 deux ans de prison dans l'affaire dite \u00ab du groupe Metidji \u00bb. Il meurt le 6 ao\u00fbt 2022 \u00e0 l'h\u00f4pital Mustapha Pacha \u00e0 Alger, peu apr\u00e8s avoir purg\u00e9 sa peine.\n",
+    "affaires": [
+        {
+            "date_condamnation": "2022-06-01",
+            "infraction": "corruption",
+            "titre": "affaire dite \u00ab du groupe Metidji \u00bb",
+            "description": "Condamnation dans le cadre de l'affaire impliquant le groupe Metidji.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "peine purg\u00e9e avant le d\u00e9c\u00e8s",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Corruption"
+            ],
+            "score": 72.0
+        },
+        {
+            "date_condamnation": "2019-09-23",
+            "infraction": "corruption",
+            "titre": "affaire Haddad",
+            "description": "Condamnation dans le cadre de l'affaire Haddad.",
+            "prison_total_months": 36,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "peine purg\u00e9e avant le d\u00e9c\u00e8s",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Corruption"
+            ],
+            "score": 108.0
+        }
+    ],
+    "position": NaN
+}

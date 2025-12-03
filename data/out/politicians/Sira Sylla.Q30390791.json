@@ -1,0 +1,44 @@
+{
+    "id": "Q30390791",
+    "name": "Sira Sylla",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Sira_Sylla.jpg/500px-Sira_Sylla.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Sira_Sylla",
+    "description": "Sira Sylla, n\u00e9e le 14 mars 1980 \u00e0 Rouen (Seine-Maritime), est une avocate et femme politique fran\u00e7aise, \u00e9lue d\u00e9put\u00e9e du parti La R\u00e9publique en marche de la Seine-Maritime en 2017.",
+    "memberships": [
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "start": "2016-04-06",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n### Harc\u00e8lement moral et licenciement abusif\n\nLe 3 janvier 2022, la presse \u00e9voque les plaintes aux prud'hommes de plusieurs de ses assistants parlementaires pour harc\u00e8lement moral. Le demandeur de la premi\u00e8re affaire est d\u00e9bout\u00e9. Dans le cadre de la deuxi\u00e8me affaire, Sira Sylla est reconnue responsable de harc\u00e8lement moral, heures suppl\u00e9mentaires non pay\u00e9es et d\u2019un licenciement sans cause r\u00e9elle. La d\u00e9put\u00e9e a fait appel. \nUne nouvelle affaire est en cours devant les prud'hommes, mise en d\u00e9lib\u00e9r\u00e9 au 6 septembre. Un ancien assistant parlementaire entr\u00e9 \u00e0 son service en 2019 d\u00e9crit \u00ab une relation de travail qui l\u2019a d\u00e9truit \u00bb, l'obligeant \u00e0 r\u00e9pondre aux messages de la d\u00e9put\u00e9e \u00e0 toutes heures de la journ\u00e9e et de la nuit, y compris durant ses cong\u00e9s, ainsi que des brimades et des menaces disciplinaires. Selon son avocate, l'assistant parlementaire devait \u00e9galement garder le chien de la d\u00e9put\u00e9e, suivre \u00e0 sa place une formation destin\u00e9e aux parlementaires et lui livrer des cigarettes et du champagne \u00e0 son domicile, y compris durant le couvre-feu lors de la crise sanitaire. D'autre part, plusieurs ex-collaborateurs de la d\u00e9put\u00e9e ont directement sollicit\u00e9 la cellule d\u2019alerte mise en place par le parti pr\u00e9sidentiel.\nLe 6 septembre 2022, Sira Sylla est condamn\u00e9e par le Conseil des prud'hommes de Rouen pour \u00ab harc\u00e8lement moral et licenciement abusif \u00bb envers l'un de ses anciens collaborateurs parlementaires Charles M., 24 ans, en arr\u00eat maladie depuis septembre 2021 pour cause de d\u00e9pression. L'ancienne d\u00e9put\u00e9e LREM de la Seine-Maritime doit alors lui verser 76 000 euros d'indemnit\u00e9s.\nElle est condamn\u00e9e en appel le 11 avril 2024 \u00e0 une peine de 80 000 euros d'amende.",
+    "affaires": [
+        {
+            "date_condamnation": "2024-04-11",
+            "infraction": "Harc\u00e8lement moral et licenciement abusif",
+            "titre": "Affaire Charles M.",
+            "description": "Condamnation pour harc\u00e8lement moral et licenciement abusif envers un ancien assistant parlementaire, entra\u00eenant une d\u00e9pression et un arr\u00eat maladie.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 80000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Indemnit\u00e9s compensatoires",
+            "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Harc\u00e9lement"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": 0.0
+}

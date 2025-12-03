@@ -1,32 +1,34 @@
 #!/usr/bin/env python
 import sys
+
+from log import info
+
 sys.path.insert(0, "./src")
 
 import argparse
-import json
 from concurrent.futures.process import ProcessPoolExecutor
-from concurrent.futures.thread import ThreadPoolExecutor
-from datetime import date
 from functools import partial
-from typing import List
 
-from anyio.abc import Listener
-from pydantic import BaseModel
-
-from business import get_convicted_list_from_wikidata, merge_politicians, add_metadata
+from business import merge_politicians, add_metadata, process_parties, get_convicted_list_from_wikipedia
+from wikidata import get_convicted_list_from_wikidata
 from config import DB_PATH
 from model import Politician, save_politician
-from party import Parties, process_parties
-from wiki import get_convicted_list_from_wikipedia
+from party import Parties
+import os
 
-def process_single(parties:Parties, politician : Politician):
-    print(f"Processing ... {politician.name}")
-
-    add_metadata(parties, politician)
+def process_single(parties:Parties, politician : Politician, force_update=True):
 
     filename = f"{DB_PATH}/{politician.name}.{politician.id}.json"
+    if os.path.exists(filename) and not force_update:
+        info(f"File {filename} already exists, skipping.")
+        return
+
+    print(f"Processing ... {politician.name}")
+
+
+    add_metadata(parties, politician)
     save_politician(politician, filename)
-    return None
+
 
 
 

@@ -35,8 +35,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Corruption",
-                "Abus de confiance"
+                "Abus de confiance",
+                "Corruption"
             ],
             "score": 144.0
         },

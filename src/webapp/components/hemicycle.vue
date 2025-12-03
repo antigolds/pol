@@ -117,7 +117,7 @@ export default {
       container.innerHTML = ""
 
       const width = 900
-      const height = 500
+      const height = 450
 
       const svg = d3
         .select(container)
@@ -321,7 +321,6 @@ export default {
 <style scoped>
 .hemicycle-container {
   width: 100%;
-  height: 500px;
   position: relative;
 }
 

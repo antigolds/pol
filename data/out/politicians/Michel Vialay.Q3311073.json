@@ -1,0 +1,44 @@
+{
+    "id": "Q3311073",
+    "name": "Michel Vialay",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Michel-vialay-01.jpg/500px-Michel-vialay-01.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Michel_Vialay",
+    "description": "Michel Vialay, n\u00e9 le 6 janvier 1960 \u00e0 Paris (Seine), est un homme politique fran\u00e7ais. Il est d\u00e9put\u00e9 de la 8e circonscription des Yvelines de juin 2017 \u00e0 juin 2022. Il est maire de Mantes-la-Jolie de 2005 \u00e0 2017 et conseiller g\u00e9n\u00e9ral pour le canton de Mantes-la-Jolie de 2009 \u00e0 2013.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Carri\u00e8re politique\n\n\nMichel Vialay est adjoint au maire de Mantes-la-Jolie, charg\u00e9 des sports, entre 1995 et 2005. Il devient maire de Mantes-la-Jolie en 2005, \u00e0 la suite de la d\u00e9mission de Pierre B\u00e9dier, touch\u00e9 par la r\u00e8gle du cumul des mandats.\nIl se pr\u00e9sente \u00e0 l'\u00e9lection municipale de mars 2008 \u00e0 la t\u00eate de la liste \u00ab Ensemble pour Mantes-la-Jolie \u00bb. Le 9 mars 2008, sa liste remporte l'\u00e9lection au premier tour avec 51,78 % des suffrages.\n\u00c0 la suite de la condamnation de Pierre B\u00e9dier \u00e0 une peine d'in\u00e9ligibilit\u00e9, Michel Vialay et sa suppl\u00e9ante Pascale B\u00e9dier se pr\u00e9sentent \u00e0 l'\u00e9lection cantonale partielle du canton de Mantes-la-Jolie, organis\u00e9e les 21 et 28 juin 2009.\nAu 1er tour, Michel Vialay arrive en t\u00eate avec 53,07 % des voix, mais la faible participation (29,36 %) oblige \u00e0 un second tour, o\u00f9 il affronte Guillaume Qu\u00e9varec. Le 28 juin 2009, Michel Vialay est \u00e9lu conseiller g\u00e9n\u00e9ral des Yvelines en remportant 59,27 % des suffrages. Le 16 mai 2013, Michel Vialay d\u00e9missionne de son si\u00e8ge \u00e0 l'assembl\u00e9e d\u00e9partementale ouvrant ainsi la voie \u00e0 une possible candidature de Pierre B\u00e9dier, de nouveau \u00e9ligible \u00e0 la suite d'une condamnation, \u00e0 l'\u00e9lection cantonale partielle qui se d\u00e9roulera le 30 juin et le 6 juillet 2013.\nIl se pr\u00e9sente aux \u00e9lections l\u00e9gislatives de 2017 sur la huiti\u00e8me circonscription des Yvelines. Apr\u00e8s avoir \u00e9t\u00e9 devanc\u00e9, au 1er tour, par la candidate de LREM, il parvient \u00e0 renverser la tendance. Il est \u00e9lu d\u00e9put\u00e9 \u00e0 l'issue du second tour et devient alors le seul d\u00e9put\u00e9 Les R\u00e9publicains sur le d\u00e9partement \u2014 les autres circonscriptions ayant toutes \u00e9t\u00e9 remport\u00e9es par des candidats issus de la majorit\u00e9 pr\u00e9sidentielle LREM/MoDem. D'apr\u00e8s le magazine Marianne, ce renversement de tendance est notamment d\u00fb \u00e0 la mobilisation en sa faveur par Pierre B\u00e9dier, le pr\u00e9sident du conseil d\u00e9partemental, des responsables musulmans int\u00e9gristes, desquels il se serait rapproch\u00e9 \u00e0 des fins \u00e9lectorales.\nIl parraine Laurent Wauquiez pour le congr\u00e8s des R\u00e9publicains de 2017, scrutin lors duquel est \u00e9lu le pr\u00e9sident du parti.\nIl se repr\u00e9sente aux \u00e9lections l\u00e9gislatives de 2022, toujours dans la huiti\u00e8me circonscription des Yvelines. Il est \u00e9limin\u00e9 d\u00e8s le premier tour. Le si\u00e8ge est remport\u00e9, le 19 juin par Benjamin Lucas de la NUP\u00c8S.\n### Condamnation pour d\u00e9tournement de fonds publics\n\nAccus\u00e9 de d\u00e9tournement de fonds publics, Michel Vialay est jug\u00e9 en mars 2025 \u00e0 Versailles. Il lui est reproch\u00e9 de s\u2019\u00eatre \u00ab\u2009ind\u00fbment\u2009\u00bb fait rembourser des frais et des cadeaux entre 2014 et 2017. Il conteste avoir commis une faute. Le 27 mai 2025, il est condamn\u00e9 \u00e0 20 000 euros d\u2019amende pour des d\u00e9tournements de fonds publics entre janvier 2014 et d\u00e9cembre 2017.",
+    "affaires": [
+        {
+            "date_condamnation": "2025-05-27",
+            "infraction": "D\u00e9tournement de fonds publics",
+            "titre": "Affaire des frais et cadeaux ind\u00fbment rembours\u00e9s (2014-2017)",
+            "description": "Michel Vialay a \u00e9t\u00e9 condamn\u00e9 pour s'\u00eatre ind\u00fbment fait rembourser des frais et cadeaux entre 2014 et 2017.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 20000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "aucune",
+            "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": 0.5625
+}

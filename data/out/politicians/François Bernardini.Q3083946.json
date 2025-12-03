@@ -35,9 +35,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de bien sociaux",
+                "Abus de confiance",
                 "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
+                "Abus de bien sociaux"
             ],
             "score": 73.5
         },
@@ -61,8 +61,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
+                "Abus de confiance",
+                "D\u00e9tournement de fonds publics"
             ],
             "score": 0.0
         }

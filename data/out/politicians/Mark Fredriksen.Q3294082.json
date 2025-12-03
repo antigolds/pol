@@ -1,0 +1,46 @@
+{
+    "id": "Q3294082",
+    "name": "Mark Fredriksen",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Mark_Fredriksen",
+    "description": "Mark Fredriksen, n\u00e9 le 18 novembre 1936 \u00e0 Paris de parents d'origine norv\u00e9gienne et mort le 20 ao\u00fbt 2011 \u00e0 Montfermeil, est un militant d'extr\u00eame droite fran\u00e7ais.\nIl est le fondateur de la F\u00e9d\u00e9ration d'action nationale et europ\u00e9enne (FANE), puis des Faisceaux d'action nationale europ\u00e9enne, organisations fran\u00e7aises ouvertement national-socialistes, cr\u00e9\u00e9es le 8 avril 1966 et dissoutes d\u00e9finitivement le 16 septembre 1987.",
+    "memberships": [
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "start": "1972-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Biographie\n\nIl fait un bref passage au Front national, Fran\u00e7ois Duprat l'ayant pr\u00e9sent\u00e9 comme candidat aux l\u00e9gislatives de juin 1978, dans la deuxi\u00e8me circonscription de la Seine-Saint-Denis, o\u00f9 il obtient 494 voix (1,42 % des voix). Interrog\u00e9 sur sa participation au Front national dans les ann\u00e9es 1970, Jean-Marie Le Pen d\u00e9clara qu'il n'y avait jou\u00e9 aucun r\u00f4le notable, le qualifiant d'\u00ab employ\u00e9 de banque incolore et sans saveur \u00bb.\nTraduit en justice par cinq associations en raison du contenu de Notre Europe, organe de la FANE, Mark Fredriksen est condamn\u00e9 le 17 octobre 1980 par la 17e chambre correctionnelle du Tribunal de grande instance de Paris \u00e0 18 mois de prison dont 12 avec sursis et \u00e0 3 000 francs d'amende ainsi qu'\u00e0 verser, \u00e0 titre de dommages et int\u00e9r\u00eats, 6 000 francs \u00e0 chacune des cinq parties civiles. Apr\u00e8s l'appel de la d\u00e9cision par Mark Fredriksen, la Cour d'appel de Paris confirme la condamnation pour apologie de crimes de meurtres, de crimes de guerre, de d\u00e9lits de collaboration, et de provocation \u00e0 la haine ou la discrimination raciales, mais r\u00e9duit la peine \u00e0 13 mois de prison avec sursis.\nFredriksen cr\u00e9e les Faisceaux nationalistes europ\u00e9ens (FNE) le 11 juillet 1980, peu de temps avant la dissolution de la FANE par d\u00e9cret du Conseil des ministres du 3 septembre 1980. \n\u00c0 la suite de cette dissolution et de la campagne m\u00e9diatique l'ayant accompagn\u00e9e, Fredriksen est licenci\u00e9 de son travail d'employ\u00e9 de banque. Il est par la suite marginalis\u00e9 au sein m\u00eame de l'extr\u00eame droite.\n\u00c0 la suite de l'attentat de la rue Copernic, commis le 3 octobre 1980, la FANE est d\u00e9sign\u00e9e comme coupable par la presse. L'enqu\u00eate \u00e9tablira plus tard que les coupables sont venus du Moyen-Orient. Mais, sans attendre l'enqu\u00eate, des groupes de militants sionistes d\u00e9cident de passer \u00e0 l'action directe. Mark Fredriksen et un autre membre de son association dissoute, Fr\u00e9d\u00e9ric Vicher, 24 ans, sont pass\u00e9s \u00e0 tabac \u00e0 Rambouillet o\u00f9 ils devaient faire une sortie en for\u00eat et s'en sortent avec un traumatisme cr\u00e2nien et les poignets fractur\u00e9s.\nIl est d\u00e9fendu en justice par Daniel Burdeyron, un ancien militant n\u00e9onazi pass\u00e9 au FN.\nEn 1987, les FNE fusionnent avec le Mouvement national et social ethniste, un groupuscule raciste, puis en 1994 avec le Parti nationaliste fran\u00e7ais et europ\u00e9en, autre groupe n\u00e9onazi.\nMark Fredriksen meurt d'un cancer du poumon le 25 ao\u00fbt 2011 \u00e0 Montfermeil, \u00e0 l'\u00e2ge de 74 ans.",
+    "affaires": [
+        {
+            "date_condamnation": "1980-10-17",
+            "infraction": "Apologie de crimes de meurtre, de crimes de guerre, de d\u00e9lits de collaboration, et de provocation \u00e0 la haine ou la discrimination raciales",
+            "titre": "Affaire Notre Europe / FANE",
+            "description": "Condamnation pour le contenu de la publication 'Notre Europe' de la FANE, jug\u00e9e apologie de crimes de guerre et provocation raciale.",
+            "prison_total_months": 13,
+            "prison_sursis_months": 13,
+            "amende_total": 3000,
+            "amende_sursis": 0,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Dommages et int\u00e9r\u00eats de 6 000 francs \u00e0 chacune des cinq parties civiles",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Provocation \u00e0 la haine raciale",
+                "Discrimination",
+                "Meurtre"
+            ],
+            "score": 9.75
+        }
+    ],
+    "position": 0.9166666666666667
+}

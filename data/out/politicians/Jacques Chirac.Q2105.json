@@ -49,10 +49,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "D\u00e9tournement de fonds publics",
+                "Emploi fictif",
                 "Prise ill\u00e9gale d'int\u00e9ret",
-                "Emploi fictif"
+                "D\u00e9tournement de fonds publics",
+                "Abus de confiance"
             ],
             "score": 18.0
         }

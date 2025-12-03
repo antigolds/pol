@@ -1,0 +1,44 @@
+{
+    "id": "Q2965505",
+    "name": "Christian Nucci",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Christian_Nucci_en_2014.jpg/500px-Christian_Nucci_en_2014.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Christian_Nucci",
+    "description": "Christian Nucci, n\u00e9 le 31 octobre 1939 \u00e0 Turenne (Alg\u00e9rie), est un homme politique fran\u00e7ais socialiste, qui a \u00e9t\u00e9 ministre d\u00e9l\u00e9gu\u00e9 charg\u00e9 de la Coop\u00e9ration.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "1969-05-04",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Biographie\n\nApr\u00e8s avoir \u00e9t\u00e9 instituteur au Maroc, ce pied-noir est nomm\u00e9 professeur d'histoire-g\u00e9ographie sur promotion, en tant que coop\u00e9rant, au coll\u00e8ge de Beaurepaire en Is\u00e8re. Il adh\u00e8re au PS en 1973 et est rep\u00e9r\u00e9 par Louis Mermaz qui croit en son ascension : Christian Nucci devient conseiller g\u00e9n\u00e9ral PS du canton de Beaurepaire en 1976, maire de la ville en 1977 puis d\u00e9put\u00e9 dans la 6e circonscription de l'Is\u00e8re lors des \u00e9lections l\u00e9gislatives de 1978. Du 19 d\u00e9cembre 1981 au 22 octobre 1982, il est haut-commissaire de la R\u00e9publique en Nouvelle-Cal\u00e9donie.\nEn 1982, \u00e0 la suite du prolongement de sa mission en Nouvelle-Cal\u00e9donie, il est remplac\u00e9 \u00e0 l'Assembl\u00e9e nationale par son suppl\u00e9ant Ren\u00e9 Bourget.\nLe 8 d\u00e9cembre 1982, Christian Nucci succ\u00e8de \u00e0 Jean-Pierre Cot comme ministre d\u00e9l\u00e9gu\u00e9 aupr\u00e8s du ministre des Relations ext\u00e9rieures, charg\u00e9 de la Coop\u00e9ration et du D\u00e9veloppement. \u00c0 la suite de la d\u00e9faite des \u00e9lections l\u00e9gislatives de 1986, il laisse la Coop\u00e9ration \u00e0 Michel Aurillac.\nIl est impliqu\u00e9 et condamn\u00e9 avec Yves Chalier dans l'affaire du Carrefour du d\u00e9veloppement. L'affaire porte sur un d\u00e9tournement de 27 millions de francs entre 1984 et 1986. Inculp\u00e9 de d\u00e9tournement de fonds, de faux en \u00e9critures publiques et priv\u00e9es par la commission d'instruction de la Haute Cour de justice, Christian Nucci b\u00e9n\u00e9ficie d'une loi d'amnistie sur les d\u00e9lits de financement ill\u00e9gal de campagnes \u00e9lectorales.\nIl est r\u00e9\u00e9lu aux \u00e9lections cantonales de 2008 d\u00e8s le 1er tour avec 53,38 % des voix et devient le 5e, puis 2e en 2011, vice-pr\u00e9sident du conseil g\u00e9n\u00e9ral, charg\u00e9 de l'agriculture, du d\u00e9veloppement rural et de l'\u00e9quipement des territoires. Il ne se repr\u00e9sente pas aux \u00e9lections d\u00e9partementales de 2015 lors desquelles son canton dispara\u00eet et la droite reconquiert le d\u00e9partement.\nFranc-ma\u00e7on, il est membre du Grand Orient de France.",
+    "affaires": [
+        {
+            "date_condamnation": "1986-01-01",
+            "infraction": "D\u00e9tournement de fonds",
+            "titre": "Affaire du Carrefour du d\u00e9veloppement",
+            "description": "D\u00e9tournement de 27 millions de francs entre 1984 et 1986. Inculp\u00e9 de d\u00e9tournement de fonds, de faux en \u00e9critures publiques et priv\u00e9es.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "B\u00e9n\u00e9ficie d'une loi d'amnistie sur les d\u00e9lits de financement ill\u00e9gal de campagnes \u00e9lectorales",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": -0.4125
+}

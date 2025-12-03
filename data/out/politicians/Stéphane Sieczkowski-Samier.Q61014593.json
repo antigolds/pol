@@ -75,8 +75,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "Prise ill\u00e9gale d'int\u00e9ret"
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Faux et usage de faux"
             ],
             "score": 40.5
         }

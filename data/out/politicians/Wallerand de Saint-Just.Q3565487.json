@@ -35,8 +35,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de bien sociaux",
-                "Escroquerie"
+                "Escroquerie",
+                "Abus de bien sociaux"
             ],
             "score": 28.5
         },

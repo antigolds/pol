@@ -1,0 +1,10 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+
+SELECT ?person WHERE {
+  VALUES ?person { IDS }  # Remplace par ta liste d'IDs
+  ?person wdt:P106 wd:Q82955;  # Politician
+          wdt:P27 wd:Q142.      # French nationality
+}

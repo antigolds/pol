@@ -35,8 +35,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "Emploi fictif"
+                "Emploi fictif",
+                "Abus de confiance"
             ],
             "score": 114.0
         }

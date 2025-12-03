@@ -1,9 +1,10 @@
 from model import EnrichedAffaire
+from webapp.components.hemicycle import Hemicycle
 from webapp.data import get_data
 from webapp.template import main_template
 from nicegui import ui, app
 
-from webapp.utils import format_affaire, format_parties, link_to_polit
+from webapp.utils import format_affaire, format_parties, link_to_polit, format_party
 
 ITEMS_PER_PAGE = 10
 
@@ -29,10 +30,15 @@ def main_page():
         # Paramètres
         total_pages = (len(affaires) + ITEMS_PER_PAGE - 1) // ITEMS_PER_PAGE  # arrondi vers le haut
 
+
+        Hemicycle(affaires=affaires)
+
         def show_page(page):
             cards_container.clear()
             start = page * ITEMS_PER_PAGE
             end = start + ITEMS_PER_PAGE
+
+
             for affaire in affaires[start:end]:
                 with cards_container:
                     format_item(affaire)
@@ -67,21 +73,22 @@ def format_item(affaire:EnrichedAffaire):
             # ui.link(politician.name, f"/p/{politician.name}")
             # ui.markdown(f"{politician.short_description()}")
 
-            with ui.element('div').classes('realrow affaire-item'):
+            with ui.element('a').props(f"href='{link_to_polit(affaire.author)}'").classes('realrow affaire-item'):
 
                 # Colonne droite : titre + description
                 with ui.element('div').classes('author'):
 
                     # Colonne gauche : photo
                     with ui.column():
-                        with ui.link(target=link_to_polit(affaire.author)):
-                            with ui.element("b"):
-                                ui.link(text=affaire.author.name, target=link_to_polit(affaire.author)).classes("author-name")
 
-                            if affaire.author.image:
-                                ui.image(affaire.author.image).classes("thumb")
+                        if affaire.author.image:
+                            ui.image(affaire.author.image).classes("thumb")
 
-                        format_parties(affaire.author, label=False)
+                        with ui.element("b"):
+                            ui.label(affaire.author.name).classes("author")
+
+                        if affaire.party:
+                            format_party(affaire.party)
 
                 with ui.element('div').classes('content'):
                     format_affaire(affaire)

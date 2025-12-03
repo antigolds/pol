@@ -1,0 +1,46 @@
+{
+    "id": "Q3261028",
+    "name": "Louis Althap\u00e9",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Althap%C3%A9",
+    "description": "Louis Althap\u00e9 est un homme politique fran\u00e7ais, n\u00e9 le 6 novembre 1947.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Condamnation\n\nEn 2005, Louis Althap\u00e9 est condamn\u00e9 \u00e0 24 mois de prison avec sursis et \u00e0 50 000 \u20ac d'amende pour banqueroute, faux et usage de faux, abus de biens sociaux et escroquerie.",
+    "affaires": [
+        {
+            "date_condamnation": "2005-01-01",
+            "infraction": "Banqueroute, Faux et usage de faux, Abus de biens sociaux, Escroquerie",
+            "titre": "Condamnation pour banqueroute et abus de biens sociaux",
+            "description": "Condamnation pour banqueroute, faux et usage de faux, abus de biens sociaux et escroquerie.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 24,
+            "amende_total": 50000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "None",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Escroquerie",
+                "Faux et usage de faux",
+                "Abus de bien sociaux"
+            ],
+            "score": 18.0
+        }
+    ],
+    "position": 0.5625
+}

@@ -1,0 +1,49 @@
+{
+    "id": "Q30525139",
+    "name": "Ludovic Mendes",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Ludovic_Mendes_%C3%A0_l%27Assembl%C3%A9e_nationale.jpg/500px-Ludovic_Mendes_%C3%A0_l%27Assembl%C3%A9e_nationale.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Ludovic_Mendes",
+    "description": "Ludovic Mendes, n\u00e9 le 11 avril 1987 \u00e0 Metz en Lorraine, est un homme politique fran\u00e7ais.\nMembre du Parti socialiste puis de La R\u00e9publique en marche, il est \u00e9lu d\u00e9put\u00e9 dans la deuxi\u00e8me circonscription de la Moselle lors des \u00e9lections l\u00e9gislatives de 2017.",
+    "memberships": [
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "start": "2016-04-06",
+            "end": null
+        },
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "2009-01-01",
+            "end": "2017-12-31"
+        }
+    ],
+    "wiki_sections": "\n### Jeunesse et parcours professionnel\n\nIssu d'une famille d'ouvriers, Ludovic Mendes a grandi \u00e0 Metz dans le quartier de Borny. Il suit ses \u00e9tudes \u00e0 Metz avant d'exercer le m\u00e9tier de responsable commercial \u00e0 Metz, Lille, Lyon et Paris[r\u00e9f. n\u00e9cessaire].\nEn mai 2012, il cr\u00e9e \u00e0 Metz-Borny la soci\u00e9t\u00e9 ENIDD sp\u00e9cialis\u00e9e dans le nettoyage dont il est le g\u00e9rant. Peu apr\u00e8s l'attentat contre Charlie Hebdo, il cr\u00e9e en f\u00e9vrier 2015 une association d\u00e9nomm\u00e9e Avenir ensemble.\n\u00c0 quelques jours du premier tour des \u00e9lections l\u00e9gislatives de 2017, la presse r\u00e9v\u00e8le que Ludovic Mendes aurait \u00ab fait preuve de n\u00e9gligence dans la gestion de ses affaires \u00bb en c\u00e9dant le fonds de commerce de sa soci\u00e9t\u00e9 en mars 2015, alors que celle-ci avait un passif social et fiscal de 168 000 euros. La liquidation judiciaire a \u00e9t\u00e9 prononc\u00e9e \u00e0 l'encontre de la soci\u00e9t\u00e9 ENIDD le 7 d\u00e9cembre 2016 \u00e0 la demande de l'URSSAF. Le candidat se d\u00e9fend en indiquant que \u00ab le chiffre de 168 000 euros de passif avanc\u00e9 dans le jugement est une taxation d'office qui ne correspond en aucun cas aux sommes dont la soci\u00e9t\u00e9 est redevable \u00bb. Le 12 f\u00e9vrier 2019, le tribunal de grande instance de Metz prononce \u00ab une interdiction d\u2019administrer, de g\u00e9rer ou de contr\u00f4ler une entreprise ou une soci\u00e9t\u00e9. Mesure de faillite personnelle de deux ans. \u00bb. Ludovic Mendes fait appel de cette d\u00e9cision. Le 15 octobre 2020, la cour d'appel confirme la condamnation \u00e0 2 ans d\u2019interdiction de g\u00e9rer une entreprise. Ludovic  Mendes annonce se pourvoir en cassation.\nLa Cour de cassation a rejet\u00e9 le 27 mars 2024 un pourvoi du d\u00e9put\u00e9 Ludovic Mendes (LREM) qui contestait sa condamnation \u00e0 la suite de la faillite de son entreprise de nettoyage industriel, la SARL Ennid.",
+    "affaires": [
+        {
+            "date_condamnation": "2020-10-15",
+            "infraction": "Faillite personnelle",
+            "titre": "Affaire ENIDD",
+            "description": "Condamnation pour faillite personnelle li\u00e9e \u00e0 la liquidation judiciaire de la soci\u00e9t\u00e9 ENIDD, cr\u00e9\u00e9e par Ludovic Mendes, avec un passif social et fiscal important.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Interdiction d\u2019administrer, de g\u00e9rer ou de contr\u00f4ler une entreprise ou une soci\u00e9t\u00e9 pendant 2 ans",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 0.0
+        }
+    ],
+    "position": -0.20625
+}

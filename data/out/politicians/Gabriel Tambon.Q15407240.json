@@ -1,0 +1,68 @@
+{
+    "id": "Q15407240",
+    "name": "Gabriel Tambon",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Gabriel_TAMBON.jpg/500px-Gabriel_TAMBON.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Gabriel_Tambon",
+    "description": "Gabriel Tambon, n\u00e9 le 23 mars 1930 \u00e0 Toulon et mort le 27 d\u00e9cembre 2015 \u00e0 Toulon, est un homme politique fran\u00e7ais, membre de l\u2019UMP, connu pour \u00eatre \u00e0 la fin de sa vie le plus ancien maire de France en activit\u00e9 pour une commune de plus de 3 500 habitants.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Proc\u00e9dures judiciaires et condamnation\n\nEn 1994, Gabriel Tambon est mis en examen pour \u00ab corruption passive, usage de faux et escroquerie et d\u00e9lit dans l'acc\u00e8s des candidats aux march\u00e9s publics \u00bb. Apr\u00e8s avoir vers\u00e9 une caution de 1 500 000 francs, il est finalement condamn\u00e9 pour escroquerie et d\u00e9lit sur l\u2019\u00e9galit\u00e9 d'acc\u00e8s des candidats aux march\u00e9s publics en 1997, \u00e0 trois ans de prison avec sursis et 800 000 francs d'amende.\nPar ailleurs, deux plaintes au p\u00e9nal pour harc\u00e8lement moral sont d\u00e9pos\u00e9es en 2011 par deux employ\u00e9s municipaux (l'ancien directeur des services techniques ainsi que l'ancienne responsable de l\u2019office de tourisme). Le conseil municipal du Castellet vote la protection juridique pour le maire. En mai 2015 il est reconnu coupable par le tribunal correctionnel de Toulon et condamn\u00e9 \u00e0 15 000 euros et \u00e0 l'interdiction d\u00e9finitive de toute fonction publique \u00e0 titre ex\u00e9cutoire.",
+    "affaires": [
+        {
+            "date_condamnation": "1997-01-01",
+            "infraction": "Escroquerie et d\u00e9lit sur l\u2019\u00e9galit\u00e9 d'acc\u00e8s des candidats aux march\u00e9s publics",
+            "titre": "Affaire des march\u00e9s publics",
+            "description": "Condamn\u00e9 pour escroquerie et d\u00e9lit sur l\u2019\u00e9galit\u00e9 d'acc\u00e8s des candidats aux march\u00e9s publics.",
+            "prison_total_months": 36,
+            "prison_sursis_months": 36,
+            "amende_total": 800000,
+            "amende_sursis": 0,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Caution de 1 500 000 francs",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Escroquerie"
+            ],
+            "score": 27.0
+        },
+        {
+            "date_condamnation": "2015-05-01",
+            "infraction": "Harc\u00e8lement moral",
+            "titre": "Affaire de harc\u00e8lement moral",
+            "description": "Reconnu coupable de harc\u00e8lement moral par deux employ\u00e9s municipaux.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 15000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Interdiction d\u00e9finitive de toute fonction publique",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Harc\u00e9lement"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": 0.5625
+}

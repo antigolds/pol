@@ -1,0 +1,63 @@
+{
+    "id": "Q30380252",
+    "name": "Claire O'Petit",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Claire_O%27Petit.jpg/500px-Claire_O%27Petit.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Claire_O%27Petit",
+    "description": "Claire O'Petit, n\u00e9e le 15 octobre 1949 \u00e0 \u00c9pinay-sur-Seine, est une femme politique fran\u00e7aise.\nAncienne commer\u00e7ante et chroniqueuse r\u00e9guli\u00e8re \u00e0 l'\u00e9mission Les Grandes Gueules sur RMC, elle rejoint La R\u00e9publique en marche puis est \u00e9lue d\u00e9put\u00e9e dans la 5e circonscription de l'Eure lors des \u00e9lections l\u00e9gislatives fran\u00e7aises de 2017.",
+    "memberships": [
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "start": "2016-04-06",
+            "end": null
+        },
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "2000-01-01",
+            "end": "2001-12-31"
+        },
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
+            "start": "1978-01-01",
+            "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q587370",
+            "party_label": "Mouvement d\u00e9mocrate",
+            "party": null,
+            "start": "2007-01-01",
+            "end": "2015-12-31"
+        }
+    ],
+    "wiki_sections": "\n### M\u00e9dias\n\nDe 2005 \u00e0 2017, Claire O'Petit participe r\u00e9guli\u00e8rement \u00e0 l'\u00e9mission Les Grandes Gueules sur RMC. Elle se fait remarquer par les animateurs en appelant r\u00e9guli\u00e8rement les Grandes Gueules pour fustiger les taxes lorsqu'elle \u00e9tait \u00e0 la t\u00eate du collectif de commer\u00e7ants. Elle intervient une ou deux fois par semaine et se fait aussi remarquer pour ses propos sur divers corps sociaux ou minorit\u00e9s. Apr\u00e8s son \u00e9lection \u00e0 la d\u00e9putation, elle n'intervient plus que deux fois par mois en tant que chroniqueuse. Depuis juillet 2022, elle reint\u00e9gre Les Grande Gueules\n### Entrepreneuriat et probl\u00e8mes judiciaires\n\nLe 2 novembre 2016, elle est condamn\u00e9e par le tribunal de commerce de Bobigny \u00e0 \u00ab une interdiction de diriger, g\u00e9rer, administrer ou contr\u00f4ler directement ou indirectement toute entreprise commerciale ou artisanale [\u2026] pour une dur\u00e9e de cinq ans \u00bb, le tribunal la jugeant coupable de fautes de gestion ayant contribu\u00e9 \u00e0 l'insuffisance d'actifs et \u00e0 la liquidation de la SARL ADCP, cr\u00e9\u00e9e dans le cadre d'une action de commer\u00e7ants contre le projet de construction d'un centre commercial. Elle fait appel de ce jugement.\nLe 19 octobre 2017, la cour d'appel de Paris confirme, en partie, le jugement de premi\u00e8re instance puisque la condamnation au remboursement des sommes litigieuses est infirm\u00e9e[pas clair].",
+    "affaires": [
+        {
+            "date_condamnation": "2016-11-02",
+            "infraction": "Fautes de gestion ayant contribu\u00e9 \u00e0 l'insuffisance d'actifs et \u00e0 la liquidation d'une entreprise",
+            "titre": "Affaire SARL ADCP",
+            "description": "Condamn\u00e9e pour fautes de gestion ayant entra\u00een\u00e9 la liquidation de la SARL ADCP, cr\u00e9\u00e9e dans le cadre d'une action de commer\u00e7ants contre un projet de centre commercial.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Interdiction de diriger, g\u00e9rer, administrer ou contr\u00f4ler toute entreprise commerciale ou artisanale",
+            "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 60.0
+        }
+    ],
+    "position": -0.04687499999999999
+}

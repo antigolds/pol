@@ -1,0 +1,56 @@
+{
+    "id": "Q30349549",
+    "name": "St\u00e9phanie Kerbarh",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/SKerbarh2021_cropped.jpg/400px-SKerbarh2021_cropped.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/St%C3%A9phanie_Kerbarh",
+    "description": "St\u00e9phanie Kerbarh, n\u00e9e le 31 juillet 1975 \u00e0 Orl\u00e9ans (France), est une femme politique fran\u00e7aise.\nMembre du Parti radical de gauche puis de La R\u00e9publique en marche (LREM), elle est \u00e9lue d\u00e9put\u00e9e dans la 9e circonscription de la Seine-Maritime lors des \u00e9lections l\u00e9gislatives fran\u00e7aises de 2017.\nApr\u00e8s avoir lanc\u00e9 une liste dissidente pour les \u00e9lections r\u00e9gionales de 2021 en Normandie, elle est exclue de LREM.",
+    "memberships": [
+        {
+            "party_id": "Q427965",
+            "party_label": "Parti radical de gauche",
+            "party": null,
+            "start": "1972-01-01",
+            "end": null
+        },
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "start": "2016-01-01",
+            "end": "2021-12-31"
+        },
+        {
+            "party_id": "Q762083",
+            "party_label": "Alliance centriste",
+            "party": null,
+            "start": "2022-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n#### D\u00e9put\u00e9e\n\nElle est investie par LREM pour les \u00e9lections l\u00e9gislatives de 2017 sur la neuvi\u00e8me circonscription de la Seine-Maritime ; elle est \u00e9lue d\u00e9put\u00e9e avec 63 % des suffrages exprim\u00e9s face \u00e0 une candidate du Front national.\nEn d\u00e9cembre 2019, elle est condamn\u00e9e par le conseil des prud'hommes du Havre pour licenciement sans cause r\u00e9elle et s\u00e9rieuse d'un de ses collaborateurs.\nAux \u00e9lections r\u00e9gionales de 2021 en Normandie, elle d\u00e9cide de lancer une liste concurrente \u00e0 celle de Laurent Bonnaterre, qui a re\u00e7u l\u2019investiture de LREM. Stanislas Guerini, d\u00e9l\u00e9gu\u00e9 g\u00e9n\u00e9ral de LREM, annonce alors son exclusion du parti en affirmant qu'\u00ab elle \u00e9tait d\u00e9\u00e7ue de pas \u00eatre sur la liste \u00bb de Laurent Bonnaterre. Elle demeure n\u00e9anmoins membre du groupe La R\u00e9publique en marche \u00e0 l'Assembl\u00e9e nationale jusqu'au 21 octobre 2021, o\u00f9 elle annonce rejoindre le groupe Libert\u00e9s et territoires.\nElle est candidate \u00e0 sa r\u00e9\u00e9lection, cette fois sous l'\u00e9tiquette Alliance centriste, aux \u00e9lections l\u00e9gislatives de 2022. Elle est \u00e9limin\u00e9e au premier tour en obtenant 3,35 % des voix.",
+    "affaires": [
+        {
+            "date_condamnation": "2019-12-01",
+            "infraction": "Licenciement sans cause r\u00e9elle et s\u00e9rieuse",
+            "titre": "Affaire de licenciement d'un collaborateur",
+            "description": "Condamnation pour licenciement sans cause r\u00e9elle et s\u00e9rieuse d'un collaborateur au conseil des prud'hommes du Havre.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Indemnit\u00e9 de licenciement et r\u00e9int\u00e9gration ou indemnit\u00e9 de remplacement",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": 0.0
+        }
+    ],
+    "position": -0.09999999999999999
+}

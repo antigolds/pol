@@ -1,0 +1,42 @@
+{
+    "id": "Q2070367",
+    "name": "Paul Marion",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Paul_Marion_%281942%29.jpg/400px-Paul_Marion_%281942%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Marion",
+    "description": "Paul Marion, n\u00e9 le 27 juin 1899 \u00e0 Asni\u00e8res et mort le 2 mars 1954 \u00e0 Paris, est un journaliste et homme politique fran\u00e7ais. \nMembre du comit\u00e9 central du Parti communiste fran\u00e7ais (PCF) et secr\u00e9taire de la propagande du parti jusqu'\u00e0 son exclusion en 1929, il rejoint par la suite bri\u00e8vement les n\u00e9o-socialistes, puis participe en 1936 \u00e0 la fondation du Parti populaire fran\u00e7ais (PPF), parti de droite, avec Jacques Doriot. Sous la Collaboration, il entre au gouvernement de Vichy comme secr\u00e9taire g\u00e9n\u00e9ral \u00e0 l\u2019Information et \u00e0 la Propagande.",
+    "memberships": [
+        {
+            "party_id": "Q111606973",
+            "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+            "party": null,
+            "start": "2003-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n### Le militant communiste\n\nMembre du Parti communiste fran\u00e7ais en 1922, il fait partie du comit\u00e9 central du PCF en 1926 et devient secr\u00e9taire de la section Agit-prop. De 1927 \u00e0 1929, il appartient au bureau de propagande du Komintern \u00e0 Moscou. En 1929, il rompt avec le PC, exprimant ses critiques envers les orientations du parti \u00e0 la suite de son VIe congr\u00e8s et surtout sa d\u00e9sillusion sur le r\u00e9gime stalinien. Il r\u00e9affirme n\u00e9anmoins, dans sa lettre adress\u00e9e \u00e0 l'Humanit\u00e9, son attachement \u00e0 l\u2019id\u00e9e de lutte pour l\u2019\u00e9mancipation des travailleurs et appelle \u00e0 s'inspirer du Parti travailliste britannique. Il rejoint ensuite les n\u00e9o-socialistes, puis l\u2019Union socialiste r\u00e9publicaine (USR) ; il compte alors parmi les pacifistes de la gauche n\u00e9o-socialiste (Notre Temps).\n### Apr\u00e8s la guerre\n\nArr\u00eat\u00e9 en Autriche en juillet 1945, ramen\u00e9 en France, il est condamn\u00e9 \u00e0 dix ans de prison et \u00e0 la d\u00e9gradation nationale \u00e0 vie le 14 d\u00e9cembre 1948. En d\u00e9pit de son engagement total dans la collaboration, le tribunal lui reconnait des circonstances att\u00e9nuantes ; il ne semble pas s\u2019\u00eatre livr\u00e9 \u00e0 des d\u00e9nonciations et serait intervenu pour tenter de sauver de l'ex\u00e9cution ou de la d\u00e9portation des d\u00e9tenus gaullistes, communistes ou juifs.\nGraci\u00e9 en 1953 pour des raisons m\u00e9dicales, il meurt de maladie en 1954.\nIl repose au cimeti\u00e8re de Charonne.",
+    "affaires": [
+        {
+            "date_condamnation": "1948-12-14",
+            "infraction": "Collaboration avec l'ennemi",
+            "titre": "Affaire de collaboration pendant la Seconde Guerre mondiale",
+            "description": "Condamn\u00e9 pour son engagement total dans la collaboration avec le r\u00e9gime de Vichy et l'Allemagne nazie, bien que des circonstances att\u00e9nuantes aient \u00e9t\u00e9 reconnues (absence de d\u00e9nonciations, tentatives de sauvetage de d\u00e9tenus).",
+            "prison_total_months": 120,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "D\u00e9gradation nationale \u00e0 vie",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q111606973",
+            "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 360.0
+        }
+    ],
+    "position": -1.0
+}

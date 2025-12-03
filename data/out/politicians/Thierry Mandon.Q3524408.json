@@ -36,9 +36,9 @@
             "party_sure": true,
             "norm_infractions": [
                 "Faux et usage de faux",
-                "Abus de bien sociaux",
+                "Escroquerie",
                 "D\u00e9tournement de fonds publics",
-                "Escroquerie"
+                "Abus de bien sociaux"
             ],
             "score": 69.0
         }

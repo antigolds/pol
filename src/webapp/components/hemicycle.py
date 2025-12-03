@@ -15,16 +15,20 @@ from webapp.template import main_template
 
 class Hemicycle(Element, component='hemicycle.vue'):
 
-    def __init__(self, affaires:list[EnrichedAffaire], from_quantile=0.95, max_score=0.0, scale_to=[4, 50], score_mapping=dict(prison_ferme=1.0)) -> None:
+    def __init__(
+            self,
+            affaires:list[EnrichedAffaire],
+            from_quantile=0.95,
+            max_score=10.0,
+            scale_to=[5, 35],
+            score_mapping=dict(
+                prison_ferme=1.0,
+                prison_sursis=0.2)) -> None:
         super().__init__()
 
         data = []
 
         for affaire in affaires:
-
-            # Skip affaires without party
-            if affaire.party is None:
-                continue
 
             # Compute score for this affaire
             scores = np.array([getattr(affaire, key) * val for key, val in score_mapping.items()])

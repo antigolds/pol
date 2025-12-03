@@ -35,9 +35,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Fraude fiscale",
                 "Escroquerie",
-                "Abus de confiance"
+                "Abus de confiance",
+                "Fraude fiscale"
             ],
             "score": 28.5
         }

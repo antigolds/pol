@@ -9,7 +9,7 @@ load_dotenv()
 NAN = float('nan')
 
 WIKI_AGENT = "Crapulopedia (raph@rjo.name)"
-ROOT_CAT = "Catégorie:Personnalité_politique_condamnée_à_une_peine_d'inéligibilité_en_France"
+ROOT_CAT = "Catégorie:Personnalité_politique_condamnée"
 CONDEMN_WORDS = ['condamn', 'appel', 'cassation', 'relax', 'ligibilit', 'prison', 'sanction']
 
 AI_ENDPOINT = os.environ.get("AI_ENDPOINT")
@@ -71,14 +71,14 @@ POSITIONS = {
 
 PARTY_COLOR = {
     "Q205150" : "#663300", # RN
-    "Q109932430" : "black", # R!
+    "Q109932430" : "#000", # R!
     "Q20012759" : "#000099", # LR
     "Q170972" : "#ff6699", # PS
     "Q27978402" :"#9933ff", # LFI
     "Q613786" : "#339933", # EELV
     "Q587370" : "#ff6600", # MODEM
     "Q23731823" : "#99ccff", # LREM
-    "Q111606973": "red", # PC
+    "Q111606973": "#ee0000", # PC
     "Q827415" : "#ff6600", # UDF
 }
 OTHER_COLOR = "#ffffcc"

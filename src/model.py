@@ -313,6 +313,10 @@ def load_politician(filename, min_year=None) :
         # Remove affaires without sanctions
         affaires = list(affaire for affaire in res.affaires if has_sanction(affaire))
 
+        # Remove affaires without party
+        # Skip affaires without party
+        affaires = list(affaire for affaire in affaires if affaire.party_id is not None)
+
         # Sort by date
         res.affaires = sorted(affaires, key=lambda affaire: affaire.date_condamnation, reverse=True)
 

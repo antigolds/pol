@@ -1,0 +1,51 @@
+{
+    "id": "Q938263",
+    "name": "Axel Poniatowski",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/UMP_rally_Paris_regional_elections_2010-03-17_n01.jpg/500px-UMP_rally_Paris_regional_elections_2010-03-17_n01.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Axel_Poniatowski",
+    "description": "Axel Poniatowski, n\u00e9 le 3 ao\u00fbt 1951 \u00e0 Rabat (Maroc), est un homme politique fran\u00e7ais.\nSecr\u00e9taire g\u00e9n\u00e9ral adjoint de l'Union pour un mouvement populaire (UMP), il est maire de L'Isle-Adam jusqu'en 2017.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q686372",
+            "party_label": "D\u00e9mocratie lib\u00e9rale",
+            "party": null,
+            "start": "1997-06-24",
+            "end": "2002-11-17"
+        }
+    ],
+    "wiki_sections": "\n## Biographie\n\nIssu d'une famille princi\u00e8re polonaise, Axel-Michel-Casimir-Jean-Jacques-Ciolek Poniatowski est le fils de l'ancien ministre et d\u00e9put\u00e9 Michel Poniatowski et le fr\u00e8re de Ladislas Poniatowski, s\u00e9nateur de l'Eure. Parent du dernier roi de Pologne et du prince Joseph Poniatowski, mar\u00e9chal de Napol\u00e9on Ier, Axel Poniatowski est le petit-fils de Charles Casimir Poniatowski et d'Anne de Caraman-Chimay.\nApr\u00e8s une enfance pass\u00e9e au Maroc et aux \u00c9tats-Unis o\u00f9 son p\u00e8re est diplomate, il int\u00e8gre l'Institut sup\u00e9rieur de gestion \u00e0 Paris. Il commence sa carri\u00e8re comme cadre dirigeant pour le groupe Thomson, soci\u00e9t\u00e9 d'\u00e9lectronique sp\u00e9cialis\u00e9e dans l'a\u00e9rospatiale, la d\u00e9fense et les technologies de l'information, qu'il repr\u00e9sente notamment pendant trois ans en Arabie saoudite.\nIl est directeur de l'unit\u00e9 ELIS (prestation de service de location de linge) de Saint-Ouen-l'Aum\u00f4ne.\nIl entame une carri\u00e8re politique en 1995 comme conseiller municipal de L'Isle-Adam dans le Val-d'Oise, ville dont son p\u00e8re est le maire. Il devient premier adjoint.\nEn 1999, Michel Poniatowski d\u00e9missionne en cours de mandat et son fils lui succ\u00e8de comme maire de cette ville.\nAxel Poniatowski est \u00e9lu d\u00e9put\u00e9 pour la premi\u00e8re fois en 2002, pour la XIIe l\u00e9gislature (2002-2007), dans la deuxi\u00e8me circonscription du Val-d'Oise, plus importante circonscription de France (188 134 habitants en 1999). Il est alors l'un des 62 d\u00e9put\u00e9s issus de D\u00e9mocratie lib\u00e9rale \u00e0 rejoindre la nouvelle UMP.\nCandidat \u00e0 sa r\u00e9\u00e9lection lors des \u00e9lections l\u00e9gislatives du 10 et 17 juin 2007, il obtient lors du premier tour 45,42 % des voix face au candidat socialiste Dominique Lefebvre (28,04 % des suffrages) et est r\u00e9\u00e9lu au second tour avec 53,08 % de voix\nPr\u00e9sident de la commission des Affaires \u00e9trang\u00e8res de l'Assembl\u00e9e nationale \u00e0 partir du 28 juin 2007, il est rapporteur de la commission d'enqu\u00eate sur les conditions de lib\u00e9ration des infirmi\u00e8res et du m\u00e9decin bulgares. En 2008, il prend position pour un Tibet autonome : \u00ab Les Tib\u00e9tains ont droit \u00e0 une v\u00e9ritable autonomie culturelle, morale et politique ; elle devrait s'exercer dans le cadre d'institutions r\u00e9gionales dot\u00e9es de r\u00e9els pouvoirs et dans l'esprit de l'Appel de Strasbourg, plan de paix propos\u00e9 par le dala\u00ef-lama en juin 1988 devant le Parlement europ\u00e9en et alors rejet\u00e9 par la Chine \u00bb.\nLors de la campagne pour les \u00e9lections r\u00e9gionales de 2010 en \u00cele-de-France, t\u00eate de liste UMP dans le Val-d'Oise, il soutient S\u00e9bastien Meurant, maire UMP de Saint-Leu-la-For\u00eat, et Francis Delattre d\u00e9put\u00e9, maire de Franconville.\nEn mars 2010, il est condamn\u00e9 par le tribunal de Cr\u00e9teil pour diffamation \u00e0 l'encontre de la candidate du Parti socialiste Mich\u00e8le Sabban.\nIl soutient Alain Jupp\u00e9 pour la primaire pr\u00e9sidentielle des R\u00e9publicains de 2016.\nEn 2017, il d\u00e9missionne du poste de maire de L'Isle-Adam, repris par son fils, S\u00e9bastien.",
+    "affaires": [
+        {
+            "date_condamnation": "2010-03-01",
+            "infraction": "Diffamation",
+            "titre": "Affaire de diffamation contre Mich\u00e8le Sabban",
+            "description": "Condamn\u00e9 pour diffamation \u00e0 l'encontre de la candidate du Parti socialiste Mich\u00e8le Sabban lors de la campagne des \u00e9lections r\u00e9gionales de 2010 en \u00cele-de-France.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Condamation p\u00e9cuniaire (non sp\u00e9cifi\u00e9e)",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Diffamation"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": 0.43125
+}

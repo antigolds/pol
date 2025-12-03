@@ -1,0 +1,76 @@
+{
+    "id": "Q3430626",
+    "name": "Richard Cazenave",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Richard_Cazenave.jpg/500px-Richard_Cazenave.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Richard_Cazenave",
+    "description": "Richard Cazenave, n\u00e9 le 17 mars 1948 \u00e0 Paris (Seine), est un homme politique fran\u00e7ais, d\u00e9put\u00e9 de l'Is\u00e8re de 1988 \u00e0 2007.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-01-01",
+            "end": null
+        },
+        {
+            "party_id": "Q1904825",
+            "party_label": "Union des d\u00e9mocrates pour la R\u00e9publique",
+            "party": null,
+            "start": "1967-01-01",
+            "end": "1976-12-31"
+        }
+    ],
+    "wiki_sections": "\n## Affaires et condamnations\n\nEn 1999, Richard Cazenave a \u00e9t\u00e9 condamn\u00e9 \u00e0 vingt mois de prison avec sursis et 300 000 F d'amende, pour abus de biens sociaux. \u00ab L'\u00e9lu a fait r\u00e9mun\u00e9rer de 1990 \u00e0 1994 sa femme de m\u00e9nage par des soci\u00e9t\u00e9s parapubliques et priv\u00e9es qu'il dirigeait, et profit\u00e9 de d\u00e9placements personnels en avion, r\u00e9gl\u00e9s par ces firmes \u00bb, \u00e9crit Lib\u00e9ration.\nEn 2004, il a de nouveau \u00e9t\u00e9 condamn\u00e9 \u00e0 Lyon \u00e0 deux ans de prison dont un  ferme et \u00e0 30 000 euros d'amende pour recel et complicit\u00e9 d'abus de biens sociaux. Il avait notamment reconnu avoir re\u00e7u 800 000 francs de Jean-Claude Joud, PDG du cabinet d'\u00e9tudes SA Martin, condamn\u00e9 pour avoir d\u00e9tourn\u00e9 plus de 10 millions de francs de sa soci\u00e9t\u00e9 au profit notamment de M. Cazenave et du RPR de l'Is\u00e8re. La peine, dont M. Cazenave a fait appel, a \u00e9t\u00e9 assortie d'une privation des droits civiques pendant deux ans. L'ann\u00e9e suivante, la cour d'appel de Lyon confirme la condamnation mais ram\u00e8ne la peine \u00e0 deux ans de prison avec sursis et 30 000 \u20ac d'amende, sans in\u00e9ligibilit\u00e9.",
+    "affaires": [
+        {
+            "date_condamnation": "1999-01-01",
+            "infraction": "Abus de biens sociaux",
+            "titre": "Affaire des r\u00e9mun\u00e9rations de la femme de m\u00e9nage et d\u00e9placements personnels",
+            "description": "Richard Cazenave a fait r\u00e9mun\u00e9rer sa femme de m\u00e9nage par des soci\u00e9t\u00e9s parapubliques et priv\u00e9es qu'il dirigeait, et a profit\u00e9 de d\u00e9placements personnels en avion r\u00e9gl\u00e9s par ces firmes.",
+            "prison_total_months": 20,
+            "prison_sursis_months": 20,
+            "amende_total": 300000,
+            "amende_sursis": 300000,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "aucune mention",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Abus de bien sociaux"
+            ],
+            "score": 15.0
+        },
+        {
+            "date_condamnation": "2005-01-01",
+            "infraction": "Recel et complicit\u00e9 d'abus de biens sociaux",
+            "titre": "Affaire des d\u00e9tournements de fonds du cabinet SA Martin",
+            "description": "Richard Cazenave a re\u00e7u 800 000 francs de Jean-Claude Joud, PDG du cabinet d'\u00e9tudes SA Martin, condamn\u00e9 pour d\u00e9tournement de plus de 10 millions de francs au profit de Cazenave et du RPR de l'Is\u00e8re.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 24,
+            "amende_total": 30000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "aucune mention",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics",
+                "Abus de bien sociaux"
+            ],
+            "score": 18.0
+        }
+    ],
+    "position": 0.5625
+}

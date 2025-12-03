@@ -1,6 +1,8 @@
+from colour import Color
 from nicegui import ui, app
 
-from model import Affaire, EtatRecours, EnrichedAffaire, Politician
+from config import PARTY_COLOR
+from model import Affaire, EtatRecours, EnrichedAffaire, Politician, Party
 import re
 
 def format_sanctions(affaire):
@@ -64,13 +66,29 @@ def format_infractions(affaire:EnrichedAffaire) :
                 ui.chip(text=infraction, color="#FFCC99")
 
 
+def format_party(party:Party) :
+
+    color_css = ""
+    if party.id in PARTY_COLOR :
+        color = PARTY_COLOR[party.id]
+        color = lighten_color(color, amount=0.4)
+        color_css = f"style='background-color:{color}'"
+    ui.link(text=party.shortname).props(f"title='{party.name}' {color_css}").classes("px-0.5 party")
+
 def format_parties(polit:Politician, label=False):
 
     if polit.memberships:
         if label:
             ui.label("Parti :")
         for member in polit.memberships :
-            ui.link(text=member.party.shortname).props(f"title='{member.party.name}'").classes("px-0.5")
+            format_party(member.party)
 
 def link_to_polit(politician:Politician):
     return f"/p/{politician.name}"
+
+
+def lighten_color(hex_color, amount=0.2):
+    color = Color(hex_color)
+    white = Color("white")
+    new_rgb = tuple((1 - amount) * c + amount * w for c, w in zip(color.rgb, white.rgb))
+    return Color(rgb=new_rgb).hex

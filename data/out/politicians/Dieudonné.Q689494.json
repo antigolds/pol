@@ -27,8 +27,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Injure publique",
-                "Escroquerie"
+                "Escroquerie",
+                "Injure publique"
             ],
             "score": 0.0
         },
@@ -150,9 +150,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Provocation \u00e0 la haine raciale",
                 "Diffamation",
-                "Injure publique",
-                "Provocation \u00e0 la haine raciale"
+                "Injure publique"
             ],
             "score": 0.0
         },
@@ -176,10 +176,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Provocation \u00e0 la haine raciale",
                 "Diffamation",
                 "Contestation de crime contre l'humanit\u00e9",
-                "Injure publique",
-                "Provocation \u00e0 la haine raciale"
+                "Injure publique"
             ],
             "score": 0.0
         },
@@ -385,8 +385,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de bien sociaux",
-                "Fraude fiscale"
+                "Fraude fiscale",
+                "Abus de bien sociaux"
             ],
             "score": 45.0
         },
@@ -456,8 +456,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de bien sociaux",
-                "Fraude fiscale"
+                "Fraude fiscale",
+                "Abus de bien sociaux"
             ],
             "score": 72.0
         },

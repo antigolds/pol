@@ -49,9 +49,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
+                "Abus de confiance",
                 "Escroquerie",
-                "Abus de confiance"
+                "D\u00e9tournement de fonds publics"
             ],
             "score": 63.0
         },

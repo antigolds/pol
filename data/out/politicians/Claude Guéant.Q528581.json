@@ -83,8 +83,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Irr\u00e9gularit\u00e9 compte campagne",
-                "Escroquerie"
+                "Escroquerie",
+                "Irr\u00e9gularit\u00e9 compte campagne"
             ],
             "score": 87.0
         },

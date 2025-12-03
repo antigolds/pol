@@ -1,35 +1,28 @@
+import json
+import re
 from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import date
 from typing import Dict, List
 from urllib.parse import unquote
 
-import dataclasses_json
 from dataclasses_json import dataclass_json
+
+import wikipedia
 from ai import extract_wiki_condamnation
-from base_utils import _parse_id, _parse_date
+from base_utils import _parse_id, _remove_parenthesis, _parse_date
 from cache import cache
+from config import ROOT_CAT, PARTY_REPLACED, ADD_LABELS, PARTY_LINKS, PARTY_SHORTNAMES
 from infraction import classify_infraction
 from log import warning, info, debug
-from model import Party, Politician, Conviction, Position, PartyMemberShip, EnrichedAffaire, Devise
-import json
-import wikipedia
-import re
-
+from model import Politician, PartyMemberShip, EnrichedAffaire, Devise, Party
 from parse_membership import parse_line
-from party import load_parties, Parties
-from positions import compute_politician_position
-from sparql import sparql
-from wiki import get_thumbnail, get_summary, extract_sections, get_url
+from party import Parties, save_parties
+from positions import compute_politician_position, compute_party_position
+from wikidata import fetch_politicians_with_convictions, fetch_positions, fetch_party_memberships_from_wiki, sparql
+from wikidata import filter_french_politician
+from wikipedia import get_thumbnail, get_summary, get_url, extract_sections, get_cat_members, get_wikidata_id
 from wme_utils import get_infobox
-
-wikipedia.set_lang("fr")
-
-GET_CONVICTIONS_QUERY = f"get_convictions.sparql"
-GET_CONVICTED_LIST_QUERY = f"get_convicted_list.sparql"
-
-GET_POSITIONS_QUERY = f"get_positions.sparql"
-GET_PARTY_QUERY = f"get_party.sparql"
 
 JSON_PATH = "data/out/db.json"
 
@@ -77,116 +70,6 @@ def fetch_wikipedia(politicians: Dict[str, Politician]) :
             print(f"Failed to fetch wikipedia for {politician}", e)
 
 
-@cache()
-def get_convicted_list_from_wikidata() :
-    """
-    List french politicians with convictions from wikidata. returns dict WikiID => Page.
-    """
-    res= sparql(GET_CONVICTED_LIST_QUERY)
-
-    def cleanup_wikiurl(uri):
-        id = _parse_id(uri)
-        id = unquote(id)
-        return id.replace("_", " ")
-
-    return {_parse_id(item["person"]) : cleanup_wikiurl(item["wikipedia"]) for item in res}
-
-
-def fetch_politicians_with_convictions():
-
-    with open(GET_CONVICTIONS_QUERY) as f:
-        query = f.read()
-
-    results = cached_sparql(query)
-
-    # Results
-    politicians: Dict[str, Politician] = {}
-    parties: Dict[str, Party] = {}
-
-    print(f"NB RDF : {len(results)}")
-
-    for result in results:
-        person_id = _parse_id(result["person"])
-        person_label = result["personLabel"]
-
-        # Politician
-        if person_id not in politicians:
-            politicians[person_id] = Politician(
-                id=person_id,
-                name=person_label)
-        pol = politicians[person_id]
-
-        # Party
-        if "party" in result and "partyLabel" in result:
-            party_id = _parse_id(result["party"])
-            party_label = result["partyLabel"]
-            if party_id not in parties:
-                parties[party_id] = Party(id=party_id, label=party_label)
-            if party_id not in pol.parties:
-                pol.parties[party_id] = parties[party_id]
-
-        # Wikipedia
-        if "wikipedia" in result :
-            pol.wikipedia = result["wikipedia"]
-
-        # Image
-        if "image" in result:
-            pol.image = result["image"]
-
-        # Condamnation
-        convic_id = _parse_id(result["statement"])
-        if convic_id not in pol.convictions:
-            pol.convictions[convic_id] = Conviction(
-                id=convic_id,
-                label=result.get("offenseLabel", {}),
-                sources=[],
-                date=result.get("date", {})
-            )
-        # Ajouter la source si elle n'est pas déjà présente
-        source_url = result.get("source", {})
-        if source_url and source_url not in pol.convictions[convic_id].sources:
-            pol.convictions[convic_id].sources.append(source_url)
-
-    return politicians
-
-def fetch_positions(politicians: Dict[str, Politician]):
-    if not politicians:
-        return
-
-    with open(GET_POSITIONS_QUERY) as f:
-        sparql_query = f.read()
-
-
-    # Construire la clause VALUES avec tous les IDs
-    values_clause = " ".join(f"wd:{pid}" for pid in politicians.keys())
-
-    sparql_query = sparql_query.replace("<VALUES>", values_clause)
-
-
-    results = cached_sparql(sparql_query)
-
-    print(f"Nb position results {len(results)}")
-
-    for result in results:
-        person_id = _parse_id(result["person"])
-        if person_id not in politicians:
-            print(f"Not found !", person_id)
-            continue  # sécurité, devrait toujours être présent
-
-        pol = politicians[person_id]
-
-        pos_id = _parse_id(result["position"])
-        pos_label = result.get("positionLabel", {}).get("value", "")
-        start_date = result.get("start", {}).get("value")
-        end_date = result.get("end", {}).get("value")
-
-        position_obj = Position(
-            id=pos_id,
-            label=pos_label,
-            start=start_date,
-            end=end_date,)
-        pol.positions.append(position_obj)
-
 def to_json(politicians) :
     with open(JSON_PATH, "w") as f:
         dicts = {key: person.to_dict() for key, person in politicians.items()}
@@ -204,35 +87,6 @@ def print_results(politicians:Dict[str, Politician]) :
 
     print(f"Nb convictions: {n_convic}, Nb sources: {n_source}")
 
-if __name__ == '__main__':
-    main()
-
-@cache()
-def fetch_party_memberships_from_wiki(parties:Parties, person_id:str) -> list[PartyMemberShip]:
-
-    results = sparql(GET_PARTY_QUERY, PERSON_ID=person_id)
-
-    memberships = []
-    for res in results:
-
-        party_uri = res["party"]
-        party_id = _parse_id(party_uri)
-
-        if not party_id in parties.party_by_id:
-            warning(f"Party {party_id} not found in list of parties")
-            continue
-
-
-        party = parties.party_by_id[party_id]
-
-        memberships.append(
-            PartyMemberShip(
-                start=_parse_date(res.get("start", None)),
-                end= _parse_date(res.get("end", None)),
-                party_id=party.id,
-                party_label=party.name))
-
-    return memberships
 
 
 def _max_date(date1, date2) :
@@ -552,5 +406,133 @@ def fetch_memberships_from_infoboxes(all_parties: Parties, name) :
     return res
 
 
+def get_convicted_list_from_wikipedia():
+    """
+    List pages from Wikipedia of the category ROOT_CAT.
+    Fetch their wikidata id and returns dict() if wikiid => wikipage
+    """
+    pages = get_cat_members(ROOT_CAT)
+    res = {get_wikidata_id(page) : page for page in pages}
+
+    # Filter only french politicians
+    ids = list(res.keys())
+    filtered_ids = set(filter_french_politician(ids))
+
+    return {id : page for id, page in res.items() if id in filtered_ids}
 
 
+GET_PARTY_LIST_QUERY= f"get_party_list.sparql"
+
+
+def fetch_parties() -> dict[str, Party]:
+
+    items =  sparql(GET_PARTY_LIST_QUERY)
+    res : Dict[str, Party] = dict()
+
+    # key is replaced by value
+    replaced = PARTY_REPLACED.copy()
+
+    for item in items :
+
+        id = _parse_id(item["party"])
+        name = item['partyLabel']
+        labels = [name]
+        logo = item.get("logo", None)
+
+        if "partyAltLabel" in item:
+            alt_labels = item['partyAltLabel'].split(",")
+            alt_labels = list(_remove_parenthesis(alt) for alt in alt_labels)
+            labels += alt_labels
+
+
+        if id in ADD_LABELS :
+            labels.append(ADD_LABELS[id])
+
+        # Keep track of replacements
+        if "replaces" in item :
+            key = _parse_id(item["replaces"])
+            replaced[key] = id
+        if "replacedBy" in item:
+            replaced[id] =  _parse_id(item["replacedBy"])
+
+        start = _parse_date(item["inception"])
+        end = None if not "dissolution" in item else _parse_date(item["dissolution"])
+
+        wikipedias = list()
+        if "wikipedia" in item :
+            wikipedias = [unquote(item['wikipedia'])]
+
+
+        sorted_labels = list(sorted(labels, key=lambda val: len(val)))
+        shortname = sorted_labels[0]
+
+        # Positions
+        positions = item["positions"]
+        if positions:
+            positions = list(position.strip() for position in item["positions"].split(","))
+        else:
+            positions = []
+
+        party = Party(
+            id=id,
+            name=name,
+            shortname=shortname,
+            start=start,
+            end=end,
+            labels=labels,
+            logo=logo,
+            positions=positions,
+            wikipedia=wikipedias)
+
+        res[party.id] = party
+
+    # Sort party by date
+    res = dict(sorted(res.items(), key=lambda item: item[1].start))
+
+    # Inverse list of replacements
+    replaces = defaultdict(list)
+    for key, val in replaced.items():
+        replaces[val].append(key)
+
+    # Compute position
+    for party in res.values():
+        compute_party_position(party)
+
+        # Add links
+        if party.id in PARTY_LINKS :
+            party.wikipedia.append(PARTY_LINKS[party.id])
+
+    # Merge parties
+    for party in list(res.values()) :
+
+        if not party.id in replaces:
+            continue
+
+        for replaced_id in replaces[party.id]:
+
+            if not replaced_id in res :
+                warning(f"Party {replaced_id} not found")
+                continue
+
+            replaced_party : Party = res[replaced_id]
+
+            info(f"Merging {replaced_party.name} into {party.name}")
+            party.absorb(replaced_party)
+
+            del res[replaced_party.id]
+
+
+
+
+    # Manually override shortnames
+    for id, shortname in PARTY_SHORTNAMES.items() :
+        res[id].shortname = shortname
+
+    return res
+
+
+def process_parties() -> Parties :
+    "Fetcth partiesn, save them and return a Parties object"
+    parties = fetch_parties()
+    save_parties(parties)
+    return Parties(parties)
