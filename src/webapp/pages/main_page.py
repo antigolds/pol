@@ -1,4 +1,10 @@
+from types import MethodType
+
+from nicegui.functions.refreshable import refreshable
+
+from log import info
 from model import EnrichedAffaire
+from webapp.components.filters import display_filters, Filters
 from webapp.components.hemicycle import Hemicycle
 from webapp.data import get_data
 from webapp.template import main_template
@@ -6,16 +12,15 @@ from nicegui import ui, app
 
 from webapp.utils import format_affaire, format_parties, link_to_polit, format_party
 
-ITEMS_PER_PAGE = 10
+ITEMS_PER_PAGE = 20
 
 @ui.page("/")
 def main_page():
     with main_template():
 
-        affaires = get_data().affaires
+
 
         ui.markdown("""
-
         > Car enfin le trait le plus visible dans l'homme juste est de ne point vouloir du tout gouverner les autres, 
         > et de se gouverner seulement lui-même. Cela décide tout. 
         > 
@@ -24,12 +29,22 @@ def main_page():
         <div style="text-align:right">
             <b>Emile Chartier</b> dit <b>Alain</b> [1868-1951]
         </div>
-
         """).classes("citation")
 
-        # Paramètres
-        total_pages = (len(affaires) + ITEMS_PER_PAGE - 1) // ITEMS_PER_PAGE  # arrondi vers le haut
+        format_filter_and_affaires()
 
+
+
+def format_filter_and_affaires() :
+
+    all_affaires = get_data().affaires
+
+    @refreshable
+    def affaires_component(filters:Filters) :
+
+        affaires = filters.filter_affaires(all_affaires)
+
+        total_pages = (len(affaires) + ITEMS_PER_PAGE - 1) // ITEMS_PER_PAGE  # arrondi vers le haut
 
         Hemicycle(affaires=affaires)
 
@@ -37,7 +52,6 @@ def main_page():
             cards_container.clear()
             start = page * ITEMS_PER_PAGE
             end = start + ITEMS_PER_PAGE
-
 
             for affaire in affaires[start:end]:
                 with cards_container:
@@ -64,6 +78,19 @@ def main_page():
 
         # Afficher la première page
         show_page(0)
+
+    filters = display_filters()
+    affaires_component(filters)
+
+    def update_filters(filters) :
+        info("In update_filters")
+        affaires_component.refresh(filters)
+
+    # Bind the callback
+    filters.on_update = MethodType(update_filters, filters)
+
+
+
 
 def format_item(affaire:EnrichedAffaire):
 

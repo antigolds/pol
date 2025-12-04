@@ -19,8 +19,8 @@ class Hemicycle(Element, component='hemicycle.vue'):
             self,
             affaires:list[EnrichedAffaire],
             from_quantile=0.95,
-            max_score=10.0,
-            scale_to=[5, 35],
+            max_score=9.0,
+            scale_to=[5, 32],
             score_mapping=dict(
                 prison_ferme=1.0,
                 prison_sursis=0.2)) -> None:
