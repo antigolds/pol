@@ -22,6 +22,7 @@ class Filters:
         self.min_year = config.MIN_YEAR
         self.max_year = config.MAX_YEAR
         self.affaires = all_affaires
+        self.more_parties = False
         self.parties = {}
 
     def on_update(self):
@@ -60,7 +61,7 @@ class Filters:
         parties_by_id = get_data().parties.party_by_id
 
 
-        def party_label(id, number) :
+        def party_label(id) :
             name = parties_by_id[id].shortname
             if "/" in name :
                 name = name.split("/")[-1]
@@ -77,31 +78,48 @@ class Filters:
                     self.do_update()
             all_cb.on("click", all_change)
 
-            more_parties = None
-            if len(sorted_parties) > MAX_PARTIES :
-                more_parties = sorted_parties[MAX_PARTIES:]
-                sorted_parties = sorted_parties[:MAX_PARTIES]
-
             def on_cb_change(cb):
                 if cb.value:
                     self.parties[cb.party_id] = True
                 else:
-                    if id in self.parties:
+                    if cb.party_id in self.parties:
                         del self.parties[cb.party_id]
                 self.do_update()
 
-            def display_parties(parties):
-                for id, number in parties:
+
+            @refreshable
+            def display_parties():
+
+                nonlocal sorted_parties
+
+                parties = list(party for party, nb in sorted_parties)
+
+                if not self.more_parties:
+                    parties = parties[:MAX_PARTIES]
+
+                for id in parties:
                     cb = ui.checkbox(
-                        text=party_label(id, number),
+                        text=party_label(id),
                         value=self.parties.get(id, False)).props("dense size='sm'")
                     cb.on("click", lambda e: on_cb_change(e.sender))
                     cb.party_id = id
 
-            display_parties(sorted_parties)
-            if more_parties:
-                with ui.expansion("Plus ...") :
-                    display_parties(more_parties)
+                # "More" button
+                if len(sorted_parties) > MAX_PARTIES:
+                    label = "⏬ Plus " if not self.more_parties else "⏫ Moins"
+                    more_btn = ui.button(label).props("flat")
+
+                    def on_more_click():
+                        self.more_parties = not self.more_parties
+                        display_parties.refresh()
+
+                    more_btn.on("click", on_more_click)
+
+            display_parties()
+
+
+
+
 
     def display_date_range(self):
         date_range = ui.range(

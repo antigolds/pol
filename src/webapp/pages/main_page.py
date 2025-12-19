@@ -46,41 +46,45 @@ def format_filter_and_affaires() :
 
         Hemicycle(affaires=affaires)
 
+        @refreshable
         def show_page(page):
-            cards_container.clear()
             start = page * ITEMS_PER_PAGE
             end = start + ITEMS_PER_PAGE
 
             for affaire in affaires[start:end]:
-                with cards_container:
-                    format_item(affaire)
+                format_item(affaire)
 
         def on_page_change(event):
             page_number = event.value  # récupérer le numéro de page
-            show_page(page_number - 1)
+            show_page.refresh(page_number - 1)
 
         # Pagination NiceGUI
-        ui.pagination(
-            min=1, max=total_pages,
-            on_change=on_page_change,
-            direction_links=True)
-
-        # Variable pour le conteneur des cartes
-        cards_container = ui.column()
-
-        # Pagination NiceGUI
-        ui.pagination(
-            min=1, max=total_pages,
-            on_change=on_page_change,
-            direction_links=True)
+        if total_pages > 1 :
+            ui.pagination(
+                min=1, max=total_pages,
+                on_change=on_page_change,
+                direction_links=True)
 
         # Afficher la première page
         show_page(0)
 
-    filters = Filters(all_affaires=all_affaires)
-    filters.display()
+        # Pagination NiceGUI
+        if total_pages > 1:
+            ui.pagination(
+                min=1, max=total_pages,
+                on_change=on_page_change,
+                direction_links=True)
 
-    affaires_component(filters)
+
+    filters = Filters(all_affaires=all_affaires)
+
+    with ui.row():
+
+        with ui.column():
+            filters.display()
+
+        with ui.column():
+            affaires_component(filters)
 
     def update_filters(filters) :
         info("In update_filters")

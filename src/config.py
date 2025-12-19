@@ -57,8 +57,9 @@ PARTY_REPLACED = {
 TOM_PARTIES = [
     "Q3133988", # Here Aia
     "Q3513932" # Tahoera
-    "Q23691290",
+    "Q23691290", # Tapura Huiraatira
     "Q17768655", # EA Api
+    "Q2827744", # Ai'a Api
 ]
 
 # Position sur l'hémicycle
