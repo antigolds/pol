@@ -1,8 +1,7 @@
 import os
 
 from dotenv import load_dotenv
-from os import environ
-import log
+from datetime import datetime
 
 load_dotenv()
 
@@ -54,6 +53,14 @@ PARTY_REPLACED = {
     "Q104186796" : "Q111606973"
 }
 
+# Filter out TOM parties
+TOM_PARTIES = [
+    "Q3133988", # Here Aia
+    "Q3513932" # Tahoera
+    "Q23691290",
+    "Q17768655", # EA Api
+]
+
 # Position sur l'hémicycle
 POSITIONS = {
     "extrême gauche": -1.0,
@@ -81,10 +88,10 @@ PARTY_COLOR = {
     "Q111606973": "#ee0000", # PC
     "Q827415" : "#ff6600", # UDF
 }
-OTHER_COLOR = "#ffffcc"
-
+OTHER_COLOR = "lightgrey"
 
 MIN_YEAR = 1954
+MAX_YEAR = datetime.today().year + 1
 
 
 # Override shortnames manually

@@ -12,7 +12,7 @@ from datetime import date
 from glob import glob
 import re
 
-from config import DB_PATH
+from config import DB_PATH, TOM_PARTIES
 from log import info
 import numpy as np
 
@@ -301,7 +301,7 @@ def save_politician(politician:Politician, filename):
 def _remove_parenthesis(value) :
     return re.sub(r"\(.*?\)", "", value)
 
-def load_politician(filename, min_year=None) :
+def load_politician(filename, min_year=None, filter_tom=True) :
     with open(filename, "r") as f:
         data = json.load(f)
         res = Politician.parse_dict(data)
@@ -317,6 +317,11 @@ def load_politician(filename, min_year=None) :
         # Skip affaires without party
         affaires = list(affaire for affaire in affaires if affaire.party_id is not None)
 
+        # Remove affaire from tom
+        if filter_tom :
+            affaires = list(affaire for affaire in affaires if affaire.party_id not in TOM_PARTIES)
+
+
         # Sort by date
         res.affaires = sorted(affaires, key=lambda affaire: affaire.date_condamnation, reverse=True)
 
@@ -330,12 +335,12 @@ def load_politician(filename, min_year=None) :
         return res
 
 
-def load_politicians(min_year=None) -> Dict[str, Politician]:
+def load_politicians(min_year=None, filter_tom=True) -> Dict[str, Politician]:
     files = glob(f"{DB_PATH}/*.json")
     res = dict()
 
     for filename in files:
-        polit = load_politician(filename, min_year=min_year)
+        polit = load_politician(filename, min_year=min_year, filter_tom=filter_tom)
 
         # Skip politicians without remaining affaires
         if len(polit.affaires) == 0:

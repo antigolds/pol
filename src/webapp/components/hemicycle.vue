@@ -28,7 +28,6 @@ export default {
   mounted() {
     this.loadD3(() => this.draw(this.data))
 
-    // --- clic global pour fermer le tooltip ---
     document.addEventListener("click", this.handleOutsideClick)
   },
 
@@ -44,19 +43,46 @@ export default {
 
   methods: {
     //------------------------------------------------------------------
-    // Tooltip helpers
+    // Tooltip
     //------------------------------------------------------------------
     showTooltip(event, d) {
       const tooltip = window.d3.select("#tooltip")
-      tooltip.classed("hidden", false).html(d.tooltip)
+
+      const content = `
+        <a href="${d.url || '#'}" class="tooltip-link" target="_blank">
+          ${d.tooltip}
+        </a>
+      `
+
+      tooltip
+        .classed("hidden", false)
+        .html(content)
+
       this.moveTooltip(event)
     },
 
     moveTooltip(event) {
       const tooltip = window.d3.select("#tooltip")
+      const tooltipNode = document.getElementById("tooltip")
+
+      // coordonnées curseur
+      const mouseX = event.pageX
+      const mouseY = event.pageY
+
+      // largeur du tooltip (après rendu)
+      const tooltipWidth = tooltipNode.offsetWidth || 120
+
+      // largeur fenêtre
+      const screenWidth = window.innerWidth
+
+      // si on est dans la moitié droite de l'écran → tooltip à gauche
+      const isRightSide = mouseX > screenWidth / 2
+
+      const offsetX = isRightSide ? -tooltipWidth - 12 : 12
+
       tooltip
-        .style("left", event.pageX + 12 + "px")
-        .style("top", event.pageY - 20 + "px")
+        .style("left", mouseX + offsetX + "px")
+        .style("top", mouseY - 20 + "px")
     },
 
     hideTooltip() {
@@ -65,11 +91,8 @@ export default {
 
     handleOutsideClick(event) {
       const tooltip = document.getElementById("tooltip")
+      if (tooltip.contains(event.target)) return // clic dans tooltip => pas fermer
 
-      // clic DANS le tooltip → ne ferme pas
-      if (tooltip.contains(event.target)) return
-
-      // sinon fermeture
       this.tooltipPinned = false
       this.hideTooltip()
     },
@@ -85,7 +108,6 @@ export default {
     // Load D3
     //------------------------------------------------------------------
     loadD3(callback) {
-
       if (window.d3) return callback()
 
       if (document.getElementById("d3-loader")) {
@@ -151,7 +173,6 @@ export default {
       decades.forEach(y => {
         const r = yearRadius(y)
 
-        // ---- arc semi-cercle
         svg.append("path")
           .attr("d", d3.arc()
             .innerRadius(r-2)
@@ -164,16 +185,14 @@ export default {
           .attr("stroke-width", 1)
           .attr("stroke-dasharray", "4,4")
 
-        svg
-          .append("text")
+        svg.append("text")
           .attr("x", cx - r)
           .attr("y", cy + 14)
           .attr("text-anchor", "middle")
           .attr("font-size", "12px")
           .text(y)
 
-        svg
-          .append("text")
+        svg.append("text")
           .attr("x", cx + r)
           .attr("y", cy + 14)
           .attr("text-anchor", "middle")
@@ -242,8 +261,6 @@ export default {
         }
       })
 
-      const tooltip = d3.select("#tooltip")
-
       //-------------------------
       // draw nodes
       //-------------------------
@@ -258,7 +275,7 @@ export default {
         .attr("stroke", "#333")
         .attr("opacity", 0.9)
 
-        // hover
+        // hover (desktop)
         .on("mouseover", (event, d) => {
           if (this.tooltipPinned) return
           this.showTooltip(event, d)
@@ -270,9 +287,17 @@ export default {
           if (!this.tooltipPinned) this.hideTooltip()
         })
 
-        // click → sticky tooltip
+        // click → desktop open, mobile pin
         .on("click", (event, d) => {
           event.stopPropagation()
+          const isDesktop = window.matchMedia("(pointer: fine)").matches
+
+          if (isDesktop) {
+            if (d.url) window.open(d.url, "_blank")
+            return
+          }
+
+          // mobile behavior
           this.tooltipPinned = true
           this.showTooltip(event, d)
         })
@@ -324,7 +349,6 @@ export default {
   position: relative;
 }
 
-/* tooltip now clickable */
 .tooltip {
   position: absolute;
   pointer-events: auto;
@@ -333,6 +357,18 @@ export default {
   padding: 6px 10px;
   font-size: 12px;
   border-radius: 4px;
+  max-width: 160px;
+  z-index: 10000;
+}
+
+.tooltip-link {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  display: block;
+}
+.tooltip-link:hover {
+  text-decoration: underline;
 }
 
 .hidden {

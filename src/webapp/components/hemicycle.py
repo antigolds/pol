@@ -11,6 +11,7 @@ from webapp.data import get_data
 import numpy as np
 import os
 from webapp.template import main_template
+from webapp.utils import link_to_polit, party_color
 
 
 class Hemicycle(Element, component='hemicycle.vue'):
@@ -38,7 +39,8 @@ class Hemicycle(Element, component='hemicycle.vue'):
                 "score": score,
                 "position": (affaire.party.position if (affaire.party and not isnan(affaire.party.position))else affaire.author.position) * 0.9,
                 "date": affaire.date_condamnation.year,
-                "color": PARTY_COLOR.get(affaire.party_id, OTHER_COLOR) if affaire.party_id else OTHER_COLOR}
+                "url" : link_to_polit(affaire.author),
+                "color": party_color(affaire.party)}
 
             lines = dict()
             lines["Parti"] = ", ".join(f"<b>{member.party.shortname}</b>" if (member.party == affaire.party) else member.party.shortname for member in affaire.author.memberships)

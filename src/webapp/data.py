@@ -16,6 +16,7 @@ class Data :
         self.affaires = list(affaire for polit in politicians.values() for affaire in polit.affaires)
         self.parties = parties
         self.politicians_by_name = {polit.name : polit for polit in politicians.values()}
+        self.politicians_by_id = {polit.id: polit for polit in politicians.values()}
 
         # Attach real party
         for polit in politicians.values() :

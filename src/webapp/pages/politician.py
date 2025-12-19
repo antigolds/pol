@@ -5,12 +5,12 @@ from nicegui import ui
 from webapp.utils import format_affaire, format_parties
 
 
-@ui.page("/p/{name}")
-def politician_page(name) :
+@ui.page("/p/{id}_{name}")
+def politician_page(id, name) :
 
-    politician = get_data().politicians_by_name[name]
+    politician = get_data().politicians_by_id[id]
 
-    with main_template()  :
+    with main_template() :
 
         with ui.row().style("padding:1em"):
             ui.link("⬅️ Retour", "/")

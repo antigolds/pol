@@ -32,7 +32,7 @@ def process_single(parties:Parties, politician : Politician, force_update=True):
 
 
 
-def main(parallel=False, id=None):
+def main(parallel=False, id=None, force=False):
 
     # Get from wikidata
     data_dict = get_convicted_list_from_wikidata()
@@ -57,13 +57,14 @@ def main(parallel=False, id=None):
                 politicians)
     else:
         for polit in politicians:
-            process_single(parties, polit)
+            process_single(parties, polit, force_update=force)
 
 if __name__ == '__main__':
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--id', type=str)
+    parser.add_argument('--force', action='store_true', type=bool)
 
     args = parser.parse_args()
 
-    main(id=args.id)
+    main(id=args.id, force=args.force)

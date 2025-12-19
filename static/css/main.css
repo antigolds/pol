@@ -1,3 +1,7 @@
+:root {
+    --container-width: 700px;
+}
+
 .nicegui-content {
     padding: 0 !important;
     margin: 0 !important;
@@ -28,7 +32,7 @@ h1 .icon {
 
 .main-content {
     margin: 1em;
-    max-width: 700px;
+    max-width: var(--container-width);
     margin:auto;
 }
 
@@ -135,9 +139,17 @@ blockquote {
 .party {
     text-decoration: none !important;
     background-color: lightgrey;
-    padding: 0.4em;
+    padding: 0.2em;
     border-radius: 4px;
     color: black;
     margin-right:0.5em;
     max-width: 40em;
+}
+
+.sidebar {
+    position: fixed;
+    left:0px;
+    margin:0.5px;
+    padding: 1em;
+    width: calc(50% - var(--container-width) / 2);
 }

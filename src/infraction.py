@@ -21,7 +21,8 @@ INFRACTIONS = {
     "Subordination de témoins": "subordination",
     "Violences" : "violence",
     "Abus de confiance" : "abus confiance",
-    "Meurtre" : "meurtre"
+    "Meurtre" : "meurtre",
+    "Rébellion": "rebellion"
 }
 
 
@@ -42,8 +43,8 @@ def classify_infraction(affaire: EnrichedAffaire):
         if matches(affaire.titre):
             res.add(infrac)
             continue
-        if matches(affaire.description):
-            res.add(infrac)
-            continue
+        #if matches(affaire.description):
+        #    res.add(infrac)
+        #    continue
 
     affaire.norm_infractions = list(res)

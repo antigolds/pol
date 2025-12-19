@@ -4,7 +4,7 @@ from nicegui.functions.refreshable import refreshable
 
 from log import info
 from model import EnrichedAffaire
-from webapp.components.filters import display_filters, Filters
+from webapp.components.filters import Filters
 from webapp.components.hemicycle import Hemicycle
 from webapp.data import get_data
 from webapp.template import main_template
@@ -18,8 +18,6 @@ ITEMS_PER_PAGE = 20
 def main_page():
     with main_template():
 
-
-
         ui.markdown("""
         > Car enfin le trait le plus visible dans l'homme juste est de ne point vouloir du tout gouverner les autres, 
         > et de se gouverner seulement lui-même. Cela décide tout. 
@@ -27,7 +25,7 @@ def main_page():
         > Autant dire que les pires gouverneront
 
         <div style="text-align:right">
-            <b>Emile Chartier</b> dit <b>Alain</b> [1868-1951]
+            <b>Emile Chartier</b> dit <b>Alain</b>
         </div>
         """).classes("citation")
 
@@ -79,7 +77,9 @@ def format_filter_and_affaires() :
         # Afficher la première page
         show_page(0)
 
-    filters = display_filters()
+    filters = Filters(all_affaires=all_affaires)
+    filters.display()
+
     affaires_component(filters)
 
     def update_filters(filters) :
