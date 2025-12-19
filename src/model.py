@@ -319,7 +319,12 @@ def load_politician(filename, min_year=None, filter_tom=True) :
 
         # Remove affaire from tom
         if filter_tom :
-            affaires = list(affaire for affaire in affaires if affaire.party_id not in TOM_PARTIES)
+            def _filter_tom(affaire) :
+                if affaire.party_id in TOM_PARTIES :
+                    info(f"Filtering affaire '{affaire.titre}' from '{affaire.author.name}' TOM party '{affaire.party_label}'")
+                    return False
+                return True
+            affaires = list(affaire for affaire in affaires if _filter_tom(affaire))
 
 
         # Sort by date

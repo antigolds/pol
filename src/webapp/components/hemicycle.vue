@@ -65,24 +65,36 @@ export default {
       const tooltip = window.d3.select("#tooltip")
       const tooltipNode = document.getElementById("tooltip")
 
-      // coordonnées curseur
-      const mouseX = event.pageX
-      const mouseY = event.pageY
+      // -------------------------------
+      // coordonnées pointeur (mouse + touch)
+      // -------------------------------
+      const clientX =
+        event.clientX ??
+        event.touches?.[0]?.clientX ??
+        event.changedTouches?.[0]?.clientX
 
-      // largeur du tooltip (après rendu)
+      const clientY =
+        event.clientY ??
+        event.touches?.[0]?.clientY ??
+        event.changedTouches?.[0]?.clientY
+
+      if (clientX == null || clientY == null) return
+
+      // -------------------------------
+      // dimensions tooltip
+      // -------------------------------
       const tooltipWidth = tooltipNode.offsetWidth || 120
-
-      // largeur fenêtre
       const screenWidth = window.innerWidth
 
-      // si on est dans la moitié droite de l'écran → tooltip à gauche
-      const isRightSide = mouseX > screenWidth / 2
-
+      // -------------------------------
+      // flip gauche / droite
+      // -------------------------------
+      const isRightSide = clientX > screenWidth / 2
       const offsetX = isRightSide ? -tooltipWidth - 12 : 12
 
       tooltip
-        .style("left", mouseX + offsetX + "px")
-        .style("top", mouseY - 20 + "px")
+        .style("left", clientX + offsetX + "px")
+        .style("top", clientY - 20 + "px")
     },
 
     hideTooltip() {
@@ -350,7 +362,7 @@ export default {
 }
 
 .tooltip {
-  position: absolute;
+  position: fixed;
   pointer-events: auto;
   background: white;
   border: 1px solid #333;

@@ -40,22 +40,24 @@ html {
     /**background-color: #e9c46a;*/
 }
 
-.header {
-    flex: 0 0 100%;
-    text-align: center;
+header {
     overflow: hidden;
     padding: 2em;
-    /** background-color: #ffd500; */
     background-color: lightgoldenrodyellow;
+}
+
+.header {
+    flex: 0 0 100%;
+    text-align: center !important;
 }
 
 .searchbox {
     float:right
 }
 
-.footer {
-    background-color: #ffd500;
-    margin-top:100px;
+footer {
+    background-color: lightgoldenrodyellow;
+    margin-top:100px !important;
     padding:5em;
 }
 

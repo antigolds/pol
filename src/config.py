@@ -55,11 +55,13 @@ PARTY_REPLACED = {
 
 # Filter out TOM parties
 TOM_PARTIES = [
+    "Q3419935", # Rassemblement pour la Calédonie
     "Q3133988", # Here Aia
-    "Q3513932" # Tahoera
+    "Q3513932", # Tahoera
     "Q23691290", # Tapura Huiraatira
     "Q17768655", # EA Api
     "Q2827744", # Ai'a Api
+    "Q39075176" # Rassemblement caledonien
 ]
 
 # Position sur l'hémicycle
@@ -102,5 +104,5 @@ PARTY_SHORTNAMES = {
     "Q613786" : "EELV",
     "Q109932430" : "R!"
 }
-TITLE = "Crapulopédia"
+TITLE = "Casier Politique"
 SUBTITLE= "Base de données des condamnations d'élu•e•s"

@@ -1,29 +1,131 @@
 from dataclasses import dataclass, field
+from typing import Callable
 
+from nicegui.elements import toggle
 from nicegui.functions.refreshable import refreshable
 
 import config
 from log import info
 from model import Affaire, EnrichedAffaire
 from nicegui import ui
-from datetime import datetime
 from collections import Counter
 
 from webapp.data import get_data
 
-MAX_PARTIES = 10
+MAX_VALUES = 6
+
+
+class EnumFilter:
+    """ Generic filter on enum values """
+
+    def __init__(
+            self,
+            label:str,
+            field:str,
+            on_update: Callable,
+            all_affaires: list[EnrichedAffaire],
+            label_by_id:dict[str, str]=None):
+        self.label = label
+        self.field = field
+        self.labels = self._mk_labels(all_affaires, label_by_id)
+        self.selection = set()
+        self.more = False
+        self._on_update = on_update
+
+    @refreshable
+    def display(self):
+        ui.label(self.label).classes("font-bold")
+
+        with ui.row():
+
+            all_checked = not(self.selection)
+            all_cb = ui.checkbox(text="Tous", value=all_checked).props("dense size='sm'")
+
+            def all_change():
+                if all_cb.value:
+                    self.selection.clear()
+                    self._do_update()
+
+            all_cb.on("click", all_change)
+
+            def on_cb_change(cb):
+                if cb.value:
+                    self.selection.add(cb.enum_id)
+                else:
+                    if cb.enum_id in self.selection:
+                        self.selection.remove(cb.enum_id)
+                self._do_update()
+
+
+            ids = list(self.labels.keys())
+
+            if not self.more:
+                ids = ids[:MAX_VALUES]
+
+            for id in ids:
+                cb = ui.checkbox(
+                    text=self.labels[id],
+                    value=id in self.selection).props("dense size='sm'")
+                cb.on("click", lambda e: on_cb_change(e.sender))
+                cb.enum_id = id
+
+            # "More" button
+            if len(self.labels) > MAX_VALUES:
+                label = "🞃 Plus " if not self.more else "🞁 Moins"
+                more_btn = ui.button(label).props("flat inline")
+
+                def on_more_click():
+                    self.more = not self.more
+                    self.display.refresh()
+
+                more_btn.on("click", on_more_click)
+
+
+    def filter(self, affaire: Affaire):
+        if not self.selection:
+            return True
+
+        val = getattr(affaire, self.field, None)
+        if isinstance(val, list):
+            for item in val :
+                if item in self.selection :
+                    return True
+            return False
+        else:
+            return val in self.selection
+
+    def _mk_labels(self, all_affaires: list[EnrichedAffaire], labels_by_id:dict[str, str] = None):
+
+        counts = Counter()
+        for affaire in all_affaires:
+            val = getattr(affaire, self.field, None)
+            if isinstance(val, str):
+                counts[val] += 1
+            elif isinstance(val, list):
+                counts.update(val)
+
+        sorted_counts = sorted(counts.items(), key=lambda x: x[1], reverse=True)
+
+        # Sorted labels
+        return {id: labels_by_id[id] if labels_by_id else id for (id, _) in sorted_counts}
+
+    def _do_update(self):
+        self.display.refresh()
+        self._on_update()
+
+    def on_update(self, callback:Callable):
+        self._on_update = callback
+
 
 @dataclass
 class Filters:
-
-
 
     def __init__(self, all_affaires: list[Affaire]):
         self.min_year = config.MIN_YEAR
         self.max_year = config.MAX_YEAR
         self.affaires = all_affaires
-        self.more_parties = False
-        self.parties = {}
+        self.filters = self.make_filters()
+        self.sort_key = "date_condamnation"
 
     def on_update(self):
         # To be defined by caller
@@ -32,8 +134,9 @@ class Filters:
     def filter_affaire(self, affaire):
         if not self._filter_year(affaire):
             return False
-        if not self._filter_parties(affaire):
-            return False
+        for filter in self.filters:
+            if not filter.filter(affaire):
+                return False
         return True
 
     def _filter_year(self, affaire:Affaire):
@@ -43,85 +146,52 @@ class Filters:
             return False
         return True
 
-    def _filter_parties(self, affaire:EnrichedAffaire):
-        if not self.parties:
-            return True
-        return self.parties.get(affaire.party_id, False)
-
-
-
     def filter_affaires(self, affaire: list[Affaire]) -> list[Affaire]:
-        return [affaire for affaire in affaire if self.filter_affaire(affaire)]
+        res = [affaire for affaire in affaire if self.filter_affaire(affaire)]
 
-    def display_parties(self) :
-        party_count = Counter(affaire.party_id for affaire in self.affaires)
+        # Sort
+        res = sorted(res, key=lambda affaire: getattr(affaire, self.sort_key), reverse=True)
+        return res
 
-        # Sort by count
-        sorted_parties = sorted(party_count.items(), key=lambda x: x[1], reverse=True)
-        parties_by_id = get_data().parties.party_by_id
 
+    def make_filters(self) :
+
+        res = []
+
+        party_by_id = get_data().parties.party_by_id
 
         def party_label(id) :
-            name = parties_by_id[id].shortname
+            name = party_by_id[id].shortname
             if "/" in name :
                 name = name.split("/")[-1]
+            return name
+        label_by_id = {id: party_label(id) for id in party_by_id}
 
-            return f"{name}"
+        res.append(EnumFilter(
+            label="Parti",
+            label_by_id=label_by_id,
+            all_affaires=self.affaires,
+            field="party_id",
+            on_update=self.do_update))
 
-        with ui.row():
+        res.append(EnumFilter(
+            label="Recours",
+            all_affaires=self.affaires,
+            field="etat_recours",
+            on_update=self.do_update))
 
-            all = not (self.parties)
-            all_cb = ui.checkbox(text="Tous", value=all).props("dense size='sm'")
-            def all_change():
-                if all_cb.value :
-                    self.parties.clear()
-                    self.do_update()
-            all_cb.on("click", all_change)
+        res.append(EnumFilter(
+            label="Infraction",
+            all_affaires=self.affaires,
+            field="norm_infractions",
+            on_update=self.do_update
+        ))
 
-            def on_cb_change(cb):
-                if cb.value:
-                    self.parties[cb.party_id] = True
-                else:
-                    if cb.party_id in self.parties:
-                        del self.parties[cb.party_id]
-                self.do_update()
-
-
-            @refreshable
-            def display_parties():
-
-                nonlocal sorted_parties
-
-                parties = list(party for party, nb in sorted_parties)
-
-                if not self.more_parties:
-                    parties = parties[:MAX_PARTIES]
-
-                for id in parties:
-                    cb = ui.checkbox(
-                        text=party_label(id),
-                        value=self.parties.get(id, False)).props("dense size='sm'")
-                    cb.on("click", lambda e: on_cb_change(e.sender))
-                    cb.party_id = id
-
-                # "More" button
-                if len(sorted_parties) > MAX_PARTIES:
-                    label = "⏬ Plus " if not self.more_parties else "⏫ Moins"
-                    more_btn = ui.button(label).props("flat")
-
-                    def on_more_click():
-                        self.more_parties = not self.more_parties
-                        display_parties.refresh()
-
-                    more_btn.on("click", on_more_click)
-
-            display_parties()
-
-
-
-
+        return res
 
     def display_date_range(self):
+        ui.label("Date").classes("font-bold")
+
         date_range = ui.range(
             min=config.MIN_YEAR,
             max=config.MAX_YEAR,
@@ -147,13 +217,32 @@ class Filters:
     def display(self) :
         """Display all filters"""
 
-        with ui.element("div").classes("sidebar"), ui.card() :
+        with ui.card().classes("w-full"):
+            ui.label("Tri").classes("font-bold")
 
-            ui.label("Date").classes("font-bold")
+            sort_toggle = ui.toggle(
+                options=dict(
+                    date_condamnation="Date",
+                    prison_total_months="Prison",
+                    amende_ferme_eur="Amende",
+                    ineligibilite_total_months="Ineligibilité"),
+                value=self.sort_key)
+
+            def on_change():
+                print("changed", sort_toggle.value)
+                self.sort_key = sort_toggle.value
+                self.do_update()
+
+            sort_toggle.on_value_change(on_change)
+
+        with ui.card().classes("w-full") :
             self.display_date_range()
 
-            ui.label("Parti").classes("font-bold")
-            self.display_parties()
+        for filter in self.filters :
+            with ui.card():
+                filter.display()
+
+
 
 
 

@@ -10,14 +10,19 @@ def main_template():
     ui.add_head_html('''<link rel="stylesheet" type="text/css" href="/static/css/main.css">''')
     ui.page_title(config.TITLE)
 
-    with ui.element("div").classes("header"):
-        ui.html(f'<h1><a href="/"><img src="/static/img/logo.png" class="icon"/>{config.TITLE}</a></h1>', sanitize=False)
-        ui.label(SUBTITLE).classes("subtitle")
+    with ui.header(fixed=False):
+        with ui.element("div").classes("header"):
+            ui.html(f'<h1><a href="/"><img src="/static/img/logo.png" class="icon"/>{config.TITLE}</a></h1>', sanitize=False)
+            ui.label(SUBTITLE).classes("subtitle")
 
-        searchbox()
+            searchbox()
+
+    sidebar = ui.left_drawer(
+        value=True,
+        fixed=True).props("width=400")
 
     with ui.element("div").classes("main-content"):
-        yield
+        yield dict(sidebar=sidebar)
 
-    with ui.element("div").classes("footer"):
+    with ui.footer(fixed=False):
         ui.markdown("# Footer")

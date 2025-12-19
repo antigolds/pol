@@ -16,7 +16,7 @@ ITEMS_PER_PAGE = 20
 
 @ui.page("/")
 def main_page():
-    with main_template():
+    with main_template() as template:
 
         ui.markdown("""
         > Car enfin le trait le plus visible dans l'homme juste est de ne point vouloir du tout gouverner les autres, 
@@ -29,11 +29,11 @@ def main_page():
         </div>
         """).classes("citation")
 
-        format_filter_and_affaires()
+        format_filter_and_affaires(template["sidebar"])
 
 
 
-def format_filter_and_affaires() :
+def format_filter_and_affaires(sidebar) :
 
     all_affaires = get_data().affaires
 
@@ -78,13 +78,11 @@ def format_filter_and_affaires() :
 
     filters = Filters(all_affaires=all_affaires)
 
-    with ui.row():
+    with sidebar:
+        filters.display()
 
-        with ui.column():
-            filters.display()
 
-        with ui.column():
-            affaires_component(filters)
+    affaires_component(filters)
 
     def update_filters(filters) :
         info("In update_filters")
