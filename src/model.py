@@ -77,10 +77,10 @@ class Affaire(BaseModel):
 
     """Classe résumant l'état actuel / final des condamnations pour cet élu et pour une affaire donnée """
 
-    date_condamnation: date = Field(description="Date de la dernière décision jurdique sur cette affaire", default=None)
-    infraction: str = Field(description="Nom juridique de l'infraction", default=None)
-    titre:str = Field(description="Nom de l'affaire", default=None)
-    description: str = Field(description="Courte description de l'affaire", default=None)
+    date_condamnation: date = Field(description="Date de la dernière décision jurdique sur cette affaire")
+    infraction: str = Field(description="Nom juridique de l'infraction")
+    titre:str = Field(description="Nom de l'affaire")
+    description: str = Field(description="Courte description de l'affaire")
     prison_total_months:int = Field(description="Peine de prison totale, en mois, sursis compris", default=0)
     prison_sursis_months:int = Field(description="Peine de prison, en mois, sursis uniquement", default=0)
     amende_total: int = Field(description="Amende totale, en euros", default=0)
@@ -88,8 +88,8 @@ class Affaire(BaseModel):
     amende_devise: Devise = Field(description="Devise de l'amende.", default=Devise.EURO)
     ineligibilite_total_months: int = Field(description="Inélégibilité totale, sursis compris, en mois", default=0)
     ineligibilite_sursis_months: int = Field(description="Inélégibilité totale, sursis uniquement, en mois", default=0)
-    autre_peine: str = Field(description="Autre type de peine", default=None)
-    etat_recours : EtatRecours = Field(description="Eventuel recours en cours", default=None)
+    autre_peine: Optional[str] = Field(description="Autre type de peine", default=None)
+    etat_recours : EtatRecours = Field(description="Eventuel recours en cours", default=EtatRecours.DEFINITIF)
 
 
     def format_prison(self):

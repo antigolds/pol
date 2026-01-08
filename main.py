@@ -1,10 +1,9 @@
 #!/usr/bin/env python
 import sys
-
-from log import info
-
 sys.path.insert(0, "./src")
 
+
+from log import info
 import argparse
 from concurrent.futures.process import ProcessPoolExecutor
 from functools import partial
@@ -63,7 +62,7 @@ if __name__ == '__main__':
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--id', type=str)
-    parser.add_argument('--force', action='store_true', type=bool)
+    parser.add_argument('--force', action='store_true')
 
     args = parser.parse_args()
 

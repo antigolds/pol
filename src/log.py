@@ -53,8 +53,6 @@ logging.addLevelName(SUCCESS, "SUCCESS")
 
 
 
-
-
 # Change the output format of Rich trace so that PyChrm recognize it and they are clickable
 panel_init_original = Panel.__init__
 def panel_init_fixed(self, *args, **kwargs):
@@ -77,7 +75,7 @@ Panel.__init__ = panel_init_fixed
 
 # Rich traceback
 if not in_jupyter_env():
-    install(show_locals=False)
+    install(show_locals=True)
 
 debug = logger.debug
 info = logger.info
