@@ -4,8 +4,8 @@
     "name": "Union des forces d\u00e9mocratiques",
     "shortname": "Union des forces d\u00e9mocratiques",
     "labels": [
-      "Union des forces d\u00e9mocratiques",
-      "Union des forces democratiques"
+      "Union des forces democratiques",
+      "Union des forces d\u00e9mocratiques"
     ],
     "start": "1958-01-01",
     "end": null,
@@ -39,8 +39,8 @@
     "name": "Parti socialiste autonome",
     "shortname": "PSA",
     "labels": [
-      "Parti socialiste autonome",
-      "PSA"
+      "PSA",
+      "Parti socialiste autonome"
     ],
     "start": "1958-01-01",
     "end": "1960-01-01",
@@ -76,8 +76,8 @@
     "name": "Mouvement populaire du 13-Mai",
     "shortname": "Mouvement populaire du 13-Mai",
     "labels": [
-      "Mouvement populaire du 13-Mai",
-      "Mouvement populaire du 13 mai"
+      "Mouvement populaire du 13 mai",
+      "Mouvement populaire du 13-Mai"
     ],
     "start": "1958-06-01",
     "end": "1960-01-01",
@@ -96,9 +96,9 @@
     "name": "Union pour la nouvelle R\u00e9publique",
     "shortname": "UNR",
     "labels": [
+      "UNR",
       "UNR-UDT",
-      "Union pour la nouvelle R\u00e9publique",
-      "UNR"
+      "Union pour la nouvelle R\u00e9publique"
     ],
     "start": "1958-10-01",
     "end": "1967-01-01",
@@ -151,9 +151,9 @@
     "name": "Parti de la nation occitane",
     "shortname": "PNO",
     "labels": [
-      "Parti nationaliste occitan",
+      "PNO",
       "Parti de la nation occitane",
-      "PNO"
+      "Parti nationaliste occitan"
     ],
     "start": "1959-01-01",
     "end": null,
@@ -189,8 +189,8 @@
     "shortname": "PSU",
     "labels": [
       "PARTI SOCIALISTE UNIFIE",
-      "Parti socialiste unifi\u00e9",
-      "PSU"
+      "PSU",
+      "Parti socialiste unifi\u00e9"
     ],
     "start": "1960-01-01",
     "end": "1989-01-01",
@@ -207,8 +207,8 @@
     "name": "Parti lib\u00e9ral europ\u00e9en",
     "shortname": "Parti lib\u00e9ral europ\u00e9en",
     "labels": [
-      "Parti lib\u00e9ral europ\u00e9en",
-      "Parti liberal europeen"
+      "Parti liberal europeen",
+      "Parti lib\u00e9ral europ\u00e9en"
     ],
     "start": "1960-01-01",
     "end": null,
@@ -243,8 +243,8 @@
     "name": "Front national pour l'Alg\u00e9rie fran\u00e7aise",
     "shortname": "FNAF",
     "labels": [
-      "Front national pour l'Alg\u00e9rie fran\u00e7aise",
-      "FNAF"
+      "FNAF",
+      "Front national pour l'Alg\u00e9rie fran\u00e7aise"
     ],
     "start": "1960-07-27",
     "end": "1960-12-23",
@@ -279,8 +279,8 @@
     "shortname": "PCRT",
     "labels": [
       "PCRT",
-      "Parti communiste r\u00e9volutionnaire trotskiste",
-      "Parti communiste r\u00e9volutionnaire"
+      "Parti communiste r\u00e9volutionnaire",
+      "Parti communiste r\u00e9volutionnaire trotskiste"
     ],
     "start": "1962-01-01",
     "end": null,
@@ -371,9 +371,9 @@
     "name": "Union des jeunes pour le progr\u00e8s",
     "shortname": "UJP",
     "labels": [
+      "UJP",
       "Union des jeunes pour le progres",
-      "Union des jeunes pour le progr\u00e8s",
-      "UJP"
+      "Union des jeunes pour le progr\u00e8s"
     ],
     "start": "1965-01-01",
     "end": null,
@@ -390,11 +390,11 @@
     "name": "Here ai\u2019a",
     "shortname": "Here Aia",
     "labels": [
-      "Here ai\u2019a",
-      "Here ai'a",
-      "Here Ai\u2019a",
       "Here Ai'a",
-      "Here Aia"
+      "Here Aia",
+      "Here Ai\u2019a",
+      "Here ai'a",
+      "Here ai\u2019a"
     ],
     "start": "1965-01-01",
     "end": null,
@@ -412,9 +412,9 @@
     "shortname": "Ea Api",
     "labels": [
       "E'a Api",
-      "Te Ea Api",
-      "Te E'a no Maohinui",
       "Ea Api",
+      "Te E'a no Maohinui",
+      "Te Ea Api",
       "Te Ea Api no Polynesia"
     ],
     "start": "1965-01-01",
@@ -432,8 +432,8 @@
     "name": "F\u00e9d\u00e9ration de la gauche d\u00e9mocrate et socialiste",
     "shortname": "FGDS",
     "labels": [
-      "F\u00e9d\u00e9ration de la gauche d\u00e9mocrate et socialiste",
-      "FGDS"
+      "FGDS",
+      "F\u00e9d\u00e9ration de la gauche d\u00e9mocrate et socialiste"
     ],
     "start": "1965-09-10",
     "end": "1968-11-07",
@@ -452,13 +452,13 @@
     "name": "F\u00e9d\u00e9ration d'action nationale et europ\u00e9enne",
     "shortname": "FANE",
     "labels": [
+      "FANE",
       "Faisceaux Nationalistes Europens",
       "Federation d'action nationaliste et europeenne",
-      "F\u00e9d\u00e9ration d'action nationaliste et europ\u00e9enne",
-      "FANE",
-      "F\u00e9d\u00e9ration d'action nationale et europ\u00e9enne",
+      "F\u00e9d\u00e9ration D'action Nationaliste Et Europ\u00e9enne",
       "F\u00e9d\u00e9ration d'Action nationale et europ\u00e9enne",
-      "F\u00e9d\u00e9ration D'action Nationaliste Et Europ\u00e9enne"
+      "F\u00e9d\u00e9ration d'action nationale et europ\u00e9enne",
+      "F\u00e9d\u00e9ration d'action nationaliste et europ\u00e9enne"
     ],
     "start": "1966-01-01",
     "end": "1987-01-01",
@@ -529,9 +529,9 @@
     "name": "Alliance r\u00e9publicaine pour les libert\u00e9s et le progr\u00e8s",
     "shortname": "ARLP",
     "labels": [
-      "Comit\u00e9s Tixier-Vignancour",
+      "ARLP",
       "Alliance r\u00e9publicaine pour les libert\u00e9s et le progr\u00e8s",
-      "ARLP"
+      "Comit\u00e9s Tixier-Vignancour"
     ],
     "start": "1966-01-25",
     "end": null,
@@ -550,9 +550,9 @@
     "name": "Mouvement nationaliste du progr\u00e8s",
     "shortname": "MNP",
     "labels": [
+      "MNP",
       "Mouvement national du progr\u00e8s",
-      "Mouvement nationaliste du progr\u00e8s",
-      "MNP"
+      "Mouvement nationaliste du progr\u00e8s"
     ],
     "start": "1966-01-30",
     "end": "1968-05-05",
@@ -571,12 +571,12 @@
     "name": "r\u00e9publicains ind\u00e9pendants",
     "shortname": "RI",
     "labels": [
-      "RI",
-      "FNRI",
       "Comit\u00e9 d'\u00e9tudes et de liaison des R\u00e9publicains ind\u00e9pendants",
-      "r\u00e9publicains ind\u00e9pendants",
+      "FNRI",
+      "F\u00e9d\u00e9ration nationale des r\u00e9publicaiins ind\u00e9pendants",
       "REPUBLICAINS INDEPENDANTS",
-      "F\u00e9d\u00e9ration nationale des r\u00e9publicaiins ind\u00e9pendants"
+      "RI",
+      "r\u00e9publicains ind\u00e9pendants"
     ],
     "start": "1966-06-01",
     "end": "1977-05-20",
@@ -593,9 +593,9 @@
     "name": "Rassemblement europ\u00e9en de la libert\u00e9",
     "shortname": "REL",
     "labels": [
-      "Rassemblement europ\u00e9en pour la libert\u00e9",
+      "REL",
       "Rassemblement europ\u00e9en de la libert\u00e9",
-      "REL"
+      "Rassemblement europ\u00e9en pour la libert\u00e9"
     ],
     "start": "1966-11-01",
     "end": "1969-01-01",
@@ -615,8 +615,8 @@
     "shortname": "Mouvement jeune r\u00e9volution",
     "labels": [
       "Mouvement Jeune R\u00e9volution",
-      "Mouvement jeune r\u00e9volution",
-      "Mouvement jeune revolution"
+      "Mouvement jeune revolution",
+      "Mouvement jeune r\u00e9volution"
     ],
     "start": "1966-12-01",
     "end": "1971-01-01",
@@ -650,15 +650,15 @@
     "name": "Parti communiste marxiste-l\u00e9niniste de France",
     "shortname": "PAC",
     "labels": [
-      "Parti communiste marxiste-l\u00e9niniste de France",
-      "Parti pour une alternative communiste",
-      "Parti communiste marxiste-l\u00e9niniste",
-      "Mouvement communiste fran\u00e7ais",
-      "PCMLF",
-      "Mouvement communiste fran\u00e7ais marxiste-l\u00e9niniste",
-      "PCML",
       "MCF",
-      "PAC"
+      "Mouvement communiste fran\u00e7ais",
+      "Mouvement communiste fran\u00e7ais marxiste-l\u00e9niniste",
+      "PAC",
+      "PCML",
+      "PCMLF",
+      "Parti communiste marxiste-l\u00e9niniste",
+      "Parti communiste marxiste-l\u00e9niniste de France",
+      "Parti pour une alternative communiste"
     ],
     "start": "1966-01-01",
     "end": null,
@@ -680,9 +680,9 @@
     "name": "Union des d\u00e9mocrates pour la R\u00e9publique",
     "shortname": "UDR",
     "labels": [
+      "UD-Ve",
       "UDR",
-      "Union des d\u00e9mocrates pour la R\u00e9publique",
-      "UD-Ve"
+      "Union des d\u00e9mocrates pour la R\u00e9publique"
     ],
     "start": "1967-11-26",
     "end": "1976-12-05",
@@ -699,10 +699,10 @@
     "name": "L\u2019\u0152uvre fran\u00e7aise",
     "shortname": "\u0152uvre francaise",
     "labels": [
-      "Oeuvre fran\u00e7aise",
       "L\u2019\u0152uvre fran\u00e7aise",
-      "\u0152uvre fran\u00e7aise",
-      "\u0152uvre francaise"
+      "Oeuvre fran\u00e7aise",
+      "\u0152uvre francaise",
+      "\u0152uvre fran\u00e7aise"
     ],
     "start": "1968-01-01",
     "end": "2013-07-23",
@@ -721,8 +721,8 @@
     "name": "Gauche prol\u00e9tarienne",
     "shortname": "Gauche prol\u00e9tarienne",
     "labels": [
-      "Nouvelle r\u00e9sistance populaire",
-      "Gauche prol\u00e9tarienne"
+      "Gauche prol\u00e9tarienne",
+      "Nouvelle r\u00e9sistance populaire"
     ],
     "start": "1968-01-01",
     "end": "1973-01-01",
@@ -741,8 +741,8 @@
     "name": "Comit\u00e9s pour la d\u00e9fense de la R\u00e9publique",
     "shortname": "Comit\u00e9s de d\u00e9fense de la R\u00e9publique",
     "labels": [
-      "Comit\u00e9s pour la d\u00e9fense de la R\u00e9publique",
-      "Comit\u00e9s de d\u00e9fense de la R\u00e9publique"
+      "Comit\u00e9s de d\u00e9fense de la R\u00e9publique",
+      "Comit\u00e9s pour la d\u00e9fense de la R\u00e9publique"
     ],
     "start": "1968-01-01",
     "end": null,
@@ -830,9 +830,9 @@
     "name": "Alliance marxiste r\u00e9volutionnaire",
     "shortname": "Alliance marxiste r\u00e9volutionnaire",
     "labels": [
-      "Alliance marxiste r\u00e9volutionnaire",
+      "Alliance Marxiste R\u00e9volutionnaire",
       "Alliance marxiste revolutionnaire",
-      "Alliance Marxiste R\u00e9volutionnaire"
+      "Alliance marxiste r\u00e9volutionnaire"
     ],
     "start": "1969-01-01",
     "end": "1974-01-01",
@@ -853,8 +853,8 @@
     "labels": [
       "Centre D\u00e9mocratie Et Progr\u00e8s",
       "Centre D\u00e9mocratie et Progr\u00e8s",
-      "centre d\u00e9mocratie et progr\u00e8s",
-      "Centre democratie et progres"
+      "Centre democratie et progres",
+      "centre d\u00e9mocratie et progr\u00e8s"
     ],
     "start": "1969-01-01",
     "end": "1976-01-01",
@@ -871,9 +871,9 @@
     "name": "Union des communistes de France marxiste-l\u00e9niniste",
     "shortname": "UCFML",
     "labels": [
-      "Union des communistes de France marxiste-l\u00e9niniste",
       "UCFML",
-      "Union des communistes de France"
+      "Union des communistes de France",
+      "Union des communistes de France marxiste-l\u00e9niniste"
     ],
     "start": "1969-01-01",
     "end": "1985-01-01",
@@ -892,28 +892,28 @@
     "name": "Parti socialiste",
     "shortname": "PS",
     "labels": [
-      "Parti socialiste fran\u00e7ais",
+      "PS",
       "PS France",
-      "Parti socialiste de Nouvelle-Cal\u00e9donie",
-      "Secr\u00e9tariat national du Parti socialiste",
       "Parti socialiste",
-      "PS"
+      "Parti socialiste de Nouvelle-Cal\u00e9donie",
+      "Parti socialiste fran\u00e7ais",
+      "Secr\u00e9tariat national du Parti socialiste"
     ],
     "start": "1969-05-04",
     "end": null,
     "logo": null,
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Les_Progressistes",
-      "https://fr.wikipedia.org/wiki/Parti_socialiste_de_Nouvelle-Cal\u00e9donie",
-      "https://fr.wikipedia.org/wiki/Parti_socialiste_(France)"
+      "https://fr.wikipedia.org/wiki/Parti_socialiste_(France)",
+      "https://fr.wikipedia.org/wiki/Parti_socialiste_de_Nouvelle-Cal\u00e9donie"
     ],
     "positions": [
       "centre gauche",
       "gauche"
     ],
     "other_ids": [
-      "Q3366743",
-      "Q3366726"
+      "Q3366726",
+      "Q3366743"
     ],
     "position": -0.4125
   },
@@ -959,8 +959,8 @@
     "name": "Parti de la d\u00e9mocratie socialiste",
     "shortname": "Parti de la d\u00e9mocratie socialiste",
     "labels": [
-      "Parti de la d\u00e9mocratie socialiste",
-      "Parti de la democratie socialiste"
+      "Parti de la democratie socialiste",
+      "Parti de la d\u00e9mocratie socialiste"
     ],
     "start": "1970-01-01",
     "end": "1973-01-01",
@@ -1052,16 +1052,16 @@
     "name": "Parti radical de gauche",
     "shortname": "MRG",
     "labels": [
+      "MRG",
+      "Mouvement de la gauche radicale-socialiste",
+      "Mouvement des radicaux de gauche",
+      "PARTI RADICAL DE GAUCHE",
       "PRG",
       "PRS",
-      "le centre gauche",
-      "Mouvement des radicaux de gauche",
       "Parti radical de gauche",
-      "Mouvement de la gauche radicale-socialiste",
-      "Radical",
-      "MRG",
       "Parti radical-socialiste",
-      "PARTI RADICAL DE GAUCHE"
+      "Radical",
+      "le centre gauche"
     ],
     "start": "1972-01-01",
     "end": null,
@@ -1133,10 +1133,10 @@
     "name": "Mouvement r\u00e9formateur",
     "shortname": "Mouvement r\u00e9formateur",
     "labels": [
-      "Mouvement reformateur",
-      "Mouvement r\u00e9formateur",
+      "Mouvement R\u00e9formateur francais",
       "Mouvement R\u00e9formateur fran\u00e7ais",
-      "Mouvement R\u00e9formateur francais"
+      "Mouvement reformateur",
+      "Mouvement r\u00e9formateur"
     ],
     "start": "1972-01-01",
     "end": null,
@@ -1153,8 +1153,8 @@
     "name": "Poble d'Oc",
     "shortname": "Poble d'Oc",
     "labels": [
-      "P\u00f2ble d'\u00d2c",
-      "Poble d'Oc"
+      "Poble d'Oc",
+      "P\u00f2ble d'\u00d2c"
     ],
     "start": "1972-01-01",
     "end": "1983-01-01",
@@ -1222,29 +1222,29 @@
     "name": "Rassemblement national",
     "shortname": "FN/RN",
     "labels": [
-      "Rassemblement national",
-      "Front national pour l'unit\u00e9 fran\u00e7aise",
-      "Front national",
       "Comit\u00e9s Jeanne",
+      "FN",
+      "FNUF",
+      "Front national",
+      "Front national pour l'unit\u00e9 fran\u00e7aise",
       "Jeanne",
       "RN",
-      "FNUF",
-      "FN"
+      "Rassemblement national"
     ],
     "start": "1972-01-01",
     "end": null,
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Rassemblement%20National.svg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Jeanne_(micro-parti)",
       "https://fr.wikipedia.org/wiki/Comit\u00e9s_Jeanne",
       "https://fr.wikipedia.org/wiki/Front_national_(parti_fran\u00e7ais)",
-      "https://fr.wikipedia.org/wiki/Rassemblement_national_(Nouvelle-Cal\u00e9donie)",
-      "https://fr.wikipedia.org/wiki/Rassemblement_national"
+      "https://fr.wikipedia.org/wiki/Jeanne_(micro-parti)",
+      "https://fr.wikipedia.org/wiki/Rassemblement_national",
+      "https://fr.wikipedia.org/wiki/Rassemblement_national_(Nouvelle-Cal\u00e9donie)"
     ],
     "positions": [
       "droite",
-      "extr\u00eame droite",
-      "droite radicale"
+      "droite radicale",
+      "extr\u00eame droite"
     ],
     "other_ids": [
       "Q107877569",
@@ -1260,21 +1260,21 @@
     "shortname": "Comit\u00e9 faire front",
     "labels": [
       "Comite faire front",
-      "Ordre Nouveau",
-      "Comit\u00e9s Faire Front",
-      "Occident",
       "Comit\u00e9 Faire Front",
       "Comit\u00e9 faire front",
-      "Ordre nouveau",
-      "Comit\u00e9s faire front"
+      "Comit\u00e9s Faire Front",
+      "Comit\u00e9s faire front",
+      "Occident",
+      "Ordre Nouveau",
+      "Ordre nouveau"
     ],
     "start": "1964-01-01",
     "end": "1974-11-01",
     "logo": null,
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Ordre_nouveau_(mouvement)",
       "https://fr.wikipedia.org/wiki/Comit\u00e9s_faire_front",
-      "https://fr.wikipedia.org/wiki/Occident_(mouvement_politique)"
+      "https://fr.wikipedia.org/wiki/Occident_(mouvement_politique)",
+      "https://fr.wikipedia.org/wiki/Ordre_nouveau_(mouvement)"
     ],
     "positions": [
       "extr\u00eame droite"
@@ -1308,8 +1308,8 @@
     "name": "Union progressiste en M\u00e9lan\u00e9sie",
     "shortname": "Union progressiste en M\u00e9lan\u00e9sie",
     "labels": [
-      "Union progressiste m\u00e9lan\u00e9sienne",
-      "Union progressiste en M\u00e9lan\u00e9sie"
+      "Union progressiste en M\u00e9lan\u00e9sie",
+      "Union progressiste m\u00e9lan\u00e9sienne"
     ],
     "start": "1974-01-01",
     "end": null,
@@ -1328,12 +1328,12 @@
     "name": "Ligue communiste r\u00e9volutionnaire",
     "shortname": "LCR",
     "labels": [
-      "Ligue communiste revolutionnaire",
-      "Ligue communiste r\u00e9volutionnaire",
-      "LC",
       "Front communiste r\u00e9volutionnaire",
+      "LC",
+      "LCR",
       "Ligue communiste",
-      "LCR"
+      "Ligue communiste revolutionnaire",
+      "Ligue communiste r\u00e9volutionnaire"
     ],
     "start": "1969-01-01",
     "end": "2009-02-05",
@@ -1368,8 +1368,8 @@
     "name": "mouvement guyanais de d\u00e9colonisation",
     "shortname": "Moguyde",
     "labels": [
-      "Moguyde",
       "MOGUYDE",
+      "Moguyde",
       "mouvement guyanais de d\u00e9colonisation"
     ],
     "start": "1974-01-01",
@@ -1439,8 +1439,8 @@
     "name": "Parti de lib\u00e9ration kanak",
     "shortname": "Palika",
     "labels": [
-      "Parti de lib\u00e9ration kanak",
       "Palika",
+      "Parti de lib\u00e9ration kanak",
       "Parti de lib\u00e9ration kanake"
     ],
     "start": "1975-01-01",
@@ -1475,11 +1475,11 @@
     "name": "Front socialiste autogestionnaire breton",
     "shortname": "FSAB",
     "labels": [
-      "FSAB",
       "FASAB",
-      "Stourm Breizh",
+      "FSAB",
       "Front autonomiste socialiste autogestionnaire breton",
-      "Front socialiste autogestionnaire breton"
+      "Front socialiste autogestionnaire breton",
+      "Stourm Breizh"
     ],
     "start": "1975-06-08",
     "end": "1979-01-26",
@@ -1515,13 +1515,13 @@
     "name": "Organisation communiste marxiste-l\u00e9niniste \u2013 Voie prol\u00e9tarienne",
     "shortname": "VP",
     "labels": [
-      "OCML-VP",
       "OCML - Voie prol\u00e9tarienne",
+      "OCML-VP",
       "Organisation communiste marxiste-l\u00e9niniste voie prol\u00e9tarienne",
-      "Voix prol\u00e9tarienne",
-      "Voie prol\u00e9tarienne",
       "Organisation communiste marxiste-l\u00e9niniste \u2013 Voie prol\u00e9tarienne",
-      "VP"
+      "VP",
+      "Voie prol\u00e9tarienne",
+      "Voix prol\u00e9tarienne"
     ],
     "start": "1976-01-01",
     "end": null,
@@ -1540,8 +1540,8 @@
     "name": "Ligue ouvri\u00e8re r\u00e9volutionnaire",
     "shortname": "LOR",
     "labels": [
-      "Ligue ouvri\u00e8re r\u00e9volutionnaire",
-      "LOR"
+      "LOR",
+      "Ligue ouvri\u00e8re r\u00e9volutionnaire"
     ],
     "start": "1976-01-01",
     "end": "1987-01-01",
@@ -1561,9 +1561,9 @@
     "shortname": "Rassemblement pour la Cal\u00e9donie",
     "labels": [
       "Rassemblement Pour La Cal\u00e9donie",
+      "Rassemblement pour la Caledonie",
       "Rassemblement pour la Cal\u00e9donie",
-      "Rassemblement pour la cal\u00e9donie",
-      "Rassemblement pour la Caledonie"
+      "Rassemblement pour la cal\u00e9donie"
     ],
     "start": "1977-01-01",
     "end": null,
@@ -1582,12 +1582,12 @@
     "name": "Tahoeraa huiraatira",
     "shortname": "Tahoera'a",
     "labels": [
-      "Tahoeraa huiraatira",
+      "Tahoera'a",
+      "Tahoera'a Huiraatira",
       "Tahoeraa Huiraatira",
       "Tahoeraa Huiraatiraa",
       "Tahoeraa Huiratiraa",
-      "Tahoera'a",
-      "Tahoera'a Huiraatira"
+      "Tahoeraa huiraatira"
     ],
     "start": "1977-01-01",
     "end": null,
@@ -1621,9 +1621,9 @@
     "name": "Comit\u00e9s communistes pour l'autogestion",
     "shortname": "Comit\u00e9s communistes pour l'autogestion",
     "labels": [
+      "Comites communistes pour l'autogestion",
       "Comit\u00e9s Communistes Pour L'autogestion",
-      "Comit\u00e9s communistes pour l'autogestion",
-      "Comites communistes pour l'autogestion"
+      "Comit\u00e9s communistes pour l'autogestion"
     ],
     "start": "1977-01-01",
     "end": "1982-01-01",
@@ -1659,10 +1659,10 @@
     "name": "Le Rassemblement",
     "shortname": "RPCR",
     "labels": [
-      "Le Rassemblement-UMP",
       "Le Rassemblement",
-      "Rassemblement pour la Cal\u00e9donie dans la R\u00e9publique",
-      "RPCR"
+      "Le Rassemblement-UMP",
+      "RPCR",
+      "Rassemblement pour la Cal\u00e9donie dans la R\u00e9publique"
     ],
     "start": "1977-01-01",
     "end": null,
@@ -1694,9 +1694,9 @@
     "name": "Parti r\u00e9publicain",
     "shortname": "PR",
     "labels": [
-      "Parti r\u00e9publicain",
       "PR",
       "PRF",
+      "Parti r\u00e9publicain",
       "Parti r\u00e9publicain fran\u00e7ais"
     ],
     "start": "1977-05-20",
@@ -1751,14 +1751,14 @@
     "name": "Union pour la d\u00e9mocratie fran\u00e7aise",
     "shortname": "UDF",
     "labels": [
-      "UDF-FD",
-      "Union democratie francaise",
-      "UDF",
-      "Union pour la d\u00e9mocratie fran\u00e7aise",
+      "FD",
       "Force d\u00e9mocrate",
       "U.D.F.",
-      "FD",
-      "Union pour la democratie francaise"
+      "UDF",
+      "UDF-FD",
+      "Union democratie francaise",
+      "Union pour la democratie francaise",
+      "Union pour la d\u00e9mocratie fran\u00e7aise"
     ],
     "start": "1978-01-01",
     "end": "2007-01-01",
@@ -1768,8 +1768,8 @@
       "https://fr.wikipedia.org/wiki/Union_pour_la_d\u00e9mocratie_fran\u00e7aise"
     ],
     "positions": [
-      "centrisme",
-      "centre droit"
+      "centre droit",
+      "centrisme"
     ],
     "other_ids": [
       "Q3076886"
@@ -1801,8 +1801,8 @@
     "name": "Mouvement ind\u00e9pendantiste martiniquais",
     "shortname": "Mouvement ind\u00e9pendantiste martiniquais",
     "labels": [
-      "Mouvement ind\u00e9pendantiste martiniquais",
-      "Mouvement independantiste martiniquais"
+      "Mouvement independantiste martiniquais",
+      "Mouvement ind\u00e9pendantiste martiniquais"
     ],
     "start": "1978-07-01",
     "end": null,
@@ -1819,10 +1819,10 @@
     "name": "Union d\u00e9mocratique bretonne",
     "shortname": "UDB",
     "labels": [
-      "UNION DEMOCRATIQUE BRETONNE",
-      "Union d\u00e9mocratique bretonne",
       "UDB",
-      "Union democratique bretonne"
+      "UNION DEMOCRATIQUE BRETONNE",
+      "Union democratique bretonne",
+      "Union d\u00e9mocratique bretonne"
     ],
     "start": "1979-01-01",
     "end": null,
@@ -1877,8 +1877,8 @@
     "name": "Parti communiste des ouvriers de France",
     "shortname": "PCOF",
     "labels": [
-      "Parti communiste des ouvriers de France",
-      "PCOF"
+      "PCOF",
+      "Parti communiste des ouvriers de France"
     ],
     "start": "1979-03-18",
     "end": null,
@@ -1916,10 +1916,10 @@
     "name": "War-Sav - Gauche ind\u00e9pendantiste bretonne",
     "shortname": "Emgann",
     "labels": [
-      "Emgann-MGI",
+      "Breizhistance",
       "Emgann",
-      "War-Sav - Gauche ind\u00e9pendantiste bretonne",
-      "Breizhistance"
+      "Emgann-MGI",
+      "War-Sav - Gauche ind\u00e9pendantiste bretonne"
     ],
     "start": "1981-01-01",
     "end": null,
@@ -1938,12 +1938,12 @@
     "name": "Lib\u00e9ration kanak socialiste",
     "shortname": "LKS",
     "labels": [
-      "Liberation kanak socialiste",
       "Dynamique autochtone ou la terre en partage",
-      "Lib\u00e9ration kanake socialiste",
       "LKS",
+      "Liberation kanak socialiste",
+      "Lib\u00e9ration Kanak Socialiste",
       "Lib\u00e9ration kanak socialiste",
-      "Lib\u00e9ration Kanak Socialiste"
+      "Lib\u00e9ration kanake socialiste"
     ],
     "start": "1981-01-01",
     "end": null,
@@ -2019,9 +2019,9 @@
     "name": "Comit\u00e9s d'action r\u00e9publicaine",
     "shortname": "CAR",
     "labels": [
-      "Comit\u00e9s d'action r\u00e9publicaine",
       "CAR",
-      "Comit\u00e9 d'action r\u00e9publicaine"
+      "Comit\u00e9 d'action r\u00e9publicaine",
+      "Comit\u00e9s d'action r\u00e9publicaine"
     ],
     "start": "1982-01-20",
     "end": "1990-01-01",
@@ -2110,8 +2110,8 @@
     "name": "Mouvement pour un parti des travailleurs",
     "shortname": "MPPT",
     "labels": [
-      "Mouvement pour un parti des travailleurs",
-      "MPPT"
+      "MPPT",
+      "Mouvement pour un parti des travailleurs"
     ],
     "start": "1985-01-01",
     "end": null,
@@ -2130,8 +2130,8 @@
     "name": "Archipel demain",
     "shortname": "Archipel demain",
     "labels": [
-      "Archipel demain",
-      "Archipel Demain"
+      "Archipel Demain",
+      "Archipel demain"
     ],
     "start": "1985-01-24",
     "end": null,
@@ -2202,8 +2202,8 @@
     "name": "Parti occitan",
     "shortname": "Parti occitan",
     "labels": [
-      "Partit occitan",
-      "Parti occitan"
+      "Parti occitan",
+      "Partit occitan"
     ],
     "start": "1987-01-01",
     "end": null,
@@ -2220,9 +2220,9 @@
     "name": "A Cuncolta Naziunalista",
     "shortname": "A Cuncolta",
     "labels": [
-      "Cunculta indipendista",
+      "A Cuncolta",
       "A Cuncolta Naziunalista",
-      "A Cuncolta"
+      "Cunculta indipendista"
     ],
     "start": "1987-01-01",
     "end": "1998-01-01",
@@ -2239,10 +2239,10 @@
     "name": "Parti nationaliste fran\u00e7ais et europ\u00e9en",
     "shortname": "PNFE",
     "labels": [
-      "Parti nationaliste fran\u00e7ais et europ\u00e9en",
-      "Parti Nationaliste Fran\u00e7ais et Europ\u00e9en",
       "PNFE",
-      "Parti nationaliste francais et europeen"
+      "Parti Nationaliste Fran\u00e7ais et Europ\u00e9en",
+      "Parti nationaliste francais et europeen",
+      "Parti nationaliste fran\u00e7ais et europ\u00e9en"
     ],
     "start": "1987-01-01",
     "end": "2013-01-01",
@@ -2293,17 +2293,17 @@
     "name": "Le Mouvement de la ruralit\u00e9",
     "shortname": "LMR",
     "labels": [
-      "Chasse P\u00eache Nature et Traditions",
-      "traditions",
-      "Le Mouvement de la ruralit\u00e9",
-      "Chasse",
-      "et Traditions",
-      "LMR",
-      "nature",
       "CPNT",
-      "p\u00eache",
+      "Chasse",
+      "Chasse P\u00eache Nature et Traditions",
+      "LMR",
+      "Le Mouvement de la ruralit\u00e9",
+      "Nature",
       "P\u00eache",
-      "Nature"
+      "et Traditions",
+      "nature",
+      "p\u00eache",
+      "traditions"
     ],
     "start": "1989-01-01",
     "end": null,
@@ -2341,11 +2341,11 @@
     "name": "Alliance nationaliste corse",
     "shortname": "ANC-PSI",
     "labels": [
-      "Alliance nationale corse",
-      "Alliance nationaliste corse",
+      "ANC-PSI",
       "Accolta Naziunale Corsa",
       "Alliance Nationaliste Corse",
-      "ANC-PSI"
+      "Alliance nationale corse",
+      "Alliance nationaliste corse"
     ],
     "start": "1989-01-01",
     "end": "1992-01-01",
@@ -2380,12 +2380,12 @@
     "name": "Alternative rouge et verte",
     "shortname": "Alternative rouge et verte",
     "labels": [
-      "Alternative rouge et verte",
-      "L'Alternative rouge et verte",
+      "Alternative Rouge Et Verte",
       "Alternative Rouge et Verte",
+      "Alternative rouge et verte",
       "L'Alternative Rouge Et Verte",
       "L'Alternative Rouge et Verte",
-      "Alternative Rouge Et Verte"
+      "L'Alternative rouge et verte"
     ],
     "start": "1989-11-26",
     "end": "1998-03-01",
@@ -2402,9 +2402,9 @@
     "name": "Mouvement pour l'autod\u00e9termination",
     "shortname": "Mouvement pour l'autod\u00e9termination",
     "labels": [
-      "Mouvement pour l'autod\u00e9termination",
+      "Mouvement Pour L'autod\u00e9termination",
       "Mouvement pour l'autodetermination",
-      "Mouvement Pour L'autod\u00e9termination"
+      "Mouvement pour l'autod\u00e9termination"
     ],
     "start": "1990-01-01",
     "end": "1999-01-01",
@@ -2458,8 +2458,8 @@
     "name": "Nouvelle r\u00e9sistance",
     "shortname": "Nouvelle r\u00e9sistance",
     "labels": [
-      "Nouvelle resistance",
       "Nouvelle R\u00e9sistance",
+      "Nouvelle resistance",
       "Nouvelle r\u00e9sistance"
     ],
     "start": "1991-01-01",
@@ -2498,9 +2498,9 @@
     "shortname": "Corsica Nazione",
     "labels": [
       "Corsica Nazione",
-      "Corsica nazione indipendente",
+      "Corsica Nazione Indipendente",
       "Corsica nazione",
-      "Corsica Nazione Indipendente"
+      "Corsica nazione indipendente"
     ],
     "start": "1992-01-01",
     "end": "2009-01-01",
@@ -2535,11 +2535,11 @@
     "shortname": "MODEMAS",
     "labels": [
       "MODEMAS",
-      "Mouvement des d\u00e9mocrates et \u00e9cologistes pour une Martinique souveraine",
-      "Mouvement des democrates et ecologistes pour une Martinique souveraine",
+      "Mouvement Des D\u00e9mocrates Et \u00c9cologistes Pour Une Martinique Souveraine",
       "Mouvement des D\u00e9mocrates et Ecologistes pour une Martinique Souveraine",
-      "Mouvement des d\u00e9mocrates et \u00e9cologistes pour une martinique souveraine",
-      "Mouvement Des D\u00e9mocrates Et \u00c9cologistes Pour Une Martinique Souveraine"
+      "Mouvement des democrates et ecologistes pour une Martinique souveraine",
+      "Mouvement des d\u00e9mocrates et \u00e9cologistes pour une Martinique souveraine",
+      "Mouvement des d\u00e9mocrates et \u00e9cologistes pour une martinique souveraine"
     ],
     "start": "1992-01-01",
     "end": null,
@@ -2605,10 +2605,10 @@
     "name": "Mouvement des r\u00e9formateurs",
     "shortname": "Mouvement des r\u00e9formateurs",
     "labels": [
-      "Mouvement des reformateurs",
-      "Mouvement des r\u00e9formateurs",
+      "MOUVEMENT DES REFORMATEURS",
       "Mouvement Des R\u00e9formateurs",
-      "MOUVEMENT DES REFORMATEURS"
+      "Mouvement des reformateurs",
+      "Mouvement des r\u00e9formateurs"
     ],
     "start": "1992-10-10",
     "end": null,
@@ -2642,10 +2642,10 @@
     "name": "Mouvement r\u00e9publicain et citoyen",
     "shortname": "MRC",
     "labels": [
-      "Mouvement r\u00e9publicain et citoyen",
-      "Mouvement republicain et citoyen",
       "MOUVEMENT REPUBLICAIN ET CITOYEN",
       "MRC",
+      "Mouvement republicain et citoyen",
+      "Mouvement r\u00e9publicain et citoyen",
       "Mouvement r\u00e9publicain et citoyen\uff0c\u7f29\u5199\u4e3aMRC"
     ],
     "start": "1993-01-01",
@@ -2663,17 +2663,17 @@
     "name": "Le Tr\u00e8fle - Les nouveaux \u00e9cologistes",
     "shortname": "NEHNA",
     "labels": [
+      "Le Trefle - les Nouveaux Ecologistes",
+      "Le Tr\u00e8fle",
+      "Le Tr\u00e8fle - Les Nouveaux \u00c9cologistes",
+      "Le Tr\u00e8fle - Les nouveaux \u00e9cologistes",
+      "Le Tr\u00e8fle - les Nouveaux \u00c9cologistes",
+      "Le tr\u00e8fle - les nouveaux \u00e9cologistes",
+      "Les nouveaux \u00e9cologistes - Homme - Nature - Animaux",
       "Les nouveaux \u00e9cologistes du rassemblement nature et animaux",
       "NEHNA",
-      "Le Tr\u00e8fle - les Nouveaux \u00c9cologistes",
-      "Le Tr\u00e8fle - Les nouveaux \u00e9cologistes",
-      "Les nouveaux \u00e9cologistes - Homme - Nature - Animaux",
-      "Rassemblement nature et animaux",
-      "Le Trefle - les Nouveaux Ecologistes",
       "NERNA",
-      "Le Tr\u00e8fle - Les Nouveaux \u00c9cologistes",
-      "Le Tr\u00e8fle",
-      "Le tr\u00e8fle - les nouveaux \u00e9cologistes"
+      "Rassemblement nature et animaux"
     ],
     "start": "1993-01-01",
     "end": "2013-01-01",
@@ -2705,9 +2705,9 @@
     "name": "Mouvement des citoyens",
     "shortname": "MDC",
     "labels": [
-      "Mouvement des citoyens",
+      "MDC",
       "MOUVEMENT DES CITOYENS",
-      "MDC"
+      "Mouvement des citoyens"
     ],
     "start": "1993-05-02",
     "end": "2002-01-01",
@@ -2724,8 +2724,8 @@
     "name": "Convention pour une alternative progressiste",
     "shortname": "Convention pour une alternative progressiste",
     "labels": [
-      "Convention pour une Alternative Progressiste",
       "Convention Pour Une Alternative Progressiste",
+      "Convention pour une Alternative Progressiste",
       "Convention pour une alternative progressiste"
     ],
     "start": "1994-01-01",
@@ -2743,9 +2743,9 @@
     "name": "Rassemblement d\u00e9mocratique oc\u00e9anien",
     "shortname": "Rassemblement d\u00e9mocratique oc\u00e9anien",
     "labels": [
+      "Rassemblement D\u00e9mocratique Oc\u00e9anien",
       "Rassemblement democratique oceanien",
-      "Rassemblement d\u00e9mocratique oc\u00e9anien",
-      "Rassemblement D\u00e9mocratique Oc\u00e9anien"
+      "Rassemblement d\u00e9mocratique oc\u00e9anien"
     ],
     "start": "1994-01-01",
     "end": null,
@@ -2764,10 +2764,10 @@
     "name": "Guadeloupe unie, solidaire et responsable",
     "shortname": "GUSR",
     "labels": [
-      "Guadeloupe unie",
       "GUSR",
-      "socialisme et r\u00e9alit\u00e9s",
-      "Guadeloupe unie, solidaire et responsable"
+      "Guadeloupe unie",
+      "Guadeloupe unie, solidaire et responsable",
+      "socialisme et r\u00e9alit\u00e9s"
     ],
     "start": "1994-01-01",
     "end": null,
@@ -2820,13 +2820,13 @@
     "name": "F\u00e9d\u00e9ration r\u00e9gions et peuples solidaires",
     "shortname": "R&PS",
     "labels": [
-      "R&PS",
-      "F\u00e9d\u00e9ration r\u00e9gions et peuples solidaires",
       "Federation regions & peuples solidaires",
-      "F\u00e9d\u00e9ration de R\u00e9gions et Peuples Solidaires",
-      "R\u00e9gions et Peuples Solidaires",
+      "F\u00e9d\u00e9ration Peuples & R\u00e9gions Solidaires",
       "F\u00e9d\u00e9ration R\u00e9gions & Peuples Solidaires",
-      "F\u00e9d\u00e9ration Peuples & R\u00e9gions Solidaires"
+      "F\u00e9d\u00e9ration de R\u00e9gions et Peuples Solidaires",
+      "F\u00e9d\u00e9ration r\u00e9gions et peuples solidaires",
+      "R&PS",
+      "R\u00e9gions et Peuples Solidaires"
     ],
     "start": "1995-01-01",
     "end": null,
@@ -2843,8 +2843,8 @@
     "name": "Rassemblement des Fran\u00e7ais de l'\u00e9tranger",
     "shortname": "RFE",
     "labels": [
-      "Rassemblement des Fran\u00e7ais de l'\u00e9tranger",
-      "RFE"
+      "RFE",
+      "Rassemblement des Fran\u00e7ais de l'\u00e9tranger"
     ],
     "start": "1995-01-01",
     "end": null,
@@ -2878,8 +2878,8 @@
     "name": "Parti f\u00e9d\u00e9raliste",
     "shortname": "Parti f\u00e9d\u00e9raliste",
     "labels": [
-      "Parti f\u00e9d\u00e9raliste",
-      "Parti federaliste"
+      "Parti federaliste",
+      "Parti f\u00e9d\u00e9raliste"
     ],
     "start": "1995-01-01",
     "end": null,
@@ -2915,12 +2915,12 @@
     "name": "Rassemblement saint-martinois",
     "shortname": "MAP",
     "labels": [
-      "Rassemblement saint-martinois",
-      "Movement for the advancement of the people",
       "MAP",
       "MJP",
       "Mouvement pour la justice et la prosp\u00e9rit\u00e9",
-      "Movement for Justice and Prosperity"
+      "Movement for Justice and Prosperity",
+      "Movement for the advancement of the people",
+      "Rassemblement saint-martinois"
     ],
     "start": "1996-01-01",
     "end": null,
@@ -2937,10 +2937,10 @@
     "name": "Droite de France",
     "shortname": "DDF",
     "labels": [
-      "PPL",
-      "Parti pour la libert\u00e9",
       "DDF",
-      "Droite de France"
+      "Droite de France",
+      "PPL",
+      "Parti pour la libert\u00e9"
     ],
     "start": "1996-02-28",
     "end": null,
@@ -2959,8 +2959,8 @@
     "shortname": "S&P",
     "labels": [
       "S&P",
-      "Solidarit\u00e9 et progr\u00e8s",
-      "SOLIDARITE ET PROGRES"
+      "SOLIDARITE ET PROGRES",
+      "Solidarit\u00e9 et progr\u00e8s"
     ],
     "start": "1996-02-29",
     "end": null,
@@ -2996,9 +2996,9 @@
     "name": "Forces martiniquaises de progr\u00e8s",
     "shortname": "Forces martiniquaises de progr\u00e8s",
     "labels": [
+      "Forces Martiniquaises De Progr\u00e8s",
       "Forces martiniquaises de progres",
-      "Forces martiniquaises de progr\u00e8s",
-      "Forces Martiniquaises De Progr\u00e8s"
+      "Forces martiniquaises de progr\u00e8s"
     ],
     "start": "1998-01-01",
     "end": null,
@@ -3015,11 +3015,11 @@
     "name": "B\u00e2tir le pays Martinique",
     "shortname": "B\u00e2tir le pays Martinique",
     "labels": [
-      "B\u00e2tir le pays Martinique",
       "Batir le pays Martinique",
+      "B\u00e2tir Le Pays Martinique",
       "B\u00e2tir le Pays Martinique",
-      "B\u00e2tir le pays martinique",
-      "B\u00e2tir Le Pays Martinique"
+      "B\u00e2tir le pays Martinique",
+      "B\u00e2tir le pays martinique"
     ],
     "start": "1998-01-01",
     "end": null,
@@ -3037,9 +3037,9 @@
     "shortname": "FCCI",
     "labels": [
       "FCCI",
-      "F\u00e9d\u00e9ration des comit\u00e9s de coordination ind\u00e9pendantistes",
       "Federation des comites de coordination independantistes",
-      "F\u00e9d\u00e9ration Des Comit\u00e9s De Coordination Ind\u00e9pendantistes"
+      "F\u00e9d\u00e9ration Des Comit\u00e9s De Coordination Ind\u00e9pendantistes",
+      "F\u00e9d\u00e9ration des comit\u00e9s de coordination ind\u00e9pendantistes"
     ],
     "start": "1998-01-01",
     "end": null,
@@ -3058,11 +3058,11 @@
     "name": "Droite lib\u00e9rale-chr\u00e9tienne",
     "shortname": "La Droite",
     "labels": [
-      "Droite lib\u00e9rale-chr\u00e9tienne",
-      "La Droite",
-      "Droite liberale-chretienne",
       "DROITE LIBERALE CHRETIENNE",
-      "Droite lib\u00e9rale chr\u00e9tienne"
+      "Droite liberale-chretienne",
+      "Droite lib\u00e9rale chr\u00e9tienne",
+      "Droite lib\u00e9rale-chr\u00e9tienne",
+      "La Droite"
     ],
     "start": "1998-04-17",
     "end": "2003-09-25",
@@ -3081,8 +3081,8 @@
     "name": "P\u00f4le r\u00e9publicain ind\u00e9pendant et lib\u00e9ral",
     "shortname": "P\u00f4le r\u00e9publicain ind\u00e9pendant et lib\u00e9ral",
     "labels": [
-      "P\u00f4le r\u00e9publicain ind\u00e9pendant et lib\u00e9ral",
-      "Pole republicain independant et liberal"
+      "Pole republicain independant et liberal",
+      "P\u00f4le r\u00e9publicain ind\u00e9pendant et lib\u00e9ral"
     ],
     "start": "1998-05-01",
     "end": "1998-11-01",
@@ -3118,10 +3118,10 @@
     "name": "Rassemblement des contribuables fran\u00e7ais",
     "shortname": "Rassemblement des contribuables fran\u00e7ais",
     "labels": [
-      "Rassemblement des contribuables francais",
-      "Rassemblement des Contribuables Fran\u00e7ais",
       "Rassemblement Des Contribuables Francais",
       "Rassemblement Des Contribuables Fran\u00e7ais",
+      "Rassemblement des Contribuables Fran\u00e7ais",
+      "Rassemblement des contribuables francais",
       "Rassemblement des contribuables fran\u00e7ais"
     ],
     "start": "1999-01-01",
@@ -3173,11 +3173,11 @@
     "name": "Parti pour la lib\u00e9ration de la Martinique",
     "shortname": "Palima",
     "labels": [
-      "Parti pour la lib\u00e9ration de la martinique",
-      "Parti pour la Lib\u00e9ration de la Martinique",
       "Palima",
+      "Parti pour la Lib\u00e9ration de la Martinique",
       "Parti pour la liberation de la Martinique",
-      "Parti pour la lib\u00e9ration de la Martinique"
+      "Parti pour la lib\u00e9ration de la Martinique",
+      "Parti pour la lib\u00e9ration de la martinique"
     ],
     "start": "1999-01-01",
     "end": null,
@@ -3194,9 +3194,9 @@
     "name": "Debout la France",
     "shortname": "DLF",
     "labels": [
-      "Debout la France",
       "DLF",
       "DLR",
+      "Debout la France",
       "Debout la R\u00e9publique"
     ],
     "start": "1999-02-03",
@@ -3207,8 +3207,8 @@
     ],
     "positions": [
       "droite",
-      "extr\u00eame droite",
-      "droite radicale"
+      "droite radicale",
+      "extr\u00eame droite"
     ],
     "other_ids": [],
     "position": 0.8333333333333334
@@ -3218,12 +3218,12 @@
     "name": "Mouvement pour le d\u00e9veloppement de Mayotte",
     "shortname": "MDM",
     "labels": [
-      "Mouvement departementaliste mahorais",
-      "MOUVEMENT POUR LE DEVELOPPEMENT DE MAYOTTE",
       "MDM",
-      "Mouvement pour le d\u00e9veloppement de Mayotte",
+      "MOUVEMENT POUR LE DEVELOPPEMENT DE MAYOTTE",
+      "Mouvement D\u00e9partementaliste Mahorais",
+      "Mouvement departementaliste mahorais",
       "Mouvement d\u00e9partementaliste mahorais",
-      "Mouvement D\u00e9partementaliste Mahorais"
+      "Mouvement pour le d\u00e9veloppement de Mayotte"
     ],
     "start": "1999-08-26",
     "end": null,
@@ -3240,10 +3240,10 @@
     "name": "Mouvement national r\u00e9publicain",
     "shortname": "MNR",
     "labels": [
-      "MNR",
-      "Mouvement national r\u00e9publicain",
       "Front national-Mouvement national",
-      "MOUVEMENT NATIONAL REPUBLICAIN \" MNR\""
+      "MNR",
+      "MOUVEMENT NATIONAL REPUBLICAIN \" MNR\"",
+      "Mouvement national r\u00e9publicain"
     ],
     "start": "1999-10-02",
     "end": null,
@@ -3253,8 +3253,8 @@
     ],
     "positions": [
       "droite",
-      "extr\u00eame droite",
-      "droite radicale"
+      "droite radicale",
+      "extr\u00eame droite"
     ],
     "other_ids": [],
     "position": 0.8333333333333334
@@ -3283,9 +3283,9 @@
     "name": "DEMO-D\u00e9mocratie pour le Pays basque",
     "shortname": "DEMO",
     "labels": [
-      "D\u00e9mocratie pour le Pays Basque",
       "DEMO",
-      "DEMO-D\u00e9mocratie pour le Pays basque"
+      "DEMO-D\u00e9mocratie pour le Pays basque",
+      "D\u00e9mocratie pour le Pays Basque"
     ],
     "start": "2000-01-01",
     "end": null,
@@ -3374,8 +3374,8 @@
     "name": "Parti du plaisir",
     "shortname": "Parti du plaisir",
     "labels": [
-      "Partis du Plaisir",
-      "Parti du plaisir"
+      "Parti du plaisir",
+      "Partis du Plaisir"
     ],
     "start": "2001-01-01",
     "end": null,
@@ -3392,16 +3392,16 @@
     "name": "Convention pour la sixi\u00e8me R\u00e9publique",
     "shortname": "C6R",
     "labels": [
-      "Sixi\u00e8me R\u00e9publique fran\u00e7aise",
-      "Convention pour la VIe R\u00e9publique",
-      "Convention pour la sixi\u00e8me R\u00e9publique",
-      "Convention pour la 6e R\u00e9publique",
-      "Sixi\u00e8me R\u00e9publique",
       "C6R",
+      "Convention Pour La Sixi\u00e8me R\u00e9publique",
+      "Convention pour la 6e R\u00e9publique",
+      "Convention pour la VIe R\u00e9publique",
+      "Convention pour la sixieme Republique",
+      "Convention pour la sixi\u00e8me R\u00e9publique",
       "Convention pour la sixi\u00e8me r\u00e9publique",
       "Sixieme Republique",
-      "Convention pour la sixieme Republique",
-      "Convention Pour La Sixi\u00e8me R\u00e9publique"
+      "Sixi\u00e8me R\u00e9publique",
+      "Sixi\u00e8me R\u00e9publique fran\u00e7aise"
     ],
     "start": "2001-01-01",
     "end": null,
@@ -3416,8 +3416,8 @@
     "name": "Alliance royale",
     "shortname": "AR",
     "labels": [
-      "Alliance royale",
-      "AR"
+      "AR",
+      "Alliance royale"
     ],
     "start": "2001-01-25",
     "end": null,
@@ -3434,13 +3434,13 @@
     "name": "Parti chr\u00e9tien-d\u00e9mocrate",
     "shortname": "PCD",
     "labels": [
-      "PCD",
-      "VIA LA VOIE DU PEUPLE.",
-      "la voie du peuple",
-      "voie du peuple",
-      "Parti chr\u00e9tien-d\u00e9mocrate",
       "Forum des r\u00e9publicains sociaux",
-      "Via"
+      "PCD",
+      "Parti chr\u00e9tien-d\u00e9mocrate",
+      "VIA LA VOIE DU PEUPLE.",
+      "Via",
+      "la voie du peuple",
+      "voie du peuple"
     ],
     "start": "2001-02-27",
     "end": null,
@@ -3459,13 +3459,13 @@
     "name": "question du rattachement de la Loire-Atlantique \u00e0 la r\u00e9gion Bretagne",
     "shortname": "R\u00e9unification de la Bretagne",
     "labels": [
-      "question du rattachement de la Loire-Atlantique \u00e0 la r\u00e9gion Bretagne",
-      "R\u00e9unification de la Bretagne",
-      "D\u00e9tachement administratif de la loire-atlantique",
       "D\u00e9tachement administratif de la Loire-Atlantique",
+      "D\u00e9tachement administratif de la loire-atlantique",
       "Question du rattachement de la Loire-Atlantique \u00e0 la R\u00e9gion Bretagne",
+      "Question r\u00e9gionale en Loire-Atlantique",
       "Rattachement de la Loire-Atlantique \u00e0 la R\u00e9gion Bretagne",
-      "Question r\u00e9gionale en Loire-Atlantique"
+      "R\u00e9unification de la Bretagne",
+      "question du rattachement de la Loire-Atlantique \u00e0 la r\u00e9gion Bretagne"
     ],
     "start": "2001-06-30",
     "end": null,
@@ -3482,8 +3482,8 @@
     "name": "bloc Catal\u00e0",
     "shortname": "bloc Catal\u00e0",
     "labels": [
-      "bloc Catal\u00e0",
-      "Bloc Catala"
+      "Bloc Catala",
+      "bloc Catal\u00e0"
     ],
     "start": "2001-10-23",
     "end": "2006-12-03",
@@ -3503,9 +3503,9 @@
     "shortname": "Convention d\u00e9mocrate",
     "labels": [
       "Convention d\u00e9mocrate",
-      "F\u00e9d\u00e9ration nationale des Clubs Perspectives et R\u00e9alit\u00e9s",
       "Convention d\u00e9mocrate-F\u00e9d\u00e9ration des clubs Perspectives et R\u00e9alit\u00e9s",
-      "Convention d\u00e9mocrate-Perspectives et R\u00e9alit\u00e9s."
+      "Convention d\u00e9mocrate-Perspectives et R\u00e9alit\u00e9s.",
+      "F\u00e9d\u00e9ration nationale des Clubs Perspectives et R\u00e9alit\u00e9s"
     ],
     "start": "2002-01-01",
     "end": null,
@@ -3557,10 +3557,10 @@
     "name": "Union des r\u00e9publicains radicaux",
     "shortname": "URR",
     "labels": [
-      "URR",
-      "Union des republicains radicaux",
-      "Union des R\u00e9publicains Radicaux",
       "U2R",
+      "URR",
+      "Union des R\u00e9publicains Radicaux",
+      "Union des republicains radicaux",
       "Union des r\u00e9publicains radicaux"
     ],
     "start": "2002-01-01",
@@ -3596,8 +3596,8 @@
     "name": "Partitu di a Nazione Corsa",
     "shortname": "Parti de la Nation corse",
     "labels": [
-      "Partitu di a Nazione Corsa",
-      "Parti de la Nation corse"
+      "Parti de la Nation corse",
+      "Partitu di a Nazione Corsa"
     ],
     "start": "2002-12-07",
     "end": null,
@@ -3631,12 +3631,12 @@
     "name": "Europe - D\u00e9mocratie - Esp\u00e9ranto",
     "shortname": "E-D-E",
     "labels": [
-      "Europe-D\u00e9mocratie-Esp\u00e9ranto",
-      "E\u016dropo Demokratio Esperanto",
+      "E-D-E",
       "Europe - Democratie - Esperanto",
       "Europe - D\u00e9mocratie - Esp\u00e9ranto",
-      "E-D-E",
       "Europe - d\u00e9mocratie - esp\u00e9ranto",
+      "Europe-D\u00e9mocratie-Esp\u00e9ranto",
+      "E\u016dropo Demokratio Esperanto",
       "E\u016dropo-Demokratio-Esperanto"
     ],
     "start": "2003-01-01",
@@ -3654,10 +3654,10 @@
     "name": "Mouvement pour une alternative r\u00e9publicaine et sociale",
     "shortname": "Mouvement pour une alternative r\u00e9publicaine et sociale",
     "labels": [
+      "Mouvement Pour Une Alternative R\u00e9publicaine Et Sociale",
       "Mouvement pour une allternative r\u00e9publicaine et sociale",
-      "Mouvement pour une alternative r\u00e9publicaine et sociale",
       "Mouvement pour une alternative republicaine et sociale",
-      "Mouvement Pour Une Alternative R\u00e9publicaine Et Sociale"
+      "Mouvement pour une alternative r\u00e9publicaine et sociale"
     ],
     "start": "2003-01-01",
     "end": null,
@@ -3674,14 +3674,14 @@
     "name": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
     "shortname": "PC",
     "labels": [
+      "PC",
+      "PCF",
+      "PCM",
+      "PCMLM",
+      "PCm",
       "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
       "Parti communiste mao\u00efste",
-      "PCM",
-      "PCm",
-      "PCF",
-      "Parti communiste marxiste-l\u00e9niniste mao\u00efste",
-      "PC",
-      "PCMLM"
+      "Parti communiste marxiste-l\u00e9niniste mao\u00efste"
     ],
     "start": "2003-01-01",
     "end": null,
@@ -3702,9 +3702,9 @@
     "name": "Union des r\u00e9volutionnaires-communistes de France",
     "shortname": "URCF",
     "labels": [
-      "Union des r\u00e9volutionnaires-communistes de France",
+      "URCF",
       "Union des r\u00e9volutionnaires communistes de France",
-      "URCF"
+      "Union des r\u00e9volutionnaires-communistes de France"
     ],
     "start": "2003-01-01",
     "end": "2015-06-20",
@@ -3722,10 +3722,10 @@
     "shortname": "ID magazine",
     "labels": [
       "Bloc identitaire",
-      "Les Identitaires",
-      "LES IDENTITAIRES",
       "ID magazine",
-      "Jeunesses identitaires"
+      "Jeunesses identitaires",
+      "LES IDENTITAIRES",
+      "Les Identitaires"
     ],
     "start": "2003-04-06",
     "end": null,
@@ -3744,15 +3744,15 @@
     "name": "Rassemblement pour l'ind\u00e9pendance et la souverainet\u00e9 de la France",
     "shortname": "Rassemblement pour l'ind\u00e9pendance de la France",
     "labels": [
-      "Rassemblement Pour L'ind\u00e9pendance Et La Souverainet\u00e9 De La France",
-      "Rassemblement pour l'independance et la souverainete de la France",
-      "Rassemblement pour l\u2019ind\u00e9pendance et la souverainet\u00e9 de la France",
-      "Rassemblement pour l'Ind\u00e9pendance et la Souverainet\u00e9 de la France",
       "Rassemblement Pour L'Ind\u00e9pendance Et La Souverainet\u00e9 De La France",
-      "Rassemblement pour l'ind\u00e9pendance et la souverainet\u00e9 de la france",
-      "Rassemblement pour l'ind\u00e9pendance et la souverainet\u00e9 de la France",
+      "Rassemblement Pour L'ind\u00e9pendance Et La Souverainet\u00e9 De La France",
+      "Rassemblement pour l'Ind\u00e9pendance de la France",
+      "Rassemblement pour l'Ind\u00e9pendance et la Souverainet\u00e9 de la France",
+      "Rassemblement pour l'independance et la souverainete de la France",
       "Rassemblement pour l'ind\u00e9pendance de la France",
-      "Rassemblement pour l'Ind\u00e9pendance de la France"
+      "Rassemblement pour l'ind\u00e9pendance et la souverainet\u00e9 de la France",
+      "Rassemblement pour l'ind\u00e9pendance et la souverainet\u00e9 de la france",
+      "Rassemblement pour l\u2019ind\u00e9pendance et la souverainet\u00e9 de la France"
     ],
     "start": "2003-04-23",
     "end": "2014-02-08",
@@ -3788,9 +3788,9 @@
     "name": "L'Avenir ensemble",
     "shortname": "Avenir ensemble",
     "labels": [
+      "Avenir Ensemble",
       "Avenir ensemble",
-      "L'Avenir ensemble",
-      "Avenir Ensemble"
+      "L'Avenir ensemble"
     ],
     "start": "2004-01-01",
     "end": null,
@@ -3824,21 +3824,21 @@
     "name": "Indig\u00e8nes de la R\u00e9publique",
     "shortname": "PIR",
     "labels": [
-      "Parti des Indig\u00e8nes de la R\u00e9publique",
-      "Parti des indig\u00e8nes de la R\u00e9publique",
-      "Indig\u00e8nes de la R\u00e9publique",
       "Appel Des Indig\u00e8nes De La R\u00e9publique",
-      "Indig\u00e8nes de la r\u00e9publique",
-      "Appel des indig\u00e8nes de la r\u00e9publique",
-      "Indig\u00e8ne de la R\u00e9publique",
-      "Indigenes de la Republique",
-      "PIR",
-      "Indig\u00e8nes De La R\u00e9publique",
-      "Appel des indig\u00e8nes de la R\u00e9publique",
+      "Appel des Indig\u00e8nes de la R\u00e9publique",
       "Appel des indigenes de la Republique",
+      "Appel des indig\u00e8nes de la R\u00e9publique",
+      "Appel des indig\u00e8nes de la r\u00e9publique",
+      "Indigenes de la Republique",
+      "Indig\u00e8ne de la R\u00e9publique",
+      "Indig\u00e8nes De La R\u00e9publique",
+      "Indig\u00e8nes de la R\u00e9publique",
+      "Indig\u00e8nes de la r\u00e9publique",
       "Les indig\u00e8nes de la r\u00e9publique",
       "Mouvement des Indig\u00e8nes de la R\u00e9publique",
-      "Appel des Indig\u00e8nes de la R\u00e9publique"
+      "PIR",
+      "Parti des Indig\u00e8nes de la R\u00e9publique",
+      "Parti des indig\u00e8nes de la R\u00e9publique"
     ],
     "start": "2005-01-01",
     "end": null,
@@ -3889,8 +3889,8 @@
     "name": "Ensemble pour construire",
     "shortname": "Ensemble pour construire",
     "labels": [
-      "Ensemble pour construire",
-      "ENSEMBLE POUR CONSTRUIRE"
+      "ENSEMBLE POUR CONSTRUIRE",
+      "Ensemble pour construire"
     ],
     "start": "2006-01-01",
     "end": null,
@@ -3908,8 +3908,8 @@
     "shortname": "Rassemblement d\u00e9mocratique martiniquais",
     "labels": [
       "Rassemblement D\u00e9mocratique Martiniquais",
-      "Rassemblement d\u00e9mocratique martiniquais",
       "Rassemblement democratique martiniquais",
+      "Rassemblement d\u00e9mocratique martiniquais",
       "Rassemblement d\u00e9mocratique pour la Martinique"
     ],
     "start": "2006-01-01",
@@ -3927,8 +3927,8 @@
     "name": "Mouvement Franche-Comt\u00e9",
     "shortname": "MFC",
     "labels": [
-      "Mouvement Franche-Comt\u00e9",
-      "MFC"
+      "MFC",
+      "Mouvement Franche-Comt\u00e9"
     ],
     "start": "2006-01-01",
     "end": null,
@@ -3945,12 +3945,12 @@
     "name": "Le Parti des Europ\u00e9ens",
     "shortname": "LPE",
     "labels": [
+      "LPE",
+      "Le Parti des Europ\u00e9ens",
+      "PSUNE",
       "Parti des europ\u00e9ens",
       "Parti socialiste pour l'union de la nation europ\u00e9enne",
-      "Parti socialiste unitaire national-europ\u00e9en",
-      "PSUNE",
-      "Le Parti des Europ\u00e9ens",
-      "LPE"
+      "Parti socialiste unitaire national-europ\u00e9en"
     ],
     "start": "2006-02-22",
     "end": null,
@@ -3967,8 +3967,8 @@
     "name": "Alternative lib\u00e9rale",
     "shortname": "Alternative lib\u00e9rale",
     "labels": [
-      "Alternative liberale",
       "ALTERNATIVE LIBERALE",
+      "Alternative liberale",
       "Alternative lib\u00e9rale"
     ],
     "start": "2006-03-01",
@@ -3987,8 +3987,8 @@
     "shortname": "Europe D\u00e9croissance",
     "labels": [
       "Europe D\u00e9croissance",
-      "Parti pour la d\u00e9croissance",
-      "PARTI POUR LA DECROISSANCE"
+      "PARTI POUR LA DECROISSANCE",
+      "Parti pour la d\u00e9croissance"
     ],
     "start": "2006-04-08",
     "end": null,
@@ -4039,8 +4039,8 @@
     "name": "Union du Peuple fran\u00e7ais",
     "shortname": "Union du Peuple fran\u00e7ais",
     "labels": [
-      "Union du Peuple fran\u00e7ais",
       "L'Union du Peuple fran\u00e7ais",
+      "Union du Peuple fran\u00e7ais",
       "Union du peuple fran\u00e7ais"
     ],
     "start": "2006-11-22",
@@ -4112,8 +4112,8 @@
     "name": "O Porinetia To Tatou Ai'a",
     "shortname": "To Tatou Ai'a",
     "labels": [
-      "To Tatou Ai'A",
       "O Porinetia To Tatou Ai'a",
+      "To Tatou Ai'A",
       "To Tatou Ai'a"
     ],
     "start": "2007-01-01",
@@ -4166,11 +4166,11 @@
     "name": "Mouvement des jeunes bretons",
     "shortname": "MJB AVY",
     "labels": [
-      "Jeunes Bretons",
       "Ar Vretoned Yaouank",
+      "Jeunes Bretons",
+      "MJB AVY",
       "Mouvement des Jeunes Bretons",
-      "Mouvement des jeunes bretons",
-      "MJB AVY"
+      "Mouvement des jeunes bretons"
     ],
     "start": "2007-01-01",
     "end": null,
@@ -4185,8 +4185,8 @@
     "name": "MARS - Gauche r\u00e9publicaine",
     "shortname": "MARS-GR",
     "labels": [
-      "MARS-GR",
       "MARS - Gauche r\u00e9publicaine",
+      "MARS-GR",
       "Mars-gauche r\u00e9publicaine"
     ],
     "start": "2007-03-24",
@@ -4204,8 +4204,8 @@
     "name": "Union populaire r\u00e9publicaine",
     "shortname": "UPR",
     "labels": [
-      "UPR",
       "UNION POPULAIRE REPUBLICAINE",
+      "UPR",
       "Union populaire r\u00e9publicaine"
     ],
     "start": "2007-03-25",
@@ -4216,8 +4216,8 @@
     ],
     "positions": [
       "droite",
-      "extr\u00eame droite",
-      "droite radicale"
+      "droite radicale",
+      "extr\u00eame droite"
     ],
     "other_ids": [],
     "position": 0.8333333333333334
@@ -4227,14 +4227,14 @@
     "name": "Les Centristes",
     "shortname": "LC",
     "labels": [
-      "Les Centristes",
       "LC",
-      "PSLE - LES CENTRISTES",
-      "PSLE",
-      "Nouveau Centre",
-      "Parti social lib\u00e9ral europ\u00e9en",
+      "Le Nouveau Centre",
+      "Les Centristes",
       "NC",
-      "Le Nouveau Centre"
+      "Nouveau Centre",
+      "PSLE",
+      "PSLE - LES CENTRISTES",
+      "Parti social lib\u00e9ral europ\u00e9en"
     ],
     "start": "2007-05-29",
     "end": null,
@@ -4243,8 +4243,8 @@
       "https://fr.wikipedia.org/wiki/Les_Centristes_-_Le_Nouveau_Centre"
     ],
     "positions": [
-      "centrisme",
-      "centre droit"
+      "centre droit",
+      "centrisme"
     ],
     "other_ids": [],
     "position": 0.15
@@ -4264,8 +4264,8 @@
       "https://fr.wikipedia.org/wiki/Mouvement_d\u00e9mocrate_(France)"
     ],
     "positions": [
-      "centrisme",
-      "centre droit"
+      "centre droit",
+      "centrisme"
     ],
     "other_ids": [],
     "position": 0.15
@@ -4275,8 +4275,8 @@
     "name": "Front comtois",
     "shortname": "Front comtois",
     "labels": [
-      "Front comtois",
-      "Front Comtois"
+      "Front Comtois",
+      "Front comtois"
     ],
     "start": "2008-01-01",
     "end": null,
@@ -4293,8 +4293,8 @@
     "name": "Parti de gauche",
     "shortname": "PG",
     "labels": [
-      "Parti de gauche",
-      "PG"
+      "PG",
+      "Parti de gauche"
     ],
     "start": "2008-01-01",
     "end": null,
@@ -4314,9 +4314,9 @@
     "shortname": "FASE",
     "labels": [
       "Alternative Citoyenne",
-      "F\u00e9d\u00e9ration pour une alternative sociale et \u00e9cologique",
+      "Alternative citoyenne",
       "FASE",
-      "Alternative citoyenne"
+      "F\u00e9d\u00e9ration pour une alternative sociale et \u00e9cologique"
     ],
     "start": "2008-01-01",
     "end": null,
@@ -4371,8 +4371,8 @@
     "name": "Nouvelle droite populaire",
     "shortname": "Nouvelle droite populaire",
     "labels": [
-      "Nouvelle droite populaire",
-      "NOUVELLE DROITE POPULAIRE"
+      "NOUVELLE DROITE POPULAIRE",
+      "Nouvelle droite populaire"
     ],
     "start": "2008-01-01",
     "end": null,
@@ -4406,13 +4406,13 @@
     "name": "Alliance citoyenne pour la d\u00e9mocratie en Europe - Avenir d\u00e9mocrate",
     "shortname": "Avenir d\u00e9mocrate",
     "labels": [
-      "Avenir D\u00e9mocrate",
       "ACDE-Avenir d\u00e9mocrate",
-      "Alliance des citoyens pour la d\u00e9mocratie",
-      "Alliance des citoyens pour la democratie",
-      "Avenir d\u00e9mocrate",
+      "Alliance citoyenne pour la d\u00e9mocratie en Europe",
       "Alliance citoyenne pour la d\u00e9mocratie en Europe - Avenir d\u00e9mocrate",
-      "Alliance citoyenne pour la d\u00e9mocratie en Europe"
+      "Alliance des citoyens pour la democratie",
+      "Alliance des citoyens pour la d\u00e9mocratie",
+      "Avenir D\u00e9mocrate",
+      "Avenir d\u00e9mocrate"
     ],
     "start": "2008-02-11",
     "end": null,
@@ -4430,8 +4430,8 @@
     "shortname": "OR",
     "labels": [
       "OR",
-      "PARTI POLITIQUE OBJECTIF REUNION",
-      "Objectif R\u00e9union"
+      "Objectif R\u00e9union",
+      "PARTI POLITIQUE OBJECTIF REUNION"
     ],
     "start": "2008-04-17",
     "end": null,
@@ -4485,9 +4485,9 @@
     "shortname": "MUP",
     "labels": [
       "MUP",
-      "Mouvement unitaire progressiste",
+      "MdP",
       "Mouvement des progressistes",
-      "MdP"
+      "Mouvement unitaire progressiste"
     ],
     "start": "2009-01-01",
     "end": null,
@@ -4555,9 +4555,9 @@
     "name": "Corsica Libera",
     "shortname": "Corsica Libera",
     "labels": [
+      "CORSICA LIBERA",
       "Corsica Libera",
-      "Corsica libara",
-      "CORSICA LIBERA"
+      "Corsica libara"
     ],
     "start": "2009-02-01",
     "end": null,
@@ -4574,8 +4574,8 @@
     "name": "Nouveau Parti anticapitaliste",
     "shortname": "NPA",
     "labels": [
-      "Nouveau Parti anticapitaliste",
-      "NPA"
+      "NPA",
+      "Nouveau Parti anticapitaliste"
     ],
     "start": "2009-02-05",
     "end": null,
@@ -4632,8 +4632,8 @@
     "name": "Jeunes Chr\u00e9tiens-D\u00e9mocrates",
     "shortname": "Jeunes Chr\u00e9tiens-D\u00e9mocrates",
     "labels": [
-      "Jeunes Chr\u00e9tiens-D\u00e9mocrates",
-      "Jeunes Chr\u00e9tiens-Democrates"
+      "Jeunes Chr\u00e9tiens-Democrates",
+      "Jeunes Chr\u00e9tiens-D\u00e9mocrates"
     ],
     "start": "2009-06-20",
     "end": null,
@@ -4650,10 +4650,10 @@
     "name": "Alliance centriste",
     "shortname": "Alliance centriste",
     "labels": [
-      "Alliance centriste",
       "ALLIANCE CENTRISTE",
-      "Union centriste-UDF",
-      "Rassembler les centristes"
+      "Alliance centriste",
+      "Rassembler les centristes",
+      "Union centriste-UDF"
     ],
     "start": "2009-06-27",
     "end": null,
@@ -4672,10 +4672,10 @@
     "name": "Alliance solidaire des Fran\u00e7ais de l\u2019\u00e9tranger",
     "shortname": "ASFE",
     "labels": [
-      "Alliance Solidaire des Fran\u00e7ais de l\u2019\u00c9tranger",
+      "ASFE",
       "Alliance Solidaire des Fran\u00e7ais de l\u2019Etranger",
-      "Alliance solidaire des Fran\u00e7ais de l\u2019\u00e9tranger",
-      "ASFE"
+      "Alliance Solidaire des Fran\u00e7ais de l\u2019\u00c9tranger",
+      "Alliance solidaire des Fran\u00e7ais de l\u2019\u00e9tranger"
     ],
     "start": "2009-08-08",
     "end": null,
@@ -4746,8 +4746,8 @@
     "name": "Parti lorrain",
     "shortname": "PL",
     "labels": [
-      "Parti lorrain",
-      "PL"
+      "PL",
+      "Parti lorrain"
     ],
     "start": "2010-01-05",
     "end": null,
@@ -4779,9 +4779,9 @@
     "name": "R\u00e9publique solidaire",
     "shortname": "RS",
     "labels": [
-      "R\u00e9publique solidaire",
       "RS",
-      "R\u00e9publique Solidaire"
+      "R\u00e9publique Solidaire",
+      "R\u00e9publique solidaire"
     ],
     "start": "2010-06-18",
     "end": "2012-01-01",
@@ -4798,20 +4798,20 @@
     "name": "Les \u00c9cologistes \u2013 Europe \u00c9cologie Les Verts",
     "shortname": "EELV",
     "labels": [
-      "Les \u00c9cologistes \u2013 Europe \u00c9cologie Les Verts",
       "EELV",
-      "Les \u00c9cologistes",
       "Europe \u00c9cologie \u2013 Les Verts",
-      "Les \u00c9cologistes \u2013 EELV",
       "Europe \u00c9cologie-Les Verts",
-      "LE"
+      "LE",
+      "Les \u00c9cologistes",
+      "Les \u00c9cologistes \u2013 EELV",
+      "Les \u00c9cologistes \u2013 Europe \u00c9cologie Les Verts"
     ],
     "start": "2010-11-13",
     "end": null,
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Europe%20Ecologie-Les%20Verts%20Logo.svg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Les_\u00c9cologistes",
-      "https://fr.wikipedia.org/wiki/Europe_\u00c9cologie_Les_Verts"
+      "https://fr.wikipedia.org/wiki/Europe_\u00c9cologie_Les_Verts",
+      "https://fr.wikipedia.org/wiki/Les_\u00c9cologistes"
     ],
     "positions": [
       "centre gauche",
@@ -4842,8 +4842,8 @@
     "name": "Union pour un destin cal\u00e9donien",
     "shortname": "Union pour un destin cal\u00e9donien",
     "labels": [
-      "Union pour un destin cal\u00e9donien",
-      "Union pour un Destin Cal\u00e9donien"
+      "Union pour un Destin Cal\u00e9donien",
+      "Union pour un destin cal\u00e9donien"
     ],
     "start": "2011-01-01",
     "end": null,
@@ -4860,8 +4860,8 @@
     "name": "Bastir Occitanie",
     "shortname": "Bastir!",
     "labels": [
-      "Bastir!",
-      "Bastir Occitanie"
+      "Bastir Occitanie",
+      "Bastir!"
     ],
     "start": "2011-01-01",
     "end": null,
@@ -4885,8 +4885,8 @@
       "https://fr.wikipedia.org/wiki/Sortu"
     ],
     "positions": [
-      "ind\u00e9pendance",
-      "gauche"
+      "gauche",
+      "ind\u00e9pendance"
     ],
     "other_ids": [],
     "position": -0.6
@@ -4897,9 +4897,9 @@
     "shortname": "Alliance r\u00e9publicaine",
     "labels": [
       "Alliance r\u00e9publicaine",
+      "Conf\u00e9d\u00e9ration des centres",
       "L'Alliance r\u00e9publicaine, \u00e9cologiste et sociale",
-      "\u00e9cologiste et sociale",
-      "Conf\u00e9d\u00e9ration des centres"
+      "\u00e9cologiste et sociale"
     ],
     "start": "2011-06-26",
     "end": "2012-09-18",
@@ -4955,8 +4955,8 @@
     "name": "Pour La R\u00e9union",
     "shortname": "Pour La R\u00e9union",
     "labels": [
-      "Pour La R\u00e9union",
-      "Mouvement pour la R\u00e9union"
+      "Mouvement pour la R\u00e9union",
+      "Pour La R\u00e9union"
     ],
     "start": "2012-05-13",
     "end": null,
@@ -4973,8 +4973,8 @@
     "name": "La Droite forte",
     "shortname": "Droite forte",
     "labels": [
-      "La Droite forte",
-      "Droite forte"
+      "Droite forte",
+      "La Droite forte"
     ],
     "start": "2012-07-01",
     "end": "2018-01-01",
@@ -5002,8 +5002,8 @@
       "https://fr.wikipedia.org/wiki/Force_europ\u00e9enne_d\u00e9mocrate"
     ],
     "positions": [
-      "centrisme",
-      "centre droit"
+      "centre droit",
+      "centrisme"
     ],
     "other_ids": [],
     "position": 0.15
@@ -5013,9 +5013,9 @@
     "name": "G\u00e9n\u00e9ration identitaire",
     "shortname": "GI",
     "labels": [
-      "G\u00e9n\u00e9ration identitaire",
       "GENERATION IDENTITAIRE",
-      "GI"
+      "GI",
+      "G\u00e9n\u00e9ration identitaire"
     ],
     "start": "2012-09-01",
     "end": "2021-03-01",
@@ -5034,12 +5034,12 @@
     "name": "Union des d\u00e9mocrates et ind\u00e9pendants",
     "shortname": "UDI",
     "labels": [
-      "Union des d\u00e9mocrates et ind\u00e9pendants",
       "UDI",
+      "UNION DES DEMOCRATES ET INDEPENDANTS",
+      "Union des d\u00e9mocrates et ind\u00e9pendants",
       "Union des radicaux",
-      "ind\u00e9pendants et d\u00e9mocrates",
       "centristes",
-      "UNION DES DEMOCRATES ET INDEPENDANTS"
+      "ind\u00e9pendants et d\u00e9mocrates"
     ],
     "start": "2012-09-18",
     "end": null,
@@ -5048,8 +5048,8 @@
       "https://fr.wikipedia.org/wiki/Union_des_d\u00e9mocrates_et_ind\u00e9pendants"
     ],
     "positions": [
-      "centrisme",
-      "centre droit"
+      "centre droit",
+      "centrisme"
     ],
     "other_ids": [],
     "position": 0.15
@@ -5060,9 +5060,9 @@
     "shortname": "LMPT",
     "labels": [
       "LMPT",
-      "Syndicat de la famille",
       "La Manif pour tous",
-      "Manif pour tous"
+      "Manif pour tous",
+      "Syndicat de la famille"
     ],
     "start": "2012-11-17",
     "end": null,
@@ -5099,8 +5099,8 @@
     "name": "Allons enfants",
     "shortname": "AE",
     "labels": [
-      "Allons enfants",
-      "AE"
+      "AE",
+      "Allons enfants"
     ],
     "start": "2013-01-01",
     "end": null,
@@ -5119,8 +5119,8 @@
     "name": "Nouvelle \u00c9cologie d\u00e9mocrate",
     "shortname": "NED",
     "labels": [
-      "Nouvelle \u00c9cologie d\u00e9mocrate",
-      "NED"
+      "NED",
+      "Nouvelle \u00c9cologie d\u00e9mocrate"
     ],
     "start": "2013-01-01",
     "end": null,
@@ -5151,11 +5151,11 @@
     "name": "Le Progr\u00e8s",
     "shortname": "MLP",
     "labels": [
-      "P974",
-      "MLP",
       "Le Progr\u00e8s",
-      "Progr\u00e8s 974",
-      "Mouvement Le Progr\u00e8s"
+      "MLP",
+      "Mouvement Le Progr\u00e8s",
+      "P974",
+      "Progr\u00e8s 974"
     ],
     "start": "2013-03-03",
     "end": null,
@@ -5172,10 +5172,10 @@
     "name": "Force r\u00e9publicaine",
     "shortname": "ForceRep",
     "labels": [
-      "France.9",
-      "Soci\u00e9t\u00e9 civile",
+      "Force r\u00e9publicaine",
       "ForceRep",
-      "Force r\u00e9publicaine"
+      "France.9",
+      "Soci\u00e9t\u00e9 civile"
     ],
     "start": "2013-03-28",
     "end": null,
@@ -5192,8 +5192,8 @@
     "name": "Nous Citoyens",
     "shortname": "Nous Citoyens",
     "labels": [
-      "Nous citoyens",
-      "Nous Citoyens"
+      "Nous Citoyens",
+      "Nous citoyens"
     ],
     "start": "2013-07-11",
     "end": null,
@@ -5241,9 +5241,9 @@
     "shortname": "E!",
     "labels": [
       "E !",
+      "E!",
       "Ensemble",
-      "Ensemble !",
-      "E!"
+      "Ensemble !"
     ],
     "start": "2013-11-24",
     "end": null,
@@ -5282,11 +5282,11 @@
     "name": "Objectif France",
     "shortname": "OF",
     "labels": [
-      "PARTI LIBERAL DEMOCRATE",
-      "Parti lib\u00e9ral d\u00e9mocrate",
-      "PLD",
+      "OF",
       "Objectif France",
-      "OF"
+      "PARTI LIBERAL DEMOCRATE",
+      "PLD",
+      "Parti lib\u00e9ral d\u00e9mocrate"
     ],
     "start": "2008-01-01",
     "end": null,
@@ -5328,8 +5328,8 @@
     "name": "Union des d\u00e9mocrates et des \u00e9cologistes",
     "shortname": "UDE",
     "labels": [
-      "Union des d\u00e9mocrates et des \u00e9cologistes",
       "UDE",
+      "Union des d\u00e9mocrates et des \u00e9cologistes",
       "Union des d\u00e9mocrates et \u00e9cologistes"
     ],
     "start": "2015-01-01",
@@ -5366,10 +5366,10 @@
     "name": "Parti \u00e9galit\u00e9 et justice",
     "shortname": "PEJ",
     "labels": [
-      "Parti \u00e9galit\u00e9-justice",
       "PEJ",
       "Parti \u00e9galite justice",
-      "Parti \u00e9galit\u00e9 et justice"
+      "Parti \u00e9galit\u00e9 et justice",
+      "Parti \u00e9galit\u00e9-justice"
     ],
     "start": "2015-01-01",
     "end": null,
@@ -5386,8 +5386,8 @@
     "name": "Volontaires pour la France",
     "shortname": "VPF",
     "labels": [
-      "Volontaires pour la France",
-      "VPF"
+      "VPF",
+      "Volontaires pour la France"
     ],
     "start": "2015-01-01",
     "end": null,
@@ -5407,9 +5407,9 @@
     "shortname": "NGS",
     "labels": [
       "LSI",
-      "Nouvelle Gauche socialiste",
       "Les Socialistes insoumis",
-      "NGS"
+      "NGS",
+      "Nouvelle Gauche socialiste"
     ],
     "start": "2015-01-01",
     "end": null,
@@ -5454,34 +5454,34 @@
     "name": "Les R\u00e9publicains",
     "shortname": "RPR/UMP/LR",
     "labels": [
-      "Union pour la majorit\u00e9 pr\u00e9sidentielle",
-      "UMP",
       "LR",
-      "Union en mouvement",
+      "Les R\u00e9publicains",
       "RPR",
       "Rassemblement pour la R\u00e9publique",
-      "Les R\u00e9publicains",
-      "Union pour un mouvement populaire",
-      "UNION POUR UN MOUVEMENT POPULAIRE",
       "Rassemblement pour la republique",
-      "U.M.P."
+      "U.M.P.",
+      "UMP",
+      "UNION POUR UN MOUVEMENT POPULAIRE",
+      "Union en mouvement",
+      "Union pour la majorit\u00e9 pr\u00e9sidentielle",
+      "Union pour un mouvement populaire"
     ],
     "start": "1976-12-05",
     "end": null,
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Les%20R%C3%A9publicains%20-%20logo%20%28France%2C%202023%29.svg",
     "wikipedia": [
+      "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains",
       "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains_(parti_fran\u00e7ais)",
-      "https://fr.wikipedia.org/wiki/Union_pour_un_mouvement_populaire",
       "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_R\u00e9publique",
-      "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains"
+      "https://fr.wikipedia.org/wiki/Union_pour_un_mouvement_populaire"
     ],
     "positions": [
-      "droite",
-      "centre droit"
+      "centre droit",
+      "droite"
     ],
     "other_ids": [
-      "Q173152",
-      "Q1052584"
+      "Q1052584",
+      "Q173152"
     ],
     "position": 0.5625
   },
@@ -5492,11 +5492,11 @@
     "labels": [
       "CommunisteS",
       "Communistes",
-      "Parti communiste r\u00e9volutionnaire de France",
-      "Parti r\u00e9volutionnaire Communistes",
       "PCRF",
       "PR-C",
-      "PRC"
+      "PRC",
+      "Parti communiste r\u00e9volutionnaire de France",
+      "Parti r\u00e9volutionnaire Communistes"
     ],
     "start": "2000-05-13",
     "end": null,
@@ -5506,8 +5506,8 @@
       "extr\u00eame gauche"
     ],
     "other_ids": [
-      "Q63483685",
-      "Q116456156"
+      "Q116456156",
+      "Q63483685"
     ],
     "position": -1.0
   },
@@ -5535,10 +5535,10 @@
     "name": "Parti des travailleurs",
     "shortname": "PT",
     "labels": [
-      "Parti ouvrier ind\u00e9pendant d\u00e9mocratique",
+      "POID",
       "PT",
       "Parti des travailleurs",
-      "POID"
+      "Parti ouvrier ind\u00e9pendant d\u00e9mocratique"
     ],
     "start": "2015-11-01",
     "end": null,
@@ -5555,9 +5555,9 @@
     "name": "Parti ouvrier ind\u00e9pendant",
     "shortname": "POI",
     "labels": [
-      "Parti ouvrier ind\u00e9pendant",
       "PARTI OUVRIER INDEPENDANT",
-      "POI"
+      "POI",
+      "Parti ouvrier ind\u00e9pendant"
     ],
     "start": "2015-11-22",
     "end": null,
@@ -5612,9 +5612,9 @@
     "name": "R\u00e9zistan's \u00c9galit\u00e9 974",
     "shortname": "R\u00c9974",
     "labels": [
-      "R\u00e9zistans \u00c9galit\u00e9 974",
       "R\u00c9974",
       "R\u00e9zistan's \u00c9galit\u00e9 974",
+      "R\u00e9zistans \u00c9galit\u00e9 974",
       "R\u00e9zistans' \u00c9galit\u00e9 974",
       "R\u00e9zistans'\u00c9galit\u00e9 974"
     ],
@@ -5635,16 +5635,16 @@
     "name": "577 Les ind\u00e9pendants",
     "shortname": "577",
     "labels": [
-      "577 pour la France",
       "577",
-      "Territoires en mouvement",
-      "TeM",
-      "Les Ind\u00e9pendants de la droite et du centre",
       "577 Les Ind\u00e9pendants",
-      "TEM",
       "577 Les Ind\u00e9pendants de la droite et du centre",
       "577 Les ind\u00e9pendants",
-      "577 Pour la France"
+      "577 Pour la France",
+      "577 pour la France",
+      "Les Ind\u00e9pendants de la droite et du centre",
+      "TEM",
+      "TeM",
+      "Territoires en mouvement"
     ],
     "start": "2011-09-05",
     "end": null,
@@ -5653,8 +5653,8 @@
       "https://fr.wikipedia.org/wiki/Territoires_en_mouvement"
     ],
     "positions": [
-      "droite",
-      "centre droit"
+      "centre droit",
+      "droite"
     ],
     "other_ids": [
       "Q3518826"
@@ -5666,11 +5666,11 @@
     "name": "Droite lib'",
     "shortname": "DLib\u2019",
     "labels": [
-      "Droite lib'",
-      "droite lib",
       "DLib\u2019",
+      "Droite lib'",
+      "DroiteLib",
       "D\u2019Lib\u2019",
-      "DroiteLib"
+      "droite lib"
     ],
     "start": "2016-01-01",
     "end": null,
@@ -5687,10 +5687,10 @@
     "name": "La France insoumise",
     "shortname": "LFI",
     "labels": [
-      "la FI",
-      "LFI",
       "France insoumise",
-      "La France insoumise"
+      "LFI",
+      "La France insoumise",
+      "la FI"
     ],
     "start": "2016-02-10",
     "end": null,
@@ -5726,11 +5726,11 @@
     "name": "R\u00e9sistons !",
     "shortname": "R\u00e9sistons",
     "labels": [
-      "R\u00e9sistons !",
-      "RESISTONS !",
       "Mouvements R\u00e9sistons",
-      "R\u00e9sistons!",
-      "R\u00e9sistons"
+      "RESISTONS !",
+      "R\u00e9sistons",
+      "R\u00e9sistons !",
+      "R\u00e9sistons!"
     ],
     "start": "2016-03-10",
     "end": null,
@@ -5749,15 +5749,15 @@
     "name": "Renaissance",
     "shortname": "LREM",
     "labels": [
-      "LREM",
+      "En marche",
       "En marche !",
       "En marche!",
-      "LaREM",
-      "En marche",
-      "La R\u00e9publique en marche !",
-      "Renaissance",
+      "LREM",
+      "La Rem",
       "La Republique en marche",
-      "La Rem"
+      "La R\u00e9publique en marche !",
+      "LaREM",
+      "Renaissance"
     ],
     "start": "2016-04-06",
     "end": null,
@@ -5767,9 +5767,9 @@
       "https://fr.wikipedia.org/wiki/Renaissance_(parti)"
     ],
     "positions": [
+      "centre droit",
       "centre gauche",
-      "centrisme",
-      "centre droit"
+      "centrisme"
     ],
     "other_ids": [],
     "position": 0.0
@@ -5900,8 +5900,8 @@
     "name": "Parti national-lib\u00e9ral",
     "shortname": "PNL",
     "labels": [
-      "PNL",
       "PARTI NATIONAL-LIBERAL",
+      "PNL",
       "Parti national-lib\u00e9ral"
     ],
     "start": "2017-05-27",
@@ -5919,14 +5919,14 @@
     "name": "G\u00e9n\u00e9ration.s",
     "shortname": "G.s",
     "labels": [
-      "G\u00e9n\u00e9rations",
       "G.s",
+      "G\u00e9n\u00e9ration.s",
+      "G\u00e9n\u00e9rations",
+      "G\u00e9n\u00e9ration\u22c5s",
+      "G\u22c5s",
       "M1717",
       "Mouvement du 1er-Juillet",
-      "G\u22c5s",
-      "G\u00e9n\u00e9ration.s",
-      "le mouvement",
-      "G\u00e9n\u00e9ration\u22c5s"
+      "le mouvement"
     ],
     "start": "2017-07-01",
     "end": null,
@@ -5962,10 +5962,10 @@
     "name": "Soyons libres",
     "shortname": "SL",
     "labels": [
-      "SL",
       "Libres",
-      "Soyons libres",
-      "Libres !"
+      "Libres !",
+      "SL",
+      "Soyons libres"
     ],
     "start": "2017-09-10",
     "end": null,
@@ -5999,8 +5999,8 @@
     "name": "Femu a Corsica",
     "shortname": "Femu a Corsica",
     "labels": [
-      "Femu a Corsica",
-      "FEMU A CORSICA"
+      "FEMU A CORSICA",
+      "Femu a Corsica"
     ],
     "start": "2017-10-15",
     "end": null,
@@ -6018,8 +6018,8 @@
     "shortname": "Agir",
     "labels": [
       "AGIR",
-      "Agir, la droite constructive",
       "Agir",
+      "Agir, la droite constructive",
       "LA DROITE CONSTRUCTIVE"
     ],
     "start": "2017-11-26",
@@ -6039,8 +6039,8 @@
     "name": "Les R\u00e9publicains cal\u00e9doniens",
     "shortname": "LRC",
     "labels": [
-      "Les R\u00e9publicains cal\u00e9doniens",
-      "LRC"
+      "LRC",
+      "Les R\u00e9publicains cal\u00e9doniens"
     ],
     "start": "2017-12-07",
     "end": null,
@@ -6057,30 +6057,30 @@
     "name": "Mouvement radical",
     "shortname": "MR",
     "labels": [
-      "parti radical valoisien",
       "MR",
-      "Parti radical",
       "Mouvement radical",
+      "Parti radical",
+      "Parti radical-socialiste",
       "Parti r\u00e9publicain",
+      "parti radical socialiste",
+      "parti radical valoisien",
       "parti r\u00e9publicain radical",
       "radical et radical-socialiste",
-      "parti radical socialiste",
-      "social et lib\u00e9ral",
-      "Parti radical-socialiste"
+      "social et lib\u00e9ral"
     ],
     "start": "1972-01-01",
     "end": null,
     "logo": null,
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Parti_radical_(France)",
-      "https://fr.wikipedia.org/wiki/Mouvement_radical"
+      "https://fr.wikipedia.org/wiki/Mouvement_radical",
+      "https://fr.wikipedia.org/wiki/Parti_radical_(France)"
     ],
     "positions": [
+      "centre droit",
       "centre gauche",
       "centrisme",
-      "gauche",
-      "centre droit",
-      "extr\u00eame gauche"
+      "extr\u00eame gauche",
+      "gauche"
     ],
     "other_ids": [
       "Q1542710"
@@ -6110,8 +6110,8 @@
     "name": "P\u00e9yi Guyane",
     "shortname": "P\u00e9yi Guyane",
     "labels": [
-      "P\u00e9yi Guyane",
-      "Pays Guyane"
+      "Pays Guyane",
+      "P\u00e9yi Guyane"
     ],
     "start": "2018-01-01",
     "end": null,
@@ -6130,10 +6130,10 @@
     "name": "Core in Fronte",
     "shortname": "Rinnovu",
     "labels": [
-      "Rinnovu naziunale",
-      "Per u rinnovu",
       "Core in Fronte",
+      "Per u rinnovu",
       "Rinnovu",
+      "Rinnovu naziunale",
       "Rinnovu per Bastia",
       "U Rinnovu"
     ],
@@ -6152,9 +6152,9 @@
     "name": "R\u00e9volution \u00e9cologique pour le vivant",
     "shortname": "REV",
     "labels": [
-      "R\u00e9volution \u00e9cologique pour le vivant",
       "REV",
-      "Rassemblement des \u00e9cologistes pour le vivant"
+      "Rassemblement des \u00e9cologistes pour le vivant",
+      "R\u00e9volution \u00e9cologique pour le vivant"
     ],
     "start": "2018-02-01",
     "end": null,
@@ -6173,11 +6173,11 @@
     "name": "Gauche r\u00e9publicaine et socialiste",
     "shortname": "GRS",
     "labels": [
-      "\u00e9cologiste et socialiste",
+      "APR\u00c9S",
       "Alternative pour un programme r\u00e9publicain",
-      "Gauche r\u00e9publicaine et socialiste",
       "GRS",
-      "APR\u00c9S"
+      "Gauche r\u00e9publicaine et socialiste",
+      "\u00e9cologiste et socialiste"
     ],
     "start": "2018-10-19",
     "end": null,
@@ -6196,8 +6196,8 @@
     "name": "Place publique",
     "shortname": "PP",
     "labels": [
-      "Place publique",
-      "PP"
+      "PP",
+      "Place publique"
     ],
     "start": "2018-11-06",
     "end": null,
@@ -6233,9 +6233,9 @@
     "name": "Pour une \u00e9cologie populaire et sociale",
     "shortname": "PEPS",
     "labels": [
+      "PEPS",
       "POUR UNE ECOLOGIE POPULAIRE ET SOCIALE",
-      "Pour une \u00e9cologie populaire et sociale",
-      "PEPS"
+      "Pour une \u00e9cologie populaire et sociale"
     ],
     "start": "2019-01-01",
     "end": null,
@@ -6269,11 +6269,11 @@
     "name": "Valeur absolue",
     "shortname": "VA",
     "labels": [
-      "VA",
-      "Valeur absolue",
+      "JSFee",
       "Je suis fran\u00e7ais",
       "Je suis fran\u00e7ais et europ\u00e9en",
-      "JSFee"
+      "VA",
+      "Valeur absolue"
     ],
     "start": "2019-01-22",
     "end": "2020-01-01",
@@ -6322,8 +6322,8 @@
     "name": "R\u00e9publique souveraine",
     "shortname": "RS",
     "labels": [
-      "R\u00e9publique souveraine",
-      "RS"
+      "RS",
+      "R\u00e9publique souveraine"
     ],
     "start": "2019-03-01",
     "end": null,
@@ -6340,8 +6340,8 @@
     "name": "L'\u00c9veil oc\u00e9anien",
     "shortname": "EO",
     "labels": [
-      "L'\u00c9veil oc\u00e9anien",
-      "EO"
+      "EO",
+      "L'\u00c9veil oc\u00e9anien"
     ],
     "start": "2019-03-02",
     "end": null,
@@ -6375,10 +6375,10 @@
     "name": "#NousDemain",
     "shortname": "NousDemain",
     "labels": [
-      "le mouvement",
+      "#NousDemain",
       "Nous Demain",
       "NousDemain",
-      "#NousDemain"
+      "le mouvement"
     ],
     "start": "2020-01-01",
     "end": null,
@@ -6410,8 +6410,8 @@
     "name": "Territoires de progr\u00e8s",
     "shortname": "TDP",
     "labels": [
-      "TDP",
       "ASSOCIATION DE FINANCEMENT DU MOUVEMENT TERRITOIRES DE PROGRES",
+      "TDP",
       "Territoires de progr\u00e8s"
     ],
     "start": "2020-02-01",
@@ -6447,15 +6447,15 @@
     "name": "Libert\u00e9 \u00c9cologie Fraternit\u00e9",
     "shortname": "LEF",
     "labels": [
-      "\u00e9cologie et fraternit\u00e9",
-      "Libert\u00e9",
       "D\u00e9mocratie et territoires",
-      "parti Libert\u00e9 \u00c9cologie Fraternit\u00e9",
       "LEF",
-      "Libert\u00e9 \u00c9cologie Fraternit\u00e9",
       "LEF D\u00e9mocratie et territoires",
+      "Libert\u00e9",
+      "Libert\u00e9 \u00c9cologie Fraternit\u00e9",
       "fraternit\u00e9 - D\u00e9mocratie et territoires",
-      "\u00e9cologie"
+      "parti Libert\u00e9 \u00c9cologie Fraternit\u00e9",
+      "\u00e9cologie",
+      "\u00e9cologie et fraternit\u00e9"
     ],
     "start": "2020-02-15",
     "end": null,
@@ -6472,9 +6472,9 @@
     "name": "Mouvement national-d\u00e9mocrate",
     "shortname": "MND",
     "labels": [
-      "Mouvement national-d\u00e9mocrate",
+      "Dissidence fran\u00e7aise",
       "MND",
-      "Dissidence fran\u00e7aise"
+      "Mouvement national-d\u00e9mocrate"
     ],
     "start": "2011-01-01",
     "end": null,
@@ -6547,8 +6547,8 @@
     "name": "Les Nouveaux D\u00e9mocrates",
     "shortname": "ND",
     "labels": [
-      "ND",
-      "Les Nouveaux D\u00e9mocrates"
+      "Les Nouveaux D\u00e9mocrates",
+      "ND"
     ],
     "start": "2020-12-01",
     "end": null,
@@ -6567,9 +6567,9 @@
     "name": "Les Localistes",
     "shortname": "Les Localistes",
     "labels": [
-      "Parti localiste",
       "Les Localistes",
-      "Les Localistes !"
+      "Les Localistes !",
+      "Parti localiste"
     ],
     "start": "2021-01-01",
     "end": null,
@@ -6586,8 +6586,8 @@
     "name": "L'Engagement",
     "shortname": "L'Engagement",
     "labels": [
-      "L\u2019Engagement",
-      "L'Engagement"
+      "L'Engagement",
+      "L\u2019Engagement"
     ],
     "start": "2021-01-01",
     "end": null,
@@ -6619,8 +6619,8 @@
     "name": "Union des centristes et des \u00e9cologistes",
     "shortname": "UCE",
     "labels": [
-      "Union des centristes et des \u00e9cologistes",
-      "UCE"
+      "UCE",
+      "Union des centristes et des \u00e9cologistes"
     ],
     "start": "2021-01-11",
     "end": null,
@@ -6653,8 +6653,8 @@
     "name": "R\u00e9volution permanente",
     "shortname": "RP",
     "labels": [
-      "R\u00e9volution Permanente",
       "RP",
+      "R\u00e9volution Permanente",
       "R\u00e9volution permanente"
     ],
     "start": "2021-06-01",
@@ -6709,9 +6709,9 @@
     "shortname": "R!",
     "labels": [
       "REC",
-      "Reconqu\u00eate\u00a0!",
       "RECONQUETE",
       "Reconqu\u00eate",
+      "Reconqu\u00eate\u00a0!",
       "parti Eric Zemmour"
     ],
     "start": "2021-12-05",
@@ -6746,8 +6746,8 @@
     "name": "\u00c9ducation D\u00e9mocratie Dignit\u00e9",
     "shortname": "EDD",
     "labels": [
-      "\u00c9ducation D\u00e9mocratie Dignit\u00e9",
-      "EDD"
+      "EDD",
+      "\u00c9ducation D\u00e9mocratie Dignit\u00e9"
     ],
     "start": "2022-02-17",
     "end": null,
@@ -6764,8 +6764,8 @@
     "name": "Refondation r\u00e9publicaine",
     "shortname": "RR",
     "labels": [
-      "Refondation r\u00e9publicaine",
-      "RR"
+      "RR",
+      "Refondation r\u00e9publicaine"
     ],
     "start": "2022-04-01",
     "end": null,
@@ -6780,9 +6780,9 @@
     "name": "F\u00e9d\u00e9ration progressiste",
     "shortname": "FP",
     "labels": [
-      "F\u00e9d\u00e9ration des progressistes",
-      "FP",
       "ASSOCIATION DE FINANCEMENT DE LA FEDERATION PROGRESSISTE",
+      "FP",
+      "F\u00e9d\u00e9ration des progressistes",
       "F\u00e9d\u00e9ration progressiste",
       "La F\u00e9d\u00e9ration progressiste"
     ],
@@ -6804,8 +6804,8 @@
     "shortname": "NPA",
     "labels": [
       "NPA",
-      "Nouveau Parti anticapitaliste \u2013 L'Anticapitaliste",
       "NPA-B",
+      "Nouveau Parti anticapitaliste \u2013 L'Anticapitaliste",
       "Nouveau Parti anticapitaliste-L'Anticapitaliste"
     ],
     "start": "2022-12-01",
@@ -6823,12 +6823,12 @@
     "name": "Nouveau Parti anticapitaliste \u2013 R\u00e9volutionnaires",
     "shortname": "NPA",
     "labels": [
-      "Nouveau Parti anticapitaliste-R\u00e9volutionnaires",
-      "NPA-C",
-      "NPA-R\u00e9volutionnaires",
-      "NPA-R",
       "NPA",
-      "Nouveau Parti anticapitaliste \u2013 R\u00e9volutionnaires"
+      "NPA-C",
+      "NPA-R",
+      "NPA-R\u00e9volutionnaires",
+      "Nouveau Parti anticapitaliste \u2013 R\u00e9volutionnaires",
+      "Nouveau Parti anticapitaliste-R\u00e9volutionnaires"
     ],
     "start": "2022-12-11",
     "end": null,
@@ -6845,8 +6845,8 @@
     "name": "Nouvelle \u00c9nergie",
     "shortname": "Nouvelle \u00c9nergie",
     "labels": [
-      "Nouvelle \u00c9nergie pour la France",
-      "Nouvelle \u00c9nergie"
+      "Nouvelle \u00c9nergie",
+      "Nouvelle \u00c9nergie pour la France"
     ],
     "start": "2023-01-01",
     "end": null,
@@ -6938,8 +6938,8 @@
     "name": "Solution d\u00e9mocratique",
     "shortname": "SD",
     "labels": [
-      "Solution d\u00e9mocratique",
-      "SD"
+      "SD",
+      "Solution d\u00e9mocratique"
     ],
     "start": "2024-08-01",
     "end": null,
@@ -6954,17 +6954,17 @@
     "name": "Union des droites pour la R\u00e9publique",
     "shortname": "UDR",
     "labels": [
-      "UDR - UNION DES DROITES POUR LA REPUBLIQUE",
+      "ADAEC",
+      "Association des Amis d'\u00c9ric Ciotti",
+      "RAD",
+      "R\u00e9publicains \u00e0 droite",
       "UDR",
-      "\u00c0 droite ! Les Amis d'\u00c9ric Ciotti",
+      "UDR - UNION DES DROITES POUR LA REPUBLIQUE",
+      "UXD",
       "Union de l'extr\u00eame droite",
       "Union des droites pour la R\u00e9publique",
-      "RAD",
-      "\u00c0D!",
-      "ADAEC",
-      "R\u00e9publicains \u00e0 droite",
-      "Association des Amis d'\u00c9ric Ciotti",
-      "UXD"
+      "\u00c0 droite ! Les Amis d'\u00c9ric Ciotti",
+      "\u00c0D!"
     ],
     "start": "2024-08-31",
     "end": null,
@@ -7012,8 +7012,8 @@
       "https://fr.wikipedia.org/wiki/La_France_Humaniste"
     ],
     "positions": [
-      "centrisme",
-      "centre droit"
+      "centre droit",
+      "centrisme"
     ],
     "other_ids": [],
     "position": 0.15
