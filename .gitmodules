@@ -1,6 +1,6 @@
 [submodule "src/wme"]
 	path = src/wme
 	url = https://github.com/wikimedia-enterprise/wme-sdk-python.git
-[submodule "src/touch_cache"]
-	path = src/touch_cache
+[submodule "lib/touch_cache"]
+	path = lib/touch_cache
 	url = git+ssh://git@codeberg.org/raphael-jolivet/touch_cache.git
