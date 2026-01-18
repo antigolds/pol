@@ -1,0 +1,78 @@
+{
+    "id": "Q2926971",
+    "name": "Bruno Sandras",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Bruno_Sandras",
+    "description": "Bruno Sandras, n\u00e9 le 4 ao\u00fbt 1961 \u00e0 Papeete, est un homme politique de Polyn\u00e9sie fran\u00e7aise.Longtemps membre du parti Tahoeraa huiraatira, il le quitte le 20 avril 2009 et cr\u00e9\u00e9 son propre parti, Ia Hau Noa, en septembre 2009.\nBruno Sandras \u00e9lu Pr\u00e9sident du Amuitahiraa o te nuna'a Maohi par le congr\u00e8s le 28 septembre 2024.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q3513932",
+            "party_label": "Tahoeraa huiraatira",
+            "party": null,
+            "start": "1977-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Biographie\n\n\nIl est maire de Papara, a \u00e9t\u00e9 membre de l'Assembl\u00e9e de la Polyn\u00e9sie fran\u00e7aise (circonscription des \u00eeles du Vent) et du gouvernement de Polyn\u00e9sie fran\u00e7aise ; il fut d\u00e9put\u00e9 \u00e0 l'Assembl\u00e9e nationale pour la 2e circonscription de Polyn\u00e9sie (Est) durant la XIIIe l\u00e9gislature, de 2007 \u00e0 2012.\nEn d\u00e9cembre 2009, il fut condamn\u00e9 par la CTC \u00e0 rembourser la somme de 27,6 millions de francs CFP (conjointement et solidairement avec Gaston Flosse), pour le volet financier d'une affaire d'emplois fictifs.\nEn octobre 2011, il fut condamn\u00e9 \u00e0 trois mois de prison avec sursis et trois ans d'interdiction d'exercer une fonction publique pour d\u00e9tournement de fonds publics et prise ill\u00e9gale d'int\u00e9r\u00eats, ainsi que de rembourser 4 296 000\u20ac solidairement avec 56 autres condamn\u00e9s dans le volet p\u00e9nal de cette affaire d'emplois fictifs.",
+    "affaires": [
+        {
+            "date_condamnation": "2009-12-01",
+            "infraction": "D\u00e9tournement de fonds publics",
+            "titre": "Affaire des emplois fictifs",
+            "description": "Volet financier de l'affaire des emplois fictifs en Polyn\u00e9sie fran\u00e7aise",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 27600000,
+            "amende_sursis": 0,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Remboursement solidaire",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q3513932",
+            "party_label": "Tahoeraa huiraatira",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "Emploi fictif",
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 0.0
+        },
+        {
+            "date_condamnation": "2011-10-01",
+            "infraction": "D\u00e9tournement de fonds publics et prise ill\u00e9gale d'int\u00e9r\u00eats",
+            "titre": "Affaire des emplois fictifs",
+            "description": "Volet p\u00e9nal de l'affaire des emplois fictifs en Polyn\u00e9sie fran\u00e7aise",
+            "prison_total_months": 3,
+            "prison_sursis_months": 3,
+            "amende_total": 4296000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Remboursement solidaire",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q3513932",
+            "party_label": "Tahoeraa huiraatira",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "Emploi fictif",
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 38.25
+        }
+    ],
+    "position": 0.5625
+}

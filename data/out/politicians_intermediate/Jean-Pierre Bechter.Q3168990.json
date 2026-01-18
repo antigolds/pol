@@ -1,0 +1,44 @@
+{
+    "id": "Q3168990",
+    "name": "Jean-Pierre Bechter",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Jean-Pierre_Bechter_-_Villab%C3%A9_-_2018-10-12_-_IMG_9381_%28cropped%29.jpg/500px-Jean-Pierre_Bechter_-_Villab%C3%A9_-_2018-10-12_-_IMG_9381_%28cropped%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Pierre_Bechter",
+    "description": "Jean-Pierre Bechter, n\u00e9 le 10 novembre 1944 \u00e0 Ussel (Corr\u00e8ze), est un homme politique fran\u00e7ais.\nMembre du RPR, de l\u2019UMP puis de LR, il est \u00e0 deux reprises d\u00e9put\u00e9 de la Corr\u00e8ze entre 1978 et 1988 et maire de Corbeil-Essonnes de 2009 \u00e0 2020.\nIl est condamn\u00e9 pour corruption \u00e9lectorale en 2022 pour avoir \u00e9t\u00e9 l'un des b\u00e9n\u00e9ficiaires du syst\u00e8me de fraude instaur\u00e9 par Serge Dassault.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Jean-Pierre Bechter\n\n\nJean-Pierre Bechter, n\u00e9 le 10 novembre 1944 \u00e0 Ussel (Corr\u00e8ze), est un homme politique fran\u00e7ais.\nMembre du RPR, de l\u2019UMP puis de LR, il est \u00e0 deux reprises d\u00e9put\u00e9 de la Corr\u00e8ze entre 1978 et 1988 et maire de Corbeil-Essonnes de 2009 \u00e0 2020.\nIl est condamn\u00e9 pour corruption \u00e9lectorale en 2022 pour avoir \u00e9t\u00e9 l'un des b\u00e9n\u00e9ficiaires du syst\u00e8me de fraude instaur\u00e9 par Serge Dassault.\n\n### Condamnation pour corruption \u00e9lectorale\n\nPoursuivi par la justice pour achat de votes et financement ill\u00e9gal de campagne \u00e9lectorale \u00e0 l'occasion des \u00e9lections municipales de 2009 et 2010, Jean-Pierre Bechter, qualifi\u00e9 de \u00ab principal b\u00e9n\u00e9ficiaire du syst\u00e8me Dassault \u00bb, est condamn\u00e9 en d\u00e9cembre 2020 \u00e0 deux ans de prison ferme et cinq ans d'in\u00e9ligibilit\u00e9. La justice \u00e9voque une \u00ab entreprise de corruption g\u00e9n\u00e9ralis\u00e9e de l\u2019\u00e9lectorat (\u2026) qui s\u2019est exerc\u00e9e \u00e0 un degr\u00e9 sans doute jamais atteint lors des \u00e9lections de 2009 et 2010 remport\u00e9es par Jean-Pierre Bechter \u00bb. Il fait appel de ce jugement de premi\u00e8re instance. Il est condamn\u00e9 en mai 2022 \u00e0 deux ans de prison avec sursis et cinq ans d'in\u00e9ligibilit\u00e9 par la cour d'appel de Paris.",
+    "affaires": [
+        {
+            "date_condamnation": "2022-05-01",
+            "infraction": "Corruption \u00e9lectorale",
+            "titre": "Affaire Dassault - corruption \u00e9lectorale \u00e0 Corbeil-Essonnes",
+            "description": "Condamn\u00e9 pour avoir \u00e9t\u00e9 l'un des b\u00e9n\u00e9ficiaires du syst\u00e8me de fraude \u00e9lectorale instaur\u00e9 par Serge Dassault lors des \u00e9lections municipales de 2009 et 2010.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 24,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Interdiction d'exercer des fonctions publiques",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Corruption"
+            ],
+            "score": 78.0
+        }
+    ],
+    "position": 0.5625
+}

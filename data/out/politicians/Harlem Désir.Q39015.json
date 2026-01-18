@@ -3,6 +3,7 @@
     "name": "Harlem D\u00e9sir",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Salome_Zourabichvili_and_Harlem_Desir_%28cropped%29.jpg/500px-Salome_Zourabichvili_and_Harlem_Desir_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Harlem_D%C3%A9sir",
+    "last_wiki_update": "2025-12-25T14:22:42+00:00",
     "description": "Harlem D\u00e9sir, n\u00e9 le 25 novembre 1959 \u00e0 Paris, est un homme politique fran\u00e7ais.\nIl se fait d'abord conna\u00eetre dans les ann\u00e9es 1980 en tant que militant associatif et pr\u00e9sident de SOS Racisme : il est alors particuli\u00e8rement m\u00e9diatis\u00e9 en tant que figure de l'antiracisme en France. Il s'engage sur le plan \u00e9lectoral au d\u00e9but de la d\u00e9cennie suivante et int\u00e8gre G\u00e9n\u00e9ration \u00e9cologie (GE), puis le Parti socialiste (PS). Il est d\u00e9put\u00e9 europ\u00e9en de 1999 \u00e0 2014. Premier secr\u00e9taire du Parti socialiste par int\u00e9rim pendant la campagne pour la primaire pr\u00e9sidentielle socialiste de 2011, il est \u00e9lu \u00e0 ce poste en octobre 2012. Le 9 avril 2014, ayant quitt\u00e9 le secr\u00e9tariat g\u00e9n\u00e9ral apr\u00e8s le revers du PS aux \u00e9lections municipales, il est nomm\u00e9 secr\u00e9taire d'\u00c9tat charg\u00e9 des affaires europ\u00e9ennes au sein des gouvernements Manuel Valls I et gouvernement Manuel Valls II et de celui de Bernard Cazeneuve.\nIl est le repr\u00e9sentant de l'Organisation pour la s\u00e9curit\u00e9 et la coop\u00e9ration en Europe (OSCE) pour la libert\u00e9 des m\u00e9dias entre 2017 et 2020.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "Abus de bien sociaux"
             ],
             "score": 13.5

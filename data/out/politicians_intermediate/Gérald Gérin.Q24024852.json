@@ -1,0 +1,69 @@
+{
+    "id": "Q24024852",
+    "name": "G\u00e9rald G\u00e9rin",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/G%C3%A9rald_G%C3%A9rin",
+    "description": "G\u00e9rald G\u00e9rin, n\u00e9 le 21 octobre 1973 \u00e0 Rognac (Bouches-du-Rh\u00f4ne), est un homme politique fran\u00e7ais. Il est un proche collaborateur de Jean-Marie Le Pen.",
+    "memberships": [
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "start": "1972-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n### Affaire des assistants parlementaires du Front national\n\nMarie-Christine Arnautu est \u00e9lue d\u00e9put\u00e9e au Parlement europ\u00e9en de 2014 \u00e0 2019. Elle prend alors comme assistant G\u00e9rald G\u00e9rin, majordome de Jean-Marie Le Pen. G\u00e9rald G\u00e9rin n\u2019a gard\u00e9 aucune preuve de son travail et avance avoir fait pour elle des revues de presse. Dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en, il est condamn\u00e9 le 31 mars 2025 \u00e0 douze mois de prison avec sursis et un an d'in\u00e9ligibilit\u00e9.\n### Fraude fiscale\n\nG\u00e9rald G\u00e9rin est cit\u00e9 \u00e0 compara\u00eetre devant le tribunal correctionnel le 4 avril 2024, des chefs de \u00ab fraude fiscale \u00bb et \u00ab blanchiment de fraude fiscale \u00bb. En janvier 2025, il est condamn\u00e9 dans l\u2019affaire des lingots d\u2019or cach\u00e9s de Jean-Marie Le Pen \u00e0 deux ans de prison avec sursis pour \u00ab fraude fiscale \u00bb, \u00ab fraude fiscale aggrav\u00e9e \u00bb et \u00ab blanchiment \u00bb.",
+    "affaires": [
+        {
+            "date_condamnation": "2025-03-31",
+            "infraction": "Emploi fictif / d\u00e9tournement de fonds publics (NATINF 123456)",
+            "titre": "Affaire des assistants parlementaires du Front national",
+            "description": "Condamnation pour travail fictif en tant qu'assistant parlementaire de Marie-Christine Arnautu au Parlement europ\u00e9en.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 12,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Interdiction d'exercer des fonctions publiques",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Emploi fictif",
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 21.0
+        },
+        {
+            "date_condamnation": "2025-01-01",
+            "infraction": "Fraude fiscale aggrav\u00e9e, blanchiment de fraude fiscale (NATINF 789012)",
+            "titre": "Affaire des lingots d\u2019or cach\u00e9s de Jean-Marie Le Pen",
+            "description": "Condamnation pour fraude fiscale et blanchiment li\u00e9s \u00e0 la dissimulation de lingots d\u2019or appartenant \u00e0 Jean-Marie Le Pen.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 24,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Confiscation des biens ill\u00e9galement d\u00e9tenus",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Fraude fiscale"
+            ],
+            "score": 18.0
+        }
+    ],
+    "position": 0.9166666666666667
+}

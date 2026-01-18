@@ -3,6 +3,7 @@
     "name": "Renaud Donnedieu de Vabres",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/RD_de_Vabres_Cannes_2006_%28cropped%29.jpg/500px-RD_de_Vabres_Cannes_2006_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Renaud_Donnedieu_de_Vabres",
+    "last_wiki_update": "2025-12-21T17:45:53+00:00",
     "description": "Renaud Donnedieu de Vabres, n\u00e9 le 13 mars 1954 \u00e0 Neuilly-sur-Seine (Seine), est un homme politique fran\u00e7ais.\nMembre de l\u2019UDF-PR puis de l'UMP, il occupe diff\u00e9rents postes minist\u00e9riels sous le gouvernement Raffarin (Affaires europ\u00e9ennes en 2002 puis Culture et Communication de 2004 \u00e0 2007).\nImpliqu\u00e9 dans le volet financier de l'affaire Karachi, il est condamn\u00e9 en 2020 \u00e0 cinq ans de prison, dont deux avec sursis, peine r\u00e9duite en appel le 21 janvier 2025 \u00e0 4 ans avec sursis et 50 000 euros d'amende.",
     "memberships": [
         {
@@ -48,7 +49,9 @@
             "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
             "party": null,
             "party_sure": false,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Blanchiment d'argent"
+            ],
             "score": 0.0
         },
         {

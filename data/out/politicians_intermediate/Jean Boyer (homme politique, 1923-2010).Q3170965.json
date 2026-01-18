@@ -1,0 +1,45 @@
+{
+    "id": "Q3170965",
+    "name": "Jean Boyer (homme politique, 1923-2010)",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Jean_Boyer_(homme_politique,_1923-2010)",
+    "description": "Jean Boyer, n\u00e9 le 1er ao\u00fbt 1923 \u00e0 Oyeu (Is\u00e8re) et mort le 18 juillet 2010 \u00e0 Voiron (Is\u00e8re), est un homme politique fran\u00e7ais.",
+    "memberships": [
+        {
+            "party_id": "Q2300622",
+            "party_label": "r\u00e9publicains ind\u00e9pendants",
+            "party": null,
+            "start": "1966-06-01",
+            "end": "1977-05-20"
+        }
+    ],
+    "wiki_sections": "\n## Affaire GID\n\nLe 13 juillet 1999, il est condamn\u00e9 par le tribunal correctionnel de Grenoble \u00e0 quinze mois d'emprisonnement avec sursis et 50 000 francs d'amende pour \u00ab abus de biens sociaux et usage de faux \u00bb aux d\u00e9pens de la soci\u00e9t\u00e9 Grenoble Is\u00e8re d\u00e9veloppement (GID), une soci\u00e9t\u00e9 d'\u00e9conomie mixte li\u00e9e au conseil g\u00e9n\u00e9ral de l'Is\u00e8re, en compagnie du pr\u00e9sident de ce dernier, Alain Carignon, qui est condamn\u00e9 \u00e0 dix-huit mois d'emprisonnement avec sursis et 80 000 francs d'amende.",
+    "affaires": [
+        {
+            "date_condamnation": "1999-07-13",
+            "infraction": "Abus de biens sociaux et usage de faux",
+            "titre": "Affaire GID",
+            "description": "Condamnation pour abus de biens sociaux et usage de faux aux d\u00e9pens de la soci\u00e9t\u00e9 Grenoble Is\u00e8re d\u00e9veloppement (GID).",
+            "prison_total_months": 15,
+            "prison_sursis_months": 15,
+            "amende_total": 50000,
+            "amende_sursis": 50000,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "aucune mention",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q2300622",
+            "party_label": "r\u00e9publicains ind\u00e9pendants",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Faux et usage de faux",
+                "Abus de bien sociaux"
+            ],
+            "score": 11.25
+        }
+    ],
+    "position": NaN
+}

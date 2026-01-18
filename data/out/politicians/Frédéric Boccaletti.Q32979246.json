@@ -3,6 +3,7 @@
     "name": "Fr\u00e9d\u00e9ric Boccaletti",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Frederic_Boccaletti_2024b.jpg/500px-Frederic_Boccaletti_2024b.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Boccaletti",
+    "last_wiki_update": "2026-01-17T11:07:01+00:00",
     "description": "Fr\u00e9d\u00e9ric Boccaletti, n\u00e9 le 23 novembre 1973 \u00e0 Martigues (Bouches-du-Rh\u00f4ne), est un homme politique fran\u00e7ais d'extr\u00eame droite.\nPropri\u00e9taire jusqu'en 1998 d'une librairie \u00ab sp\u00e9cialis\u00e9e en ouvrages antis\u00e9mites et n\u00e9gationnistes \u00bb, il milite au Front national de la jeunesse puis au Mouvement national r\u00e9publicain avant d'entrer en 2008 au Front national, devenu Rassemblement national. Il est \u00e9lu d\u00e9put\u00e9 dans la 7e circonscription du Var lors des \u00e9lections l\u00e9gislatives de 2022 et r\u00e9\u00e9lu lors des \u00e9lections l\u00e9gislatives de 2024. Il si\u00e8ge au sein du groupe RN et est membre de la commission de la D\u00e9fense nationale et des Forces arm\u00e9es de l'Assembl\u00e9e nationale.\nIl est \u00e9galement conseiller r\u00e9gional de Provence-Alpes-C\u00f4te d'Azur depuis 2010, r\u00e9\u00e9lu en 2015 puis en 2021. Il pr\u00e9side le groupe RN au conseil r\u00e9gional depuis 2017. Il est aussi conseiller municipal de Six-Fours-les-Plages et conseiller m\u00e9tropolitain de Toulon Provence M\u00e9diterran\u00e9e de mars 2014 (r\u00e9\u00e9lu en juin 2020) \u00e0 ao\u00fbt 2022.",
     "memberships": [
         {
@@ -49,7 +50,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Violences"
+                "Violences",
+                "Agression sexuelle"
             ],
             "score": 22.5
         }

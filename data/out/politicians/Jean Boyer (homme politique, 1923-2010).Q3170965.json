@@ -3,6 +3,7 @@
     "name": "Jean Boyer (homme politique, 1923-2010)",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean_Boyer_(homme_politique,_1923-2010)",
+    "last_wiki_update": "2025-08-14T12:52:31+00:00",
     "description": "Jean Boyer, n\u00e9 le 1er ao\u00fbt 1923 \u00e0 Oyeu (Is\u00e8re) et mort le 18 juillet 2010 \u00e0 Voiron (Is\u00e8re), est un homme politique fran\u00e7ais.",
     "memberships": [
         {
@@ -35,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Faux et usage de faux"
             ],
             "score": 11.25
         }

@@ -3,6 +3,7 @@
     "name": "Jean-Michel Baylet",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Jean-Michel_Baylet_-_Strauss-Kahn_meeting_in_Toulouse_for_the_2007_French_presidential_election_0154_2007-04-13_cropped_mini_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Michel_Baylet",
+    "last_wiki_update": "2026-01-18T10:16:01+00:00",
     "description": "Jean-Michel Baylet, n\u00e9 le 17 novembre 1946 \u00e0 Toulouse, est un patron de presse et homme politique fran\u00e7ais.\nPropri\u00e9taire du groupe La D\u00e9p\u00eache du Midi, dont il est aussi le pr\u00e9sident-directeur g\u00e9n\u00e9ral, il est par ailleurs plusieurs fois secr\u00e9taire d'\u00c9tat et ministre d\u00e9l\u00e9gu\u00e9 entre 1984 et 1993. Maire de Valence-d'Agen de 1977 \u00e0 2001 et depuis 2020, d\u00e9put\u00e9 puis s\u00e9nateur de Tarn-et-Garonne, il est pr\u00e9sident du conseil g\u00e9n\u00e9ral de Tarn-et-Garonne de 1985 \u00e0 2015. Il est \u00e9galement pr\u00e9sident du Parti radical de gauche de 1996 \u00e0 2016. Il est de nouveau ministre dans le gouvernement Manuel Valls, entre 2016 et 2017.\nIl est impliqu\u00e9 dans plusieurs affaires, notamment une accusation de viol et d'agression sexuelle sur une mineure, non jug\u00e9e en raison de la prescription.",
     "memberships": [
         {
@@ -42,8 +43,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Faux et usage de faux"
             ],
             "score": 4.5
         }

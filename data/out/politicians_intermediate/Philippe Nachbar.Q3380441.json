@@ -1,0 +1,65 @@
+{
+    "id": "Q3380441",
+    "name": "Philippe Nachbar",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Philippe_Nachbar",
+    "description": "Philippe Nachbar est un homme politique fran\u00e7ais, n\u00e9 le 26 septembre 1950.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
+            "start": "1978-01-01",
+            "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q3366676",
+            "party_label": "Parti r\u00e9publicain",
+            "party": null,
+            "start": "1977-05-20",
+            "end": "1997-06-24"
+        },
+        {
+            "party_id": "Q686372",
+            "party_label": "D\u00e9mocratie lib\u00e9rale",
+            "party": null,
+            "start": "1997-06-24",
+            "end": "2002-11-17"
+        }
+    ],
+    "wiki_sections": "\n### Condamnation pour d\u00e9tournement de fonds publics\n\nAyant reconnu un d\u00e9tournement de son indemnit\u00e9 repr\u00e9sentative de frais de mandat (IRFM) entre 2015 et 2017, pour pr\u00e8s de 100 000 euros, il d\u00e9missionne de son mandat de s\u00e9nateur le 31 d\u00e9cembre 2022, apr\u00e8s 30 ans de mandats. Le 10 janvier 2023, il est condamn\u00e9 \u00e0 une amende de 100 000 euros et trois ans d\u2019in\u00e9ligibilit\u00e9.",
+    "affaires": [
+        {
+            "date_condamnation": "2023-01-10",
+            "infraction": "D\u00e9tournement de fonds publics",
+            "titre": "D\u00e9tournement de l'IRFM (2015-2017)",
+            "description": "D\u00e9tournement de son indemnit\u00e9 repr\u00e9sentative de frais de mandat (IRFM) entre 2015 et 2017, pour pr\u00e8s de 100 000 euros.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 100000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "D\u00e9mission du mandat de s\u00e9nateur le 31 d\u00e9cembre 2022",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 36.0
+        }
+    ],
+    "position": 0.3125
+}

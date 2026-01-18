@@ -3,6 +3,7 @@
     "name": "Bernard Tapie",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Bernard_Tapie_1994.jpg/500px-Bernard_Tapie_1994.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Bernard_Tapie",
+    "last_wiki_update": "2025-12-21T06:16:36+00:00",
     "description": "Bernard Tapie, n\u00e9 le 26 janvier 1943 dans le 20e arrondissement de Paris et mort le 3 octobre 2021 dans le 7e arrondissement de la m\u00eame ville, est un homme d'affaires et homme politique fran\u00e7ais.\nIl est dirigeant d'un groupe d'entreprises, notamment propri\u00e9taire d'Adidas et de l'Olympique de Marseille, g\u00e9rant du Groupe Bernard Tapie et propri\u00e9taire du Groupe La Provence, qui \u00e9dite le journal du m\u00eame nom, ainsi que Corse-Matin.\nD\u00e9but 1984, il pr\u00e9sente son \u00e9quipe cycliste La Vie claire, puis rach\u00e8te l'OM quelques ann\u00e9es apr\u00e8s.\nDans les ann\u00e9es 1990, engag\u00e9 en politique en tant que radical de gauche, il est deux fois ministre de la Ville au sein du gouvernement B\u00e9r\u00e9govoy, d\u00e9put\u00e9 des Bouches-du-Rh\u00f4ne \u00e0 deux reprises, d\u00e9put\u00e9 europ\u00e9en (sa liste obtient 12 % aux \u00e9lections de 1994) ainsi que conseiller g\u00e9n\u00e9ral des Bouches-du-Rh\u00f4ne. Sa carri\u00e8re politique s\u2019arr\u00eate en raison de ses ennuis judiciaires.\nImpliqu\u00e9 dans plusieurs scandales financiers, il est condamn\u00e9 dans l'affaire VA-OM (qui lui vaut d\u2019\u00eatre emprisonn\u00e9 en 1997 pendant pr\u00e8s de six mois), dans l'affaire du Phoc\u00e9a et dans l'affaire Testut. Dans les ann\u00e9es 2010, \u00e0 la suite d'un arbitrage condamnant l'\u00c9tat \u00e0 lui payer 403 millions d'euros d'indemnit\u00e9s dans le cadre de l'affaire du Cr\u00e9dit lyonnais, il est de nouveau poursuivi, sa mort mettant fin aux poursuites p\u00e9nales.",
     "memberships": [
         {
@@ -57,6 +58,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Subornation de t\u00e9moin",
                 "Corruption"
             ],
             "score": 72.0
@@ -105,8 +107,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Fraude fiscale",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Fraude fiscale"
             ],
             "score": 76.5
         },
@@ -130,8 +132,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Escroquerie",
-                "Abus de confiance"
+                "Abus de confiance",
+                "Escroquerie"
             ],
             "score": 45.0
         }

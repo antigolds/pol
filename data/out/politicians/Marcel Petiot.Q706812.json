@@ -3,6 +3,7 @@
     "name": "Marcel Petiot",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Marcel_Petiot_proc%C3%A8s.jpg/400px-Marcel_Petiot_proc%C3%A8s.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Marcel_Petiot",
+    "last_wiki_update": "2025-12-03T09:48:19+00:00",
     "description": "Marcel Andr\u00e9 Henri F\u00e9lix Petiot, dit le docteur Petiot (alias \u00ab Wetterwald Fran\u00e7ois \u00bb, \u00ab Docteur Eug\u00e8ne \u00bb et \u00ab capitaine Henri Valery \u00bb), n\u00e9 le 17 janvier 1897 \u00e0 Auxerre et guillotin\u00e9 le 25 mai 1946 \u00e0 Paris, est un m\u00e9decin, criminel et homme politique fran\u00e7ais.\nEn 1946, il est condamn\u00e9 pour meurtres apr\u00e8s la d\u00e9couverte \u00e0 son domicile parisien des restes de vingt-sept personnes.",
     "memberships": [
         {
@@ -41,7 +42,9 @@
             "party_label": null,
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Vol"
+            ],
             "score": 0.0
         }
     ],

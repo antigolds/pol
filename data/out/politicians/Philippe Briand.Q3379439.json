@@ -3,6 +3,7 @@
     "name": "Philippe Briand",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Philippe_Briand_-_Saint-Cyr-Loire_-_151014.jpg/500px-Philippe_Briand_-_Saint-Cyr-Loire_-_151014.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Philippe_Briand",
+    "last_wiki_update": "2025-12-21T18:45:15+00:00",
     "description": "Philippe Briand, n\u00e9 le 26 octobre 1960 \u00e0 Tours (Indre-et-Loire), est un chef d'entreprise et homme politique fran\u00e7ais. Il est condamn\u00e9 pour escroquerie et complicit\u00e9 de financement ill\u00e9gal de campagne \u00e9lectorale dans le cadre de l'affaire Bygmalion.",
     "memberships": [
         {
@@ -35,7 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Escroquerie"
+                "Escroquerie",
+                "Financement ill\u00e9gal de campagne"
             ],
             "score": 54.0
         }

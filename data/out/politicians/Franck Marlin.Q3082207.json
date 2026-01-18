@@ -3,6 +3,7 @@
     "name": "Franck Marlin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Franck_Marlin_2.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Franck_Marlin",
+    "last_wiki_update": "2025-12-31T20:19:37+00:00",
     "description": "Franck Marlin, n\u00e9 le 30 septembre 1964 \u00e0 Orl\u00e9ans (Loiret), est un homme politique fran\u00e7ais. Membre des R\u00e9publicains, il est d\u00e9put\u00e9 de l'Essonne de 1995 \u00e0 2020 et maire d'\u00c9tampes de 1995 \u00e0 2017 et depuis 2020.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "Abus de bien sociaux"
             ],
             "score": 13.5

@@ -1,0 +1,34 @@
+{
+    "id": "Q477880",
+    "name": "Paul Baudouin",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Paul_Baudoin.jpg/500px-Paul_Baudoin.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Baudouin",
+    "description": "Paul Louis Arthur Baudouin, n\u00e9 le 19 d\u00e9cembre 1894 \u00e0 Paris 8e et mort le 11 f\u00e9vrier 1964 \u00e0 Paris 7e, est un banquier et homme politique fran\u00e7ais de droite.",
+    "memberships": [],
+    "wiki_sections": "\n### Fin de vie\n\nIl retourne ensuite \u00e0 la Banque de l'Indochine qu'il pr\u00e9side de 1941 \u00e0 1944, avant d'\u00eatre r\u00e9voqu\u00e9 \u00e0 la Lib\u00e9ration. Il entre alors dans la clandestinit\u00e9 mais est arr\u00eat\u00e9 le 2 avril 1946 alors qu'il cherche \u00e0 passer en Espagne.\nLe 3 mars 1947, il est condamn\u00e9 \u00e0 la d\u00e9gradation nationale \u00e0 vie, \u00e0 la confiscation de ses biens et \u00e0 cinq ans de travaux forc\u00e9s. En 1949, sa peine est commu\u00e9e en cinq ans de prison. Il meurt en 1964.",
+    "affaires": [
+        {
+            "date_condamnation": "1947-03-03",
+            "infraction": "Collaboration avec l'ennemi",
+            "titre": "Affaire de collaboration pendant l'Occupation",
+            "description": "Condamn\u00e9 pour son r\u00f4le durant l'Occupation, notamment \u00e0 la t\u00eate de la Banque de l'Indochine sous le r\u00e9gime de Vichy.",
+            "prison_total_months": 60,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "D\u00e9gradation nationale \u00e0 vie, confiscation des biens",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 180.0
+        }
+    ],
+    "position": NaN
+}

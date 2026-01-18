@@ -3,6 +3,7 @@
     "name": "Claude Autant-Lara",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Claude_Autant-Lara%2C_1989%2C_European_Parliament.jpg/500px-Claude_Autant-Lara%2C_1989%2C_European_Parliament.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Claude_Autant-Lara",
+    "last_wiki_update": "2025-12-19T12:22:40+00:00",
     "description": "Claude Autant-Lara, n\u00e9 Claude Autant le 5 ao\u00fbt 1901 \u00e0 Luzarches (Val-d'Oise) et mort le 5 f\u00e9vrier 2000 \u00e0 Antibes (Alpes-Maritimes), est un r\u00e9alisateur fran\u00e7ais. Il a \u00e9galement \u00e9t\u00e9 sc\u00e9nariste, costumier, directeur artistique et parfois acteur, ainsi que homme politique.\nApr\u00e8s des d\u00e9buts difficiles, il s'affirme sous l'Occupation avec notamment Douce (1943). Apr\u00e8s-guerre, il devient l'un des metteurs en sc\u00e8ne les plus prestigieux du cin\u00e9ma fran\u00e7ais en signant l'adaptation du roman de Raymond Radiguet, Le Diable au corps (1947), puis L'Auberge rouge (1951), Le Bl\u00e9 en herbe (1954, d'apr\u00e8s Colette), Le Rouge et le Noir (1954, adaptation du roman de Stendhal), En cas de malheur (1958, d'apr\u00e8s Georges Simenon) et, surtout, La Travers\u00e9e de Paris (1956, d'apr\u00e8s la nouvelle de Marcel Aym\u00e9). \u00c0 partir des ann\u00e9es 1960, son cin\u00e9ma rencontre moins de succ\u00e8s.\nClaude Autant-Lara appara\u00eet longtemps comme un cin\u00e9aste de gauche, \u00ab compagnon de route \u00bb du Parti communiste fran\u00e7ais. Il est de 1948 \u00e0 1954 le pr\u00e9sident du Syndicat des techniciens (syndicat dont la direction est majoritairement compos\u00e9e de techniciens membres ou proches du PCF), puis jusqu'en 1963 celui de la F\u00e9d\u00e9ration nationale du spectacle CGT, auquel ledit Syndicat est alors affili\u00e9. Dans les ann\u00e9es 1980, cependant, il se rapproche du Front national ; en 1989, il est \u00e9lu d\u00e9put\u00e9 europ\u00e9en sur la liste de ce parti. Deux mois plus tard, il d\u00e9missionne de son mandat en raison de propos antis\u00e9mites.",
     "memberships": [
         {
@@ -35,9 +36,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Provocation \u00e0 la haine raciale",
                 "Diffamation",
-                "Injure publique"
+                "Injure publique",
+                "Provocation \u00e0 la haine raciale"
             ],
             "score": 0.0
         }

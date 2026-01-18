@@ -19,7 +19,10 @@ PROJECT_PATH=os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DATA_PATH =os.path.join(PROJECT_PATH, "data")
 print("Project path", PROJECT_PATH)
 
+
+OUT_PATH = os.path.join(DATA_PATH, "out")
 DB_PATH = os.path.join(DATA_PATH, "out/politicians/")
+INTERMEDIATE_PATH=os.path.join(DATA_PATH, "out/politicians_intermediate")
 
 ADD_LABELS = {
     "Q27978402" : "LFI",

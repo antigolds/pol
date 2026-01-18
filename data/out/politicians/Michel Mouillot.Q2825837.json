@@ -3,6 +3,7 @@
     "name": "Michel Mouillot",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Michel_Mouillot",
+    "last_wiki_update": "2025-10-01T09:42:56+00:00",
     "description": "Michel Mouillot, n\u00e9 le 2 octobre 1943 \u00e0 Nice, est un homme politique fran\u00e7ais, ancien bras droit de Fran\u00e7ois L\u00e9otard au Parti r\u00e9publicain et ancien maire de Cannes de 1989 \u00e0 1997.",
     "memberships": [
         {
@@ -42,11 +43,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "Abus de bien sociaux",
-                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Emploi fictif",
                 "Corruption",
-                "Emploi fictif"
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Abus de bien sociaux",
+                "Faux et usage de faux"
             ],
             "score": 276.0
         }

@@ -3,6 +3,7 @@
     "name": "Timoth\u00e9e Houssin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/20240708-P1020457_Timoth%C3%A9e_Houssin_Wikipedia.jpg/500px-20240708-P1020457_Timoth%C3%A9e_Houssin_Wikipedia.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Houssin",
+    "last_wiki_update": "2025-10-24T17:37:57+00:00",
     "description": "Timoth\u00e9e Houssin, n\u00e9 le 29 juillet 1988 \u00e0 Lille (Nord), est un homme politique fran\u00e7ais.\nMembre du Rassemblement national, il est \u00e9lu d\u00e9put\u00e9 dans la 5e circonscription de l'Eure lors des \u00e9lections l\u00e9gislatives de 2022. Il si\u00e8ge au sein du groupe RN et est membre de la commission des Lois de l'Assembl\u00e9e nationale.\nIl est \u00e9galement conseiller r\u00e9gional de Normandie depuis 2016, r\u00e9\u00e9lu en 2021.\nIl a \u00e9t\u00e9 conseiller municipal de Louviers de 2020 \u00e0 2022, et auparavant conseiller municipal de Barentin de 2014 \u00e0 2020.",
     "memberships": [
         {
@@ -35,9 +36,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
-                "D\u00e9tournement de fonds publics",
-                "Abus de confiance"
+                "D\u00e9tournement de fonds publics"
             ],
             "score": 16.5
         }

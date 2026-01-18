@@ -3,6 +3,7 @@
     "name": "Michel Mercier",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Bayrou_Bercy_2007-04-18_n35.jpg/500px-Bayrou_Bercy_2007-04-18_n35.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Michel_Mercier",
+    "last_wiki_update": "2025-12-24T13:28:01+00:00",
     "description": "Michel Mercier, n\u00e9 le 7 mars 1947 \u00e0 Bourg-de-Thizy (Rh\u00f4ne), est un homme politique fran\u00e7ais.\nEngag\u00e9 au centre-droit de l'\u00e9chiquier politique, il exerce au niveau local les mandats de pr\u00e9sident du conseil g\u00e9n\u00e9ral du Rh\u00f4ne, de maire de Thizy-les-Bourgs et de pr\u00e9sident de la communaut\u00e9 de communes de l'Ouest Rhodanien. Plusieurs fois s\u00e9nateur \u00e0 partir de 1995, il pr\u00e9side le groupe centriste au S\u00e9nat de 2002 \u00e0 2009.\nIl exerce les fonctions de ministre de l'Espace rural et de l'Am\u00e9nagement du territoire de 2009 \u00e0 2010 et de garde des Sceaux, ministre de la Justice et des Libert\u00e9s de 2010 \u00e0 2012.\nIl est condamn\u00e9 en 2023 pour l'emploi fictif de sa femme et de sa fille avec interdiction d'exercer toute fonction publique, et en 2024 dans l'affaire des assistants parlementaires au Parlement europ\u00e9en.",
     "memberships": [
         {
@@ -49,7 +50,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 87.0

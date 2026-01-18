@@ -1,0 +1,51 @@
+{
+    "id": "Q3165759",
+    "name": "Jean-Fran\u00e7ois Mancel",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Jean-Fran%C3%A7ois_Mancel_%28cropped%29.jpg/500px-Jean-Fran%C3%A7ois_Mancel_%28cropped%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Mancel",
+    "description": "Jean-Fran\u00e7ois Mancel, n\u00e9 le 1er mars 1948 \u00e0 Beauvais (Oise), est un homme politique fran\u00e7ais. Il est notamment d\u00e9put\u00e9 europ\u00e9en de 1984 \u00e0 1986, pr\u00e9sident du conseil g\u00e9n\u00e9ral de l'Oise de 1985 \u00e0 2004, secr\u00e9taire g\u00e9n\u00e9ral du RPR de 1995 \u00e0 1997 et d\u00e9put\u00e9 de l'Oise \u00e0 plusieurs reprises entre 1978 et 2017.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q1904825",
+            "party_label": "Union des d\u00e9mocrates pour la R\u00e9publique",
+            "party": null,
+            "start": "1967-11-26",
+            "end": "1976-12-05"
+        }
+    ],
+    "wiki_sections": "\n## Liens avec l'Azerba\u00efdjan\n\nPr\u00e9sident de l'Association des amis de l\u2019Azerba\u00efdjan, il est consid\u00e9r\u00e9 comme un relais habituel de la dictature azerba\u00efdjanaise en France et est r\u00e9guli\u00e8rement cit\u00e9 dans la liste des personnalit\u00e9s politiques impliqu\u00e9es dans le syst\u00e8me de lobbying et corruption appel\u00e9 diplomatie du caviar.\nEn septembre 2017, il soutient le r\u00e9gime de Bakou et t\u00e9moigne contre deux journalistes de France T\u00e9l\u00e9visions dans un proc\u00e8s pour diffamation, intent\u00e9 et perdu devant la justice fran\u00e7aise par l\u2019\u00c9tat azerba\u00efdjanais.\n### Condamnation pour prise ill\u00e9gale d'int\u00e9r\u00eats\n\nIl lui est \u00e9galement reproch\u00e9 un conflit d'int\u00e9r\u00eats entre sa fonction de pr\u00e9sident du conseil g\u00e9n\u00e9ral attributeur de march\u00e9s \u00e0 Euro-2C et son statut d'actionnaire de la cha\u00eene de parfumeries \u00ab S\u00e9duire \u00bb, dont Euro-2C \u00e9tait \u00e9galement l'un des actionnaires. Apr\u00e8s une condamnation en premi\u00e8re instance par le tribunal correctionnel de Beauvais, il est relax\u00e9 le 29 novembre 2001 par la cour d'appel d'Amiens. Cet arr\u00eat est cass\u00e9 le 27 novembre 2002 par la Cour de cassation, qui estime que les \u00e9l\u00e9ments r\u00e9unis par l'instruction de la cour d'appel caract\u00e9risaient l'infraction. Le 14 avril 2005, Jean-Fran\u00e7ois Mancel est condamn\u00e9 par la 9e chambre de la cour d'appel de Paris \u00e0 18 mois de prison avec sursis et 30 000 euros d'amende. Saisie par Jean-Fran\u00e7ois Mancel, la Cour europ\u00e9enne des droits de l\u2019homme estime qu'il \u00ab existait des raisons objectives de craindre que la Cour de cassation ait fait preuve d'un parti pris \u00bb, et accorde \u00e0 ce titre une indemnit\u00e9 de 3 000 euros au plaignant.",
+    "affaires": [
+        {
+            "date_condamnation": "2005-04-14",
+            "infraction": "Prise ill\u00e9gale d'int\u00e9r\u00eats",
+            "titre": "Condamnation pour prise ill\u00e9gale d'int\u00e9r\u00eats",
+            "description": "Conflit d'int\u00e9r\u00eats entre sa fonction de pr\u00e9sident du conseil g\u00e9n\u00e9ral et son statut d'actionnaire de la cha\u00eene de parfumeries \u00ab S\u00e9duire \u00bb, dont Euro-2C \u00e9tait \u00e9galement actionnaire.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 18,
+            "amende_total": 30000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Indemnit\u00e9 de 3 000 euros accord\u00e9e par la Cour europ\u00e9enne des droits de l\u2019homme pour parti pris pr\u00e9sum\u00e9 de la Cour de cassation.",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Prise ill\u00e9gale d'int\u00e9ret"
+            ],
+            "score": 13.5
+        }
+    ],
+    "position": 0.5625
+}

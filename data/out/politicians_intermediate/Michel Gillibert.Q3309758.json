@@ -1,0 +1,58 @@
+{
+    "id": "Q3309758",
+    "name": "Michel Gillibert",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Michel_Gillibert_%26_enfants_centre.jpg/500px-Michel_Gillibert_%26_enfants_centre.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Michel_Gillibert",
+    "description": "Michel Gillibert, n\u00e9 le 8 avril 1945 \u00e0 La Chapelle-de-Guinchay (Sa\u00f4ne-et-Loire) et mort le 17 octobre 2004 \u00e0 Droue-sur-Drouette (Eure-et-Loir), est un \u00e9crivain et homme politique fran\u00e7ais.",
+    "memberships": [],
+    "wiki_sections": "\n### Poursuites judiciaires\n\nDans le cadre d'une enqu\u00eate ouverte en 1993 \u00e0 la suite d'une plainte d\u00e9pos\u00e9e au p\u00e9nal par deux anciens responsables d'associations, Michel Gillibert est accus\u00e9 d'avoir subventionn\u00e9 cinq associations pr\u00e9sum\u00e9es fictives \u00e0 hauteur d'environ 1,3 million d'euros afin de payer certains membres de son cabinet et des d\u00e9penses personnelles, ce qu'il nie. Il est mis en examen en novembre 1994.\nUn premier proc\u00e8s a lieu en 2003 en correctionnelle, pour la partie des d\u00e9lits pr\u00e9sum\u00e9s ne relevant pas directement de ses fonctions de secr\u00e9taire d'\u00c9tat, et un second en 2004 devant la Cour de justice de la R\u00e9publique (CJR), seule juridiction comp\u00e9tente pour se prononcer sur des faits commis par des membres du gouvernement dans l'exercice de leurs fonctions. Bien qu'ayant continu\u00e9 \u00e0 nier les accusations tout au long des 10 ans d'instruction, Michel Gillibert est condamn\u00e9 \u00e0 l'issue du premier proc\u00e8s \u00e0 10 mois d'emprisonnement avec sursis et 5 000 euros d'amende et fait appel. La CJR en juillet 2004 le d\u00e9clare coupable d'escroquerie au pr\u00e9judice de l'\u00c9tat et le condamne \u00e0 une peine de trois ans de prison avec sursis, 20 000 euros d'amende et \u00e0 cinq ans d'interdiction de vote et d'\u00e9ligibilit\u00e9. Tr\u00e8s malade (grabataire), il n'avait pu assister \u00e0 aucun des deux proc\u00e8s.\nLe 27 juillet 2004, il renonce \u00e0 se pourvoir en cassation contre la condamnation de la CJR. Le 1er septembre 2004, il renonce \u00e0 son appel de la condamnation du tribunal correctionnel.",
+    "affaires": [
+        {
+            "date_condamnation": "2004-07-27",
+            "infraction": "Escroquerie au pr\u00e9judice de l'\u00c9tat",
+            "titre": "Affaire des associations fictives",
+            "description": "Condamnation pour subventionnement d'associations fictives \u00e0 hauteur d'environ 1,3 million d'euros, utilis\u00e9 pour payer des membres de son cabinet et des d\u00e9penses personnelles.",
+            "prison_total_months": 36,
+            "prison_sursis_months": 36,
+            "amende_total": 20000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Interdiction de vote et d'\u00e9ligibilit\u00e9",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Escroquerie"
+            ],
+            "score": 87.0
+        },
+        {
+            "date_condamnation": "2004-09-01",
+            "infraction": "D\u00e9lits non li\u00e9s \u00e0 ses fonctions de secr\u00e9taire d'\u00c9tat",
+            "titre": "Affaire des associations fictives",
+            "description": "Condamnation pour d\u00e9lits pr\u00e9sum\u00e9s ne relevant pas directement de ses fonctions de secr\u00e9taire d'\u00c9tat, dans le cadre de la m\u00eame affaire des associations fictives.",
+            "prison_total_months": 10,
+            "prison_sursis_months": 10,
+            "amende_total": 5000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "None",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 7.5
+        }
+    ],
+    "position": NaN
+}

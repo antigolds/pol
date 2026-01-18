@@ -3,6 +3,7 @@
     "name": "Beno\u00eet Simian",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Benoit_Simian_salle_4_colonnes_19323.jpg/500px-Benoit_Simian_salle_4_colonnes_19323.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_Simian",
+    "last_wiki_update": "2025-10-20T18:25:41+00:00",
     "description": "Beno\u00eet Simian, n\u00e9 le 27 mai 1983 \u00e0 Bordeaux, est un homme politique fran\u00e7ais.\nD'abord membre du Parti socialiste, il est adjoint au maire de Ludon-M\u00e9doc de 2008 \u00e0 2014, puis maire de la commune de 2014 \u00e0 2017. Apr\u00e8s avoir rejoint La R\u00e9publique en marche (LREM), il est \u00e9lu d\u00e9put\u00e9 en 2017 dans la 5e circonscription de la Gironde. Il rejoint le Mouvement radical en 2019 avant de quitter le groupe LREM en 2020 pour le groupe Libert\u00e9s et territoires. Il \u00e9choue \u00e0 \u00eatre r\u00e9\u00e9lu d\u00e9put\u00e9 en 2022.",
     "memberships": [
         {
@@ -49,6 +50,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Agression sexuelle",
                 "Harc\u00e9lement"
             ],
             "score": 6.0

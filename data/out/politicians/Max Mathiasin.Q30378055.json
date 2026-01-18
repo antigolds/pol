@@ -3,6 +3,7 @@
     "name": "Max Mathiasin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Max_Mathiasin.jpg/500px-Max_Mathiasin.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Max_Mathiasin",
+    "last_wiki_update": "2025-08-18T16:56:23+00:00",
     "description": "Max Mathiasin, n\u00e9 le 24 f\u00e9vrier 1956 \u00e0 Deshaies (Guadeloupe), est un homme politique fran\u00e7ais, d\u00e9put\u00e9 de la Guadeloupe depuis 2017.",
     "memberships": [
         {
@@ -35,8 +36,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "D\u00e9tournement de fonds publics"
+                "Abus de confiance"
             ],
             "score": 9.0
         }

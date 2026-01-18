@@ -1,0 +1,44 @@
+{
+    "id": "Q3090373",
+    "name": "Fr\u00e9d\u00e9rique Espagnac",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9rique_Espagnac",
+    "description": "Fr\u00e9d\u00e9rique Espagnac, n\u00e9e le 19 avril 1972 \u00e0 Tarbes, est une femme politique fran\u00e7aise.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "1969-05-04",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n### Harc\u00e8lement moral\n\nEn 2019, une attach\u00e9 parlementaire de Fr\u00e9d\u00e9rique Espagnac porte plainte \u00e0 son encontre pour harc\u00e8lement moral.\nEn 2021, le conseil des prud\u2019hommes de Paris reconnait les manquements de Fr\u00e9d\u00e9rique Espagnac en lien avec ses obligations de s\u00e9curit\u00e9, mais \u00e9carte le harc\u00e8lement moral. C'est cependant suffisant pour justifier une rupture du contrat de travail \u00e0 ses torts exclusifs, condamnant la s\u00e9natrice \u00e0 lui verser environ 26000 euros.\nEn septembre 2025, le harc\u00e8lement moral est reconnu en appel. Fr\u00e9d\u00e9rique Espagnac est condamn\u00e9e \u00e0 verser \u00e0 son ex-attach\u00e9e parlementaire des dommages et int\u00e9r\u00eats et des indemnit\u00e9s de licenciement \u00e0 hauteur de plusieurs dizaines de milliers d\u2019euros.",
+    "affaires": [
+        {
+            "date_condamnation": "2025-09-01",
+            "infraction": "Harc\u00e8lement moral",
+            "titre": "Affaire du harc\u00e8lement moral de l'attach\u00e9e parlementaire",
+            "description": "Condamnation en appel pour harc\u00e8lement moral envers une ancienne attach\u00e9e parlementaire, entra\u00eenant le versement de dommages et int\u00e9r\u00eats et indemnit\u00e9s de licenciement.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Versement de dommages et int\u00e9r\u00eats et indemnit\u00e9s de licenciement \u00e0 hauteur de plusieurs dizaines de milliers d\u2019euros",
+            "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Harc\u00e9lement"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": -0.4125
+}

@@ -3,6 +3,7 @@
     "name": "Fran\u00e7ois Bernardini",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Fran%C3%A7ois_Bernardini_en_2018.jpeg/500px-Fran%C3%A7ois_Bernardini_en_2018.jpeg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Bernardini",
+    "last_wiki_update": "2025-11-17T14:28:13+00:00",
     "description": "Fran\u00e7ois Bernardini, de son vrai nom Antoine-Fran\u00e7ois Bernardini, est un homme politique fran\u00e7ais, n\u00e9 le 24 ao\u00fbt 1953 \u00e0 Marseille (Bouches-du-Rh\u00f4ne).",
     "memberships": [
         {
@@ -35,9 +36,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
+                "Abus de bien sociaux",
                 "D\u00e9tournement de fonds publics",
-                "Abus de bien sociaux"
+                "Abus de confiance"
             ],
             "score": 73.5
         },
@@ -61,8 +62,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "D\u00e9tournement de fonds publics"
+                "Abus de confiance"
             ],
             "score": 0.0
         }

@@ -1,0 +1,92 @@
+{
+    "id": "Q3103532",
+    "name": "Georges Theil",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Georges_Theil",
+    "description": "Georges Theil, dit Gilbert Dubreuil, n\u00e9 en 1940 en Corr\u00e8ze, est un militant politique fran\u00e7ais.\nMembre du Front national, il a \u00e9t\u00e9 condamn\u00e9 \u00e0 plusieurs reprises pour n\u00e9gationnisme.",
+    "memberships": [
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "start": "1972-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Georges Theil\n\n\nGeorges Theil, dit Gilbert Dubreuil, n\u00e9 en 1940 en Corr\u00e8ze, est un militant politique fran\u00e7ais.\nMembre du Front national, il a \u00e9t\u00e9 condamn\u00e9 \u00e0 plusieurs reprises pour n\u00e9gationnisme.\n\n### Affaires judiciaires\n\nCondamn\u00e9 en 2001 par la Cour d'appel de Grenoble pour contestation de crimes contre l'Humanit\u00e9 (article 24 bis de la loi du 29 juillet 1990 dite \u00ab Gayssot \u00bb) \u00e0 3 mois de prison avec sursis et \u00e0 50 000 francs d'amendes, puis pour avoir ni\u00e9 l'existence des chambres \u00e0 gaz devant un journaliste de TV8 Mont-Blanc, le 14 octobre 2004, tandis que Bruno Gollnisch scandalise par ses propos sur la Shoah, il est condamn\u00e9, le 3 janvier 2006, \u00e0 6 mois de prison ferme pour des propos tombant sous le coup de la loi Gayssot et r\u00e9prime le n\u00e9gationnisme de la Shoah. Il a fait appel de cette condamnation avant d'\u00eatre la premi\u00e8re personne \u00e0 \u00eatre condamn\u00e9 \u00e0 une peine de prison ferme dans le cadre de cette loi.\n## Publication\n\nGilbert Dubreuil et Jean Norton, Un cas d'insoumission: comment on devient revisionniste, Samizdat Ed., 2002.\nS'inspirant de Robert Faurisson et Maurice Bard\u00e8che, niant l'utilisation des chambres \u00e0 gaz par les nazis pour exterminer les Juifs, parlant de \u00ab bobard \u00bb. Il y conclut par \u00ab l'impossibilit\u00e9 radicale d'un processus d'extermination de masse dans les locaux et aux lieux pr\u00e9tendus \u00bb. Le 7 octobre 2005, il est condamn\u00e9 en premi\u00e8re instance par le tribunal correctionnel de Limoges \u00e0 6 mois de prison ferme et \u00e0 30 000 euros d'amende. L'audience d'appel a eu lieu le 3 f\u00e9vrier 2006 et le jugement en appel a confirm\u00e9 la premi\u00e8re condamnation. Il se pourvoit en cassation et l'arr\u00eat de la cour d'appel de Limoges est alors cass\u00e9. La Cour d'appel de Bordeaux le relaxe le 6 mars 2008.",
+    "affaires": [
+        {
+            "date_condamnation": "2001-01-01",
+            "infraction": "Contestation de crimes contre l'Humanit\u00e9 (article 24 bis de la loi Gayssot)",
+            "titre": "Affaire de n\u00e9gationnisme - Grenoble 2001",
+            "description": "Condamn\u00e9 pour contestation de crimes contre l'Humanit\u00e9 en lien avec la n\u00e9gation de l'Holocauste.",
+            "prison_total_months": 3,
+            "prison_sursis_months": 3,
+            "amende_total": 50000,
+            "amende_sursis": 50000,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Sursis de la peine de prison et de l'amende.",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Contestation de crime contre l'humanit\u00e9"
+            ],
+            "score": 2.25
+        },
+        {
+            "date_condamnation": "2006-01-03",
+            "infraction": "Contestation de crimes contre l'Humanit\u00e9 (article 24 bis de la loi Gayssot)",
+            "titre": "Affaire de n\u00e9gationnisme - TV8 Mont-Blanc 2004",
+            "description": "Condamn\u00e9 pour avoir ni\u00e9 l'existence des chambres \u00e0 gaz lors d'une interview t\u00e9l\u00e9vis\u00e9e.",
+            "prison_total_months": 6,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Peine de prison ferme.",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Contestation de crime contre l'humanit\u00e9"
+            ],
+            "score": 18.0
+        },
+        {
+            "date_condamnation": "2005-10-07",
+            "infraction": "Contestation de crimes contre l'Humanit\u00e9 (article 24 bis de la loi Gayssot)",
+            "titre": "Affaire de n\u00e9gationnisme - Limoges 2005",
+            "description": "Condamn\u00e9 pour publication de textes niant l'existence des chambres \u00e0 gaz et l'extermination des Juifs.",
+            "prison_total_months": 6,
+            "prison_sursis_months": 0,
+            "amende_total": 30000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Peine de prison ferme et amende ferme.",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Contestation de crime contre l'humanit\u00e9"
+            ],
+            "score": 18.0
+        }
+    ],
+    "position": 0.9166666666666667
+}

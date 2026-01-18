@@ -1,0 +1,44 @@
+{
+    "id": "Q2830086",
+    "name": "Alain Marsaud",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Alain_Marsaud.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Alain_Marsaud",
+    "description": "Alain Marsaud est un homme politique fran\u00e7ais, n\u00e9 le 8 mars 1949 \u00e0 Limoges (Haute-Vienne). Ancien magistrat, il a \u00e9t\u00e9 notamment chef du service central de lutte antiterroriste au parquet de Paris dans les ann\u00e9es 1980.\nIl est d\u00e9put\u00e9 pour la 1re circonscription de la Haute-Vienne entre 1993 et 2007, puis d\u00e9put\u00e9 pour la 10e circonscription des Fran\u00e7ais \u00e9tablis hors de France de 2012 \u00e0 2017.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Condamnations\n\nLe 18 d\u00e9cembre 2018, dans le cadre d'une proc\u00e9dure de comparution avec reconnaissance pr\u00e9alable de culpabilit\u00e9, il est condamn\u00e9 \u00e0 un an de prison avec sursis, 300 000 \u20ac d'amende et trois ans d'in\u00e9ligibilit\u00e9, pour avoir r\u00e9mun\u00e9r\u00e9 sa fille pour un emploi fictif de collaboratrice parlementaire.\nLe 3 mai 2020, par deux d\u00e9crets dat\u00e9s du 30 avril 2020, l'un relatif \u00e0 la discipline des membres de la L\u00e9gion d'honneur, et l'autre relatif \u00e0 la discipline des membres de l'ordre du M\u00e9rite, il est sanctionn\u00e9 d'une suspension de dix ans de l'exercice des droits et pr\u00e9rogatives attach\u00e9s \u00e0 ces deux d\u00e9corations.",
+    "affaires": [
+        {
+            "date_condamnation": "2018-12-18",
+            "infraction": "Emploi fictif",
+            "titre": "Affaire de l'emploi fictif de sa fille",
+            "description": "Condamn\u00e9 pour avoir r\u00e9mun\u00e9r\u00e9 sa fille pour un emploi fictif de collaboratrice parlementaire.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 300000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Suspension de dix ans de l'exercice des droits et pr\u00e9rogatives attach\u00e9s \u00e0 la L\u00e9gion d'honneur et \u00e0 l'ordre du M\u00e9rite (d\u00e9crets du 30 avril 2020)",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Emploi fictif"
+            ],
+            "score": 45.0
+        }
+    ],
+    "position": 0.5625
+}

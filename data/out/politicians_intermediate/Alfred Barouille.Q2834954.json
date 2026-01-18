@@ -1,0 +1,37 @@
+{
+    "id": "Q2834954",
+    "name": "Alfred Barouille",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Alfred_Barouille.jpg/500px-Alfred_Barouille.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Alfred_Barouille",
+    "description": "Alfred Barouille, n\u00e9 le 30 ao\u00fbt 1840 \u00e0 Meslay-du-Maine (Mayenne, France) et mort le 15 janvier 1898 \u00e0 Montr\u00e9al (Qu\u00e9bec, Canada) en fuite sous un nom d'emprunt, est un homme politique fran\u00e7ais.\nNotaire \u00e0 Ch\u00e2teau-Gontier, il exercera diff\u00e9rents mandats politique de 1881 \u00e0 1889 avant d'\u00eatre rattrap\u00e9 par la mauvaise gestion de son \u00e9tude notariale. Il sera condamn\u00e9 par contumace pour \u00ab Faux, usage de faux et abus de confiance \u00bb par la Cour d'Assises de la Mayenne en octobre 1890 \u00e0 une peine de travaux forc\u00e9s \u00e0 perp\u00e9tuit\u00e9.",
+    "memberships": [],
+    "wiki_sections": "\n# Alfred Barouille\n\n\nAlfred Barouille, n\u00e9 le 30 ao\u00fbt 1840 \u00e0 Meslay-du-Maine (Mayenne, France) et mort le 15 janvier 1898 \u00e0 Montr\u00e9al (Qu\u00e9bec, Canada) en fuite sous un nom d'emprunt, est un homme politique fran\u00e7ais.\nNotaire \u00e0 Ch\u00e2teau-Gontier, il exercera diff\u00e9rents mandats politique de 1881 \u00e0 1889 avant d'\u00eatre rattrap\u00e9 par la mauvaise gestion de son \u00e9tude notariale. Il sera condamn\u00e9 par contumace pour \u00ab Faux, usage de faux et abus de confiance \u00bb par la Cour d'Assises de la Mayenne en octobre 1890 \u00e0 une peine de travaux forc\u00e9s \u00e0 perp\u00e9tuit\u00e9.\n\n### La plainte\n\nUne premi\u00e8re plainte est d\u00e9pos\u00e9e par un sieur Hamon, qui ne peut, depuis des mois, obtenir du notaire Alfred Barouille des titres qui lui reviennent \u00e0 la suite d'une succession g\u00e9r\u00e9e par le notaire. La plainte est transmise au procureur de la r\u00e9publique de Ch\u00e2teau-Gontier et le notaire est interrog\u00e9 au parquet les 4, 6 et 7 novembre 1889. Il argue que son agent de change doit lui transmettre les titres sous peu et fait patienter le parquet quelque temps par l'interm\u00e9diaire d'une lettre d'un de ces amis avocat \u00e0 la Cour de Cassation qui dit \u00eatre en contact avec cet agent de change.",
+    "affaires": [
+        {
+            "date_condamnation": "1890-10-01",
+            "infraction": "Faux, usage de faux et abus de confiance",
+            "titre": "Affaire de la mauvaise gestion de l'\u00e9tude notariale d'Alfred Barouille",
+            "description": "Condamnation par contumace pour mauvaise gestion de son \u00e9tude notariale, suite \u00e0 des plaintes pour non remise de titres de succession.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Travaux forc\u00e9s \u00e0 perp\u00e9tuit\u00e9",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Abus de confiance",
+                "Faux et usage de faux"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": NaN
+}

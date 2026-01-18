@@ -3,6 +3,7 @@
     "name": "Mustapha Laabid",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Photo_Mustapha_Laabid_Portrait_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Mustapha_Laabid",
+    "last_wiki_update": "2025-11-02T11:53:03+00:00",
     "description": "Mustapha Laabid, n\u00e9 le 29 mars 1969 \u00e0 Rennes (France), est un homme politique fran\u00e7ais.\nD'abord membre du Parti socialiste, il est \u00e9lu d\u00e9put\u00e9 sous l'\u00e9tiquette de La R\u00e9publique en marche (LREM) dans la premi\u00e8re circonscription d'Ille-et-Vilaine lors des \u00e9lections l\u00e9gislatives de 2017. En 2021, il d\u00e9missionne apr\u00e8s avoir \u00e9t\u00e9 condamn\u00e9 en appel \u00e0 trois ans d'in\u00e9ligibilit\u00e9 et \u00e0 huit mois de prison avec sursis pour abus de confiance.",
     "memberships": [
         {
@@ -42,8 +43,7 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Abus de confiance",
-                "D\u00e9tournement de fonds publics"
+                "Abus de confiance"
             ],
             "score": 42.0
         }

@@ -3,6 +3,7 @@
     "name": "Jean-Louis Masson (homme politique, 1947)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/JLM_SENAT.JPG/500px-JLM_SENAT.JPG",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Louis_Masson_(homme_politique,_1947)",
+    "last_wiki_update": "2025-01-27T16:59:17+00:00",
     "description": "Jean-Louis Masson, n\u00e9 le 25 mars 1947 \u00e0 Metz, est un homme politique fran\u00e7ais.\nD\u00e9put\u00e9 de la Moselle de 1978 \u00e0 1997, il en a \u00e9t\u00e9 s\u00e9nateur de 2001 \u00e0 2023. Membre du Rassemblement pour la R\u00e9publique (RPR), de l'Union pour un mouvement populaire (UMP) et pr\u00e9sident du micro-parti D\u00e9mocratie et r\u00e9publique (DR), il si\u00e8ge parmi les non-inscrits \u00e0 partir du d\u00e9but des ann\u00e9es 2000, avant de se rapprocher de l'extr\u00eame droite. En 2021, il est \u00e9lu conseiller r\u00e9gional du Grand Est sur la liste Rassemblement national de Laurent Jacobelli.",
     "memberships": [
         {
@@ -34,7 +35,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Financement ill\u00e9gal de campagne"
+            ],
             "score": 12.0
         },
         {
@@ -81,8 +84,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Diffamation",
-                "Corruption"
+                "Diffamation"
             ],
             "score": 0.0
         }

@@ -1,0 +1,51 @@
+{
+    "id": "Q29574353",
+    "name": "Jean Messiha",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Jean_Messiha%2C_mars_2022_%2852104100348%29.jpg/500px-Jean_Messiha%2C_mars_2022_%2852104100348%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Jean_Messiha",
+    "description": "Jean Messiha, n\u00e9 le 10 septembre 1970 au Caire (\u00c9gypte), est un haut fonctionnaire, \u00e9ditorialiste, homme politique et pol\u00e9miste d'extr\u00eame droite fran\u00e7ais. Il travaille au sein du minist\u00e8re de la D\u00e9fense de 2005 \u00e0 2016. \nIl se fait conna\u00eetre du grand public en 2016 du fait de son engagement aupr\u00e8s de Marine Le Pen dans la perspective des \u00e9lections pr\u00e9sidentielles de 2017. Sa notori\u00e9t\u00e9 s'amplifie ensuite en raison de ses participations aux \u00e9missions de C8 et de CNews et aussi de son activit\u00e9 sur les r\u00e9seaux sociaux. \nD\u00e9l\u00e9gu\u00e9 national du Rassemblement national et membre de son bureau national \u00e0 partir de 2018, il quitte ce parti politique en 2020. Par la suite, il soutient \u00c9ric Zemmour au cours de la campagne pr\u00e9sidentielle de 2022.",
+    "memberships": [
+        {
+            "party_id": "Q109932430",
+            "party_label": "Reconqu\u00eate",
+            "party": null,
+            "start": "2021-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "start": "2016-01-01",
+            "end": "2020-12-31"
+        }
+    ],
+    "wiki_sections": "\n### Condamnation judiciaire\n\nLe 18 octobre 2021, il est condamn\u00e9 \u00e0 1 500 euros d'amende par le tribunal judiciaire de Versailles pour injure publique \u00e0 l'encontre du pr\u00e9fet des Yvelines, Jean-Jacques Brot, et \u00e0 2 000 euros au titre de la r\u00e9paration de son pr\u00e9judice moral, pour l'avoir qualifi\u00e9 d'\u00ab ami des islamistes \u00bb.",
+    "affaires": [
+        {
+            "date_condamnation": "2021-10-18",
+            "infraction": "Injure publique",
+            "titre": "Injure \u00e0 l'encontre du pr\u00e9fet des Yvelines",
+            "description": "Jean Messiha a qualifi\u00e9 le pr\u00e9fet des Yvelines, Jean-Jacques Brot, d'\u00ab ami des islamistes \u00bb.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 1500,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "2 000 euros au titre de la r\u00e9paration du pr\u00e9judice moral",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Injure publique"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": 0.9583333333333334
+}

@@ -3,6 +3,7 @@
     "name": "Thierry Robert (homme politique)",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Thierry_Robert_(homme_politique)",
+    "last_wiki_update": "2025-05-24T08:00:54+00:00",
     "description": "Thierry Robert, n\u00e9 le 1er avril 1977 \u00e0 Saint-Denis (La R\u00e9union), est un homme d'affaires et homme politique fran\u00e7ais.\nEngag\u00e9 en politique au sein de l'UDF puis du MoDem, il est maire de Saint-Leu de 2008 \u00e0 2017, ainsi que conseiller g\u00e9n\u00e9ral de La R\u00e9union de 2008 \u00e0 2013, \u00e9lu dans le canton de Saint-Leu-1 et le canton de Saint-Leu-2.\nIl est \u00e9lu d\u00e9put\u00e9 de la 7e circonscription de La R\u00e9union en 2012. R\u00e9\u00e9lu en 2017, il voit son \u00e9lection annul\u00e9e l'ann\u00e9e suivante par le Conseil constitutionnel pour manquement \u00e0 ses obligations fiscales. Il \u00e9choue \u00e0 redevenir d\u00e9put\u00e9 en 2022 et 2024.",
     "memberships": [
         {
@@ -71,28 +72,6 @@
             "score": 0.0
         },
         {
-            "date_condamnation": "2019-01-01",
-            "infraction": "Vente de logements d\u00e9fectueux",
-            "titre": "Affaire de vente de logements d\u00e9fectueux (2019)",
-            "description": "Condamn\u00e9 en appel pour avoir vendu des logements d\u00e9fectueux.",
-            "prison_total_months": 0,
-            "prison_sursis_months": 0,
-            "amende_total": 0,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 0,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "Condamnation en appel",
-            "etat_recours": "definitif",
-            "author": null,
-            "party_id": "Q587370",
-            "party_label": "Mouvement d\u00e9mocrate",
-            "party": null,
-            "party_sure": true,
-            "norm_infractions": [],
-            "score": 0.0
-        },
-        {
             "date_condamnation": "2018-07-06",
             "infraction": "Non-respect des obligations fiscales",
             "titre": "Affaire fiscale et in\u00e9ligibilit\u00e9 (2018)",
@@ -113,6 +92,28 @@
             "party_sure": true,
             "norm_infractions": [],
             "score": 36.0
+        },
+        {
+            "date_condamnation": "2019-01-01",
+            "infraction": "Vente de logements d\u00e9fectueux",
+            "titre": "Affaire de vente de logements d\u00e9fectueux (2019)",
+            "description": "Condamn\u00e9 en appel pour avoir vendu des logements d\u00e9fectueux.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Condamnation en appel",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q587370",
+            "party_label": "Mouvement d\u00e9mocrate",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 0.0
         },
         {
             "date_condamnation": "2022-12-01",

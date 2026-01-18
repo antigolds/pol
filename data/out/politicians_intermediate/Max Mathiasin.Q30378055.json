@@ -1,0 +1,45 @@
+{
+    "id": "Q30378055",
+    "name": "Max Mathiasin",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Max_Mathiasin.jpg/500px-Max_Mathiasin.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Max_Mathiasin",
+    "description": "Max Mathiasin, n\u00e9 le 24 f\u00e9vrier 1956 \u00e0 Deshaies (Guadeloupe), est un homme politique fran\u00e7ais, d\u00e9put\u00e9 de la Guadeloupe depuis 2017.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "1969-05-04",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n### D\u00e9tournement de fonds publics\n\nEn novembre 2019, une enqu\u00eate est ouverte pour un d\u00e9tournement de fonds publics de plus de 600 000 euros \u00e0 la caisse des \u00e9coles et la lev\u00e9e de l'immunit\u00e9 parlementaire de Max Mathiasin est demand\u00e9e par le juge d'instruction mais le bureau de l'Assembl\u00e9e nationale rejette la demande le 15 janvier 2020. \nEn septembre 2020, il est mis en examen pour abus de confiance et d\u00e9tournement de bien public, lorsqu\u2019il \u00e9tait le directeur, jusqu\u2019en 2016, de la caisse des \u00e9coles de Pointe-\u00e0-Pitre. \nEn octobre 2024, dix-huit mois d\u2019emprisonnement avec sursis, 10000 euros d\u2019amende et une peine d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution provisoire sont requis. Le 19 novembre 2024, il est condamn\u00e9 \u00e0 douze mois d\u2019emprisonnement avec sursis et 5000 euros d\u2019amende pour abus de confiance.",
+    "affaires": [
+        {
+            "date_condamnation": "2024-11-19",
+            "infraction": "Abus de confiance",
+            "titre": "D\u00e9tournement de fonds publics \u00e0 la caisse des \u00e9coles de Pointe-\u00e0-Pitre",
+            "description": "Condamn\u00e9 pour abus de confiance lorsqu\u2019il \u00e9tait directeur de la caisse des \u00e9coles de Pointe-\u00e0-Pitre jusqu'en 2016.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 5000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Ex\u00e9cution provisoire de la peine d'in\u00e9ligibilit\u00e9 (non pr\u00e9cis\u00e9e dans la condamnation finale)",
+            "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Abus de confiance",
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 9.0
+        }
+    ],
+    "position": -0.4125
+}

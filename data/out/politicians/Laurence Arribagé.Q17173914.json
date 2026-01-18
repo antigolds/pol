@@ -3,6 +3,7 @@
     "name": "Laurence Arribag\u00e9",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Laurence_Arribage.jpg/500px-Laurence_Arribage.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Laurence_Arribag%C3%A9",
+    "last_wiki_update": "2025-09-21T16:29:13+00:00",
     "description": "Laurence Arribag\u00e9, n\u00e9e Lample le 25 mai 1970 \u00e0 Albi (Tarn), est une femme politique fran\u00e7aise.\nMembre des R\u00e9publicains puis d'Horizons, elle est d\u00e9put\u00e9e de la Haute-Garonne de 2014 \u00e0 2017 et adjointe au maire de Toulouse de 2014 \u00e0 2024. En janvier 2024, elle est condamn\u00e9e \u00e0 cinq ans de privation de ses droits de vote et d\u2019\u00e9ligibilit\u00e9, ce qui la contraint \u00e0 interrompre sa carri\u00e8re politique.",
     "memberships": [
         {
@@ -42,6 +43,7 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
+                "Agression sexuelle",
                 "Prise ill\u00e9gale d'int\u00e9ret"
             ],
             "score": 87.0

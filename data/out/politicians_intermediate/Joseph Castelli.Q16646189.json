@@ -1,0 +1,74 @@
+{
+    "id": "Q16646189",
+    "name": "Joseph Castelli",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Joseph_Castelli",
+    "description": "Joseph Castelli, n\u00e9 le 4 juin 1948 \u00e0 Penta-di-Casinca en Haute-Corse, est un homme politique fran\u00e7ais. Il est pr\u00e9sident du conseil g\u00e9n\u00e9ral de la Haute-Corse de 2010 \u00e0 2014 et s\u00e9nateur de la Haute-Corse de 2014 \u00e0 2020. Il est membre du Mouvement radical.",
+    "memberships": [
+        {
+            "party_id": "Q427965",
+            "party_label": "Parti radical de gauche",
+            "party": null,
+            "start": "1972-01-01",
+            "end": null
+        },
+        {
+            "party_id": "Q45149423",
+            "party_label": "Mouvement radical",
+            "party": null,
+            "start": "2017-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n### D\u00e9tournement de fonds publics\n\nLe bureau du S\u00e9nat a lev\u00e9 en octobre 2015 l\u2019immunit\u00e9 parlementaire de Joseph Castelli. Soup\u00e7onn\u00e9 de d\u00e9tournement de fonds publics, il est mis en examen en janvier 2016 pour \u00ab recel d'abus de biens sociaux et corruption \u00bb avec sa femme et trois chefs d'entreprise, mais laiss\u00e9 en libert\u00e9 contre une caution de 200 000 euros. Il est soup\u00e7onn\u00e9 d'avoir fait construire sa villa de Penta-di-Casinca par des entreprises auxquelles il octroyait des march\u00e9s publics. L'un des entrepreneurs reconnait en mars 2017 avoir travaill\u00e9 \u00ab quasi-b\u00e9n\u00e9volement \u00bb \u00e0 la construction d'une luxueuse villa de Joseph Castelli. Ce dernier, inform\u00e9 par des fuites des soup\u00e7ons de la justice, lui aurait ensuite demand\u00e9 de lui faire des devis r\u00e9troactifs et des fausses factures pour faire croire qu\u2019il avait pay\u00e9 ses travaux.\nJoseph Castelli est jug\u00e9 en janvier 2021 devant le tribunal correctionnel de Bastia pour trafic d\u2019influence passif, recel de biens provenant d\u2019un d\u00e9lit, blanchiment aggrav\u00e9 et faux en \u00e9criture pour ces faits allant de 2009 \u00e0 2016. Il est condamn\u00e9 le 30 mars 2021, en premi\u00e8re instance, pour trafic d'influence passif et de faux en \u00e9criture \u00e0 une peine de 4 ans de prison, dont 3 ans ferme, assortie d'une amende de 100000 euros et de la confiscation de sa villa. Il a toutefois \u00e9t\u00e9 relax\u00e9 des faits de blanchiment aggrav\u00e9 et d\u2019une partie du trafic d\u2019influence. Il faut appel de sa condamnation.\nJoseph Castelli est incarc\u00e9r\u00e9 durant six semaines (du 20 avril au 3 juin 2021), \u00e0 la suite d\u2019un mandat de d\u00e9p\u00f4t \u00e0 effet diff\u00e9r\u00e9. Le 3 juin 2021, la cour d'appel de Bastia accepte sa demande de remise en libert\u00e9 et le place sous contr\u00f4le judiciaire.\nLe 22 mars 2023, Joseph Castelli est \u00e0 nouveau condamn\u00e9 en appel \u00e0 quatre ans de prison, dont deux avec sursis pour \u00abcorruption passive\u00bb. Il est toutefois relax\u00e9 pour le chef de \"trafic d'influence\". Sa peine a \u00e9t\u00e9 rendue am\u00e9nageable.\n### Minoration de d\u00e9claration de patrimoine\n\nJoseph Castelli fait l'objet d'une enqu\u00eate pr\u00e9liminaire depuis novembre 2016 pour \u00ab minoration de d\u00e9claration de patrimoine \u00bb : plusieurs centaines de milliers d'euros n'auraient en effet pas \u00e9t\u00e9 mentionn\u00e9s dans sa d\u00e9claration. Il aurait sous-estim\u00e9 volontairement la valeur de sa r\u00e9sidence principale en l\u2019\u00e9valuant \u00e0 353 000 euros tandis que France Domaines l\u2019estimait \u00e0 plus d\u2019un million d\u2019euros.\nIl est jug\u00e9 en septembre 2018. Le parquet requiert trois mois de prison et 20000\u20ac d'amende. En octobre 2018, M. Castelli est condamn\u00e9 pour ces faits par le tribunal correctionnel de Bastia \u00e0 deux mois de prison avec sursis et 30 000 euros d\u2019amende.",
+    "affaires": [
+        {
+            "date_condamnation": "2023-03-22",
+            "infraction": "Corruption passive",
+            "titre": "D\u00e9tournement de fonds publics",
+            "description": "Condamnation pour corruption passive li\u00e9e \u00e0 la construction de sa villa par des entreprises b\u00e9n\u00e9ficiant de march\u00e9s publics, avec faux en \u00e9criture et recel.",
+            "prison_total_months": 48,
+            "prison_sursis_months": 24,
+            "amende_total": 100000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Confiscation de la villa",
+            "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q45149423",
+            "party_label": "Mouvement radical",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics",
+                "Corruption"
+            ],
+            "score": 90.0
+        },
+        {
+            "date_condamnation": "2018-10-01",
+            "infraction": "Minoration de d\u00e9claration de patrimoine",
+            "titre": "Minoration de d\u00e9claration de patrimoine",
+            "description": "Sous-\u00e9valuation volontaire de la valeur de sa r\u00e9sidence principale dans sa d\u00e9claration de patrimoine.",
+            "prison_total_months": 2,
+            "prison_sursis_months": 2,
+            "amende_total": 30000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "None",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q45149423",
+            "party_label": "Mouvement radical",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": 1.5
+        }
+    ],
+    "position": -0.22999999999999998
+}

@@ -3,6 +3,7 @@
     "name": "Bastien Lachaud",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Bastien_Lachaud.jpg/500px-Bastien_Lachaud.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Bastien_Lachaud",
+    "last_wiki_update": "2026-01-11T23:40:19+00:00",
     "description": "Bastien Lachaud, n\u00e9 le 5 ao\u00fbt 1980 \u00e0 Vitry-sur-Seine, est un homme politique fran\u00e7ais.\nApr\u00e8s avoir commenc\u00e9 \u00e0 militer au Parti socialiste, qu'il quitte en 2008, il devient secr\u00e9taire national du nouveau Parti de gauche, puis cadre de La France insoumise. Il est \u00e9lu d\u00e9put\u00e9 dans la sixi\u00e8me circonscription de la Seine-Saint-Denis lors des \u00e9lections l\u00e9gislatives de 2017 puis r\u00e9\u00e9lu en 2022 et en 2024. Il est le directeur des \u00e9v\u00e9nements des campagnes pr\u00e9sidentielles de Jean-Luc M\u00e9lenchon en 2017 et en 2022.",
     "memberships": [
         {
@@ -49,8 +50,7 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Emploi fictif",
-                "Irr\u00e9gularit\u00e9 compte campagne"
+                "R\u00e9bellion"
             ],
             "score": 0.0
         }

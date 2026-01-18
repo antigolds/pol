@@ -3,6 +3,7 @@
     "name": "G\u00e9rard Dalongeville",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Dalongeville",
+    "last_wiki_update": "2025-06-09T19:11:26+00:00",
     "description": "G\u00e9rard Dalongeville est un homme politique fran\u00e7ais n\u00e9 le 14 septembre 1970 \u00e0 Bapaume. Militant socialiste de 1986 jusqu'en 2001, il est maire \u00ab divers gauche \u00bb d'H\u00e9nin-Beaumont (Pas-de-Calais) de 2001 \u00e0 2009. Il redevient membre du Parti socialiste en 2008, mais est exclu du parti en 2009.\nLe 19 ao\u00fbt 2013, G\u00e9rard Dalongeville est condamn\u00e9 en premi\u00e8re instance \u00e0 quatre ans de prison, dont trois ferme, et \u00e0 50 000 euros d'amende pour d\u00e9tournements de fonds publics.",
     "memberships": [
         {
@@ -35,10 +36,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "D\u00e9tournement de fonds publics",
-                "Corruption",
-                "Favoritisme"
+                "D\u00e9tournement de fonds publics"
             ],
             "score": 117.0
         }

@@ -1,0 +1,34 @@
+{
+    "id": "Q3102561",
+    "name": "Georges Dayras",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Georges_Dayras",
+    "description": "Georges Dayras, n\u00e9 \u00e0 Limoges le 11 janvier 1894 et mort \u00e0 Paris le 26 juin 1968, a \u00e9t\u00e9 directeur de cabinet de plusieurs ministres, ma\u00eetre des requ\u00eates au conseil d'\u00c9tat et homme politique fran\u00e7ais.",
+    "memberships": [],
+    "wiki_sections": "\n## Biographie\n\nGeorges Dayras est admis au Conseil d'\u00c9tat, o\u00f9 il obtient le grade de ma\u00eetre des requ\u00eates.\nIl est nomm\u00e9 au poste de secr\u00e9taire g\u00e9n\u00e9ral du minist\u00e8re de la Justice \u00e0 partir du 16 juillet 1940. Il conserve ce poste jusqu'au 25 janvier 1944, et le r\u00e9cup\u00e8re le 2 mars 1944 pour le perdre le 20 ao\u00fbt 1944. Il a donc travaill\u00e9 sous les gouvernements Laval V, Flandin II, Darlan et Laval VI.\nA la Lib\u00e9ration, il est condamn\u00e9 \u00e0 mort le 15 mars 1946 par la Haute Cour de justice pour collaboration. Sa peine est commu\u00e9e en travaux forc\u00e9s \u00e0 perp\u00e9tuit\u00e9.\nEn 1951, il b\u00e9n\u00e9ficie d'une lib\u00e9ration conditionnelle.\nDans le film Section sp\u00e9ciale (1974), son r\u00f4le est interpr\u00e9t\u00e9 par Roland Bertin.",
+    "affaires": [
+        {
+            "date_condamnation": "1946-03-15",
+            "infraction": "Collaboration avec l'ennemi",
+            "titre": "Affaire de collaboration sous Vichy",
+            "description": "Condamnation pour collaboration avec le r\u00e9gime de Vichy durant l'Occupation.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Travaux forc\u00e9s \u00e0 perp\u00e9tuit\u00e9 (peine de mort commu\u00e9e)",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 0.0
+        }
+    ],
+    "position": NaN
+}

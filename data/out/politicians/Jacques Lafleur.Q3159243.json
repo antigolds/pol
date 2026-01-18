@@ -3,6 +3,7 @@
     "name": "Jacques Lafleur",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Jacques_Lafleur",
+    "last_wiki_update": "2025-12-20T23:49:52+00:00",
     "description": "Jacques Lafleur, n\u00e9 le 20 novembre 1932 \u00e0 Noum\u00e9a (Nouvelle-Cal\u00e9donie) et mort le 4 d\u00e9cembre 2010 \u00e0 Gold Coast (Australie) est un homme politique fran\u00e7ais.\nD\u00e9put\u00e9 entre 1978 et 2007, pr\u00e9sident de la Province Sud de Nouvelle-Cal\u00e9donie de 1989 \u00e0 2004 et chef du camp anti-ind\u00e9pendantiste de 1977 \u00e0 2004, il domine la vie politique n\u00e9o-cal\u00e9donienne pendant plus de 25 ans. Il est l'un des principaux n\u00e9gociateurs et signataires des accords de Matignon (avec Jean-Marie Tjibaou et Michel Rocard) en 1988 et de Noum\u00e9a (avec Rock Wamytan et Paul N\u00e9aoutyine) en 1998.",
     "memberships": [
         {
@@ -61,30 +62,6 @@
             "score": 0.0
         },
         {
-            "date_condamnation": "2003-04-02",
-            "infraction": "Diffamation",
-            "titre": "Affaire Lafleur - Levallois",
-            "description": "Condamnation pour diffamation \u00e0 l'encontre de Michel Levallois, ancien directeur des affaires politiques, administratives et financi\u00e8res de l'outre-mer, suite \u00e0 des accusations dans son autobiographie 'L'Assi\u00e9g\u00e9'.",
-            "prison_total_months": 0,
-            "prison_sursis_months": 0,
-            "amende_total": 15245,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 0,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "Retrait des passages incrimin\u00e9s du livre",
-            "etat_recours": "definitif",
-            "author": null,
-            "party_id": "Q3419935",
-            "party_label": "Rassemblement pour la Cal\u00e9donie",
-            "party": null,
-            "party_sure": false,
-            "norm_infractions": [
-                "Diffamation"
-            ],
-            "score": 0.0
-        },
-        {
             "date_condamnation": "2001-11-27",
             "infraction": "Injures publiques",
             "titre": "Affaire Les Nouvelles Cal\u00e9doniennes",
@@ -105,6 +82,30 @@
             "party_sure": false,
             "norm_infractions": [
                 "Injure publique"
+            ],
+            "score": 0.0
+        },
+        {
+            "date_condamnation": "2003-04-02",
+            "infraction": "Diffamation",
+            "titre": "Affaire Lafleur - Levallois",
+            "description": "Condamnation pour diffamation \u00e0 l'encontre de Michel Levallois, ancien directeur des affaires politiques, administratives et financi\u00e8res de l'outre-mer, suite \u00e0 des accusations dans son autobiographie 'L'Assi\u00e9g\u00e9'.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 15245,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Retrait des passages incrimin\u00e9s du livre",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q3419935",
+            "party_label": "Rassemblement pour la Cal\u00e9donie",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "Diffamation"
             ],
             "score": 0.0
         }

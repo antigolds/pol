@@ -3,6 +3,7 @@
     "name": "Maurice Arreckx",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Maurice_Arreckx.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Maurice_Arreckx",
+    "last_wiki_update": "2025-08-06T01:40:40+00:00",
     "description": "Maurice Arreckx, n\u00e9 le 13 d\u00e9cembre 1917 \u00e0 Saint-Junien (Haute-Vienne) et mort le 21 mars 2001 \u00e0 Toulon (Var), est un homme politique fran\u00e7ais. \nIl est notamment maire de Toulon de 1959 \u00e0 1985, ainsi que d\u00e9put\u00e9, s\u00e9nateur et pr\u00e9sident du conseil g\u00e9n\u00e9ral du Var.\nSon image est entach\u00e9e par ses relations avec des figures du grand banditisme et ses condamnations dans des affaires de corruption.",
     "memberships": [
         {
@@ -66,8 +67,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Abus de confiance"
             ],
             "score": 108.0
         }

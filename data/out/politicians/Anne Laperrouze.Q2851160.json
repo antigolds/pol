@@ -3,6 +3,7 @@
     "name": "Anne Laperrouze",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Anne_Laperrouze.jpg/400px-Anne_Laperrouze.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Anne_Laperrouze",
+    "last_wiki_update": "2025-08-05T19:02:39+00:00",
     "description": "Anne Laperrouze, n\u00e9e le 4 juillet 1956 \u00e0 Puylaurens (Tarn), est une femme politique fran\u00e7aise.\nElle est maire de Puylaurens de 2001 \u00e0 2018, conseill\u00e8re d\u00e9partementale du Tarn de 2001 \u00e0 2021 et d\u00e9put\u00e9e europ\u00e9enne de 2004 \u00e0 2009.",
     "memberships": [
         {
@@ -49,7 +50,6 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 15.0

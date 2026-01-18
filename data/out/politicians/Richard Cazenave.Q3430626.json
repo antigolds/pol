@@ -3,6 +3,7 @@
     "name": "Richard Cazenave",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Richard_Cazenave.jpg/500px-Richard_Cazenave.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Richard_Cazenave",
+    "last_wiki_update": "2025-12-22T01:01:40+00:00",
     "description": "Richard Cazenave, n\u00e9 le 17 mars 1948 \u00e0 Paris (Seine), est un homme politique fran\u00e7ais, d\u00e9put\u00e9 de l'Is\u00e8re de 1988 \u00e0 2007.",
     "memberships": [
         {
@@ -66,7 +67,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
                 "Abus de bien sociaux"
             ],
             "score": 18.0

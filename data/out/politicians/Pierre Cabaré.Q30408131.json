@@ -3,6 +3,7 @@
     "name": "Pierre Cabar\u00e9",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_Cabar%C3%A9",
+    "last_wiki_update": "2025-11-13T23:32:25+00:00",
     "description": "Pierre Cabar\u00e9, n\u00e9 le 12 d\u00e9cembre 1957 \u00e0 Toulouse, est un homme politique fran\u00e7ais et d\u00e9put\u00e9 de la premi\u00e8re circonscription de la Haute-Garonne de 2017 \u00e0 2022.\nEn juin 2024, il est condamn\u00e9 \u00e0 quinze mois de prison avec sursis et \u00e0 cinq ans d\u2019in\u00e9ligibilit\u00e9 pour agression et harc\u00e8lement sexuels sur son ancienne suppl\u00e9ante.",
     "memberships": [
         {
@@ -41,7 +42,9 @@
             "party_label": null,
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Financement ill\u00e9gal de campagne"
+            ],
             "score": 12.0
         },
         {

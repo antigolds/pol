@@ -3,6 +3,7 @@
     "name": "Gaston Flosse",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Gaston_Flosse.JPG/500px-Gaston_Flosse.JPG",
     "wikipedia": "https://fr.wikipedia.org/wiki/Gaston_Flosse",
+    "last_wiki_update": "2025-12-21T00:38:56+00:00",
     "description": "Gaston Flosse, n\u00e9 le 24 juin 1931 \u00e0 Rikitea sur l'\u00eele de Mangareva, est un homme politique fran\u00e7ais actif en Polyn\u00e9sie fran\u00e7aise.\nMembre du RPR et fondateur du Tahoera'a huira'atira en 1977, parti politique polyn\u00e9sien d'inspiration gaulliste, il est maire de Pirae de 1965 \u00e0 2000. Il est \u00e9lu pour la premi\u00e8re fois d\u00e9put\u00e9 \u00e0 l'Assembl\u00e9e nationale en 1978 et exerce la fonction de secr\u00e9taire d'\u00c9tat charg\u00e9 des Probl\u00e8mes du Pacifique sud dans le deuxi\u00e8me gouvernement Chirac, de 1986 \u00e0 1988. Il est s\u00e9nateur de 1998 \u00e0 2014.\nPremier pr\u00e9sident du gouvernement de la Polyn\u00e9sie fran\u00e7aise, de 1984 \u00e0 1987, Gaston Flosse exerce \u00e0 nouveau cette fonction de 1991 \u00e0 2004, devenant ainsi l'homme fort de cette collectivit\u00e9 fran\u00e7aise autonome. Il parvient ensuite \u00e0 revenir bri\u00e8vement \u00e0 la t\u00eate de la Polyn\u00e9sie fran\u00e7aise \u00e0 deux reprises, puis conduit le Tahoera'a aux \u00e9lections territoriales de 2013, qui lui permettent de redevenir pr\u00e9sident de la Polyn\u00e9sie fran\u00e7aise.\nIl est d\u00e9chu de ses mandats \u00e9lectoraux en 2014, apr\u00e8s une condamnation d\u00e9finitive dans une affaire d'emplois fictifs, une des nombreuses affaires ayant \u00e9maill\u00e9 sa carri\u00e8re politique. Par la suite, il est \u00e0 nouveau condamn\u00e9 et rendu in\u00e9ligible, tout en restant pr\u00e9sent dans le d\u00e9bat public en amor\u00e7ant un virage souverainiste. Il quitte la pr\u00e9sidence de son parti rebaptis\u00e9 Amuitahiraa o te nuna'a Maohi le 16 juillet 2024. En d\u00e9saccord avec l'\u00e9lection de son successeur, il quitte son parti, et cr\u00e9\u00e9 en octobre le Taho'e tatou.",
     "memberships": [
         {
@@ -78,6 +79,30 @@
             "score": 21.0
         },
         {
+            "date_condamnation": "2013-01-15",
+            "infraction": "corruption active et trafic d'influence passif",
+            "titre": "Annuaires de l'OPT",
+            "description": "Favoritisme envers Hubert Haddad en \u00e9change de pots-de-vin et monnayage du vote d'un \u00e9lu.",
+            "prison_total_months": 60,
+            "prison_sursis_months": 0,
+            "amende_total": 84000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Privation des droits civils, civiques et de famille",
+            "etat_recours": "cassation",
+            "author": null,
+            "party_id": "Q3513932",
+            "party_label": "Tahoeraa huiraatira",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "Corruption"
+            ],
+            "score": 240.0
+        },
+        {
             "date_condamnation": "2013-03-21",
             "infraction": "d\u00e9tournement de fonds publics",
             "titre": "Affaire des sushis (suite)",
@@ -100,6 +125,31 @@
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 0.0
+        },
+        {
+            "date_condamnation": "2014-07-23",
+            "infraction": "d\u00e9tournement de fonds publics et prise ill\u00e9gale d'int\u00e9r\u00eats",
+            "titre": "Emplois fictifs",
+            "description": "Recrutement massif de personnes sous forme de \u00ab contrats cabinets \u00bb pour des emplois fictifs ou au service du parti politique.",
+            "prison_total_months": 48,
+            "prison_sursis_months": 48,
+            "amende_total": 125000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "D\u00e9ch\u00e9ance des mandats locaux en 2014",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q3513932",
+            "party_label": "Tahoeraa huiraatira",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics",
+                "Prise ill\u00e9gale d'int\u00e9ret"
+            ],
+            "score": 72.0
         },
         {
             "date_condamnation": "2015-06-23",
@@ -126,57 +176,6 @@
             "score": 37.5
         },
         {
-            "date_condamnation": "2013-01-15",
-            "infraction": "corruption active et trafic d'influence passif",
-            "titre": "Annuaires de l'OPT",
-            "description": "Favoritisme envers Hubert Haddad en \u00e9change de pots-de-vin et monnayage du vote d'un \u00e9lu.",
-            "prison_total_months": 60,
-            "prison_sursis_months": 0,
-            "amende_total": 84000,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 60,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "Privation des droits civils, civiques et de famille",
-            "etat_recours": "cassation",
-            "author": null,
-            "party_id": "Q3513932",
-            "party_label": "Tahoeraa huiraatira",
-            "party": null,
-            "party_sure": false,
-            "norm_infractions": [
-                "Corruption",
-                "Favoritisme"
-            ],
-            "score": 240.0
-        },
-        {
-            "date_condamnation": "2014-07-23",
-            "infraction": "d\u00e9tournement de fonds publics et prise ill\u00e9gale d'int\u00e9r\u00eats",
-            "titre": "Emplois fictifs",
-            "description": "Recrutement massif de personnes sous forme de \u00ab contrats cabinets \u00bb pour des emplois fictifs ou au service du parti politique.",
-            "prison_total_months": 48,
-            "prison_sursis_months": 48,
-            "amende_total": 125000,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 36,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "D\u00e9ch\u00e9ance des mandats locaux en 2014",
-            "etat_recours": "definitif",
-            "author": null,
-            "party_id": "Q3513932",
-            "party_label": "Tahoeraa huiraatira",
-            "party": null,
-            "party_sure": false,
-            "norm_infractions": [
-                "Emploi fictif",
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "D\u00e9tournement de fonds publics"
-            ],
-            "score": 72.0
-        },
-        {
             "date_condamnation": "2016-10-11",
             "infraction": "d\u00e9tournement de biens publics et recel",
             "titre": "Affaire de la vaisselle",
@@ -195,7 +194,9 @@
             "party_label": "Tahoeraa huiraatira",
             "party": null,
             "party_sure": false,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ],
             "score": 0.0
         },
         {
@@ -242,8 +243,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Abus de confiance",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Abus de confiance"
             ],
             "score": 78.0
         },

@@ -40,8 +40,6 @@ def get_last_update(title) :
     else :
         titles = [title]
 
-    print("titles", titles)
-
     if len(titles) > LAST_UPDATE_LIMIT:
         res = []
         for chunk in chunk_list(titles, LAST_UPDATE_LIMIT):

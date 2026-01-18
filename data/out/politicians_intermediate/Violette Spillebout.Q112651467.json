@@ -1,0 +1,51 @@
+{
+    "id": "Q112651467",
+    "name": "Violette Spillebout",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Violette_Spillebout.png/500px-Violette_Spillebout.png",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Violette_Spillebout",
+    "description": "Violette Spillebout, n\u00e9e le 2 septembre 1972 \u00e0 Lyon, est une femme politique fran\u00e7aise. Elle est d\u00e9put\u00e9e du Nord depuis 2022.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "1997-01-01",
+            "end": "2018-12-31"
+        },
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "start": "2018-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Affaires judiciaires\n\nLe 4 juillet 2023, elle est condamn\u00e9e par le tribunal judiciaire de Lille \u00e0 6 000 \u20ac de dommages et int\u00e9r\u00eats pour \u00ab constitution de partie civile abusive \u00bb et \u00e0 rembourser l'int\u00e9gralit\u00e9 des frais de justice (3 784,50 \u20ac) du directeur de la r\u00e9daction du journal Mediacit\u00e9s, qu'elle avait attaqu\u00e9 pour harc\u00e8lement. Apr\u00e8s avoir fait appel de la d\u00e9cision, elle est finalement uniquement condamn\u00e9e au remboursement des frais de justice.\nEn 2023, Violette Spillebout accuse Martine Aubry, son adversaire lors des \u00e9lections municipales de 2020 \u00e0 Lille, d'avoir achet\u00e9 le soutien de la boxeuse Licia Boudersa en lui promettant un emploi \u00e0 la ville de Lille pour lui permettre d'obtenir des voix suppl\u00e9mentaires. Licia Boudersa d\u00e9cide alors de porter plainte pour diffamation. Par ailleurs, la sportive a souhait\u00e9 faire valoir que le contrat qu'elle avait sign\u00e9 n'\u00e9tait pas le seul. Plusieurs contrats entre elle et la ville de Lille avaient \u00e9t\u00e9 sign\u00e9s avant 2020 : \u00ab Visiblement, mon accusatrice se moque de cette r\u00e9alit\u00e9 et, souhaitant atteindre la majorit\u00e9 municipale, me salit au passage. \u00bb\nLa plainte en diffamation est class\u00e9e sans suite le 9 mars 2025.",
+    "affaires": [
+        {
+            "date_condamnation": "2023-07-04",
+            "infraction": "Constitution de partie civile abusive",
+            "titre": "Affaire Mediacit\u00e9s",
+            "description": "Condamnation pour constitution de partie civile abusive dans un proc\u00e8s intent\u00e9 au directeur de la r\u00e9daction de Mediacit\u00e9s pour harc\u00e8lement.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Remboursement des frais de justice : 3 784,50 \u20ac",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Harc\u00e9lement"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": -0.20625
+}

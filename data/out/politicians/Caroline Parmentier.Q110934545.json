@@ -3,6 +3,7 @@
     "name": "Caroline Parmentier",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Caroline_Parmentier",
+    "last_wiki_update": "2026-01-11T14:22:49+00:00",
     "description": "Caroline Parmentier, n\u00e9e le 16 d\u00e9cembre 1965 \u00e0 Pau (Basses-Pyr\u00e9n\u00e9es), est une journaliste et femme politique fran\u00e7aise.\nElle travaille pendant 32 ans, de 1986 \u00e0 2018, au quotidien catholique traditionaliste Pr\u00e9sent, dont elle a \u00e9t\u00e9 r\u00e9dactrice en chef.\nMembre du Rassemblement national, elle est \u00e9lue d\u00e9put\u00e9e dans la 9e circonscription du Pas-de-Calais lors des \u00e9lections l\u00e9gislatives de 2022 apr\u00e8s l'avoir \u00e9t\u00e9 au Conseil r\u00e9gional d'\u00cele-de-France entre 2021 et 2022.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Violences",
                 "Diffamation"
             ],
             "score": 0.0

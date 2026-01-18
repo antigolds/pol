@@ -3,6 +3,7 @@
     "name": "Bruno Gollnisch",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Bruno_Gollnisch_MEP%2C_Strasbourg_-_Diliff.jpg/500px-Bruno_Gollnisch_MEP%2C_Strasbourg_-_Diliff.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Bruno_Gollnisch",
+    "last_wiki_update": "2025-11-25T17:21:48+00:00",
     "description": "Bruno Gollnisch-Flourens, n\u00e9 le 28 janvier 1950 \u00e0 Neuilly-sur-Seine, est un homme politique d'extr\u00eame droite, juriste fran\u00e7ais et un sp\u00e9cialiste du droit japonais.\nIl est d\u00e9put\u00e9 fran\u00e7ais de 1986 \u00e0 1988 et d\u00e9put\u00e9 europ\u00e9en de 1989 \u00e0 2019. Secr\u00e9taire g\u00e9n\u00e9ral, d\u00e9l\u00e9gu\u00e9 g\u00e9n\u00e9ral, puis vice-pr\u00e9sident du Front national, il dirige la campagne de Jean-Marie Le Pen lors de l'\u00e9lection pr\u00e9sidentielle de 2002.  Il est connu pour une affaire judiciaire et diff\u00e9rents scandales li\u00e9s \u00e0 ses d\u00e9clarations n\u00e9gationnistes sur la Shoah ainsi que sa proximit\u00e9 avec les milieux n\u00e9gationnistes.\nEn 2011, candidat \u00e0 la pr\u00e9sidence du Front national, il \u00e9choue contre Marine Le Pen. Il est depuis \u00e9lu au conseil national du parti et est membre du bureau national.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "Abus de confiance"
             ],
             "score": 114.0

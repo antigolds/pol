@@ -1,0 +1,44 @@
+{
+    "id": "Q2362877",
+    "name": "Germinal Peiro",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Germinal_Peiro_1.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Germinal_Peiro",
+    "description": "Germinal Peiro, n\u00e9 le 15 septembre 1953 \u00e0 L\u00e9zignan-Corbi\u00e8res (Aude), est un homme politique fran\u00e7ais. Membre du Parti socialiste, il est pr\u00e9sident du conseil d\u00e9partemental de la Dordogne depuis 2015.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "1969-05-04",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Affaire judiciaire\n\nEn ao\u00fbt 2019, Germinal Peiro est condamn\u00e9 pour diffamation envers des opposants \u00e0 la d\u00e9viation de Beynac.",
+    "affaires": [
+        {
+            "date_condamnation": "2019-08-01",
+            "infraction": "Diffamation",
+            "titre": "Affaire de diffamation envers des opposants \u00e0 la d\u00e9viation de Beynac",
+            "description": "Condamnation pour diffamation envers des opposants \u00e0 la d\u00e9viation de Beynac",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "condamnation civile",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Diffamation"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": -0.4125
+}

@@ -8,30 +8,46 @@ import argparse
 from concurrent.futures.process import ProcessPoolExecutor
 from functools import partial
 from wikipedia import get_last_update
-from business import merge_politicians, add_metadata, process_parties, get_convicted_list_from_wikipedia
+from business import merge_politicians, fetch_metadata, process_parties, get_convicted_list_from_wikipedia, \
+    post_process_politician
 from wikidata import get_convicted_list_from_wikidata
 from config import DB_PATH
-from model import Politician, save_politician
+from model import Politician, save_politician, politican_filename, load_politician
 from party import Parties
 import os
 
 def process_single(parties:Parties, politician : Politician, force_update=True):
 
-    filename = f"{DB_PATH}/{politician.name}.{politician.id}.json"
-    if os.path.exists(filename) and not force_update:
+    intermediate_filename = politican_filename(politician, intermediate=True)
 
-        if politician.last_wiki_update.timestamp() > os.path.getmtime(filename) :
-            warning(f"File {filename} is outputdated compared to {politician.last_wiki_update}.")
+    if os.path.exists(intermediate_filename) and not force_update:
+
+        if politician.last_wiki_update.timestamp() > os.path.getmtime(intermediate_filename) :
+            warning(f"File {intermediate_filename} is outputdated compared to {politician.last_wiki_update}.")
         else:
-            info(f"File {filename} already exists, skipping.")
+            info(f"File {intermediate_filename} already exists, skipping.")
 
-        return
+        print(f"Processing ... {politician.name}")
 
-    print(f"Processing ... {politician.name}")
+        fetch_metadata(politician)
+
+        # Load from disk
+        wiki_update = politician.last_wiki_update
+        politician = load_politician(intermediate_filename, raw=True)
+        politician.last_wiki_update = wiki_update
+
+    else:
+
+        # Process from the web
+        fetch_metadata(politician)
+
+    # Post process anyway
+    post_process_politician(politician, parties)
 
 
-    add_metadata(parties, politician)
-    save_politician(politician, filename)
+    # Save to final destination
+    out_filename = politican_filename(politician, intermediate=False)
+    save_politician(politician, out_filename)
 
 
 def fetch_last_politician_updates(politicians: list[Politician]):

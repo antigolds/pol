@@ -3,6 +3,7 @@
     "name": "Lyne Cohen-Solal",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Socialist_rally_Zenith_2007_05_29_n14.jpg/500px-Socialist_rally_Zenith_2007_05_29_n14.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Lyne_Cohen-Solal",
+    "last_wiki_update": "2025-11-07T12:27:59+00:00",
     "description": "Lyne Cohen-Solal, n\u00e9e le 18 janvier 1947 \u00e0 Alger, en Alg\u00e9rie, est une journaliste et femme politique fran\u00e7aise.\nMembre du Parti socialiste (PS) depuis 1974, elle est depuis 2001 conseill\u00e8re d'arrondissement du 5e arrondissement de Paris, et, entre 2001 et 2014, conseill\u00e8re de Paris et adjointe au maire de Paris charg\u00e9e du commerce, de l\u2019artisanat, des professions ind\u00e9pendantes et des m\u00e9tiers d\u2019art.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "Abus de confiance"
             ],
             "score": 0.0

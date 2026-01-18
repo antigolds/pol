@@ -3,6 +3,7 @@
     "name": "Jean-No\u00ebl Gu\u00e9rini",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Jean-Noel_Guerini-IMG_5675.jpg/500px-Jean-Noel_Guerini-IMG_5675.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-No%C3%ABl_Gu%C3%A9rini",
+    "last_wiki_update": "2025-10-09T08:03:53+00:00",
     "description": "Jean-No\u00ebl Gu\u00e9rini, n\u00e9 le 1er janvier 1951 \u00e0 Calenzana (Haute-Corse), est un homme politique fran\u00e7ais.\nIl milite au sein de la Section fran\u00e7aise de l'Internationale ouvri\u00e8re (SFIO) \u00e0 partir de 1967, puis rejoint le Parti socialiste (PS) en 1969.\nAncien maire du 2e secteur de Marseille et pr\u00e9sident du conseil g\u00e9n\u00e9ral des Bouches-du-Rh\u00f4ne, il se pr\u00e9sente sans succ\u00e8s aux \u00e9lections municipales de 2008 \u00e0 Marseille face \u00e0 Jean-Claude Gaudin.\nFigure locale du PS, il quitte le parti en raison de l'affaire Gu\u00e9rini, commenc\u00e9e en 2009. Il lance son propre mouvement, La Force du 13 (LFD13). Jug\u00e9 en 2021 dans l'affaire dite \u00ab Gu\u00e9rini \u00bb, il est condamn\u00e9 \u00e0 18 mois de prison ferme pour prise ill\u00e9gale d'int\u00e9r\u00eats, trafic d'influence et association de malfaiteurs ; il est d\u00e9finitivement condamn\u00e9 par la cour d'appel d'Aix-en-Provence en mars 2022, jugement maintenu par la cour de cassation qui rejette le pourvoi en mars 2024, perdant ainsi son dernier mandat de s\u00e9nateur apr\u00e8s sa d\u00e9mission forc\u00e9e le 20 mars 2024.",
     "memberships": [
         {
@@ -35,9 +36,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "D\u00e9tournement de fonds publics",
-                "Corruption"
+                "Prise ill\u00e9gale d'int\u00e9ret"
             ],
             "score": 127.5
         }

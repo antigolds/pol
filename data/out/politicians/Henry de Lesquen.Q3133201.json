@@ -3,6 +3,7 @@
     "name": "Henry de Lesquen",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Henry_de_Lesquen_%282017%29.png/500px-Henry_de_Lesquen_%282017%29.png",
     "wikipedia": "https://fr.wikipedia.org/wiki/Henry_de_Lesquen",
+    "last_wiki_update": "2026-01-10T22:16:59+00:00",
     "description": "Henry de Lesquen est un haut fonctionnaire, homme politique et dirigeant de radio fran\u00e7ais, n\u00e9 le 1er janvier 1949 \u00e0 K\u00e9nitra.\nAdministrateur civil de 1974 \u00e0 2013, il est en poste \u00e0 la ville de Paris de 1984 \u00e0 1990.\nEn 1974, avec notamment Yvan Blot et Jean-Yves Le Gallou, il fonde le Club de l'horloge, un cercle de r\u00e9flexion dont il prend la t\u00eate en 1985 et qu'il renomme Carrefour de l'horloge en 2015. Devenu sa figure principale, il cherche \u00e0 peser sur la strat\u00e9gie des partis de droite.\nEn 2007, il est \u00e9lu \u00e0 la pr\u00e9sidence de Radio Courtoisie, qu'il oriente davantage \u00e0 droite. Il en est \u00e9vinc\u00e9 en 2017.\nSe r\u00e9clamant du national-lib\u00e9ralisme, class\u00e9 \u00e0 l'extr\u00eame droite, il conna\u00eet \u00e9galement un engagement politique direct. Successivement membre de l'Union des d\u00e9mocrates pour la R\u00e9publique, du Rassemblement pour la R\u00e9publique et du Mouvement pour la France, il est conseiller municipal de Versailles de 2001 \u00e0 2014. Apr\u00e8s avoir annonc\u00e9 en 2015 sa candidature \u00e0 l'\u00e9lection pr\u00e9sidentielle de 2017, il multiplie les d\u00e9clarations extr\u00e9mistes et racistes, ce qui lui vaut une certaine notori\u00e9t\u00e9 et des condamnations pour provocation \u00e0 la haine, injures publiques et contestation de crime contre l'humanit\u00e9.",
     "memberships": [
         {
@@ -80,8 +81,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Provocation \u00e0 la haine raciale",
-                "Contestation de crime contre l'humanit\u00e9"
+                "Contestation de crime contre l'humanit\u00e9",
+                "Provocation \u00e0 la haine raciale"
             ],
             "score": 0.0
         },

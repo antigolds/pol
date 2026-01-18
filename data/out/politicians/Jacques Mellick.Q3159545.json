@@ -3,6 +3,7 @@
     "name": "Jacques Mellick",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Jacques_Mellick",
+    "last_wiki_update": "2025-12-21T02:20:03+00:00",
     "description": "Jacques Mellick, n\u00e9 le 22 juillet 1941 \u00e0 Fresnicourt-le-Dolmen (Pas-de-Calais), est un homme politique fran\u00e7ais.",
     "memberships": [
         {
@@ -63,7 +64,9 @@
             "party_label": "Parti socialiste",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Subornation de t\u00e9moin"
+            ],
             "score": 24.0
         }
     ],

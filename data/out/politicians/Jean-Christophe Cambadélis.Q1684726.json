@@ -3,6 +3,7 @@
     "name": "Jean-Christophe Cambad\u00e9lis",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Socialist_rally_Zenith_2007_05_29_n1.jpg/500px-Socialist_rally_Zenith_2007_05_29_n1.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Christophe_Cambad%C3%A9lis",
+    "last_wiki_update": "2025-12-27T18:40:04+00:00",
     "description": "Jean-Christophe Cambad\u00e9lis, n\u00e9 le 14 ao\u00fbt 1951 \u00e0 Neuilly-sur-Seine, est un syndicaliste et homme politique fran\u00e7ais.\nMilitant d'extr\u00eame gauche au sein du courant trotskiste lambertiste, il est actif d\u00e8s 1971 dans le syndicalisme \u00e9tudiant, puis pr\u00e9side de 1978 \u00e0 1984 son premier syndicat, l'UNEF-US, rebaptis\u00e9 UNEF-ID en 1980, avant d'obtenir un doctorat contest\u00e9 en 1985.\nEntr\u00e9 au Parti socialiste (PS) en 1986, il est d\u00e9put\u00e9 de Paris de 1988 \u00e0 1993 et de 1997 \u00e0 2017. Il est consid\u00e9r\u00e9 comme le bras droit de Dominique Strauss-Kahn, figure du parti tenant d'une ligne sociale-d\u00e9mocrate.\nEn 2014, il devient premier secr\u00e9taire du Parti socialiste en remplacement d'Harlem D\u00e9sir. Trois ans plus tard, apr\u00e8s plusieurs lourdes d\u00e9faites du PS, notamment aux \u00e9lections europ\u00e9ennes de 2014, il perd son mandat de d\u00e9put\u00e9 et quitte la t\u00eate du PS.\nIl est condamn\u00e9 en justice dans trois dossiers diff\u00e9rents, \u00e0 trois \u00e9poques distinctes : en 2000 dans une affaire d'emploi fictif, en 2006 pour recel d'abus de confiance dans l\u2019affaire de la MNEF, puis en 2025 pour d\u00e9tournement de ses frais de mandat \u00e0 des fins personnelles.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "Abus de bien sociaux"
             ],
             "score": 3.75
@@ -60,7 +60,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "Abus de confiance"
             ],
             "score": 4.5

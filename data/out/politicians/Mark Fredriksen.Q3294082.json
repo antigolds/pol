@@ -3,6 +3,7 @@
     "name": "Mark Fredriksen",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Mark_Fredriksen",
+    "last_wiki_update": "2025-09-24T08:07:23+00:00",
     "description": "Mark Fredriksen, n\u00e9 le 18 novembre 1936 \u00e0 Paris de parents d'origine norv\u00e9gienne et mort le 20 ao\u00fbt 2011 \u00e0 Montfermeil, est un militant d'extr\u00eame droite fran\u00e7ais.\nIl est le fondateur de la F\u00e9d\u00e9ration d'action nationale et europ\u00e9enne (FANE), puis des Faisceaux d'action nationale europ\u00e9enne, organisations fran\u00e7aises ouvertement national-socialistes, cr\u00e9\u00e9es le 8 avril 1966 et dissoutes d\u00e9finitivement le 16 septembre 1987.",
     "memberships": [
         {
@@ -35,9 +36,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Provocation \u00e0 la haine raciale",
+                "Meurtre",
                 "Discrimination",
-                "Meurtre"
+                "Provocation \u00e0 la haine raciale"
             ],
             "score": 9.75
         }

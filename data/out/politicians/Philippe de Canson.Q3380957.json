@@ -3,6 +3,7 @@
     "name": "Philippe de Canson",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Philippe_de_Canson",
+    "last_wiki_update": "2025-12-15T14:22:20+00:00",
     "description": "Philippe Barou de La Lombardi\u00e8re de Canson, dit Philippe de Canson, n\u00e9 \u00e0 Toulon (Var) le 8 juillet 1941, mort \u00e0 Marseille (Bouches-du-Rh\u00f4ne) le 2 juin 1999, est un homme politique fran\u00e7ais.",
     "memberships": [
         {
@@ -35,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Prise ill\u00e9gale d'int\u00e9ret"
             ],
             "score": 9.0
         }

@@ -3,6 +3,7 @@
     "name": "Laroussi Oueslati",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Laroussi_Oueslati",
+    "last_wiki_update": "2026-01-11T18:08:21+00:00",
     "description": "Laroussi Oueslati est un universitaire et homme politique fran\u00e7ais n\u00e9 le 25 juillet 1960 \u00e0 Carthage (Tunisie). \nIl est conseiller r\u00e9gional PRG de Provence-Alpes-C\u00f4te d'Azur Pr\u00e9sident de la commission d\u00e9veloppement \u00e9conomique et relations internationales depuis mars 2004 et conseiller municipal \u00e0 Toulon depuis octobre 2008 apr\u00e8s l'avoir d\u00e9j\u00e0 \u00e9t\u00e9 de 1995 \u00e0 2007.\nIl a \u00e9t\u00e9 vice-pr\u00e9sident de l'universit\u00e9 du Sud-Toulon-Var de 2002 \u00e0 2007 et pr\u00e9sident d'universit\u00e9 de f\u00e9vrier 2007 jusqu'\u00e0 sa suspension provisoire par le ministre de l'\u00e9ducation en octobre 2009 \u00e0 la suite d'entraves lors d'une enqu\u00eate administrative sur la d\u00e9livrance de dipl\u00f4mes \u00e0 des \u00e9tudiants \u00e9trangers. Il d\u00e9missionne de ce poste le 6 novembre 2009 puis se voit r\u00e9voqu\u00e9 de la fonction publique le 21 mai 2010. En d\u00e9cembre 2016, il est condamn\u00e9 en appel \u00e0 deux ans de prison avec sursis et une amende de 20 000 euros pour usage de faux et d\u00e9tournement de fonds publics concernant l'emploi d'un contractuel dans son \u00e9quipe et b\u00e9n\u00e9ficie d'une relaxe partielle pour les autres accusations. La Cour d'Appel \u00e9carte l'accusation d'enrichissement personnel. La Cour Europ\u00e9enne des Droits de l'Homme (C.E.D.H.) a restitu\u00e9 ses droits professionnels (enseignement, recherche) et l'effacement de la sanction jug\u00e9e injustifi\u00e9e.",
     "memberships": [
         {
@@ -35,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Faux et usage de faux"
             ],
             "score": 18.0
         }

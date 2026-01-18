@@ -3,6 +3,7 @@
     "name": "Janelly Fourtou",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Janelly_Fourtou",
+    "last_wiki_update": "2025-01-01T20:53:37+00:00",
     "description": "Janelly Fourtou est une femme politique fran\u00e7aise n\u00e9e le 4 f\u00e9vrier 1939 \u00e0 Paris.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 15.0

@@ -3,6 +3,7 @@
     "name": "Georges Theil",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Georges_Theil",
+    "last_wiki_update": "2024-12-28T13:28:28+00:00",
     "description": "Georges Theil, dit Gilbert Dubreuil, n\u00e9 en 1940 en Corr\u00e8ze, est un militant politique fran\u00e7ais.\nMembre du Front national, il a \u00e9t\u00e9 condamn\u00e9 \u00e0 plusieurs reprises pour n\u00e9gationnisme.",
     "memberships": [
         {
@@ -40,30 +41,6 @@
             "score": 2.25
         },
         {
-            "date_condamnation": "2006-01-03",
-            "infraction": "Contestation de crimes contre l'Humanit\u00e9 (article 24 bis de la loi Gayssot)",
-            "titre": "Affaire de n\u00e9gationnisme - TV8 Mont-Blanc 2004",
-            "description": "Condamn\u00e9 pour avoir ni\u00e9 l'existence des chambres \u00e0 gaz lors d'une interview t\u00e9l\u00e9vis\u00e9e.",
-            "prison_total_months": 6,
-            "prison_sursis_months": 0,
-            "amende_total": 0,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 0,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "Peine de prison ferme.",
-            "etat_recours": "definitif",
-            "author": null,
-            "party_id": "Q205150",
-            "party_label": "Rassemblement national",
-            "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Contestation de crime contre l'humanit\u00e9"
-            ],
-            "score": 18.0
-        },
-        {
             "date_condamnation": "2005-10-07",
             "infraction": "Contestation de crimes contre l'Humanit\u00e9 (article 24 bis de la loi Gayssot)",
             "titre": "Affaire de n\u00e9gationnisme - Limoges 2005",
@@ -76,6 +53,30 @@
             "ineligibilite_total_months": 0,
             "ineligibilite_sursis_months": 0,
             "autre_peine": "Peine de prison ferme et amende ferme.",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Contestation de crime contre l'humanit\u00e9"
+            ],
+            "score": 18.0
+        },
+        {
+            "date_condamnation": "2006-01-03",
+            "infraction": "Contestation de crimes contre l'Humanit\u00e9 (article 24 bis de la loi Gayssot)",
+            "titre": "Affaire de n\u00e9gationnisme - TV8 Mont-Blanc 2004",
+            "description": "Condamn\u00e9 pour avoir ni\u00e9 l'existence des chambres \u00e0 gaz lors d'une interview t\u00e9l\u00e9vis\u00e9e.",
+            "prison_total_months": 6,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Peine de prison ferme.",
             "etat_recours": "definitif",
             "author": null,
             "party_id": "Q205150",

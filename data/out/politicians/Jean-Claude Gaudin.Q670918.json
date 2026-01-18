@@ -3,6 +3,7 @@
     "name": "Jean-Claude Gaudin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Political_Assembly%2C_Marseille_%286869078283%29_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Claude_Gaudin",
+    "last_wiki_update": "2025-12-21T16:51:53+00:00",
     "description": "Jean-Claude Gaudin , n\u00e9 le 8 octobre 1939 \u00e0 Marseille (Bouches-du-Rh\u00f4ne) et mort le 20 mai 2024 \u00e0 Saint-Zacharie (Var), est un homme politique fran\u00e7ais.\nImplant\u00e9 dans les Bouches-du-Rh\u00f4ne, il est pr\u00e9sident du conseil r\u00e9gional de Provence-Alpes-C\u00f4te d'Azur (PACA) de 1986 \u00e0 1998, maire de Marseille de 1995 \u00e0 2020 et pr\u00e9sident de la m\u00e9tropole d'Aix-Marseille-Provence entre 2015 et 2018.\nIl est d\u00e9put\u00e9 de 1978 \u00e0 1989, s\u00e9nateur entre 1989 et 2017 et \u00e0 plusieurs reprises vice-pr\u00e9sident du S\u00e9nat. De 1995 \u00e0 1997, il est ministre de l'Am\u00e9nagement du territoire, de la Ville et de l'Int\u00e9gration dans le second gouvernement Jupp\u00e9.\nSur le plan partisan, il appartient \u00e0 plusieurs partis de centre droit et de droite, notamment l'UDF, dont il pr\u00e9side un temps le groupe \u00e0 l'Assembl\u00e9e nationale, et D\u00e9mocratie lib\u00e9rale, dont il a \u00e9t\u00e9 le vice-pr\u00e9sident. Dans les ann\u00e9es 1980, il conclut une alliance avec le Front national pour prendre la pr\u00e9sidence de la r\u00e9gion PACA. Par la suite, il est vice-pr\u00e9sident de l'UMP, pr\u00e9sident par int\u00e9rim \u00e0 deux reprises du parti et pr\u00e9sident du groupe UMP au S\u00e9nat.",
     "memberships": [
         {
@@ -63,7 +64,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 4.5

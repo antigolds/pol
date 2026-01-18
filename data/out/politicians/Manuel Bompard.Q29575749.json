@@ -3,6 +3,7 @@
     "name": "Manuel Bompard",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Bompard_MEP_2019.jpg/500px-Bompard_MEP_2019.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Manuel_Bompard",
+    "last_wiki_update": "2026-01-15T21:04:16+00:00",
     "description": "Manuel Bompard, n\u00e9 le 30 mars 1986 \u00e0 Firminy (Loire), est un ing\u00e9nieur et homme politique fran\u00e7ais.\nSecr\u00e9taire national du Parti de gauche depuis 2010, il est le directeur de campagne de Jean-Luc M\u00e9lenchon pour sa candidature aux \u00e9lections europ\u00e9ennes de 2014 dans la circonscription Sud-Ouest. Il est ensuite son directeur de campagne pour l'\u00e9lection pr\u00e9sidentielle de 2017 puis celle de 2022 au nom de La France insoumise. Il est coordinateur du parti de 2017 \u00e0 2019 et \u00e0 nouveau depuis le 10 d\u00e9cembre 2022.\nIl est \u00e9lu d\u00e9put\u00e9 europ\u00e9en en 2019, fonction qu'il quitte lorsqu'il est \u00e9lu d\u00e9put\u00e9 de la 4e circonscription des Bouches-du-Rh\u00f4ne aux \u00e9lections l\u00e9gislatives de 2022. Il est r\u00e9\u00e9lu au premier tour des \u00e9lections l\u00e9gislatives anticip\u00e9es de 2024.",
     "memberships": [
         {
@@ -42,8 +43,7 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Emploi fictif",
-                "Irr\u00e9gularit\u00e9 compte campagne"
+                "R\u00e9bellion"
             ],
             "score": 0.0
         }

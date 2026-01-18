@@ -3,6 +3,7 @@
     "name": "Fran\u00e7ois Grosdidier",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Fran%C3%A7ois_Grosdidier_-_Metz_-_14-07-2023.jpg/500px-Fran%C3%A7ois_Grosdidier_-_Metz_-_14-07-2023.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Grosdidier",
+    "last_wiki_update": "2026-01-03T23:03:03+00:00",
     "description": "Fran\u00e7ois Grosdidier est un homme politique fran\u00e7ais, n\u00e9 le 25 f\u00e9vrier 1961 \u00e0 Metz (Moselle).\nMembre de l\u2019UMP, puis de LR jusqu'en 2022, il est d\u00e9put\u00e9 de la 1re circonscription de la Moselle entre 1993 et 2011, maire de Woippy de 2001 \u00e0 2017, s\u00e9nateur de la Moselle de 2011 \u00e0 2020 et enfin maire de Metz et pr\u00e9sident de l'Eurom\u00e9tropole de Metz depuis 2020.",
     "memberships": [
         {
@@ -48,7 +49,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ],
             "score": 0.0
         },
         {

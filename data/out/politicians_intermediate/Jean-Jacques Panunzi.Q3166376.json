@@ -1,0 +1,44 @@
+{
+    "id": "Q3166376",
+    "name": "Jean-Jacques Panunzi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/JJ_Panunzi.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Jacques_Panunzi",
+    "description": "Jean-Jacques Panunzi, n\u00e9 le 5 avril 1956 \u00e0 Ajaccio, est un homme politique fran\u00e7ais.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Affaires judiciaires\n\nEn 2017, il est condamn\u00e9 \u00e0 un an de prison avec sursis et 5 000 euros d'amende pour favoritisme et infraction au code du travail, dans le cadre de march\u00e9s publics.",
+    "affaires": [
+        {
+            "date_condamnation": "2017-01-01",
+            "infraction": "Favoritisme",
+            "titre": "March\u00e9s publics",
+            "description": "Condamnation pour favoritisme et infraction au code du travail dans le cadre de march\u00e9s publics.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 5000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Infraction au code du travail",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Favoritisme"
+            ],
+            "score": 9.0
+        }
+    ],
+    "position": 0.5625
+}

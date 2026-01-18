@@ -1,0 +1,45 @@
+{
+    "id": "Q17174898",
+    "name": "Dominique Bilde",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Dominique_Bilde",
+    "description": "Dominique Bilde, n\u00e9e Pierron le 1er ao\u00fbt 1953 \u00e0 Nancy, est une femme politique fran\u00e7aise. \nMembre du Front national (FN), devenu Rassemblement national (RN), elle est conseill\u00e8re r\u00e9gionale de Lorraine de 2010 \u00e0 2015, conseill\u00e8re r\u00e9gionale du Grand Est de 2016 \u00e0 2021 et d\u00e9put\u00e9e europ\u00e9enne de 2014 \u00e0 2024.",
+    "memberships": [
+        {
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "start": "1997-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n## Affaire judiciaire\n\nEn novembre 2017, dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en, le Tribunal de l'UE la d\u00e9boute de son recours contre la d\u00e9cision du Parlement europ\u00e9en de lui demander le remboursement de quelque 40 000 euros vers\u00e9s pour l'emploi d\u2019un assistant parlementaire dont l'activit\u00e9 n\u2019a pas \u00e9t\u00e9 prouv\u00e9e. Son immunit\u00e9 parlementaire est lev\u00e9e en mars 2019. \nEn novembre 2024, le parquet requiert contre Dominique Bilde, 18 mois d\u2019emprisonnement dont 12 avec sursis, 30 000 euros d\u2019amende et 3 ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution provisoire. Le jugement est rendu le 31 mars 2025 : elle est condamn\u00e9e \u00e0 dix-huit mois de prison avec sursis et trois ans d\u2019in\u00e9ligibilit\u00e9 avec sursis.",
+    "affaires": [
+        {
+            "date_condamnation": "2025-03-31",
+            "infraction": "Abus de biens sociaux / d\u00e9tournement de fonds publics",
+            "titre": "Affaire des assistants parlementaires du Front national au Parlement europ\u00e9en",
+            "description": "Condamnation pour emploi d\u2019un assistant parlementaire dont l'activit\u00e9 n\u2019a pas \u00e9t\u00e9 prouv\u00e9e, entra\u00eenant le remboursement de 40 000 euros.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 18,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 36,
+            "autre_peine": "Ex\u00e9cution provisoire de l\u2019in\u00e9ligibilit\u00e9 (mentionn\u00e9e dans le r\u00e9quisitoire mais non confirm\u00e9e dans le jugement final)",
+            "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q205150",
+            "party_label": "Rassemblement national",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics",
+                "Abus de bien sociaux"
+            ],
+            "score": 22.5
+        }
+    ],
+    "position": 0.9166666666666667
+}

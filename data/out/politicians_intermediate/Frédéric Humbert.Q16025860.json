@@ -1,0 +1,36 @@
+{
+    "id": "Q16025860",
+    "name": "Fr\u00e9d\u00e9ric Humbert",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Fr%C3%A9d%C3%A9ric_Humbert_%281857-1937%29.jpg/500px-Fr%C3%A9d%C3%A9ric_Humbert_%281857-1937%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Humbert",
+    "description": "Eug\u00e8ne Fr\u00e9d\u00e9ric Gaston Humbert, n\u00e9 le 19 juillet 1857 \u00e0 Paris et mort le 14 d\u00e9cembre 1937 dans le 17e arrondissement de Paris, est un homme politique fran\u00e7ais.",
+    "memberships": [],
+    "wiki_sections": "\n## Biographie\n\nFils de Gustave Humbert, ministre de la Justice et s\u00e9nateur inamovible, il est avocat et chef de cabinet de son p\u00e8re. Il est conseiller g\u00e9n\u00e9ral et d\u00e9put\u00e9 de Seine-et-Marne de 1885 \u00e0 1889, si\u00e9geant \u00e0 la Gauche radicale.\nMari\u00e9 avec Th\u00e9r\u00e8se Humbert, qui a mont\u00e9 une gigantesque escroquerie, il se retrouve condamn\u00e9 avec elle en 1903.\nAlors qualifi\u00e9 de la profession d' \u00ab artiste-peintre \u00bb, il meurt le 14 d\u00e9cembre 1937 au 10 boulevard des Batignolles, dans le 17e arrondissement de Paris, o\u00f9 il vivait avec son \u00e9pouse.",
+    "affaires": [
+        {
+            "date_condamnation": "1903-01-01",
+            "infraction": "Escroquerie",
+            "titre": "Affaire Th\u00e9r\u00e8se Humbert",
+            "description": "Condamn\u00e9 conjointement avec son \u00e9pouse Th\u00e9r\u00e8se Humbert pour escroquerie dans le cadre d'une gigantesque escroquerie qu'elle a mont\u00e9e.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Condamnation avec son \u00e9pouse",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Escroquerie"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": NaN
+}

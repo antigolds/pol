@@ -3,6 +3,7 @@
     "name": "Jean-Paul Huchon",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Jean-Paul_Huchon_Gay_Pride_Paris_2008.jpg/500px-Jean-Paul_Huchon_Gay_Pride_Paris_2008.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Paul_Huchon",
+    "last_wiki_update": "2026-01-12T18:38:13+00:00",
     "description": "Jean-Paul Huchon, n\u00e9 le 29 juillet 1946 dans le 1er arrondissement de Paris, est un haut fonctionnaire (administrateur civil) et homme politique fran\u00e7ais, maire de Conflans-Sainte-Honorine de 1994 \u00e0 2001 et pr\u00e9sident du conseil r\u00e9gional d'\u00cele-de-France de 1998 \u00e0 2015.",
     "memberships": [
         {
@@ -42,7 +43,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "Prise ill\u00e9gale d'int\u00e9ret"
             ],
             "score": 16.5

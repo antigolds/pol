@@ -1,0 +1,51 @@
+{
+    "id": "Q3370480",
+    "name": "Paul Anselin",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Paul_Anselin",
+    "description": "Paul Anselin est un homme politique fran\u00e7ais, n\u00e9 \u00e0 Arcachon (Gironde) le 28 ao\u00fbt 1931 et mort le 8 mars 2023 \u00e0 Plo\u00ebrmel (Morbihan). Il est maire de Plo\u00ebrmel (Morbihan) de 1977 \u00e0 2008.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
+            "start": "3366-01-01",
+            "end": "3366-12-31"
+        }
+    ],
+    "wiki_sections": "\n## Condamnations\n\nIl est mis en examen en 2002 dans l\u2019affaire des ventes d'armes \u00e0 l'Angola, et condamn\u00e9 en 2009 \u00e0 15 mois de prison avec sursis et 30 000 \u20ac d'amende. La guerre civile angolaise (1975-2002) a \u00e9t\u00e9 l\u2019un des conflits les plus longs et les plus d\u00e9vastateurs d\u2019Afrique, avec d\u2019\u00e9normes co\u00fbts humains et soci\u00e9taux.",
+    "affaires": [
+        {
+            "date_condamnation": "2009-01-01",
+            "infraction": "Corruption ou complicit\u00e9 de corruption dans le cadre de ventes d'armes \u00e0 l'\u00e9tranger",
+            "titre": "Affaire des ventes d'armes \u00e0 l'Angola",
+            "description": "Condamnation li\u00e9e \u00e0 des ventes d'armes \u00e0 l'Angola durant la guerre civile (1975-2002).",
+            "prison_total_months": 15,
+            "prison_sursis_months": 15,
+            "amende_total": 30000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "aucune mention",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Corruption"
+            ],
+            "score": 11.25
+        }
+    ],
+    "position": 0.31875
+}

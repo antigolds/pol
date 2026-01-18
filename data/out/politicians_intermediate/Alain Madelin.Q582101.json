@@ -1,0 +1,101 @@
+{
+    "id": "Q582101",
+    "name": "Alain Madelin",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Alain_Madelin_2009-1.jpg/500px-Alain_Madelin_2009-1.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Alain_Madelin",
+    "description": "Alain Madelin, n\u00e9 le 26 mars 1946 dans le 12e arrondissement de Paris, est un homme politique fran\u00e7ais.\nEngag\u00e9 \u00e0 partir de ses seize ans dans des mouvements d'extr\u00eame droite, il est l'un des fondateurs du groupe n\u00e9ofasciste et anticommuniste Occident (1964-1968). Apr\u00e8s Mai 68, il rejoint les rangs de la FNRI de Val\u00e9ry Giscard d'Estaing, et fait partie de l'\u00e9tat-major de la campagne de ce dernier pour l'\u00e9lection pr\u00e9sidentielle de 1974. Il prend ensuite la direction du parti, refond\u00e9 comme Parti r\u00e9publicain en 1977.\nIl devient en 1978 d\u00e9put\u00e9 de la majorit\u00e9 dans la quatri\u00e8me circonscription d'Ille-et-Vilaine et vice-pr\u00e9sident du conseil r\u00e9gional de Bretagne. \u00c0 la faveur de la cohabitation, il acc\u00e8de au poste de ministre de l'Industrie, des Postes et T\u00e9l\u00e9communications et du Tourisme de 1986 \u00e0 1988, puis \u00e0 celui de ministre des Entreprises et du D\u00e9veloppement \u00e9conomique de 1993 \u00e0 1995. \u00c0 l'\u00e9lection de Jacques Chirac, il devient pendant quelques mois ministre de l'\u00c9conomie et des Finances.\nEn 1997, il transforme le Parti r\u00e9publicain en D\u00e9mocratie lib\u00e9rale. En 2002, il se pr\u00e9sente \u00e0 l'\u00e9lection pr\u00e9sidentielle et remporte 3,91 % des suffrages.",
+    "memberships": [
+        {
+            "party_id": "Q2300622",
+            "party_label": "r\u00e9publicains ind\u00e9pendants",
+            "party": null,
+            "start": "1966-06-01",
+            "end": "1977-12-31"
+        },
+        {
+            "party_id": "Q3366676",
+            "party_label": "Parti r\u00e9publicain",
+            "party": null,
+            "start": "1977-01-01",
+            "end": "1997-12-31"
+        },
+        {
+            "party_id": "Q686372",
+            "party_label": "D\u00e9mocratie lib\u00e9rale",
+            "party": null,
+            "start": "1997-01-01",
+            "end": "2002-12-31"
+        },
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
+            "start": "1978-01-01",
+            "end": "2007-01-01"
+        },
+        {
+            "party_id": "Q2985453",
+            "party_label": "Comit\u00e9 faire front",
+            "party": null,
+            "start": "1964-01-01",
+            "end": "1968-12-31"
+        }
+    ],
+    "wiki_sections": "\n### Engagement \u00e9tudiant \u00e0 l'extr\u00eame droite\n\nIl s'engage \u00e0 ses 16 ans dans la cause nationaliste et devient familier des affrontements avec les militants d'extr\u00eame gauche. En 1963, il fait partie de la F\u00e9d\u00e9ration des \u00e9tudiants nationalistes (FEN, extr\u00eame droite), o\u00f9 il est responsable de l'action militante. D\u00e9but 1964, alors \u00e9tudiant en droit et \u00e0 peine \u00e2g\u00e9 de 18 ans, il est un des principaux fondateurs d'Occident, mouvement \u00e9tudiant d'extr\u00eame droite qui comprendra \u00e9galement dans ses rangs les futurs ministres G\u00e9rard Longuet, Herv\u00e9 Novelli et Patrick Devedjian. Revenant sur cette \u00e9poque, il d\u00e9clare : \u00ab J'ai \u00e9t\u00e9 anim\u00e9 par un anticommunisme militant, extr\u00eame et passionn\u00e9, qui a accompagn\u00e9 une bonne partie de ma vie d'\u00e9tudiant. Et comme \u00e0 ce moment-l\u00e0, la France de l'anticommunisme \u00e9tait marginalis\u00e9e, nous avons \u00e9t\u00e9 syst\u00e9matiquement confin\u00e9s \u00e0 l'extr\u00eame droite. En face, ils \u00e9taient pour Mao et Pol Pot, pour les Gardes rouges et pour les Khmers rouges. Je ne regrette pas de ne pas avoir choisi ce camp-l\u00e0 \u00bb.\nEn 1965, Alain Madelin est d\u00e9l\u00e9gu\u00e9 \u00e0 la jeunesse dans le comit\u00e9 de soutien \u00e0 Jean-Louis Tixier-Vignancour pour le 10e arrondissement de Paris. En novembre 1965, lui et Patrick Devedjian sont condamn\u00e9s par le tribunal correctionnel de Draguignan \u00e0 un an de prison avec sursis et trois ans de mise \u00e0 l'\u00e9preuve pour vol et d\u00e9tention d'armes.\n\u00c0 partir du 29 avril 1966, il participe quotidiennement avec d'autres ultranationalistes d'Occident, dont Patrick Devedjian, \u00e0 des manifestations contre la repr\u00e9sentation au th\u00e9\u00e2tre de l'Od\u00e9on des Paravents de Jean Genet, une pi\u00e8ce qu'ils d\u00e9non\u00e7aient comme une atteinte \u00e0 la France coloniale.\nLe 12 janvier 1967, Alain Madelin participe \u00e0 un commando d'Occident qui attaque des \u00e9tudiants d'extr\u00eame gauche du Comit\u00e9 Vietnam national \u00e0 l'universit\u00e9 de Rouen. Parmi les nombreux bless\u00e9s, Serge Bolloch, qui deviendra vingt ans plus tard journaliste au Monde, est dans le coma, le cr\u00e2ne fracass\u00e9. Le 12 juillet 1967, Alain Madelin est condamn\u00e9 \u00e0 1000 F d'amende comme co-auteur de \u00ab violence et voies de fait avec armes et pr\u00e9m\u00e9ditation \u00bb, avec douze autres militants d'extr\u00eame droite, dont Patrick Devedjian, G\u00e9rard Longuet et Alain Robert.\nAu lendemain des \u00e9v\u00e9nements de mai 68, il rompt avec le mouvement Occident, estimant que la seule solution pour s'opposer au communisme est d\u00e9sormais la voie d\u00e9mocratique et le choix du lib\u00e9ralisme \u00e9conomique.\n### Cadre puis d\u00e9put\u00e9 de la droite lib\u00e9rale (1968-1986)\n\n\u00c0 l'automne 1968, Alain Madelin adh\u00e8re \u00e0 la F\u00e9d\u00e9ration nationale des r\u00e9publicains ind\u00e9pendants (RI ou FNRI) de Val\u00e9ry Giscard d'Estaing. En mars 1973, l\u2019ensemble de la majorit\u00e9 de droite soutient sa candidature dans la 11e circonscription des Hauts-de-Seine (Issy-les-Moulineaux, Vanves, Malakoff) face au d\u00e9put\u00e9 communiste Guy Ducolon\u00e9, qui est r\u00e9\u00e9lu. Claude Hilbert, gaulliste de l'UJP, avait alors manifest\u00e9 contre son pass\u00e9 de \u00ab responsable du mouvement d'extr\u00eame droite Occident \u00bb mais s\u2019\u00e9tait finalement ralli\u00e9 \u00e0 sa candidature.\nPendant la campagne pr\u00e9sidentielle de 1974, Alain Madelin est directeur de publication d'un journal antisocialiste, Sp\u00e9cial Banlieue, et int\u00e8gre l'\u00e9tat-major de Val\u00e9ry Giscard d'Estaing, toute comme Anne M\u00e9aux, ancienne responsable du groupuscule d'extr\u00eame droite Groupe union d\u00e9fense-Assas. Avec celle-ci, Alain Madelin soutient \u00e0 nouveau VGE en 1981. Entre-temps, en janvier 1977, il est devenu secr\u00e9taire national des R\u00e9publicains ind\u00e9pendants (RI), charg\u00e9 de l'information interne. En mars 1977, \u00e0 31 ans, il est charg\u00e9 de mission au cabinet de Claude Coulais, secr\u00e9taire d'\u00c9tat aupr\u00e8s du ministre de l'Industrie, du Commerce et de l'Artisanat.\nEn mars 1978, il est \u00e9lu d\u00e9put\u00e9 dans la quatri\u00e8me circonscription d'Ille-et-Vilaine et devient vice-pr\u00e9sident du conseil r\u00e9gional de Bretagne ; il surprend en arrivant sans cravate dans l'h\u00e9micycle. Pour l'hebdomadaire d'extr\u00eame droite Minute, Alain Madelin, G\u00e9rard Longuet et Hubert Bassot sont les nouveaux \u00e9lus \u00ab d'extr\u00eame droite par majorit\u00e9 interpos\u00e9e \u00bb. Lors de ces \u00e9lections l\u00e9gislatives, l'UDF recueille presque autant de voix que les gaullistes.\nLe 2 f\u00e9vrier 1984, il est puni de la \u00ab censure simple \u00bb (privation pendant un mois de l'indemnit\u00e9 parlementaire), pour \u00ab injures ou menace envers le pr\u00e9sident de la R\u00e9publique fran\u00e7aise \u00bb (article 73 du r\u00e8glement de l'Assembl\u00e9e nationale). Fran\u00e7ois d'Aubert, Alain Madelin et Jacques Toubon avaient mis en cause Fran\u00e7ois Mitterrand en rappelant que celui-ci avait dirig\u00e9, pendant quelques mois, un journal d\u00e9tenu par Eug\u00e8ne Schueller. L'historien Henry Rousso \u00e9crit \u00e0 propos de cet incident : \u00ab Le rappel de ces faits \u2014 sans signification particuli\u00e8re en ce qui concerne Mitterrand (m\u00eame Catherine Nay en convient implicitement) \u2014 est une constante de l'extr\u00eame droite et Alain Madelin, ancien dirigeant d'Occident, n'a sans doute pas oubli\u00e9 ses r\u00e9flexes de jeunesse. \u00bb\nD\u00e9l\u00e9gu\u00e9 g\u00e9n\u00e9ral du Parti r\u00e9publicain (composante giscardienne revendiqu\u00e9e de l\u2019UDF) en 1985, Alain Madelin en devient le secr\u00e9taire g\u00e9n\u00e9ral trois ans plus tard.\nDans les ann\u00e9es 1980, Alain Madelin est l'un des promoteurs du lib\u00e9ralisme \u00e9conomique, qui gagne alors en influence au sein des partis fran\u00e7ais de droite. Il est tr\u00e8s li\u00e9 au collectif des nouveaux \u00e9conomistes, qui ambitionne de promouvoir en France l'\u00e9cole autrichienne d'\u00e9conomie et de faire red\u00e9couvrir les penseurs lib\u00e9raux fran\u00e7ais. Il intervient en faveur du maintien du syst\u00e8me de perception de la taxe sur la valeur ajout\u00e9e (TVA) dans la Communaut\u00e9 europ\u00e9enne apr\u00e8s 1992.\n### Pr\u00e9sident de D\u00e9mocratie lib\u00e9rale (1997-2002)\n\nDe 1989 \u00e0 1997, il exerce les fonctions de vice-pr\u00e9sident du Parti r\u00e9publicain et de vice-pr\u00e9sident de l'UDF de 1991 \u00e0 1996. Candidat \u00e0 la pr\u00e9sidence de l'UDF en 1996, il est battu par Fran\u00e7ois L\u00e9otard. Il devient pr\u00e9sident du Parti r\u00e9publicain \u00e0 la suite de la victoire de la gauche plurielle aux l\u00e9gislatives de 1997. \u00c0 l'\u00e9t\u00e9 1997, il transforme le PR en \u00ab D\u00e9mocratie lib\u00e9rale \u00bb, dont il reste pr\u00e9sident jusqu'en 2002.\n\nLe refus d'Alain Madelin de condamner, en mars 1998, les pr\u00e9sidents de r\u00e9gion \u00e9lus, comme Charles Millon et Jacques Blanc, avec les voix du Front national, provoque la rupture entre D\u00e9mocratie lib\u00e9rale et l'UDF.\nEn 1999, il s'abstient, aux c\u00f4t\u00e9s de Philippe S\u00e9guin, au moment du vote sur le Pacte civil de solidarit\u00e9, quand les trois groupes parlementaires de droite appellent \u00e0 voter contre.\n### Candidat \u00e0 l'\u00e9lection pr\u00e9sidentielle de 2002\n\nAlain Madelin se pr\u00e9sente \u00e0 l'\u00e9lection pr\u00e9sidentielle de 2002, o\u00f9 il recueille 3,91 % des suffrages exprim\u00e9s (1,1 million de voix). Ce score \u00e9tant inf\u00e9rieur \u00e0 5 %, il n'obtient pas le remboursement d'une grande partie de ses frais de campagne. Il appelle \u00e0 voter pour Jacques Chirac au second tour et se rallie ensuite \u00e0 l'UMP, au sein de laquelle DL fusionne. Au sein de ce parti, il incarne la ligne lib\u00e9rale en \u00e9tant membre du courant Les R\u00e9formateurs.\nEn 2003, il se prononce en faveur de l'intervention militaire en Irak, men\u00e9e par les \u00c9tats-Unis, pour renverser le r\u00e9gime de Saddam Hussein. En 2006, tr\u00e8s critique envers les m\u00e9thodes du Premier ministre pour faire passer le CPE (refus de compromis avec les partenaires sociaux, utilisation de l'article 49-3 de la Constitution), il invite n\u00e9anmoins le gouvernement \u00e0 rester ferme sur ses positions, soutenant que le Contrat premi\u00e8re embauche n'est pas fait contre les jeunes, mais pour les jeunes.\nIl apporte son soutien \u00e0 Alternative lib\u00e9rale lors du congr\u00e8s de ce parti en f\u00e9vrier 2007.",
+    "affaires": [
+        {
+            "date_condamnation": "1965-11-01",
+            "infraction": "Vol et d\u00e9tention d'armes",
+            "titre": "Affaire de Draguignan (1965)",
+            "description": "Condamnation pour vol et d\u00e9tention d'armes en tant que membre du mouvement d'extr\u00eame droite Occident.",
+            "prison_total_months": 12,
+            "prison_sursis_months": 12,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 36,
+            "autre_peine": "Mise \u00e0 l'\u00e9preuve",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q2985453",
+            "party_label": "Comit\u00e9 faire front",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 18.0
+        },
+        {
+            "date_condamnation": "1967-07-12",
+            "infraction": "Violence et voies de fait avec armes et pr\u00e9m\u00e9ditation",
+            "titre": "Affaire de l'attaque \u00e0 l'universit\u00e9 de Rouen (1967)",
+            "description": "Condamnation pour violence avec armes et pr\u00e9m\u00e9ditation lors d'une attaque contre des \u00e9tudiants d'extr\u00eame gauche.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 1000,
+            "amende_sursis": 0,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "None",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q2300622",
+            "party_label": "r\u00e9publicains ind\u00e9pendants",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "Violences"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": 0.484375
+}

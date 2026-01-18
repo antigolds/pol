@@ -1,0 +1,51 @@
+{
+    "id": "Q3081384",
+    "name": "Francis Delattre",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Francis_Delattre",
+    "description": "Francis Delattre, homme politique fran\u00e7ais, n\u00e9 le 11 septembre 1946 \u00e0 Naours (Somme), a \u00e9t\u00e9 maire de Franconville-la-Garenne de 1983 jusqu'au 21 d\u00e9cembre 2017. Il est d\u00e9put\u00e9 de 1986 \u00e0 2007. De 2003 \u00e0 2008, il est vice-pr\u00e9sident de la communaut\u00e9 d'agglom\u00e9ration Val-et-For\u00eat. Il est membre de l'UMP. Il est \u00e9lu s\u00e9nateur le 25 septembre 2011.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        },
+        {
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
+            "start": "1976-01-01",
+            "end": "2002-12-31"
+        }
+    ],
+    "wiki_sections": "\n## Pol\u00e9miques\n\nLors de la campagne pour les \u00e9lections r\u00e9gionales fran\u00e7aises de 2010 en \u00cele-de-France, il cr\u00e9e la pol\u00e9mique avec S\u00e9bastien Meurant, maire UMP de Saint-Leu-la-For\u00eat, relay\u00e9 par Axel Poniatowski d\u00e9put\u00e9 maire de l'Isle Adam en affirmant qu'Ali Soumar\u00e9, candidat t\u00eate de liste socialiste aux \u00e9lections r\u00e9gionales dans le Val-d'Oise, est un \u00ab d\u00e9linquant mutir\u00e9cidiviste chevronn\u00e9 \u00bb, en mentionnant cinq affaires judiciaires dans lesquelles est impliqu\u00e9 selon lui Ali Soumar\u00e9 ; une partie des accusations s'est r\u00e9v\u00e9l\u00e9e fausse par la suite, l'une d'entre elles notamment \u00e9tant celle d'un homonyme. En outre, M. Delattre n'\u00e9tait pas cens\u00e9 avoir acc\u00e8s par ses fonctions aux informations divulgu\u00e9es. Cette d\u00e9marche d'accusation h\u00e2tive entra\u00eena une pol\u00e9mique aux r\u00e9percussions locales et nationales. M. Delattre fut critiqu\u00e9 aussi bien par la gauche que par des membres de l'UMP.\nLe groupe UMP du conseil g\u00e9n\u00e9ral du Val-d\u2019Oise a demand\u00e9 aux instances r\u00e9gionales de relever Francis Delattre, maire de Franconville et conseiller g\u00e9n\u00e9ral, de ses fonctions au sein de l\u2019UMP \u00e0 la suite de la pol\u00e9mique qu\u2019il a lanc\u00e9e sur le pass\u00e9 judiciaire de Ali Soumar\u00e9, t\u00eate de liste PS dans ce d\u00e9partement du nord de Paris aux \u00e9lections r\u00e9gionales. Selon Arnaud Bazin, le pr\u00e9sident du groupe UMP-UVO au Conseil G\u00e9n\u00e9ral, cette pol\u00e9mique va durablement entacher l\u2019image de l\u2019UMP.\nDans le cadre de l'affaire Soumar\u00e9, il est condamn\u00e9 le 10 janvier 2012 avec S\u00e9bastien Meurant \u00e0 une amende de 1 000 euros avec sursis, \u00e0 verser un euro de dommages et int\u00e9r\u00eats \u00e0 Ali Soumar\u00e9, \u00e0 3 000 euros de frais de justice et \u00e0 publier le jugement dans trois organes de presse.\nDans le cadre des \u00e9lections l\u00e9gislatives 2012, Francis Delattre, devenu s\u00e9nateur, cr\u00e9e \u00e0 nouveau la pol\u00e9mique en pronon\u00e7ant la phrase suivante lors d'une r\u00e9union publique \u00ab nous [la droite au pouvoir sous le mandat de Nicolas Sarkozy] avons gav\u00e9 un certain nombre de ces personnalit\u00e9s, nous avons gav\u00e9 les Bouygues, nous avons gav\u00e9 les Bollor\u00e9 [...] Toute la mansu\u00e9tude que nous avons eu, avec un certain nombre de ces groupes, n\u2019emm\u00e8nent pas beaucoup de reconnaissance. Jamais. \u00bb L'information est mise en lumi\u00e8re par le Lab d'Europe 1, qui souligne que la vid\u00e9o est retir\u00e9e du compte Dailymotion deux jours plus tard, m\u00eame si elle est toujours disponible ailleurs sur Internet.",
+    "affaires": [
+        {
+            "date_condamnation": "2012-01-10",
+            "infraction": "Diffamation",
+            "titre": "Affaire Soumar\u00e9",
+            "description": "Accusations diffamatoires port\u00e9es contre Ali Soumar\u00e9 lors de la campagne r\u00e9gionale de 2010, bas\u00e9es sur des informations erron\u00e9es et inappropri\u00e9es.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 1000,
+            "amende_sursis": 1000,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "1 euro de dommages et int\u00e9r\u00eats \u00e0 Ali Soumar\u00e9 + 3 000 euros de frais de justice + publication du jugement dans trois organes de presse",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Diffamation"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": 0.31875
+}

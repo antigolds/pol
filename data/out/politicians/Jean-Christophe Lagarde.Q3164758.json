@@ -3,6 +3,7 @@
     "name": "Jean-Christophe Lagarde",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Jean-Christophe_Lagarde_2015_%28cropped%29.jpg/500px-Jean-Christophe_Lagarde_2015_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Christophe_Lagarde",
+    "last_wiki_update": "2026-01-11T17:27:42+00:00",
     "description": "Jean-Christophe Lagarde, n\u00e9 le 24 octobre 1967 \u00e0 Ch\u00e2tellerault (Vienne), est un homme politique fran\u00e7ais qui est maire de Drancy de 2001 \u00e0 2017 et d\u00e9put\u00e9 de la 5e circonscription de la Seine-Saint-Denis de 2002 \u00e0 2022.\nElu de l\u2019UDF, il soutient son pr\u00e9sident Fran\u00e7ois Bayrou \u00e0 la pr\u00e9sidentielle 2007, mais participe le mois suivant \u00e0 la cr\u00e9ation du Nouveau Centre plut\u00f4t que rejoindre le Modem fond\u00e9 dans la foul\u00e9e par Bayrou.\nApr\u00e8s la pr\u00e9sidentielle 2012, en conflit avec les autres dirigeants du Nouveau Centre, il cr\u00e9e Force europ\u00e9enne d\u00e9mocrate, absorb\u00e9 trois mois apr\u00e8s dans l'Union des d\u00e9mocrates et ind\u00e9pendants (UDI) de Jean-Louis Borloo, qui se retire de la vie politique le 13 novembre 2014. Jean-Christophe Lagarde lui succ\u00e8de \u00e0 la pr\u00e9sidence et m\u00e8ne la liste de cette galaxie politique aux  europ\u00e9ennes de 2019.\nBattu aux l\u00e9gislatives de 2022, et au centre de plusieurs controverses et affaires judiciaires, il d\u00e9missionne de ses autres fonctions politiques, apr\u00e8s avoir \u00e9t\u00e9 condamn\u00e9 \u00e0 une peine d\u2019emprisonnement avec sursis et \u00e0 deux ans d\u2019in\u00e9ligibilit\u00e9 pour d\u00e9tournement de fonds publics.",
     "memberships": [
         {
@@ -52,31 +53,6 @@
             "score": 0.0
         },
         {
-            "date_condamnation": "2022-12-07",
-            "infraction": "D\u00e9tournement de fonds publics",
-            "titre": "Affaire des emplois fictifs de belle-m\u00e8re",
-            "description": "Condamnation pour d\u00e9tournement de fonds publics li\u00e9s \u00e0 l'emploi fictif de sa belle-m\u00e8re comme assistante parlementaire.",
-            "prison_total_months": 10,
-            "prison_sursis_months": 10,
-            "amende_total": 60000,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 24,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "75 000 \u20ac de dommages et int\u00e9r\u00eats \u00e0 l'Assembl\u00e9e nationale",
-            "etat_recours": "appel",
-            "author": null,
-            "party_id": "Q82892",
-            "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
-            "party": null,
-            "party_sure": false,
-            "norm_infractions": [
-                "Emploi fictif",
-                "D\u00e9tournement de fonds publics"
-            ],
-            "score": 31.5
-        },
-        {
             "date_condamnation": "2021-03-17",
             "infraction": "Proc\u00e9dure abusive",
             "titre": "Affaire de proc\u00e9dure abusive contre conseiller municipal d'opposition",
@@ -97,6 +73,30 @@
             "party_sure": false,
             "norm_infractions": [],
             "score": 0.0
+        },
+        {
+            "date_condamnation": "2022-12-07",
+            "infraction": "D\u00e9tournement de fonds publics",
+            "titre": "Affaire des emplois fictifs de belle-m\u00e8re",
+            "description": "Condamnation pour d\u00e9tournement de fonds publics li\u00e9s \u00e0 l'emploi fictif de sa belle-m\u00e8re comme assistante parlementaire.",
+            "prison_total_months": 10,
+            "prison_sursis_months": 10,
+            "amende_total": 60000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 24,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "75 000 \u20ac de dommages et int\u00e9r\u00eats \u00e0 l'Assembl\u00e9e nationale",
+            "etat_recours": "appel",
+            "author": null,
+            "party_id": "Q82892",
+            "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics"
+            ],
+            "score": 31.5
         }
     ],
     "position": 0.125

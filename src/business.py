@@ -151,19 +151,17 @@ def merge_politicians(wikidata, wikipedia) -> List[Politician]:
     return res
 
 
-def fetch_affaires(name):
+def fetch_affaires(politician: Politician):
 
-    text = extract_sections(name)
-    res = extract_wiki_condamnation(name, text)
+    text = extract_sections(politician.name)
+    res = extract_wiki_condamnation(politician.name, text)
 
     # Upgrade to enriched affaire
     affaires = list(EnrichedAffaire(**affaire.model_dump()) for affaire in res.affaires)
 
-    # Classify all infractions
-    for affaire in affaires:
-        classify_infraction(affaire)
-
-    return text, affaires
+    # Set the output
+    politician.wiki_sections = text
+    politician.affaires = affaires
 
 
 def months_difference(start_date, end_date, curr_date):
@@ -240,24 +238,32 @@ def compute_score(affaire: EnrichedAffaire):
 
     return score_prison * 3 + score_ineligibilite
 
+def classify_infractions(politician):
 
-def add_metadata(parties:Parties, politician : Politician):
+    for affaire in politician.affaires:
+        classify_infraction(affaire)
+
+
+def fetch_metadata(politician : Politician):
 
     politician.image = get_thumbnail(politician.name)
     politician.description = get_summary(politician.name)
 
-    add_party_memberships(parties, politician)
+    politician.wikipedia = get_url(politician.name)
+    fetch_affaires(politician)
 
+
+def post_process_politician(politician: Politician, parties:Parties):
+
+    # Cheap post process to do anyway
+    add_party_memberships(parties, politician)
     compute_politician_position(politician, parties.parties)
 
-    politician.wikipedia = get_url(politician.name)
-    text, affaires = fetch_affaires(politician.name)
-
-    politician.wiki_sections = text
-    politician.affaires = affaires
-
+    classify_infractions(politician)
     assign_affaires(parties, politician)
     assign_scores(politician)
+
+
 
 
 @dataclass_json

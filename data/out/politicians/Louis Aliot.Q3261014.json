@@ -3,6 +3,7 @@
     "name": "Louis Aliot",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Louis_Aliot_2015_02_%28cropped%29_%28cropped%29.jpg/500px-Louis_Aliot_2015_02_%28cropped%29_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Aliot",
+    "last_wiki_update": "2026-01-11T03:24:23+00:00",
     "description": "Louis Aliot, n\u00e9 le 4 septembre 1969 \u00e0 Toulouse (Haute-Garonne), est un homme politique fran\u00e7ais.\nMembre depuis 1990 du Front national (FN), devenu Rassemblement national (RN), il y exerce diff\u00e9rentes fonctions de premier plan (secr\u00e9taire g\u00e9n\u00e9ral de 2005 \u00e0 2010, vice-pr\u00e9sident de 2011 \u00e0 2018, membre du bureau national depuis 2018). Il est par ailleurs, entre 2009 et 2019, le compagnon de Marine Le Pen, dont il soutient l'ascension au sein du parti.\nConseiller r\u00e9gional de Midi-Pyr\u00e9n\u00e9es de 1998 \u00e0 2010 puis du Languedoc-Roussillon jusqu\u2019en 2015, il est \u00e9lu au Parlement europ\u00e9en en 2014 et \u00e0 l\u2019Assembl\u00e9e nationale, pour la deuxi\u00e8me circonscription des Pyr\u00e9n\u00e9es-Orientales, en 2017.\nEn 2020, t\u00eate de liste pour la quatri\u00e8me fois cons\u00e9cutive aux \u00e9lections municipales \u00e0 Perpignan, il remporte le scrutin face au maire de droite sortant, ce qui fait de lui le second maire d\u2019extr\u00eame droite d'une ville de plus de 100 000 habitants, apr\u00e8s Jean-Marie Le Chevallier \u00e0 Toulon en 1995. Cette victoire lui permet d\u2019\u00eatre \u00e9galement \u00e9lu vice-pr\u00e9sident de Perpignan M\u00e9diterran\u00e9e M\u00e9tropole.\nLors du congr\u00e8s du RN de 2022, candidat \u00e0 la pr\u00e9sidence du parti, il est largement battu par Jordan Bardella.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 63.0

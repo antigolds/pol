@@ -3,6 +3,7 @@
     "name": "J\u00e9r\u00f4me Lavrilleux",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/J%C3%A9r%C3%B4me_Lavrilleux_Parlement_europ%C3%A9en_26_novembre_2014_%28cropped%29.jpg/500px-J%C3%A9r%C3%B4me_Lavrilleux_Parlement_europ%C3%A9en_26_novembre_2014_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Lavrilleux",
+    "last_wiki_update": "2025-10-13T08:23:35+00:00",
     "description": "J\u00e9r\u00f4me Lavrilleux, n\u00e9 le 19 septembre 1969 \u00e0 Saint-Quentin (Aisne), est un homme politique fran\u00e7ais.\nDirecteur de cabinet de Jean-Fran\u00e7ois Cop\u00e9 quand celui-ci \u00e9tait pr\u00e9sident de l'UMP et directeur-adjoint de la campagne pr\u00e9sidentielle de Nicolas Sarkozy en 2012, il est d\u00e9put\u00e9 europ\u00e9en de 2014 \u00e0 2019.",
     "memberships": [
         {
@@ -34,7 +35,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Financement ill\u00e9gal de campagne"
+            ],
             "score": 91.5
         }
     ],

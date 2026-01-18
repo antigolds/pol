@@ -3,6 +3,7 @@
     "name": "S\u00e9bastien Delogu",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/S%C3%A9bastien_Delogu_%28cropped%29.jpg/500px-S%C3%A9bastien_Delogu_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Delogu",
+    "last_wiki_update": "2026-01-10T08:35:36+00:00",
     "description": "S\u00e9bastien Delogu, n\u00e9 le 8 juin 1987 \u00e0 Marseille (Bouches-du-Rh\u00f4ne), est un syndicaliste et homme politique fran\u00e7ais.\nD\u2019abord engag\u00e9 au Parti communiste fran\u00e7ais, il rejoint ensuite La France insoumise et participe \u00e0 la campagne l\u00e9gislative de Jean-Luc M\u00e9lenchon en 2017. Il est \u00e9lu d\u00e9put\u00e9 de la septi\u00e8me circonscription des Bouches-du-Rh\u00f4ne en 2022 puis r\u00e9\u00e9lu en 2024.",
     "memberships": [
         {
@@ -42,7 +43,9 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Violences"
+                "Violences",
+                "Vol",
+                "Agression sexuelle"
             ],
             "score": 0.0
         }

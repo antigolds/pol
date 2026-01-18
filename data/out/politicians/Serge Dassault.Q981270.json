@@ -3,6 +3,7 @@
     "name": "Serge Dassault",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Serge_Dassault_crop_2009.jpg/500px-Serge_Dassault_crop_2009.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Serge_Dassault",
+    "last_wiki_update": "2026-01-12T06:27:19+00:00",
     "description": "Serge Dassault, n\u00e9 Bloch le 4 avril 1925 \u00e0 Paris et mort le 28 mai 2018 dans la m\u00eame ville, est un ing\u00e9nieur, industriel, homme d'affaires milliardaire, patron de presse et homme politique fran\u00e7ais.\nFils de Marcel Dassault, il est chef d'entreprise dans l'industrie a\u00e9ronautique et de l'armement, ayant notamment \u00e9t\u00e9 pr\u00e9sident-directeur g\u00e9n\u00e9ral du groupe Dassault Aviation. Il poss\u00e8de l\u2019une des plus grandes fortunes fran\u00e7aises.\nEngag\u00e9 politiquement \u00e0 droite (RPR, UMP, LR), il est notamment maire de Corbeil-Essonnes de 1995 \u00e0 2009 et s\u00e9nateur de l'Essonne de 2004 \u00e0 2017.\nImpliqu\u00e9 dans plusieurs affaires judiciaires, il est condamn\u00e9 en Belgique avec sursis pour corruption active dans le cadre de l'affaire Agusta et mis en examen ou condamn\u00e9 en premi\u00e8re instance en France dans des affaires de blanchiment d'argent et d'achat de votes, dont les instructions sont interrompues par sa mort.",
     "memberships": [
         {
@@ -124,7 +125,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Blanchiment d'argent"
+            ],
             "score": 60.0
         }
     ],

@@ -3,6 +3,7 @@
     "name": "Patrick Balkany",
     "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Resize_800px-Balkany_au_tribunal.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Patrick_Balkany",
+    "last_wiki_update": "2025-11-10T09:16:31+00:00",
     "description": "Patrick Balkany, n\u00e9 le 16 ao\u00fbt 1948 \u00e0 Neuilly-sur-Seine, est un homme politique et d\u00e9linquant fran\u00e7ais.\nIl est membre du Rassemblement pour la R\u00e9publique (RPR), dont il est un des fondateurs, puis de l'Union pour la majorit\u00e9 pr\u00e9sidentielle qui devient peu apr\u00e8s l'Union pour un mouvement populaire (UMP), et enfin du parti Les R\u00e9publicains (LR). Il exerce, de 1983 \u00e0 1995, puis de 2001 \u00e0 2020, soit pendant trente et un ans, la fonction de maire de Levallois-Perret. Entre 1988 et 2017, il est plusieurs fois \u00e9lu d\u00e9put\u00e9 de la 5e circonscription des Hauts-de-Seine (recouvrant Clichy et Levallois-Perret). Entre 1982 et 1988, il est conseiller g\u00e9n\u00e9ral des Hauts-de-Seine.\nImpliqu\u00e9 dans plusieurs affaires politico-financi\u00e8res, il est condamn\u00e9 en 1997 \u00e0 deux ans d'in\u00e9ligibilit\u00e9 pour prise ill\u00e9gale d'int\u00e9r\u00eats. \u00c0 partir de 2013, il est poursuivi, avec son \u00e9pouse et premi\u00e8re adjointe, Isabelle, pour une affaire de d\u00e9clarations mensong\u00e8res de patrimoine et de blanchiment de fraudes fiscales. En 2019, il est condamn\u00e9 \u00e0 trois ans de prison ferme pour fraude fiscale, et il est emprisonn\u00e9 \u00e0 la prison de la Sant\u00e9, puis plac\u00e9 sous surveillance par un bracelet \u00e9lectronique cinq mois plus tard pour raisons de sant\u00e9 ; le jugement est confirm\u00e9 en appel en 2020. \u00c9galement condamn\u00e9 \u00e0 dix ans d\u2019in\u00e9ligibilit\u00e9, il est d\u00e9mis de son mandat de maire. Il est de nouveau incarc\u00e9r\u00e9 en f\u00e9vrier 2022 pour ne pas avoir respect\u00e9 les contraintes de sa d\u00e9tention \u00e0 domicile. Il est lib\u00e9r\u00e9 en ao\u00fbt 2022 apr\u00e8s un second am\u00e9nagement de peine.",
     "memberships": [
         {
@@ -108,6 +109,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Blanchiment d'argent",
                 "Fraude fiscale"
             ],
             "score": 237.0

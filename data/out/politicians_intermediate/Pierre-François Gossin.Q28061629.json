@@ -1,0 +1,34 @@
+{
+    "id": "Q28061629",
+    "name": "Pierre-Fran\u00e7ois Gossin",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Pierre_Fran%C3%A7ois_Gossin.jpg/500px-Pierre_Fran%C3%A7ois_Gossin.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Gossin",
+    "description": "Pierre-Fran\u00e7ois Gossin est un avocat et homme politique fran\u00e7ais, n\u00e9 le 20 mai 1754 \u00e0 Souilly et mort le 23 juillet 1794 \u00e0 Paris.",
+    "memberships": [],
+    "wiki_sections": "\n## Biographie\n\nFranc-ma\u00e7on de Bar-le-Duc (initi\u00e9 de la loge L\u2019Amiti\u00e9 Bienfaisante), Gossin est d\u00e9put\u00e9 du Tiers \u00e9tat aux \u00c9tats g\u00e9n\u00e9raux de 1789 pour le bailliage de Bar-le-Duc. Il prend part \u00e0 de nombreuses et importantes r\u00e9formes, notamment l'organisation territoriale. Le 11 novembre 1789, l\u2019Assembl\u00e9e Constituante s\u2019accorde pour une division du royaume comprise entre soixante-quinze et quatre-vingt-cinq d\u00e9partements dot\u00e9s de six \u00e0 neuf districts. Le 4 d\u00e9cembre suivant, l\u2019ensemble des paroisses du royaume deviennent juridiquement des communes. Puis Gossin succ\u00e8de au jurisconsulte Thouret \u00e0 la t\u00eate du comit\u00e9 de r\u00e9organisation territoriale, et au terme de discussions enflamm\u00e9es, portant sur le fait que certains d\u00e9partements perdent le nom de la province \u00e0 laquelle ils \u00e9taient rattach\u00e9s, la division de la France en 83 d\u00e9partements est vot\u00e9e le 4 mars 1790.\nAu terme de son mandat de d\u00e9put\u00e9, Gossin retourne \u00e0 Longwy et est \u00e9lu Procureur-g\u00e9n\u00e9ral syndic du nouveau d\u00e9partement de la Meuse. Lorsque, le 19 ao\u00fbt 1792, les troupes austro-prussiennes s'emparent de Longwy, Gossin est pouss\u00e9 par les membres du conseil d\u00e9partemental \u00e0 se rendre \u00e0 Verdun pour parlementer avec les autorit\u00e9s d'occupation.\nAu d\u00e9but de l'\u00e9t\u00e9 1794, il est cit\u00e9 devant le Comit\u00e9 de Salut Public pour justifier sa d\u00e9marche, et d\u00e9tenu \u00e0 la prison du Luxembourg. Il est condamn\u00e9 \u00e0 mort pour s'\u00eatre rendu de lui-m\u00eame aupr\u00e8s de l'ennemi, et d'avoir n\u00e9goci\u00e9 sans mandat avec lui. Le jour de l'ex\u00e9cution, 23 juillet 1794, la fatale charrette l'oublie dans la cour de la prison; r\u00e9sign\u00e9, il la suit \u00e0 pied jusqu'\u00e0 la place de la R\u00e9volution, o\u00f9 il est ex\u00e9cut\u00e9.",
+    "affaires": [
+        {
+            "date_condamnation": "1794-07-23",
+            "infraction": "Haute trahison / Intelligence avec l'ennemi",
+            "titre": "Affaire de la n\u00e9gociation avec les troupes austro-prussiennes \u00e0 Longwy",
+            "description": "Condamn\u00e9 \u00e0 mort pour s'\u00eatre rendu de lui-m\u00eame aupr\u00e8s de l'ennemi et avoir n\u00e9goci\u00e9 sans mandat avec lui lors de l'occupation de Longwy en 1792.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Peine de mort ex\u00e9cut\u00e9e",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [],
+            "score": 0.0
+        }
+    ],
+    "position": NaN
+}

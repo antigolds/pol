@@ -3,6 +3,7 @@
     "name": "\u00c9mile Vernaudon",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Emile_Vernaudon.jpg/500px-Emile_Vernaudon.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89mile_Vernaudon",
+    "last_wiki_update": "2026-01-18T07:21:04+00:00",
     "description": "\u00c9mile Vernaudon, n\u00e9 le 8 d\u00e9cembre 1943 \u00e0 Papeete (Tahiti), est un homme politique fran\u00e7ais, ancien pr\u00e9sident de l'Assembl\u00e9e de la Polyn\u00e9sie fran\u00e7aise par deux fois, d\u00e9put\u00e9 \u00e0 l'Assembl\u00e9e nationale fran\u00e7aise et ministre des Postes et T\u00e9l\u00e9communications de Polyn\u00e9sie fran\u00e7aise.",
     "memberships": [
         {
@@ -22,32 +23,6 @@
     ],
     "wiki_sections": "\n## Biographie\n\n\nG\u00e9om\u00e8tre de profession, \u00c9mile Vernaudon devient maire de M\u0101hina en 1977, mandat qu'il perd en 2009, frapp\u00e9 d'in\u00e9ligibilit\u00e9. Issu d'E'a Api, il fonde, en 1982, le parti Ai'a Api, qu'il pr\u00e9side par la suite.\nIl est d\u00e9put\u00e9 (non-inscrit) de la deuxi\u00e8me circonscription de la Polyn\u00e9sie fran\u00e7aise de 1988 \u00e0 1993 et de 1997 \u00e0 2002, ainsi que membre de l'Assembl\u00e9e de la Polyn\u00e9sie fran\u00e7aise, o\u00f9 il fait partie du groupe Polyn\u00e9siens ensemble. Il si\u00e8ge \u00e0 l'Assembl\u00e9e de la Polyn\u00e9sie fran\u00e7aise de 1982 \u00e0 1983, de 1986 \u00e0 1992, de 1996 \u00e0 2001 et de 2004 \u00e0 2008.\nEntre 2005 et 2006, il est ministre des Postes et T\u00e9l\u00e9communications du gouvernement d'Oscar Temaru.\n#### Affaire de la gestion de l'Office des postes et t\u00e9l\u00e9communications\n\nLe 4 d\u00e9cembre 2007, Vernaudon est plac\u00e9 en d\u00e9tention provisoire dans l'affaire de la gestion de l'Office des postes et t\u00e9l\u00e9communications. Il lui est reproch\u00e9 d'avoir d\u00e9tourn\u00e9 des fonds publics d'un montant estim\u00e9 \u00e0 115 millions de FCFP (environ 960 000 euros) sur une p\u00e9riode allant de mars 2005 \u00e0 mai 2006. Au second tour de l'\u00e9lection municipale de mars 2008 \u00e0 M\u0101hina, la liste qu'il m\u00e8ne depuis sa cellule de la prison de Nuutania obtient la majorit\u00e9 des si\u00e8ges au conseil municipal et il parvient \u00e0 se faire r\u00e9\u00e9lire maire. Il sort finalement de prison le 2 avril.\nIl est \u00e0 nouveau incarc\u00e9r\u00e9 le 18 janvier 2011, \u00e0 la suite de sa condamnation \u00e0 cinq ans de prison ferme et cinq ans d'in\u00e9ligibilit\u00e9 pour recel et complicit\u00e9 de d\u00e9tournement de fonds publics, complicit\u00e9 de faux et usage de faux et prise ill\u00e9gale d'int\u00e9r\u00eats. Le mois suivant, lors du second tour de l'\u00e9lection municipale partielle de M\u0101hina, la liste qu'il conduit arrive en troisi\u00e8me position, recueillant 23,2 % des suffrages exprim\u00e9s. Fin mai 2011, toujours en prison, il d\u00e9missionne de son poste de conseiller municipal et quitte la vie politique. Il b\u00e9n\u00e9ficie d'une mesure de lib\u00e9ration conditionnelle le 6 juin 2012.\n#### Affaire du cabanon de Tautira\n\nDans l'affaire du cabanon de Tautira, il lui est reproch\u00e9 d'avoir assist\u00e9 au Conseil des ministres au cours duquel a \u00e9t\u00e9 pris un arr\u00eat\u00e9 lui accordant le droit d'occuper 1800 m\u00b2 de domaine public \u00e0 Tautira. Le 7 avril 2008, la cour d'appel de Papeete le condamne \u00e0 12 mois de prison avec sursis, \u00e0 un an d'in\u00e9ligibilit\u00e9 et \u00e0 25 140 euros d'amende (3 millions de FCFP). En cons\u00e9quence, il perd son poste de maire de M\u0101hina l'ann\u00e9e suivante, apr\u00e8s le rejet de son pourvoi en cassation.",
     "affaires": [
-        {
-            "date_condamnation": "2011-01-18",
-            "infraction": "Recel et complicit\u00e9 de d\u00e9tournement de fonds publics, complicit\u00e9 de faux et usage de faux, prise ill\u00e9gale d'int\u00e9r\u00eats",
-            "titre": "Affaire de la gestion de l'Office des postes et t\u00e9l\u00e9communications",
-            "description": "D\u00e9tournement de fonds publics estim\u00e9s \u00e0 115 millions de FCFP entre mars 2005 et mai 2006.",
-            "prison_total_months": 60,
-            "prison_sursis_months": 0,
-            "amende_total": 0,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 60,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "Lib\u00e9ration conditionnelle le 6 juin 2012",
-            "etat_recours": "definitif",
-            "author": null,
-            "party_id": "Q2827744",
-            "party_label": "Ai'a Api",
-            "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Faux et usage de faux",
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "D\u00e9tournement de fonds publics"
-            ],
-            "score": 240.0
-        },
         {
             "date_condamnation": "2008-04-07",
             "infraction": "Prise ill\u00e9gale d'int\u00e9r\u00eats",
@@ -71,6 +46,32 @@
                 "Prise ill\u00e9gale d'int\u00e9ret"
             ],
             "score": 21.0
+        },
+        {
+            "date_condamnation": "2011-01-18",
+            "infraction": "Recel et complicit\u00e9 de d\u00e9tournement de fonds publics, complicit\u00e9 de faux et usage de faux, prise ill\u00e9gale d'int\u00e9r\u00eats",
+            "titre": "Affaire de la gestion de l'Office des postes et t\u00e9l\u00e9communications",
+            "description": "D\u00e9tournement de fonds publics estim\u00e9s \u00e0 115 millions de FCFP entre mars 2005 et mai 2006.",
+            "prison_total_months": 60,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Lib\u00e9ration conditionnelle le 6 juin 2012",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q2827744",
+            "party_label": "Ai'a Api",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "D\u00e9tournement de fonds publics",
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Faux et usage de faux"
+            ],
+            "score": 240.0
         }
     ],
     "position": NaN

@@ -3,6 +3,7 @@
     "name": "Patrick Labaune",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Patrick_Labaune.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Patrick_Labaune",
+    "last_wiki_update": "2026-01-01T17:54:24+00:00",
     "description": "Patrick Labaune, n\u00e9 le 13 juin 1951 \u00e0 Paris (Seine), est un homme politique fran\u00e7ais. Il est pr\u00e9sident du conseil d\u00e9partemental de la Dr\u00f4me et d\u00e9put\u00e9 de la 1re circonscription de la Dr\u00f4me jusqu'en 2017.\nIl est pour la premi\u00e8re fois \u00e9lu d\u00e9put\u00e9 le 28 mars 1993, pour la Xe l\u00e9gislature dans la 1re circonscription de la Dr\u00f4me. Il fait partie du groupe RPR. Il est battu par Mich\u00e8le Rivasi lors des \u00e9lections l\u00e9gislatives de 1997.\nIl retrouve son si\u00e8ge le 16 juin 2002, pour la XIIe l\u00e9gislature (2002-2007) et si\u00e8ge alors au sein du groupe UMP. Il est r\u00e9\u00e9lu d\u00e9put\u00e9 pour la XIIIe l\u00e9gislature (2007-2012) avec 55,46 % des suffrages puis pour la XIVe avec 51,87 %. Il est r\u00e9\u00e9lu d\u00e9put\u00e9 pour un quatri\u00e8me mandat en juin 2012, face au maire socialiste de Valence, Alain Maurice, avec 51,87 % des suffrages.",
     "memberships": [
         {
@@ -58,7 +59,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Violences"
+            ],
             "score": 0.0
         },
         {

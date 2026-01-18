@@ -3,6 +3,7 @@
     "name": "Christian Cuvilliez",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Christian_Cuvilliez",
+    "last_wiki_update": "2024-12-02T11:49:24+00:00",
     "description": "Christian Cuvilliez, n\u00e9 le 25 septembre 1941 \u00e0 F\u00e9camp, est un homme politique fran\u00e7ais.\nMembre du Parti communiste fran\u00e7ais, il devient, \u00e0 la mort de son pr\u00e9d\u00e9cesseur Ir\u00e9n\u00e9e Bourgois en 1989, maire de Dieppe jusqu\u2019en 2001. Il est d\u00e9put\u00e9 de la onzi\u00e8me circonscription de la Seine-Maritime de 1997 \u00e0 2002.\nCondamn\u00e9 en 2003 \u00e0 un an de prison avec sursis et \u00e0 deux ans de suppression des droits civiques, civils et de famille pour d\u00e9tournement de fonds publics et recel, il est \u00e9lu de nouveau en mars 2008 conseiller municipal de Dieppe sur la liste d'union de la gauche men\u00e9e par S\u00e9bastien Jumel.\nIl est \u00e9galement conseiller r\u00e9gional de Haute-Normandie de 2008 \u00e0 2009 \u00e0 la suite de la d\u00e9mission de Marie-Fran\u00e7oise Gaouyer. Il quitte sa derni\u00e8re fonction \u00e9lective en 2014.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 33.0

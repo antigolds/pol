@@ -3,6 +3,7 @@
     "name": "Adrien Quatennens",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Adrien_Quatennens.jpg/500px-Adrien_Quatennens.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Adrien_Quatennens",
+    "last_wiki_update": "2026-01-03T11:12:35+00:00",
     "description": "Adrien Quatennens, n\u00e9 le 23 mai 1990 \u00e0 Lille, est un homme politique fran\u00e7ais.\nProche de Jean-Luc M\u00e9lenchon et membre du Parti de gauche (PG) puis de La France insoumise (LFI), il est \u00e9lu d\u00e9put\u00e9 dans la premi\u00e8re circonscription du Nord lors des \u00e9lections l\u00e9gislatives de 2017 et de 2022.\nIl est coordinateur de l'\u00e9quipe op\u00e9rationnelle de La France insoumise \u2014 consid\u00e9r\u00e9 comme principal poste du mouvement \u2014 de 2019 \u00e0 2022. Il se retire en raison d'une affaire de violences conjugales, pour laquelle il est condamn\u00e9 \u00e0 quatre mois de prison avec sursis, suspendu quatre mois du groupe parlementaire LFI-NUPES et exclu du PG. Il ne se repr\u00e9sente pas en 2024.",
     "memberships": [
         {
@@ -42,7 +43,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Violences"
+                "Violences",
+                "Agression sexuelle"
             ],
             "score": 3.0
         }

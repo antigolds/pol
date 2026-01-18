@@ -3,6 +3,7 @@
     "name": "Claude Pradille",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Claude_Pradille",
+    "last_wiki_update": "2025-11-30T05:12:54+00:00",
     "description": "Claude Pradille est un homme politique fran\u00e7ais, membre du parti socialiste, n\u00e9 le 29 juillet 1942.",
     "memberships": [
         {
@@ -35,7 +36,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
+                "Subornation de t\u00e9moin",
                 "Corruption"
             ],
             "score": 144.0

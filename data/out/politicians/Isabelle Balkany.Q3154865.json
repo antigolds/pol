@@ -3,6 +3,7 @@
     "name": "Isabelle Balkany",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Isabelle_Balkany",
+    "last_wiki_update": "2025-11-05T11:59:58+00:00",
     "description": "Isabelle Balkany, n\u00e9e Smadja le 20 septembre 1947 \u00e0 Boulogne-Billancourt (Seine), est une femme politique fran\u00e7aise.\nMembre du Rassemblement pour la R\u00e9publique (RPR) puis de l'Union pour un mouvement populaire (UMP) et enfin du parti Les R\u00e9publicains (LR), elle est conseill\u00e8re g\u00e9n\u00e9rale et vice-pr\u00e9sidente du conseil g\u00e9n\u00e9ral des Hauts-de-Seine pendant 23 ans, entre 1988 et 2011. Elle est \u00e9galement premi\u00e8re adjointe au maire de Levallois-Perret, Patrick Balkany, son \u00e9poux, pendant 19 ans, de 2001 \u00e0 2020.\n\u00c0 partir de 2013, Isabelle Balkany et son mari sont poursuivis dans l'affaire judiciaire qui porte leur nom pour plusieurs chefs d'accusations, dont d\u00e9clarations mensong\u00e8res, blanchiment de fraudes fiscales et corruption. Apr\u00e8s l'incarc\u00e9ration de son \u00e9poux, elle se voit confier la fonction de maire \u00e0 titre int\u00e9rimaire. En 2020, elle est condamn\u00e9e en appel \u00e0 trois ans de prison ferme et dix ans d'in\u00e9ligibilit\u00e9, et est d\u00e9mise de ses fonctions \u00e0 la mairie de Levallois-Perret. Elle n\u2019est pas incarc\u00e9r\u00e9e en raison d'un am\u00e9nagement de peine.",
     "memberships": [
         {
@@ -82,7 +83,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Injure publique"
+            ],
             "score": 0.0
         }
     ],

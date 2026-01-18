@@ -3,6 +3,7 @@
     "name": "Alexandre Gabriac",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Alexandre_Gabriac",
+    "last_wiki_update": "2025-05-04T21:37:34+00:00",
     "description": "Alexandre Gabriac, n\u00e9 le 21 d\u00e9cembre 1990 \u00e0 Boulogne-Billancourt, est un homme politique d'extr\u00eame droite fran\u00e7ais.",
     "memberships": [
         {
@@ -56,7 +57,9 @@
             "party_label": "Rassemblement national",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Blanchiment d'argent"
+            ],
             "score": 0.0
         }
     ],

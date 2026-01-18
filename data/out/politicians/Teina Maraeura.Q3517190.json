@@ -3,6 +3,7 @@
     "name": "Teina Maraeura",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Teina_Maraeura",
+    "last_wiki_update": "2025-08-05T12:04:56+00:00",
     "description": "Teina Maraeura, n\u00e9 le 11 ao\u00fbt 1950 \u00e0 Rangiroa et mort le 11 mai 2023 \u00e0 Pirae, est un homme politique de la Polyn\u00e9sie fran\u00e7aise.",
     "memberships": [
         {
@@ -35,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
-                "Favoritisme"
+                "Favoritisme",
+                "D\u00e9tournement de fonds publics"
             ],
             "score": 105.0
         }

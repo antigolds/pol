@@ -3,6 +3,7 @@
     "name": "Bastien Millot",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Bastien_Millot",
+    "last_wiki_update": "2025-12-21T18:08:38+00:00",
     "description": "Bastien Millot, n\u00e9 le 5 septembre 1972 \u00e0 Saint-Quentin (Aisne), est avocat au barreau de Marseille, ancien chef d'entreprise fran\u00e7ais et ancien dirigeant de l'audiovisuel public. Il a \u00e9t\u00e9 \u00e9galement premier adjoint (UMP) au maire de Beauvais entre 2001 et 2004 et conseiller r\u00e9gional de Picardie.",
     "memberships": [
         {
@@ -35,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Faux et usage de faux"
             ],
             "score": 0.0
         },
@@ -84,6 +85,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Financement ill\u00e9gal de campagne",
                 "Escroquerie",
                 "Faux et usage de faux"
             ],

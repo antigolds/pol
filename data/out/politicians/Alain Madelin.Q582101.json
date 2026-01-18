@@ -3,6 +3,7 @@
     "name": "Alain Madelin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Alain_Madelin_2009-1.jpg/500px-Alain_Madelin_2009-1.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Alain_Madelin",
+    "last_wiki_update": "2025-12-21T00:34:08+00:00",
     "description": "Alain Madelin, n\u00e9 le 26 mars 1946 dans le 12e arrondissement de Paris, est un homme politique fran\u00e7ais.\nEngag\u00e9 \u00e0 partir de ses seize ans dans des mouvements d'extr\u00eame droite, il est l'un des fondateurs du groupe n\u00e9ofasciste et anticommuniste Occident (1964-1968). Apr\u00e8s Mai 68, il rejoint les rangs de la FNRI de Val\u00e9ry Giscard d'Estaing, et fait partie de l'\u00e9tat-major de la campagne de ce dernier pour l'\u00e9lection pr\u00e9sidentielle de 1974. Il prend ensuite la direction du parti, refond\u00e9 comme Parti r\u00e9publicain en 1977.\nIl devient en 1978 d\u00e9put\u00e9 de la majorit\u00e9 dans la quatri\u00e8me circonscription d'Ille-et-Vilaine et vice-pr\u00e9sident du conseil r\u00e9gional de Bretagne. \u00c0 la faveur de la cohabitation, il acc\u00e8de au poste de ministre de l'Industrie, des Postes et T\u00e9l\u00e9communications et du Tourisme de 1986 \u00e0 1988, puis \u00e0 celui de ministre des Entreprises et du D\u00e9veloppement \u00e9conomique de 1993 \u00e0 1995. \u00c0 l'\u00e9lection de Jacques Chirac, il devient pendant quelques mois ministre de l'\u00c9conomie et des Finances.\nEn 1997, il transforme le Parti r\u00e9publicain en D\u00e9mocratie lib\u00e9rale. En 2002, il se pr\u00e9sente \u00e0 l'\u00e9lection pr\u00e9sidentielle et remporte 3,91 % des suffrages.",
     "memberships": [
         {
@@ -69,7 +70,9 @@
             "party_label": "Comit\u00e9 faire front",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Vol"
+            ],
             "score": 18.0
         },
         {
@@ -92,7 +95,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Violences"
+                "Violences",
+                "Agression sexuelle"
             ],
             "score": 0.0
         }

@@ -3,6 +3,7 @@
     "name": "Henri Jibrayel",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/DeputeXIVeLegVeRep-Henri_Jibrayel.jpg/500px-DeputeXIVeLegVeRep-Henri_Jibrayel.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Henri_Jibrayel",
+    "last_wiki_update": "2025-10-30T22:26:02+00:00",
     "description": "Henri Jibrayel est un homme politique fran\u00e7ais, n\u00e9 le 18 septembre 1951 \u00e0 Marseille (Bouches-du-Rh\u00f4ne).\nEn 2018 et 2021, il est condamn\u00e9 pour abus de confiance et prise ill\u00e9gale d\u2019int\u00e9r\u00eats. Ses peines sont aggrav\u00e9es en appel. En 2025, il est condamn\u00e9 pour violences volontaires.",
     "memberships": [
         {
@@ -35,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "Abus de confiance"
+                "Abus de confiance",
+                "Prise ill\u00e9gale d'int\u00e9ret"
             ],
             "score": 120.75
         },
@@ -82,7 +83,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Violences"
+                "Violences",
+                "Vol",
+                "Agression sexuelle"
             ],
             "score": 4.5
         }

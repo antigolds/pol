@@ -3,6 +3,7 @@
     "name": "G\u00e9rard Longuet",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Gerard_Longuet_%28cropped%29.jpg/500px-Gerard_Longuet_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Longuet",
+    "last_wiki_update": "2025-12-21T00:49:31+00:00",
     "description": "G\u00e9rard Longuet, n\u00e9 le 24 f\u00e9vrier 1946 \u00e0 Neuilly-sur-Seine (Hauts-de-Seine), est un haut fonctionnaire et homme politique fran\u00e7ais.\nD\u00e9put\u00e9 puis s\u00e9nateur de la Meuse et titulaire de nombreux mandats locaux en Lorraine, il est ministre sous les deux premi\u00e8res cohabitations. Il est nomm\u00e9 ministre de la D\u00e9fense et des Anciens Combattants sous le gouvernement de Fran\u00e7ois Fillon.\nLib\u00e9ral-conservateur, G\u00e9rard Longuet est \u00e9galement pr\u00e9sident du Parti r\u00e9publicain dans les ann\u00e9es 1990, vice-pr\u00e9sident du mouvement Les R\u00e9formateurs et pr\u00e9sident du groupe UMP au S\u00e9nat.",
     "memberships": [
         {
@@ -63,7 +64,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Violences"
+                "Violences",
+                "Agression sexuelle"
             ],
             "score": 0.0
         }

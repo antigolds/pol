@@ -1,0 +1,44 @@
+{
+    "id": "Q3380089",
+    "name": "Philippe Kaltenbach",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kaltenbach.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Philippe_Kaltenbach",
+    "description": "Philippe Kaltenbach, n\u00e9 le 9 janvier 1966 au Cannet (Alpes-Maritimes), est un homme politique socialiste fran\u00e7ais.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "1969-05-04",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n### Affaires judiciaires\n\nPhilippe Kaltenbach fait l'objet d'une information au sujet d'une affaire de corruption qui lui aurait permis de percevoir une somme d'argent en liquide de la part d'un de ses adjoints lorsqu'il \u00e9tait maire de Clamart contre une promesse d'attribution de logement social \u00e0 un tiers.\nL'enqu\u00eate commence avec la publication sur YouTube d'une vid\u00e9o en janvier 2012. L'int\u00e9ress\u00e9 affirme \u00eatre la victime d'un coup mont\u00e9. Il est mis en examen en 2013. Le 30 juin 2017, il est condamn\u00e9 par la cour d'appel de Versailles (Yvelines), pour \u00ab corruption passive \u00bb, \u00e0 deux ans de prison, dont un an ferme, 20 000 euros d\u2019amende et cinq ans d\u2019in\u00e9ligibilit\u00e9.\nApr\u00e8s un arr\u00eat de cassation, il est \u00e0 nouveau condamn\u00e9 par la cour d'appel de Versailles pour corruption passive le 18 octobre 2019, \u00e9copant de 30 mois d'emprisonnement avec sursis, d'une amende de 20 000 euros et d'une peine de privation de droits civiques (vote et \u00e9ligibilit\u00e9) de cinq ans.",
+    "affaires": [
+        {
+            "date_condamnation": "2019-10-18",
+            "infraction": "corruption passive",
+            "titre": "Affaire de corruption \u00e0 Clamart",
+            "description": "Condamnation pour avoir per\u00e7u une somme d'argent en liquide d'un adjoint contre une promesse d'attribution de logement social.",
+            "prison_total_months": 30,
+            "prison_sursis_months": 30,
+            "amende_total": 20000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "privation de droits civiques (vote et \u00e9ligibilit\u00e9)",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Corruption"
+            ],
+            "score": 82.5
+        }
+    ],
+    "position": -0.4125
+}

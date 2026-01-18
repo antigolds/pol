@@ -3,6 +3,7 @@
     "name": "Philippe Martin (homme politique, 1953)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Philippe_Martin_1.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Philippe_Martin_(homme_politique,_1953)",
+    "last_wiki_update": "2025-12-25T14:15:05+00:00",
     "description": "Philippe Martin, n\u00e9 le 22 novembre 1953 \u00e0 La Garenne-Colombes (Seine), est un haut fonctionnaire et homme politique fran\u00e7ais, membre du Parti socialiste.\nPr\u00e9fet du Gers puis des Landes, il devient pr\u00e9sident du conseil g\u00e9n\u00e9ral du Gers en 1998 et d\u00e9put\u00e9 du Gers en 2002. Il est ministre de l'\u00c9cologie, du D\u00e9veloppement durable et de l'\u00c9nergie du 2 juillet 2013 au 31 mars 2014 dans le gouvernement Ayrault II. Remplac\u00e9 au gouvernement par S\u00e9gol\u00e8ne Royal, il retrouve la pr\u00e9sidence du conseil g\u00e9n\u00e9ral et son si\u00e8ge de d\u00e9put\u00e9, qu'il conserve jusqu'aux \u00e9lections l\u00e9gislatives de 2017, lors desquelles il ne se repr\u00e9sente pas. Il est pr\u00e9sident de l'Agence fran\u00e7aise pour la biodiversit\u00e9 (ADB) en 2017.\nCondamn\u00e9 pour d\u00e9tournement de fonds publics en janvier 2022, il d\u00e9missionne dans la foul\u00e9e de la pr\u00e9sidence du conseil d\u00e9partemental et de son mandat de conseiller d\u00e9partemental.",
     "memberships": [
         {
@@ -35,7 +36,6 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 54.0

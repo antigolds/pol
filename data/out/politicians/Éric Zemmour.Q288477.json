@@ -3,6 +3,7 @@
     "name": "\u00c9ric Zemmour",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg/500px-Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour",
+    "last_wiki_update": "2026-01-08T19:26:21+00:00",
     "description": "\u00c9ric Zemmour , n\u00e9 le 31 ao\u00fbt 1958 \u00e0 Montreuil (Seine), est un journaliste, \u00e9crivain, essayiste, \u00e9ditorialiste, chroniqueur, pol\u00e9miste et homme politique fran\u00e7ais d'extr\u00eame droite.\nDipl\u00f4m\u00e9 de l'Institut d'\u00e9tudes politiques de Paris, il commence une carri\u00e8re dans la presse \u00e9crite en travaillant au Quotidien de Paris de 1986 \u00e0 1994. Il rejoint en 1996 le service politique du Figaro, o\u00f9 il reste jusqu'en 2009 et revient en 2013, tout en \u00e9crivant des chroniques au Figaro Magazine jusqu'en 2021.\nSa notori\u00e9t\u00e9 s'accro\u00eet gr\u00e2ce \u00e0 la radio et la t\u00e9l\u00e9vision : il intervient dans \u00c7a se dispute sur I-T\u00e9l\u00e9 de 2003 \u00e0 2014, dans On n'est pas couch\u00e9 sur France 2 de 2006 \u00e0 2011, sur RTL de 2010 \u00e0 2016, Zemmour et Naulleau sur Paris Premi\u00e8re de 2011 \u00e0 2022 et sur CNews dans Face \u00e0 l'info de 2019 \u00e0 2021. En outre, ses essais rencontrent d'importants succ\u00e8s de librairie et suscitent des pol\u00e9miques.\nFr\u00e9quemment poursuivi en justice pour ses d\u00e9clarations controvers\u00e9es, il est condamn\u00e9 notamment pour des provocations au racisme, \u00e0 la haine envers les musulmans, incitation \u00e0 la haine et injure raciste.\nEn novembre 2021, il annonce sa candidature \u00e0 l'\u00e9lection pr\u00e9sidentielle de 2022 et fonde dans la foul\u00e9e le parti politique Reconqu\u00eate afin de cr\u00e9er une union des droites autour de th\u00e8mes identitaires et nationalistes. Il arrive en quatri\u00e8me position lors du premier tour de l\u2019\u00e9lection avec 7,07 % des suffrages exprim\u00e9s. Il \u00e9choue ensuite \u00e0 se faire \u00e9lire d\u00e9put\u00e9 dans la quatri\u00e8me circonscription du Var en \u00e9tant \u00e9limin\u00e9 d\u00e8s le premier tour, tout comme l'ensemble des candidats de son parti.",
     "memberships": [
         {
@@ -58,7 +59,9 @@
             "party_label": "Reconqu\u00eate",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Provocation \u00e0 la haine raciale"
+            ],
             "score": 0.0
         },
         {
@@ -81,8 +84,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Provocation \u00e0 la haine raciale",
-                "Injure publique"
+                "Injure publique",
+                "Provocation \u00e0 la haine raciale"
             ],
             "score": 0.0
         },
@@ -176,8 +179,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Provocation \u00e0 la haine raciale",
-                "Injure publique"
+                "Injure publique",
+                "Provocation \u00e0 la haine raciale"
             ],
             "score": 0.0
         },

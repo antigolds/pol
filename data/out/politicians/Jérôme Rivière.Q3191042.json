@@ -3,6 +3,7 @@
     "name": "J\u00e9r\u00f4me Rivi\u00e8re",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/J%C3%A9r%C3%B4me_Rivi%C3%A8re%2C_mars_2022_%2852104565505%29.jpg/500px-J%C3%A9r%C3%B4me_Rivi%C3%A8re%2C_mars_2022_%2852104565505%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Rivi%C3%A8re",
+    "last_wiki_update": "2025-12-19T21:49:03+00:00",
     "description": "J\u00e9r\u00f4me Rivi\u00e8re, n\u00e9 le 8 juillet 1964 \u00e0 Suresnes, est un homme politique fran\u00e7ais.\nDe 2002 \u00e0 2007, il est d\u00e9put\u00e9 UMP de la premi\u00e8re circonscription des Alpes-Maritimes.\nApr\u00e8s s'\u00eatre rapproch\u00e9 de Marine Le Pen, il int\u00e8gre en 2018 le conseil national du Rassemblement national (RN), puis est \u00e9lu d\u00e9put\u00e9 europ\u00e9en sur la liste du RN \u00e0 l'occasion des \u00e9lections europ\u00e9ennes de 2019.\nEn vue de l\u2019\u00e9lection pr\u00e9sidentielle de 2022, il rallie la candidature d\u2019\u00c9ric Zemmour et devient vice-pr\u00e9sident de son parti Reconqu\u00eate, ce qui met fin \u00e0 sa fonction de pr\u00e9sident de la d\u00e9l\u00e9gation fran\u00e7aise du groupe Identit\u00e9 et d\u00e9mocratie au Parlement europ\u00e9en.",
     "memberships": [
         {
@@ -77,6 +78,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Blanchiment d'argent",
                 "Fraude fiscale"
             ],
             "score": 87.0

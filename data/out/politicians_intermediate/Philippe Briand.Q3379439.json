@@ -1,0 +1,44 @@
+{
+    "id": "Q3379439",
+    "name": "Philippe Briand",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Philippe_Briand_-_Saint-Cyr-Loire_-_151014.jpg/500px-Philippe_Briand_-_Saint-Cyr-Loire_-_151014.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Philippe_Briand",
+    "description": "Philippe Briand, n\u00e9 le 26 octobre 1960 \u00e0 Tours (Indre-et-Loire), est un chef d'entreprise et homme politique fran\u00e7ais. Il est condamn\u00e9 pour escroquerie et complicit\u00e9 de financement ill\u00e9gal de campagne \u00e9lectorale dans le cadre de l'affaire Bygmalion.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n# Philippe Briand\n\n\nPhilippe Briand, n\u00e9 le 26 octobre 1960 \u00e0 Tours (Indre-et-Loire), est un chef d'entreprise et homme politique fran\u00e7ais. Il est condamn\u00e9 pour escroquerie et complicit\u00e9 de financement ill\u00e9gal de campagne \u00e9lectorale dans le cadre de l'affaire Bygmalion.\n\n### Affaire Bygmalion\n\nLors de la pr\u00e9sidentielle de 2012, il est le pr\u00e9sident de l'Association de financement pour la campagne de Nicolas Sarkozy. Les juges se demandent comment, en tant que tr\u00e9sorier, il n'a pas pu voir le d\u00e9passement de 18 millions de la campagne par ce dernier. \u00c0 ce titre, les juges ont demand\u00e9 la lev\u00e9e de son immunit\u00e9 parlementaire. Le bureau de l'Assembl\u00e9e nationale annonce que celle-ci a \u00e9t\u00e9 lev\u00e9e mercredi 21 janvier 2015.\nApr\u00e8s 48 heures de garde \u00e0 vue \u00e0 l'office anti-corruption de la police judiciaire de Nanterre, Philippe Briand est d\u00e9f\u00e9r\u00e9 devant le juge d'instruction et mis en examen le 3 avril 2015 pour \u00ab usage de faux, escroquerie, recel d'abus de confiance et complicit\u00e9 de financement ill\u00e9gal de campagne \u00e9lectorale \u00bb.\nToutefois, ce dernier est pr\u00e9sum\u00e9 innocent dans cette affaire, en effet, son poste de tr\u00e9sorier de campagne lui conf\u00e9rait le r\u00f4le de signataire des d\u00e9penses et non de contr\u00f4leur de ces derni\u00e8res (qui auraient d\u00fb \u00eatre contr\u00f4l\u00e9es par les comptables de la campagne et de l\u2019entreprise Bygmalion).\nLe 1er octobre 2019, la Cour de cassation a confirm\u00e9 d\u00e9finitivement le renvoi en correctionnelle de Philippe Briand. Le proc\u00e8s devrait avoir lieu du 17 mars au 15 avril 2021 devant la 11\u1d49 chambre du tribunal judiciaire de Paris. Le 17 juin 2021, le parquet requiert une peine de prison de 3 ans avec sursis et 80\u202f000 \u20ac d'amende. Le tribunal correctionnel rend sa d\u00e9cision le 30 septembre 2021 : Philippe Briand est reconnu coupable d'escroquerie et de complicit\u00e9 de financement ill\u00e9gal de campagne \u00e9lectorale ; il \u00e9cope d'un an de prison ferme et un an avec sursis, et trois ans d'in\u00e9ligibilit\u00e9 avec sursis. Ce dernier d\u00e9cide de ne pas faire appel, sa condamnation p\u00e9nale est donc d\u00e9finitive.",
+    "affaires": [
+        {
+            "date_condamnation": "2021-09-30",
+            "infraction": "Escroquerie et complicit\u00e9 de financement ill\u00e9gal de campagne \u00e9lectorale",
+            "titre": "Affaire Bygmalion",
+            "description": "Condamnation pour escroquerie et complicit\u00e9 de financement ill\u00e9gal de campagne \u00e9lectorale dans le cadre de la campagne pr\u00e9sidentielle de Nicolas Sarkozy en 2012.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 12,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 36,
+            "ineligibilite_sursis_months": 36,
+            "autre_peine": "Le parquet avait requis 3 ans de prison avec sursis et 80 000 \u20ac d'amende, mais le tribunal a prononc\u00e9 une peine plus l\u00e9g\u00e8re.",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Escroquerie"
+            ],
+            "score": 54.0
+        }
+    ],
+    "position": 0.5625
+}

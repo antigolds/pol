@@ -1,0 +1,51 @@
+{
+    "id": "Q30337284",
+    "name": "St\u00e9phane Trompille",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Stephane_Trompille_18881_salle_4_colonnes.jpg/500px-Stephane_Trompille_18881_salle_4_colonnes.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/St%C3%A9phane_Trompille",
+    "description": "St\u00e9phane Trompille, n\u00e9 le 1er d\u00e9cembre 1982 \u00e0 Bourg-en-Bresse (Ain), est un homme politique fran\u00e7ais.\nAdh\u00e9rent du Parti socialiste puis de La R\u00e9publique en marche, il est \u00e9lu d\u00e9put\u00e9 dans la quatri\u00e8me circonscription de l'Ain lors des \u00e9lections l\u00e9gislatives de juin 2017. Candidat \u00e0 sa r\u00e9\u00e9lection, il est \u00e9limin\u00e9 d\u00e8s le premier tour des \u00e9lections l\u00e9gislatives de juin 2022.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "1969-05-04",
+            "end": "2016-12-31"
+        },
+        {
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "start": "2016-01-01",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n### Condamnation pour harc\u00e8lement sexuel\n\nEn 2019, St\u00e9phane Trompille est mis en cause par deux de ses anciens collaborateurs pour licenciement abusif et accus\u00e9 de harc\u00e8lement sexuel, au travers de propos et messages \u00e0 connotation sexuelle sur la personne de l'un des deux demandeurs. Il est jug\u00e9 coupable de harc\u00e8lement sexuel le 25 mai 2020 par le conseil de prud'hommes de Bourg-en-Bresse. Le licenciement de cette derni\u00e8re est jug\u00e9 nul et celui de son collaborateur \u00ab sans cause r\u00e9elle et s\u00e9rieuse \u00bb. Il fait appel de cette d\u00e9cision. La condamnation est confirm\u00e9e en appel.",
+    "affaires": [
+        {
+            "date_condamnation": "2020-05-25",
+            "infraction": "Harc\u00e8lement sexuel",
+            "titre": "Affaire de harc\u00e8lement sexuel et licenciement abusif",
+            "description": "Condamnation pour harc\u00e8lement sexuel \u00e0 l'encontre de deux anciens collaborateurs, avec licenciement jug\u00e9 nul ou sans cause r\u00e9elle et s\u00e9rieuse.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Licenciement jug\u00e9 nul et sans cause r\u00e9elle et s\u00e9rieuse",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q23731823",
+            "party_label": "Renaissance",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Harc\u00e9lement"
+            ],
+            "score": 0.0
+        }
+    ],
+    "position": -0.20625
+}

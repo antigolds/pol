@@ -1,0 +1,45 @@
+{
+    "id": "Q3159512",
+    "name": "Jacques Masdeu-Arus",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Jacques_Masdeu-Arus",
+    "description": "Jacques Masdeu-Arus, n\u00e9 le 7 ao\u00fbt 1942 dans le 12e arrondissement de Paris et mort le 4 novembre 2018 \u00e0 Cannes, est un homme politique fran\u00e7ais.",
+    "memberships": [
+        {
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "start": "1976-12-05",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n### Int\u00e9grit\u00e9 publique\n\nDans le cadre de l'affaire B\u00e9dier, Jacques Masdeu-Arus a \u00e9t\u00e9 condamn\u00e9 en premi\u00e8re instance le 12 d\u00e9cembre 2006 \u00e0 deux ans de prison avec sursis, 150 000 euros d'amende, cinq ans de privation des droits civiques et dix ans d'in\u00e9ligibilit\u00e9 pour corruption passive et recel d'abus de biens sociaux. Son ancien premier adjoint, Gilles Forray, a \u00e9t\u00e9 condamn\u00e9 \u00e0 trois ans de prison avec sursis.\nEn vertu de l'effet suspensif de leur appel \u00e0 cette d\u00e9cision de justice, Jacques Masdeu-Arus a \u00e9t\u00e9 investi par l'UMP pour les \u00e9lections l\u00e9gislatives de 2007 et r\u00e9\u00e9lu d\u00e9put\u00e9 au second tour du 17 juin.\nLa cour d'appel de Paris, apr\u00e8s l'audience du 2 au 4 avril 2008, confirme leurs peines \u00e0 l'exception des amendes, divis\u00e9es par deux de 150 000 \u00e0 75 000 euros.\nLe 20 mai 2009, la Cour de cassation rejette leurs pourvois, rendant les condamnations d\u00e9finitives. Si Gilles Forray d\u00e9missionne alors de son mandat de conseiller g\u00e9n\u00e9ral, Jacques Masdeu-Arus reste d\u00e9put\u00e9 des Yvelines et conseiller municipal d'opposition.\nLe 6 ao\u00fbt 2009, le Conseil constitutionnel prononce sa d\u00e9ch\u00e9ance de son mandat dans sa d\u00e9cision n\u00b02009-20 D. Une \u00e9lection l\u00e9gislative partielle est donc organis\u00e9e les 11 et 18 octobre 2009, gagn\u00e9e par David Douillet ; Fatiha El Masaoudi, suivante sur la liste Union pour Poissy, le remplace en septembre au conseil municipal. Jacques Masdeu-Arus se retire d\u00e9finitivement de la vie politique. Il meurt le 4 novembre 2018 des suites de la maladie d'Alzheimer.",
+    "affaires": [
+        {
+            "date_condamnation": "2009-05-20",
+            "infraction": "Corruption passive et recel d'abus de biens sociaux",
+            "titre": "Affaire B\u00e9dier",
+            "description": "Condamnation pour corruption passive et recel d'abus de biens sociaux dans le cadre de l'affaire B\u00e9dier.",
+            "prison_total_months": 24,
+            "prison_sursis_months": 24,
+            "amende_total": 75000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 120,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Cinq ans de privation des droits civiques",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Corruption",
+                "Abus de bien sociaux"
+            ],
+            "score": 138.0
+        }
+    ],
+    "position": 0.5625
+}

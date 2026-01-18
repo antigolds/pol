@@ -12,7 +12,7 @@ from datetime import date
 from glob import glob
 import re
 
-from config import DB_PATH, TOM_PARTIES
+from config import DB_PATH, TOM_PARTIES, INTERMEDIATE_PATH
 from log import info
 import numpy as np
 
@@ -292,6 +292,10 @@ def _dumper(obj) :
 
     raise Exception(f"Can't serialize {type(obj)}")
 
+def politican_filename(politician:Politician, intermediate:bool) :
+    out = INTERMEDIATE_PATH if intermediate else DB_PATH
+    return f"{out}/{politician.name}.{politician.id}.json"
+
 def save_politician(politician:Politician, filename):
     with open(filename, "w") as f :
         json.dump(politician, f, indent=4, default=_dumper)
@@ -299,10 +303,20 @@ def save_politician(politician:Politician, filename):
 def _remove_parenthesis(value) :
     return re.sub(r"\(.*?\)", "", value)
 
-def load_politician(filename, min_year=None, filter_tom=True) :
+
+
+def load_politician(filename, min_year=None, filter_tom=True, raw=False) :
     with open(filename, "r") as f:
         data = json.load(f)
         res = Politician.parse_dict(data)
+
+        # Sort by date
+        res.affaires = sorted(
+            res.affaires,
+            key=lambda affaire: affaire.date_condamnation, reverse=True)
+
+        if raw :
+            return res
 
         #Attach self as author in all affaires
         for affaire in res.affaires:
@@ -324,9 +338,6 @@ def load_politician(filename, min_year=None, filter_tom=True) :
                 return True
             affaires = list(affaire for affaire in affaires if _filter_tom(affaire))
 
-
-        # Sort by date
-        res.affaires = sorted(affaires, key=lambda affaire: affaire.date_condamnation, reverse=True)
 
         # Filter on year
         if min_year:

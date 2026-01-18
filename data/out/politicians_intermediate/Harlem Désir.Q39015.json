@@ -1,0 +1,45 @@
+{
+    "id": "Q39015",
+    "name": "Harlem D\u00e9sir",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Salome_Zourabichvili_and_Harlem_Desir_%28cropped%29.jpg/500px-Salome_Zourabichvili_and_Harlem_Desir_%28cropped%29.jpg",
+    "wikipedia": "https://fr.wikipedia.org/wiki/Harlem_D%C3%A9sir",
+    "description": "Harlem D\u00e9sir, n\u00e9 le 25 novembre 1959 \u00e0 Paris, est un homme politique fran\u00e7ais.\nIl se fait d'abord conna\u00eetre dans les ann\u00e9es 1980 en tant que militant associatif et pr\u00e9sident de SOS Racisme : il est alors particuli\u00e8rement m\u00e9diatis\u00e9 en tant que figure de l'antiracisme en France. Il s'engage sur le plan \u00e9lectoral au d\u00e9but de la d\u00e9cennie suivante et int\u00e8gre G\u00e9n\u00e9ration \u00e9cologie (GE), puis le Parti socialiste (PS). Il est d\u00e9put\u00e9 europ\u00e9en de 1999 \u00e0 2014. Premier secr\u00e9taire du Parti socialiste par int\u00e9rim pendant la campagne pour la primaire pr\u00e9sidentielle socialiste de 2011, il est \u00e9lu \u00e0 ce poste en octobre 2012. Le 9 avril 2014, ayant quitt\u00e9 le secr\u00e9tariat g\u00e9n\u00e9ral apr\u00e8s le revers du PS aux \u00e9lections municipales, il est nomm\u00e9 secr\u00e9taire d'\u00c9tat charg\u00e9 des affaires europ\u00e9ennes au sein des gouvernements Manuel Valls I et gouvernement Manuel Valls II et de celui de Bernard Cazeneuve.\nIl est le repr\u00e9sentant de l'Organisation pour la s\u00e9curit\u00e9 et la coop\u00e9ration en Europe (OSCE) pour la libert\u00e9 des m\u00e9dias entre 2017 et 2020.",
+    "memberships": [
+        {
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "start": "1969-05-04",
+            "end": null
+        }
+    ],
+    "wiki_sections": "\n#### Condamnation judiciaire\n\nDe novembre 1986 \u00e0 octobre 1987, il occupe la pr\u00e9sidence de SOS Racisme tout en \u00e9tant salari\u00e9 par l'\u00ab Association r\u00e9gionale pour la formation et l'\u00e9ducation des migrants \u00bb, bas\u00e9e \u00e0 Lille en tant que \u00ab formateur permanent \u00bb : il per\u00e7oit pour cet emploi fictif, un salaire mensuel net de 8 900 francs. Cela lui vaut d'\u00eatre condamn\u00e9, le 17 d\u00e9cembre 1998, \u00e0 18 mois de prison avec sursis et 30 000 francs d'amende pour recel d'abus de biens sociaux. Harlem D\u00e9sir aurait \u00e9galement b\u00e9n\u00e9fici\u00e9 d'une amnistie de Fran\u00e7ois Mitterrand concernant une dette de 80 000 francs au Tr\u00e9sor public, relative \u00e0 des amendes de stationnement (d\u00e9cision de justice du 9 mai 1992) alors qu'il \u00e9tait pr\u00e9sident de SOS Racisme.\n#### D\u00e9buts\n\nApr\u00e8s avoir quitt\u00e9 SOS Racisme en 1992, Harlem D\u00e9sir fonde un \u00e9ph\u00e9m\u00e8re parti politique appel\u00e9 d'abord Le Mouvement, puis Mouvement action \u00e9galit\u00e9, qui se transforme quelques mois plus tard en club de r\u00e9flexion lorsqu'Harlem D\u00e9sir adh\u00e8re \u00e0 G\u00e9n\u00e9ration \u00e9cologie. Il se pr\u00e9sente sous les couleurs de G\u00e9n\u00e9ration \u00e9cologie aux \u00e9lections l\u00e9gislatives de 1993 dans la onzi\u00e8me circonscription des Yvelines ; apr\u00e8s avoir obtenu 6,84 % des voix au premier tour, il refuse d'appeler \u00e0 voter pour le candidat socialiste au second.\nSix mois plus tard, en d\u00e9cembre 1993, il rejoint le Parti socialiste, dont il int\u00e8gre le bureau national en 1994. Il est alors membre du courant Gauche socialiste.\nEn 2003, il est nomm\u00e9 responsable national pour l'Europe, rejoignant, aux c\u00f4t\u00e9s de Julien Dray, la majorit\u00e9 du parti.\nParall\u00e8lement, il est nomm\u00e9 membre du Conseil \u00e9conomique et social, de 1989 \u00e0 1994, puis de 1997 \u00e0 1999.",
+    "affaires": [
+        {
+            "date_condamnation": "1998-12-17",
+            "infraction": "Recel d'abus de biens sociaux",
+            "titre": "Affaire des salaires fictifs \u00e0 SOS Racisme",
+            "description": "Condamnation pour avoir per\u00e7u un salaire fictif en tant que formateur permanent \u00e0 l'Association r\u00e9gionale pour la formation et l'\u00e9ducation des migrants tout en pr\u00e9sidant SOS Racisme.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 18,
+            "amende_total": 30000,
+            "amende_sursis": 30000,
+            "amende_devise": "franc",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Amnistie pr\u00e9sidentielle (80 000 francs de dette au Tr\u00e9sor public pour amendes de stationnement, d\u00e9cision du 9 mai 1992)",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q170972",
+            "party_label": "Parti socialiste",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Emploi fictif",
+                "Abus de bien sociaux"
+            ],
+            "score": 13.5
+        }
+    ],
+    "position": -0.4125
+}
