@@ -1,5 +1,6 @@
 from base_utils import strip_accents
 from model import EnrichedAffaire
+import re
 
 INFRACTIONS = {
     "Blanchiment d'argent": "blanchiment",
@@ -24,15 +25,29 @@ INFRACTIONS = {
     "Abus de confiance" : "abus confiance",
     "Meurtre" : "meurtre",
     "Rébellion": "rebellion",
-    "Vol" : "Vol",
+    "Vol" : "'vol'",
     "Subornation de témoin": "subornation",
     "Financement illégal de campagne": "financement campagne",
-    "Agression sexuelle": ["viol", "agression sexuelle"]
+    "Agression sexuelle": ["'viol'", "agression sexuelle"]
 }
 
 
 def split_words(words) :
     return list(strip_accents(word.lower()) for word in words.split())
+
+def word_in_phrase(word, phrase):
+
+    if "'" in word:
+        # Exact word
+        word = word.replace("'", "")
+        pattern = fr"\b{word}\b"
+
+        # Vérification
+        return re.search(pattern, phrase)
+    else:
+        return word in phrase
+
+
 
 def classify_infraction(affaire: EnrichedAffaire):
     res = set()
@@ -47,7 +62,7 @@ def classify_infraction(affaire: EnrichedAffaire):
         def matches(value):
             value = strip_accents(value.lower())
             for words in list_words:
-                if all(word in value for word in words):
+                if all(word_in_phrase(word, value) for word in words):
                     return True
             return False
 

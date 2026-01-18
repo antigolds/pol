@@ -341,9 +341,10 @@ def load_politician(filename, min_year=None, filter_tom=True, raw=False) :
 
         # Filter on year
         if min_year:
-            res.affaires = list(
-                affaire for affaire in res.affaires if affaire.date_condamnation.year >= min_year)
+            affaires = list(
+                affaire for affaire in affaires if affaire.date_condamnation.year >= min_year)
 
+        res.affaires = affaires
         res.name = _remove_parenthesis(res.name)
 
         return res
