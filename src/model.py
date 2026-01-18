@@ -243,6 +243,7 @@ class Politician:
     name: str
     image: Optional[str] = None
     wikipedia : Optional[str] = None
+    last_wiki_update : Optional[datetime] = None
     description : Optional[str] = None
     memberships: List[PartyMemberShip] = field(default_factory=list)
     wiki_sections : str = None

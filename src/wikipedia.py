@@ -2,10 +2,13 @@ import requests
 import wikipediaapi
 from wikipediaapi import WikipediaPageSection
 
+from base_utils import chunk_list
 from cache import cache
 from config import WIKI_AGENT, CONDEMN_WORDS
+from datetime import datetime
 
 LANG = "fr"
+WIKI_URL = "https://fr.wikipedia.org/w/api.php"
 
 wapi = wikipediaapi.Wikipedia(
     user_agent=WIKI_AGENT,
@@ -26,6 +29,67 @@ def get_cat_members(cat_name):
         return res
     cat = wapi.page(cat_name)
     return _rec(cat)
+
+
+LAST_UPDATE_LIMIT=50
+
+def get_last_update(title) :
+
+    if isinstance(title, list):
+        titles = title
+    else :
+        titles = [title]
+
+    print("titles", titles)
+
+    if len(titles) > LAST_UPDATE_LIMIT:
+        res = []
+        for chunk in chunk_list(titles, LAST_UPDATE_LIMIT):
+            res += get_last_update(chunk)
+        return res
+
+    url = WIKI_URL
+    params = {
+        "action": "query",
+        "prop": "revisions",
+        "rvprop": "timestamp|user|comment",
+        "titles": "|".join(titles),
+        "format": "json"
+    }
+
+    if len(titles)==1:
+        params.update({"rvlimit": 1})
+
+    headers = {
+        "User-Agent": WIKI_AGENT
+    }
+
+    r = requests.get(url, params=params, headers=headers)
+
+    result = r.json()["query"]
+
+    normalized = {item:item for item in titles}
+    if "normalized" in result:
+            for item in result["normalized"]:
+                normalized[item["from"]] = item["to"]
+
+    def to_date(page) :
+        if "revisions" not in page:
+            return None
+        latest = page["revisions"][0]
+        return datetime.fromisoformat(latest["timestamp"])
+
+    res = {page["title"]: to_date(page) for  page in result["pages"].values()}
+
+    # To list, with same order, taking into account normmization
+    res = list(res[normalized[_title]] for _title in titles)
+
+    if isinstance(title, list):
+        return res
+    else :
+        return res[0]
+
+
 
 
 

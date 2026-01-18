@@ -4,3 +4,4 @@ data/cache/*
 /tmp/*
 tokenstore.json
 
+*.bak
