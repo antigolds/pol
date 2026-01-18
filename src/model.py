@@ -193,36 +193,29 @@ class Party:
     id: str
     name: str
     shortname: str
-    labels: list[str]
+    labels: set[str]
     start: Optional[datetime] = field(metadata=dt_config)
     end: Optional[datetime] = field(metadata=dt_config)
     logo: Optional[str]=None
-    wikipedia : List[str] = field(default_factory=list)
-    positions: List[str] = field(default_factory=list)
-    other_ids: list[str] = field(default_factory=list)
+    wikipedia : set[str] = field(default_factory=set)
+    positions: set[str] = field(default_factory=set)
+    other_ids: set[str] = field(default_factory=set)
     position : float = nan
 
 
     def absorb(self, prev_party):
 
-        all_labels = self.labels + prev_party.labels
-        self.labels =  list(set(all_labels))
-
-        all_wiki = self.wikipedia + prev_party.wikipedia
-        self.wikipedia =list(set(all_wiki))
-
-        all_positions = self.positions + prev_party.positions
-        self.positions = list(set(all_positions))
+        self.labels = self.labels | prev_party.labels
+        self.wikipedia = self.wikipedia | prev_party.wikipedia
+        self.positions = self.positions | prev_party.positions
 
         self.end = max_date(self.end, prev_party.end)
         self.start = min(self.start, prev_party.start)
 
-        #self.shortname = prev_party.shortname + " / " + self.shortname
-
         positions = np.array([self.position, prev_party.position])
         self.position = float(np.nanmean(positions))
 
-        self.other_ids.append(prev_party.id)
+        self.other_ids.add(prev_party.id)
 
 
 
@@ -276,10 +269,14 @@ class Politician:
             affaires=affaires)
 
 
-    def short_description(self, nb_sentences= 3):
+    def short_description(self, max_size=500):
         sentences = self.description.split(".")
-        sentences = sentences[:nb_sentences]
-        return ". ".join(sentences)
+        if len(sentences) < 1 :
+            return ""
+        res = sentences.pop(0)
+        while len(res) < max_size and len(sentences) > 0:
+            res += "." + sentences.pop(0)
+        return res
 
     #positions: List[Position] = field(default_factory=list)# key = statement id
 

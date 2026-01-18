@@ -1,6 +1,6 @@
 from webapp.data import get_data
 from webapp.template import main_template
-from nicegui import ui
+from nicegui import ui, html
 
 from webapp.utils import format_affaire, format_parties
 
@@ -29,7 +29,7 @@ def politician_page(id, name) :
 
                 format_parties(politician)
 
-                ui.markdown(politician.short_description())
+                html.p(politician.short_description()).classes("p-2")
                 ui.link("🌐 Page Wikipédia", politician.wikipedia)
 
 
