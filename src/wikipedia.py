@@ -7,6 +7,8 @@ from cache import cache
 from config import WIKI_AGENT, CONDEMN_WORDS
 from datetime import datetime
 
+from model import Politician
+
 LANG = "fr"
 WIKI_URL = "https://fr.wikipedia.org/w/api.php"
 

@@ -3,16 +3,9 @@
     "name": "Michel Noir",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Michel_Noir_en_mai_2014.jpg/500px-Michel_Noir_en_mai_2014.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Michel_Noir",
+    "last_wiki_update": "2025-12-21T00:38:22+00:00",
     "description": "Michel Noir, n\u00e9 le 19 mai 1944 dans le 2e arrondissement de Lyon (Rh\u00f4ne), est un homme politique fran\u00e7ais, ancien d\u00e9put\u00e9 du Rh\u00f4ne et maire de Lyon. Condamn\u00e9 dans l'affaire Pierre Botton, il doit abandonner la politique et rejoint le monde des affaires en cr\u00e9ant une startup d'informatique.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n# Michel Noir\n\n\nMichel Noir, n\u00e9 le 19 mai 1944 dans le 2e arrondissement de Lyon (Rh\u00f4ne), est un homme politique fran\u00e7ais, ancien d\u00e9put\u00e9 du Rh\u00f4ne et maire de Lyon. Condamn\u00e9 dans l'affaire Pierre Botton, il doit abandonner la politique et rejoint le monde des affaires en cr\u00e9ant une startup d'informatique.\n\n### Fin de carri\u00e8re politique\n\nEn mars 1993, Michel Noir est mis en examen par le juge Philippe Courroye, dans le cadre de l\u2019affaire Botton, son gendre Pierre Botton ayant \u00e9t\u00e9 son directeur de campagne.\nEn 1996, il doit quitter la vie politique apr\u00e8s sa condamnation en appel, le 10 janvier 1996, \u00e0 dix-huit mois de prison avec sursis et cinq ans d'in\u00e9ligibilit\u00e9 pour recel d\u2019abus de biens sociaux.\nEn 2003, il est d\u00e9finitivement condamn\u00e9 dans l'affaire dite des \u00ab comptes suisses \u00bb \u00e0 dix-huit mois de prison avec sursis et quinze mille euros d'amende pour abus et recel de biens sociaux.",
     "affaires": [
         {
@@ -30,14 +23,12 @@
             "autre_peine": "Abandon de la vie politique",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Abus de bien sociaux"
-            ],
-            "score": 73.5
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         },
         {
             "date_condamnation": "2003-01-01",
@@ -54,15 +45,13 @@
             "autre_peine": "None",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Abus de bien sociaux"
-            ],
-            "score": 13.5
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

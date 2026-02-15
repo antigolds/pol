@@ -3,16 +3,9 @@
     "name": "Ren\u00e9 Vestri",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Rene_vestri.jpg/500px-Rene_vestri.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Vestri",
+    "last_wiki_update": "2026-02-14T17:48:41+00:00",
     "description": "Ren\u00e9 Vestri, n\u00e9 le 25 octobre 1938 \u00e0 Nice et mort le 6 f\u00e9vrier 2013 \u00e0 Paris, est un homme politique fran\u00e7ais.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Biographie\n\nMaire de Saint-Jean-Cap-Ferrat \u00e0 partir de 1983 et conseiller g\u00e9n\u00e9ral des Alpes-Maritimes (de 1985 \u00e0 2011), il est \u00e9lu s\u00e9nateur des Alpes-Maritimes, \u00e0 la t\u00eate d'une liste divers droite, en 2008. Il rejoint ensuite le groupe UMP au S\u00e9nat.\nIl est le pr\u00e9sident fondateur de \u00ab SOS Grand Bleu \u00bb, association ayant pour but la d\u00e9fense et la protection des esp\u00e8ces (c\u00e9tac\u00e9s) vivant en M\u00e9diterran\u00e9e, cr\u00e9\u00e9e en 1989.\nEn avril 2010, il est mis en examen pour \u00ab blanchiment \u00e0 titre habituel et en bande organis\u00e9e, trafic d'influence et association de malfaiteurs \u00bb dans le cadre d'une autre affaire de corruption sur la C\u00f4te d'Azur. Dans ce dossier, le S\u00e9nat autorise la lev\u00e9e de son immunit\u00e9 parlementaire le 21 janvier 2010. En octobre 2011, il est condamn\u00e9 \u00e0 trois mois de prison en sursis et 3 000 \u20ac d'amende pour travail dissimul\u00e9 et d\u00e9tournement de subventions europ\u00e9ennes pour avoir utilis\u00e9 des subventions destin\u00e9es \u00e0 un \u00e9change culturel afin de financer des activit\u00e9s municipales sans lien avec l'objet de la subvention.\nTr\u00e8s fatigu\u00e9, il meurt en cours de mandat.",
     "affaires": [
         {
@@ -30,13 +23,13 @@
             "autre_peine": "Interdiction d'exercer une fonction publique (non pr\u00e9cis\u00e9e)",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [],
-            "score": 2.25
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

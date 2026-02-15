@@ -3,7 +3,7 @@
     "name": "Renaud Donnedieu de Vabres",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/RD_de_Vabres_Cannes_2006_%28cropped%29.jpg/500px-RD_de_Vabres_Cannes_2006_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Renaud_Donnedieu_de_Vabres",
-    "last_wiki_update": "2025-12-21T17:45:53+00:00",
+    "last_wiki_update": "2026-01-22T21:25:23+00:00",
     "description": "Renaud Donnedieu de Vabres, n\u00e9 le 13 mars 1954 \u00e0 Neuilly-sur-Seine (Seine), est un homme politique fran\u00e7ais.\nMembre de l\u2019UDF-PR puis de l'UMP, il occupe diff\u00e9rents postes minist\u00e9riels sous le gouvernement Raffarin (Affaires europ\u00e9ennes en 2002 puis Culture et Communication de 2004 \u00e0 2007).\nImpliqu\u00e9 dans le volet financier de l'affaire Karachi, il est condamn\u00e9 en 2020 \u00e0 cinq ans de prison, dont deux avec sursis, peine r\u00e9duite en appel le 21 janvier 2025 \u00e0 4 ans avec sursis et 50 000 euros d'amende.",
     "memberships": [
         {
@@ -31,30 +31,6 @@
     "wiki_sections": "\n# Renaud Donnedieu de Vabres\n\n\nRenaud Donnedieu de Vabres, n\u00e9 le 13 mars 1954 \u00e0 Neuilly-sur-Seine (Seine), est un homme politique fran\u00e7ais.\nMembre de l\u2019UDF-PR puis de l'UMP, il occupe diff\u00e9rents postes minist\u00e9riels sous le gouvernement Raffarin (Affaires europ\u00e9ennes en 2002 puis Culture et Communication de 2004 \u00e0 2007).\nImpliqu\u00e9 dans le volet financier de l'affaire Karachi, il est condamn\u00e9 en 2020 \u00e0 cinq ans de prison, dont deux avec sursis, peine r\u00e9duite en appel le 21 janvier 2025 \u00e0 4 ans avec sursis et 50 000 euros d'amende.\n\n#### Ministre d\u00e9l\u00e9gu\u00e9 aux Affaires europ\u00e9ennes\n\nLe 7 mai 2002, Renaud Donnedieu de Vabres est nomm\u00e9 ministre d\u00e9l\u00e9gu\u00e9 aux Affaires europ\u00e9ennes dans le premier gouvernement Raffarin. Mis en examen en qualit\u00e9 de directeur de cabinet de Fran\u00e7ois L\u00e9otard, Pr\u00e9sident du d\u00e9funt Parti r\u00e9publicain en 1996, il quitte ce gouvernement le 17 juin 2002.\nDans cette affaire, il est condamn\u00e9 le 16 f\u00e9vrier 2004 pour blanchiment d'argent au versement, pour avoir particip\u00e9, sur instruction du pr\u00e9sident du Parti r\u00e9publicain, \u00e0 l'op\u00e9ration d'utilisation des fonds sp\u00e9ciaux de Matignon pour l'acquisition par le Parti r\u00e9publicain de son si\u00e8ge social. Il a cependant \u00e9t\u00e9 relax\u00e9 des faits de \u00ab complicit\u00e9 d'infraction \u00e0 la l\u00e9gislation sur le financement des partis politiques \u00bb. Sans autre peine qu'une amende de quinze mille euros, il b\u00e9n\u00e9ficie, trois ans apr\u00e8s le paiement de celle-ci, d'une r\u00e9habilitation.\n### Affaire Karachi\n\nIl est mis en examen pour complicit\u00e9 d'abus de biens sociaux dans le volet financier de l'affaire Karachi en d\u00e9cembre 2011, avouant avoir impos\u00e9 Ziad Takieddine dans les n\u00e9gociations du contrat Agosta avec le Pakistan en 1994. Le proc\u00e8s se tient du 7 au 31 octobre 2019 au tribunal correctionnel de Paris. Il est condamn\u00e9, le 15 juin 2020, \u00e0 cinq ans de prison dont deux avec sursis et \u00e0 de lourdes amendes.  La justice souligne que l'ancien ministre a eu \u00ab un r\u00f4le d\u00e9terminant d\u2019interlocuteur privil\u00e9gi\u00e9 \u00bb du r\u00e9seau Takieddine. Le tribunal note encore qu\u2019il \u00ab a re\u00e7u des fonds de la part de M. Ziad Takieddine pouvant s\u2019analyser comme \u201cun retour d\u2019ascenseur\u201d pour avoir appuy\u00e9 l\u2019introduction de son r\u00e9seau dans les march\u00e9s saoudien et pakistanais \u00bb.",
     "affaires": [
         {
-            "date_condamnation": "2004-02-16",
-            "infraction": "Blanchiment d'argent au versement",
-            "titre": "Affaire du financement du Parti r\u00e9publicain",
-            "description": "Participation \u00e0 l'utilisation des fonds sp\u00e9ciaux de Matignon pour l'acquisition du si\u00e8ge du Parti r\u00e9publicain sur instruction de Fran\u00e7ois L\u00e9otard.",
-            "prison_total_months": 0,
-            "prison_sursis_months": 0,
-            "amende_total": 15000,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 0,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "R\u00e9habilitation apr\u00e8s paiement de l'amende (trois ans apr\u00e8s)",
-            "etat_recours": "definitif",
-            "author": null,
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party": null,
-            "party_sure": false,
-            "norm_infractions": [
-                "Blanchiment d'argent"
-            ],
-            "score": 0.0
-        },
-        {
             "date_condamnation": "2025-01-21",
             "infraction": "Complicit\u00e9 d'abus de biens sociaux",
             "titre": "Affaire Karachi (volet financier)",
@@ -77,6 +53,30 @@
                 "Abus de bien sociaux"
             ],
             "score": 36.0
+        },
+        {
+            "date_condamnation": "2004-02-16",
+            "infraction": "Blanchiment d'argent au versement",
+            "titre": "Affaire du financement du Parti r\u00e9publicain",
+            "description": "Participation \u00e0 l'utilisation des fonds sp\u00e9ciaux de Matignon pour l'acquisition du si\u00e8ge du Parti r\u00e9publicain sur instruction de Fran\u00e7ois L\u00e9otard.",
+            "prison_total_months": 0,
+            "prison_sursis_months": 0,
+            "amende_total": 15000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "R\u00e9habilitation apr\u00e8s paiement de l'amende (trois ans apr\u00e8s)",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q827415",
+            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [
+                "Blanchiment d'argent"
+            ],
+            "score": 0.0
         }
     ],
     "position": 0.31875

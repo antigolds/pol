@@ -3,16 +3,9 @@
     "name": "Roselyne Bachelot",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Roselyne_Bachelot_%281%29_%28cropped%29.JPG/500px-Roselyne_Bachelot_%281%29_%28cropped%29.JPG",
     "wikipedia": "https://fr.wikipedia.org/wiki/Roselyne_Bachelot",
+    "last_wiki_update": "2025-12-31T21:46:36+00:00",
     "description": "Roselyne Bachelot, n\u00e9e Narquin le 24 d\u00e9cembre 1946 \u00e0 Nevers (Ni\u00e8vre), est une femme politique, animatrice de radio et de t\u00e9l\u00e9vision fran\u00e7aise.\nDocteure en pharmacie de formation, Roselyne Bachelot est ministre de l'\u00c9cologie et du D\u00e9veloppement durable de 2002 \u00e0 2004, dans les gouvernements Raffarin I et Raffarin II, sous la pr\u00e9sidence de Jacques Chirac.\nSous la pr\u00e9sidence de Nicolas Sarkozy, elle est ministre de la Sant\u00e9 et des Sports de 2007 \u00e0 2010 dans les gouvernements Fillon I et Fillon II, et ministre des Solidarit\u00e9s et de la Coh\u00e9sion sociale de 2010 \u00e0 2012 dans le gouvernement Fillon III.\nElle commence ensuite une carri\u00e8re dans les m\u00e9dias. Elle est notamment chroniqueuse dans l'\u00e9mission Le Grand 8 diffus\u00e9e sur D8 (2012-2016), animatrice de 100 % Bachelot sur RMC (2016-2017), ainsi que de plusieurs \u00e9missions sur LCI entre 2017 et 2020 puis chroniqueuse sur BFM TV \u00e0 partir de septembre 2022. Elle intervient \u00e9galement dans l'\u00e9mission Les Grosses T\u00eates, sur RTL, entre 2015 et 2020 puis \u00e0 partir de septembre 2022.\nElle exerce \u00e0 nouveau une fonction politique en tant que ministre de la Culture dans le gouvernement Castex, sous la pr\u00e9sidence d'Emmanuel Macron, de 2020 \u00e0 2022.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n### Jeunesse\n\nElle est envoy\u00e9e en pensionnat \u00e0 sept ans. Elle re\u00e7oit une \u00e9ducation stricte dans le coll\u00e8ge La Retraite-Sacr\u00e9-C\u0153ur, \u00e0 Angers, o\u00f9, \u00e0 huit ans, les religieuses lui font redoubler sa classe malgr\u00e9 son niveau, la consid\u00e9rant comme trop jeune pour entrer en sixi\u00e8me. Elle y fait de trois \u00e0 quatre heures de musique par jour.\nElle raconte aussi que durant sa terminale une religieuse s'\u00e9tait prise d'amour pour elle. Elle lui envoyait des mots doux, des lettres enflamm\u00e9es. La religieuse appelait Roselyne Bachelot \u00ab petit masque courageux \u00bb.\nElle pratique le piano d\u00e8s l'\u00e2ge de trois ans et demi et le chant jusqu'\u00e0 l'\u00e2ge de vingt ans. Elle d\u00e9couvre sa passion pour l'op\u00e9ra \u00e0 vingt-quatre ans lorsqu'un ami l'emm\u00e8ne pour la premi\u00e8re fois au Festival de V\u00e9rone.\n## Condamnation judiciaire\n\nEn avril 2016, le joueur de tennis espagnol Rafael Nadal annonce avoir d\u00e9pos\u00e9 une plainte en diffamation visant Roselyne Bachelot, pour l'avoir accus\u00e9 de dopage. Dans cette affaire, elle est condamn\u00e9e par le tribunal correctionnel pour diffamation, le 16 novembre 2017, \u00e0 500 euros d'amende avec sursis et 10 000 euros de dommages et int\u00e9r\u00eats.",
     "affaires": [
         {
@@ -30,15 +23,13 @@
             "autre_peine": "10 000 euros de dommages et int\u00e9r\u00eats",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Diffamation"
-            ],
-            "score": 0.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

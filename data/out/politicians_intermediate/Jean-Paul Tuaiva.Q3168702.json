@@ -3,23 +3,9 @@
     "name": "Jean-Paul Tuaiva",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Paul_Tuaiva",
+    "last_wiki_update": "2025-12-17T15:02:13+00:00",
     "description": "Jean-Paul Tuaiva, n\u00e9 le 30 octobre 1972 \u00e0 Papeete, est un homme politique fran\u00e7ais. Il est \u00e9lu d\u00e9put\u00e9 lors des l\u00e9gislatives de 2012 dans la troisi\u00e8me circonscription de la Polyn\u00e9sie fran\u00e7aise. Soutien d'Alain Jupp\u00e9 pour la primaire pr\u00e9sidentielle des R\u00e9publicains de 2016, il ne se repr\u00e9sente pas lors des \u00e9lections l\u00e9gislatives de 2017.",
-    "memberships": [
-        {
-            "party_id": "Q82892",
-            "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
-            "party": null,
-            "start": "2012-09-18",
-            "end": null
-        },
-        {
-            "party_id": "Q23691290",
-            "party_label": "Tapura Huiraatira",
-            "party": null,
-            "start": "2016-02-20",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Affaire Team Lead\n\nLe 16 juin 2016, il est condamn\u00e9 \u00e0 2 ans de prison avec sursis et 5 ans d'in\u00e9ligibilit\u00e9 pour avoir financ\u00e9 avec sa r\u00e9serve parlementaire \u00e0 hauteur de 22 millions de francs Pacifique l\u2019association \u2013 sans activit\u00e9 \u2013 Team Lead, avant d'en toucher une partie. Apr\u00e8s avoir reconnu les faits de d\u00e9tournement de fonds publics et annonc\u00e9 publiquement qu'il arr\u00eatait la politique, il fait appel le 27 juin 2016, jugeant la peine trop lourde et estimant avoir des dossiers en cours \u00e0 traiter.",
     "affaires": [
         {
@@ -37,15 +23,13 @@
             "autre_peine": "aucune",
             "etat_recours": "appel",
             "author": null,
-            "party_id": "Q23691290",
-            "party_label": "Tapura Huiraatira",
+            "party_id": null,
+            "party_label": null,
             "party": null,
             "party_sure": false,
-            "norm_infractions": [
-                "D\u00e9tournement de fonds publics"
-            ],
-            "score": 78.0
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.15
+    "position": NaN
 }

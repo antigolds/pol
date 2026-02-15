@@ -3,7 +3,7 @@
     "name": "Timoth\u00e9e Houssin",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/20240708-P1020457_Timoth%C3%A9e_Houssin_Wikipedia.jpg/500px-20240708-P1020457_Timoth%C3%A9e_Houssin_Wikipedia.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Houssin",
-    "last_wiki_update": "2025-10-24T17:37:57+00:00",
+    "last_wiki_update": "2026-02-12T18:00:53+00:00",
     "description": "Timoth\u00e9e Houssin, n\u00e9 le 29 juillet 1988 \u00e0 Lille (Nord), est un homme politique fran\u00e7ais.\nMembre du Rassemblement national, il est \u00e9lu d\u00e9put\u00e9 dans la 5e circonscription de l'Eure lors des \u00e9lections l\u00e9gislatives de 2022. Il si\u00e8ge au sein du groupe RN et est membre de la commission des Lois de l'Assembl\u00e9e nationale.\nIl est \u00e9galement conseiller r\u00e9gional de Normandie depuis 2016, r\u00e9\u00e9lu en 2021.\nIl a \u00e9t\u00e9 conseiller municipal de Louviers de 2020 \u00e0 2022, et auparavant conseiller municipal de Barentin de 2014 \u00e0 2020.",
     "memberships": [
         {
@@ -14,13 +14,13 @@
             "end": null
         }
     ],
-    "wiki_sections": "\n## Affaire judiciaire\n\nPour avoir \u00e9t\u00e9, entre juillet 2014 et fin janvier 2015, l\u2019attach\u00e9 parlementaire de Nicolas Bay, Timoth\u00e9e Houssin est mis en examen le 20 mars 2018 pour recel d'abus de confiance, dans le cadre de l'affaire des emplois pr\u00e9sum\u00e9s fictifs d\u2019assistants des eurod\u00e9put\u00e9s du Front national dont le proc\u00e8s est pr\u00e9vu de septembre \u00e0 novembre 2024. L\u2019Union europ\u00e9enne a \u00e9valu\u00e9 son pr\u00e9judice dans l\u2019affaire des \u00ab faux assistants \u00bb \u00e0 sept millions d\u2019euros.\nEn novembre 2024, le parquet requiert contre Timoth\u00e9e Houssin, 10 mois de prison avec sursis, 10 000 euros d\u2019amende et un an d'in\u00e9ligibilit\u00e9 avec ex\u00e9cution provisoire. Lundi 31 mars 2025, le tribunal correctionnel de Paris condamne Timoth\u00e9e Houssin \u00e0 six mois de prison avec sursis et \u00e0 un an d'in\u00e9ligibilit\u00e9 sans ex\u00e9cution provisoire pour recel de d\u00e9tournement de fonds publics.",
+    "wiki_sections": "\n## Affaire judiciaire\n\nPour avoir \u00e9t\u00e9, entre juillet 2014 et fin janvier 2015, l\u2019attach\u00e9 parlementaire de Nicolas Bay, Timoth\u00e9e Houssin est mis en examen le 20 mars 2018 pour recel d'abus de confiance, dans le cadre de l'affaire des emplois pr\u00e9sum\u00e9s fictifs d\u2019assistants des eurod\u00e9put\u00e9s du Front national dont le proc\u00e8s est pr\u00e9vu de septembre \u00e0 novembre 2024. L\u2019Union europ\u00e9enne a \u00e9valu\u00e9 son pr\u00e9judice dans l\u2019affaire des \u00ab faux assistants \u00bb \u00e0 sept millions d\u2019euros.\nEn novembre 2024, le parquet requiert contre Timoth\u00e9e Houssin, 10 mois de prison avec sursis, 10 000 euros d\u2019amende et un an d'in\u00e9ligibilit\u00e9 avec ex\u00e9cution provisoire. Lundi 31 mars 2025, le tribunal correctionnel de Paris condamne Timoth\u00e9e Houssin \u00e0 six mois de prison avec sursis et \u00e0 un an d'in\u00e9ligibilit\u00e9 sans ex\u00e9cution provisoire pour recel de d\u00e9tournement de fonds publics.\nEn janvier 2026, l\u2019eurod\u00e9put\u00e9 Nicolas Bay reconnait avoir employ\u00e9 son assistant Timoth\u00e9e Houssin \u00e0 des t\u00e2ches qui ne concernaient pas le Parlement europ\u00e9en, devant la cour d\u2019appel de Paris. Mais il dit n\u2019avoir pas eu conscience de commettre un d\u00e9lit. En f\u00e9vrier, le parquet g\u00e9n\u00e9ral demande, \u00e0 l'encontre de Timoth\u00e9e Houssin, six mois de prison avec sursis simple et une peine d\u2019in\u00e9ligibilit\u00e9 d\u2019un an, pour recel de d\u00e9tournements de fonds publics, comme en premi\u00e8re instance. La cour rendra sa d\u00e9cision le 7 juillet.",
     "affaires": [
         {
             "date_condamnation": "2025-03-31",
             "infraction": "Recel de d\u00e9tournement de fonds publics",
             "titre": "Affaire des emplois pr\u00e9sum\u00e9s fictifs d\u2019assistants des eurod\u00e9put\u00e9s du Front national",
-            "description": "Condamnation pour recel d'abus de confiance li\u00e9 \u00e0 l'emploi fictif d'assistants parlementaires au sein du Front national, avec un pr\u00e9judice \u00e9valu\u00e9 \u00e0 7 millions d'euros par l'UE.",
+            "description": "Timoth\u00e9e Houssin a \u00e9t\u00e9 condamn\u00e9 pour avoir exerc\u00e9 des fonctions d'attach\u00e9 parlementaire pour Nicolas Bay sans lien r\u00e9el avec le Parlement europ\u00e9en, d\u00e9tournant ainsi des fonds publics europ\u00e9ens.",
             "prison_total_months": 6,
             "prison_sursis_months": 6,
             "amende_total": 0,
@@ -28,7 +28,7 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 12,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "ex\u00e9cution provisoire lev\u00e9e",
+            "autre_peine": null,
             "etat_recours": "appel",
             "author": null,
             "party_id": "Q205150",

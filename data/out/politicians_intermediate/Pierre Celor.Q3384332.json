@@ -3,23 +3,16 @@
     "name": "Pierre Celor",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Pierre_Celor",
+    "last_wiki_update": "2025-12-17T22:31:27+00:00",
     "description": "Pierre Celor, n\u00e9 le 19 avril 1902 \u00e0 Tulle et mort le 6 avril 1957 \u00e0 Paris (15e), est un homme politique fran\u00e7ais, dirigeant du Parti communiste fran\u00e7ais jusqu'\u00e0 l'affaire du \u00ab groupe Barb\u00e9-Celor \u00bb en 1931.",
-    "memberships": [
-        {
-            "party_id": "Q111606973",
-            "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
-            "party": null,
-            "start": "2003-01-01",
-            "end": null
-        }
-    ],
-    "wiki_sections": "\n## Biographie\n\nFils d'un coiffeur, venu au militantisme par le syndicalisme, Pierre Celor adh\u00e8re en 1923 au Parti communiste fran\u00e7ais et devient permanent en 1925. \nDe 1929 \u00e0 1931, il est l'un des quatre secr\u00e9taires du Comit\u00e9 Central, aux c\u00f4t\u00e9s de Maurice Thorez et Henri Barb\u00e9, mais, comme celui-ci, il tombe en disgr\u00e2ce au sein du Komintern. Exclu du Parti, il n\u2019eut aucune activit\u00e9 politique de 1932 \u00e0 1941.\nApr\u00e8s avoir \u00e9t\u00e9 membre du Rassemblement national populaire de Marcel D\u00e9at en 1941, il rejoint en 1942 le Parti populaire fran\u00e7ais de Jacques Doriot. Membre du bureau politique du PPF, il est secr\u00e9taire adjoint charg\u00e9 des probl\u00e8mes corporatifs. En ao\u00fbt 1944, il gagne l'Allemagne avec les autres doriotistes. Il dirige alors l'\u00e9cole S4, charg\u00e9e de former les futurs cadres politiques que Doriot r\u00eave d'implanter clandestinement dans la France lib\u00e9r\u00e9e en inversant le mod\u00e8le de la R\u00e9sistance. En 1945, il part se r\u00e9fugier en Italie mais y est arr\u00eat\u00e9. \nCondamn\u00e9 en 1947 \u00e0 sept ans de prison pour collaboration par la Haute Cour de Justice, il b\u00e9n\u00e9ficie d'une gr\u00e2ce deux ans plus tard. \nPar la suite, il participe \u00e0 la revue anticommuniste BEIPI (renomm\u00e9e Est & Ouest en 1956) de Georges Albertini et se rapproche des catholiques traditionalistes.",
+    "memberships": [],
+    "wiki_sections": "\n## Biographie\n\nFils d'un coiffeur, venu au militantisme par le syndicalisme, Pierre Celor adh\u00e8re en 1923 au Parti communiste fran\u00e7ais et devient permanent en 1925.\nDe 1929 \u00e0 1931, il est l'un des quatre secr\u00e9taires du Comit\u00e9 Central, aux c\u00f4t\u00e9s de Maurice Thorez et Henri Barb\u00e9, mais, comme celui-ci, il tombe en disgr\u00e2ce au sein du Komintern. Exclu du Parti, il n\u2019eut aucune activit\u00e9 politique de 1932 \u00e0 1941.\nApr\u00e8s avoir \u00e9t\u00e9 membre du Rassemblement national populaire de Marcel D\u00e9at en 1941, il rejoint en 1942 le Parti populaire fran\u00e7ais de Jacques Doriot. Membre du bureau politique du PPF, il est secr\u00e9taire adjoint charg\u00e9 des probl\u00e8mes corporatifs. En ao\u00fbt 1944, il gagne l'Allemagne avec les autres doriotistes. Il dirige alors l'\u00e9cole S4, charg\u00e9e de former les futurs cadres politiques que Doriot r\u00eave d'implanter clandestinement dans la France lib\u00e9r\u00e9e en inversant le mod\u00e8le de la R\u00e9sistance. En 1945, il part se r\u00e9fugier en Italie mais y est arr\u00eat\u00e9.\nCondamn\u00e9 en 1947 \u00e0 sept ans de prison pour collaboration par la Haute Cour de Justice, il b\u00e9n\u00e9ficie d'une gr\u00e2ce deux ans plus tard.\nPar la suite, il participe \u00e0 la revue anticommuniste BEIPI (renomm\u00e9e Est & Ouest en 1956) de Georges Albertini et se rapproche des catholiques traditionalistes.",
     "affaires": [
         {
             "date_condamnation": "1947-01-01",
-            "infraction": "Collaboration avec l'ennemi",
-            "titre": "Affaire de collaboration avec le r\u00e9gime de Vichy et le PPF",
-            "description": "Condamn\u00e9 pour son r\u00f4le au sein du Parti populaire fran\u00e7ais (PPF) et son activit\u00e9 de propagande et formation de cadres sous l'occupation allemande.",
+            "infraction": "collaboration",
+            "titre": "Collaboration avec l'ennemi",
+            "description": "Condamn\u00e9 pour collaboration avec l'ennemi pendant la Seconde Guerre mondiale",
             "prison_total_months": 84,
             "prison_sursis_months": 0,
             "amende_total": 0,
@@ -27,16 +20,16 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 0,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "Gr\u00e2ce accord\u00e9e en 1949 apr\u00e8s 2 ans d'ex\u00e9cution",
+            "autre_peine": null,
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q111606973",
-            "party_label": "Parti communiste de France (marxiste-l\u00e9niniste-mao\u00efste)",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [],
-            "score": 252.0
+            "score": NaN
         }
     ],
-    "position": -1.0
+    "position": NaN
 }

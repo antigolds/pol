@@ -3,16 +3,9 @@
     "name": "Louis Althap\u00e9",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Althap%C3%A9",
+    "last_wiki_update": "2026-01-12T12:08:29+00:00",
     "description": "Louis Althap\u00e9 est un homme politique fran\u00e7ais, n\u00e9 le 6 novembre 1947.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Condamnation\n\nEn 2005, Louis Althap\u00e9 est condamn\u00e9 \u00e0 24 mois de prison avec sursis et \u00e0 50 000 \u20ac d'amende pour banqueroute, faux et usage de faux, abus de biens sociaux et escroquerie.",
     "affaires": [
         {
@@ -30,17 +23,13 @@
             "autre_peine": "None",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Escroquerie",
-                "Faux et usage de faux",
-                "Abus de bien sociaux"
-            ],
-            "score": 18.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

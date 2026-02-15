@@ -97,7 +97,7 @@ def _max_date(date1, date2) :
 def add_party_memberships(parties : Parties, politician:Politician):
     """Add memberships from wikidata and infoboxes"""
     memberships = fetch_party_memberships_from_wiki(parties, politician.id)
-    memberships += fetch_memberships_from_infoboxes(parties, politician.name)
+    memberships += fetch_memberships_from_infoboxes(parties, politician)
 
     # Add start/end date of parties to missing start/end membership
     for membership in memberships:
@@ -153,7 +153,7 @@ def merge_politicians(wikidata, wikipedia) -> List[Politician]:
 
 def fetch_affaires(politician: Politician):
 
-    text = extract_sections(politician.name)
+    text = extract_sections(politician.name, cache_newer_than=politician.last_wiki_update)
     res = extract_wiki_condamnation(politician.name, text)
 
     # Upgrade to enriched affaire
@@ -340,7 +340,9 @@ def close_parenthesis(text: str) -> str:
 # False Markdown syntax [text]{url}
 MARKDOWN_LINK_RE = re.compile(r'\[([^\]]+)\]\{([^\}]+)\}')
 
-def fetch_memberships_from_infoboxes(all_parties: Parties, name) :
+def fetch_memberships_from_infoboxes(all_parties: Parties, politician: Politician) -> list[PartyMemberShip] :
+
+    name = politician.name
 
     def _replace_link(match) :
         """Lookup link"""
@@ -375,7 +377,7 @@ def fetch_memberships_from_infoboxes(all_parties: Parties, name) :
 
     res = []
 
-    infobox = get_infobox(name)
+    infobox = get_infobox(name, cache_newer_than=politician.last_wiki_update)
     if infobox is None:
         warning(f"No infobox found for {name}")
         return res

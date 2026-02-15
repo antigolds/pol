@@ -3,23 +3,9 @@
     "name": "Michel Giraud",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Michel_Giraud",
+    "last_wiki_update": "2025-12-21T06:14:15+00:00",
     "description": "Michel Giraud est un homme politique fran\u00e7ais n\u00e9 le 14 juillet 1929 \u00e0 Pontoise et mort le 27 octobre 2011 \u00e0 Suresnes. Il fut notamment ministre du Travail, d\u00e9put\u00e9 et s\u00e9nateur du Val-de-Marne, pr\u00e9sident du conseil r\u00e9gional d'\u00cele-de-France et pr\u00e9sident de l'Association des maires de France.",
-    "memberships": [
-        {
-            "party_id": "Q1904825",
-            "party_label": "Union des d\u00e9mocrates pour la R\u00e9publique",
-            "party": null,
-            "start": "1967-11-26",
-            "end": "1976-12-05"
-        },
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Biographie\n\nProfesseur de lettres, il commence sa carri\u00e8re politique de gaulliste \u00e0 la fin des ann\u00e9es 1960, en devenant conseiller g\u00e9n\u00e9ral du Val-de-Marne puis maire du Perreux-sur-Marne. \nRalli\u00e9 au RPR de Jacques Chirac, farouche partisan de la d\u00e9centralisation, il est \u00e9lu en 1976 premier pr\u00e9sident de l'\u00cele-de-France et est consid\u00e9r\u00e9 comme le \u00ab p\u00e8re fondateur \u00bb de la r\u00e9gion. Imposant le terme \u00ab francilien \u00bb invent\u00e9 en 1983, il dirige la r\u00e9gion de fa\u00e7on quasi-ininterrompue pendant 22 ans. \nFinalement, il renonce \u00e0 briguer un nouveau mandat lors des \u00e9lections r\u00e9gionales de 1998, se trouvant au c\u0153ur d'une affaire politico-financi\u00e8re sur le financement des lyc\u00e9es d'\u00cele-de-France, mise au jour par Claude-Annick Tissot, \u00e0 la t\u00eate de la commission d'appel d'offres et qui fut surnomm\u00e9e la \u00ab Madame propre du RPR \u00bb. Il est condamn\u00e9 le 26 octobre 2005, au terme d'un long proc\u00e8s, \u00e0 quatre ans de prison avec sursis et 80 000 euros d'amende pour complicit\u00e9 de corruption visant le RPR, alors dirig\u00e9 par Jacques Chirac. Michel Giraud ne fait pas appel de sa condamnation, contrairement \u00e0 la majorit\u00e9 des autres inculp\u00e9s.\nIl est nomm\u00e9 ministre du Travail, en 1993, dans le gouvernement de cohabitation d'\u00c9douard Balladur et met en place la loi quinquennale sur l'annualisation du temps de travail et le recours au ch\u00f4mage partiel. Il est le cr\u00e9ateur du premier dispositif du ch\u00e8que emploi-service.\nIl d\u00e9fend le Contrat d'insertion professionnelle (CIP) qui est retir\u00e9 en 1994 sous la pression des \u00e9tudiants qui d\u00e9noncent la cr\u00e9ation d'un \u00ab SMIC-jeunes \u00bb.\nAyant abandonn\u00e9 peu \u00e0 peu toute activit\u00e9 politique, Michel Giraud dirige, entre 1998 et 2011, la Fondation de la deuxi\u00e8me chance, reconnue d'utilit\u00e9 publique (J.O. du 9 f\u00e9vrier 2006), cr\u00e9\u00e9e \u00e0 l'initiative de Vincent Bollor\u00e9 et consacr\u00e9e \u00e0 l'insertion des jeunes.\nIl est le fondateur de la chorale Vent d'Est dont il a \u00e9t\u00e9 chef de ch\u0153ur amateur dans les ann\u00e9es 1950. Il a cr\u00e9\u00e9 un camping pour les choristes \u00e0 Erquy. Vent d'Est existe encore et de nombreux choristes et anciens choristes passent leurs vacances dans ce camping.\nEn 2006, il cr\u00e9e l'association C\u0153urs en Ch\u0153urs qui permet \u00e0 des choristes en situation de handicap de chanter dans les chorales mixtes (handi-valides). Il est l'organisateur du premier concert qui s'est tenu au Palais des Congr\u00e8s de Paris, en direct sur Direct 8, pr\u00e9sent\u00e9 par Philippe Labro.\n\nMichel Giraud est inhum\u00e9 au cimeti\u00e8re du Perreux-sur-Marne (Division 6bis).",
     "affaires": [
         {
@@ -37,15 +23,13 @@
             "autre_peine": "none",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Corruption"
-            ],
-            "score": 36.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

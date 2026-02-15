@@ -3,30 +3,9 @@
     "name": "Jean-Paul Virapoull\u00e9",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Paul_Virapoull%C3%A9",
+    "last_wiki_update": "2026-02-13T21:57:34+00:00",
     "description": "Jean-Paul Virapoull\u00e9, n\u00e9 le 15 mars 1944 \u00e0 Bras-Panon (La R\u00e9union), est un homme politique fran\u00e7ais.\nSuccessivement membre de l\u2019UDF, de l\u2019UMP puis de l\u2019UDI, il est maire de Saint-Andr\u00e9 de 1972 \u00e0 2008 et de 2014 \u00e0 2020. Il exerce \u00e9galement les mandats de d\u00e9put\u00e9 et de s\u00e9nateur entre 1986 et 2011.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        },
-        {
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party": null,
-            "start": "1978-01-01",
-            "end": "2007-01-01"
-        },
-        {
-            "party_id": "Q82892",
-            "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
-            "party": null,
-            "start": "2012-09-18",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n### \u00c9lu de Saint-Andr\u00e9\n\nJean-Paul Virapoull\u00e9 est r\u00e9\u00e9lu maire de Saint-Andr\u00e9 \u00e0 la suite des \u00e9lections municipales de 1995. Son \u00e9lection ayant de nouveau \u00e9t\u00e9 annul\u00e9e par le Conseil d\u2019\u00c9tat, il est r\u00e9\u00e9lu en d\u00e9cembre 1996 \u00e0 l\u2019issue d\u2019une \u00e9lection municipale partielle lors de laquelle sa liste obtient 58,9 % des suffrages face \u00e0 Claude Hoarau.\nLors des \u00e9lections cantonales de 1998, Jean-Paul Virapoull\u00e9 est r\u00e9\u00e9lu conseiller g\u00e9n\u00e9ral dans le canton de Saint-Andr\u00e9-3 et premier vice-pr\u00e9sident de l\u2019assembl\u00e9e d\u00e9partementale, fonctions qu\u2019il occupe jusqu\u2019\u00e0 sa d\u00e9mission, pour cause de cumul des mandats, en d\u00e9cembre 2001. Son fils a\u00een\u00e9, Jean-Marie Virapoull\u00e9, remporte l\u2019\u00e9lection cantonale partielle du 3 mars 2002 et lui succ\u00e8de au conseil g\u00e9n\u00e9ral de La R\u00e9union.\nR\u00e9\u00e9lu maire en 2001, il perd la mairie \u00e0 l'issue des \u00e9lections municipales de 2008, sa liste ayant \u00e9t\u00e9 devanc\u00e9e au second tour (41,7 %) par celle du PCR conduite par \u00c9ric Fruteau (58,3 %). Son fils Jean-Marie perd le m\u00eame jour son mandat de conseiller g\u00e9n\u00e9ral.\nIl se repr\u00e9sente \u00e0 Saint-Andr\u00e9 lors des \u00e9lections municipales de 2014 et est \u00e0 nouveau \u00e9lu maire par le conseil municipal \u00e0 l\u2019issue du second tour, apr\u00e8s que sa liste a fr\u00f4l\u00e9 de neuf voix une victoire au premier tour. Il devient dans la foul\u00e9e pr\u00e9sident de la communaut\u00e9 intercommunale R\u00e9union Est (CIREST).\nEn 2017, il est \u00e9lu \u00e0 la pr\u00e9sidence du conseil de surveillance du centre hospitalier universitaire de La R\u00e9union (CHU) pour un mandat de cinq ans.\nIl annonce en juin 2018 qu\u2019il ne se repr\u00e9sentera pas \u00e0 la fonction de maire de Saint-Andr\u00e9 \u00e0 l\u2019issue des \u00e9lections municipales de 2020, apr\u00e8s pr\u00e8s de 42 ann\u00e9es pass\u00e9es comme premier magistrat de la commune (avec un interlude de 2008 \u00e0 2014 \u00e0 la suite de sa d\u00e9faite aux \u00e9lections municipales). Il figure toutefois en troisi\u00e8me position sur la liste de son fils Jean-Marie pour ces \u00e9lections, qui est battue par celle conduite par Jo\u00e9 B\u00e9dier.\nLe 18 novembre 2021, la Cour d'appel de Saint-Denis condamne Jean-Paul Virapoull\u00e9 \u00e0 18 mois de prison avec sursis, 50 000 euros d'amende et 10 ans d'in\u00e9ligibilit\u00e9 pour prise ill\u00e9gale d'int\u00e9r\u00eats dans le cadre de la vente, en 2019, d'un terrain \u00e0 Saint-Andr\u00e9 appartenant \u00e0 un cousin \u00e9loign\u00e9. Dans un arr\u00eat\u00e9 publi\u00e9 le 8 d\u00e9cembre, le pr\u00e9fet de La R\u00e9union le d\u00e9clare d\u00e9missionnaire d'office de ses mandats de conseiller municipal de Saint-Andr\u00e9 et de conseiller communautaire de la CIREST, qu'il occupait depuis 2020.",
     "affaires": [
         {
@@ -44,15 +23,13 @@
             "autre_peine": "D\u00e9mission d'office des mandats de conseiller municipal et conseiller communautaire",
             "etat_recours": "appel",
             "author": null,
-            "party_id": "Q82892",
-            "party_label": "Union des d\u00e9mocrates et ind\u00e9pendants",
+            "party_id": null,
+            "party_label": null,
             "party": null,
             "party_sure": false,
-            "norm_infractions": [
-                "Prise ill\u00e9gale d'int\u00e9ret"
-            ],
-            "score": 133.5
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.2625
+    "position": NaN
 }

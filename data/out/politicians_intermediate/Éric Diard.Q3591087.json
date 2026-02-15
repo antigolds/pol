@@ -3,16 +3,9 @@
     "name": "\u00c9ric Diard",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89ric_Diard",
+    "last_wiki_update": "2026-01-19T20:32:13+00:00",
     "description": "\u00c9ric Diard, n\u00e9 le 21 juillet 1965 \u00e0 Marseille (Bouches-du-Rh\u00f4ne), est un homme politique fran\u00e7ais.\nIl est d\u00e9put\u00e9 de la douzi\u00e8me circonscription des Bouches-du-Rh\u00f4ne de 2002 \u00e0 2012 puis de 2017 \u00e0 2022.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Condamnation\n\n\u00c9ric Diard est condamn\u00e9 le 2 f\u00e9vrier 2021 pour injures publiques par le tribunal de Saint-Omer, \u00e0 500 euros d'amende, 1 000 euros de dommages et int\u00e9r\u00eats et \u00e0 payer les frais de justice engag\u00e9 par le pr\u00e9sident de la f\u00e9d\u00e9ration nationale des chasseurs Willy Schraen. Il avait notamment qualifi\u00e9 le patron des chasseurs \u00ab d'abruti \u00bb avant de le menacer \u00ab de le faire courir s\u2019il vient \u00e0 l\u2019Assembl\u00e9e \u00bb, le qualifiant de \u00ab chapon \u00bb. Cette condamnation est confirm\u00e9e et alourdie par la 6e chambre correctionnelle de la cour d'appel de Douai le 18 octobre 2021.",
     "affaires": [
         {
@@ -30,15 +23,13 @@
             "autre_peine": "1 000 euros de dommages et int\u00e9r\u00eats + frais de justice",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Injure publique"
-            ],
-            "score": 0.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

@@ -3,16 +3,9 @@
     "name": "Marc Joulaud",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Marc_Joulaud_2014_%28cropped%29.jpg/500px-Marc_Joulaud_2014_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Marc_Joulaud",
+    "last_wiki_update": "2025-12-21T18:41:16+00:00",
     "description": "Marc Joulaud, n\u00e9 le 3 septembre 1967 \u00e0 Mayenne (Mayenne), est un homme politique fran\u00e7ais. Il est membre des R\u00e9publicains et fut maire de Sabl\u00e9-sur-Sarthe de 2008 \u00e0 2020, d\u00e9put\u00e9 fran\u00e7ais entre 2002 et 2012 et d\u00e9put\u00e9 europ\u00e9en de 2014 \u00e0 2019.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Affaire Penelope Fillon\n\nLe Canard encha\u00een\u00e9 du 25 janvier 2017 r\u00e9v\u00e8le que Penelope Fillon a \u00e9t\u00e9 employ\u00e9e comme attach\u00e9e parlementaire de Marc Joulaud de 2002 \u00e0 2007, apr\u00e8s avoir \u00e9t\u00e9 celle de son mari Fran\u00e7ois Fillon de 1998 \u00e0 2002, avant que celui-ci ne c\u00e8de son si\u00e8ge \u00e0 son suppl\u00e9ant.\nSur une enveloppe maximale de 9 561 \u20ac (valeur 2017) calcul\u00e9e en principe pour trois collaborateurs, le journal affirme que Penelope Fillon \u00e9tait r\u00e9mun\u00e9r\u00e9e entre 6 900 \u20ac \u00e0 7 900 \u20ac bruts par mois par Marc Joulaud, contre 3 900 \u20ac par mois ant\u00e9rieurement par son mari (le maximum permis par la loi pour un membre de sa famille), alors que Marc Joulaud lui-m\u00eame n'a \u00e9t\u00e9 r\u00e9mun\u00e9r\u00e9 que 1 169 \u20ac nets par mois en tant qu'assistant parlementaire du s\u00e9nateur Jean-Pierre Chauveau entre 2012 et 2014.\nMarc Joulaud a eu comme assistant parlementaire Igor Mitrofanoff et Jeanne Robinson-Behre. Dans son article, Le Canard encha\u00een\u00e9 dit qu\u2019il n\u2019a pas trouv\u00e9 trace du travail de P\u00e9n\u00e9lope Fillon. Jeanne Robinson-Behre, ancienne collaboratrice de Marc Joulaud \u00e0 l'Assembl\u00e9e, d\u00e9clare au journal satirique n\u2019avoir jamais travaill\u00e9 avec P\u00e9n\u00e9lope Fillon mais, selon elle, cela \u00ab ne veut pas dire qu'elle ne travaillait pas \u00bb.\n\u00c0 la suite de ces r\u00e9v\u00e9lations, le parquet national financier annonce le m\u00eame jour l'ouverture d'une enqu\u00eate pr\u00e9liminaire pour d\u00e9tournement de fonds publics, abus de biens sociaux et recel de ces d\u00e9lits. Marc Joulaud est auditionn\u00e9 par les enqu\u00eateurs de l'Office central de lutte contre la corruption et les infractions financi\u00e8res et fiscales le 1er f\u00e9vrier 2017.\nLe 24 mars 2017, Marc Joulaud est mis en examen pour \u00ab d\u00e9tournement de fonds publics \u00bb. Le 29 juin 2020, il est condamn\u00e9 en premi\u00e8re instance \u00e0 3 ans de prison avec sursis, 20 000 euros d\u2019amende et 5 ans d'in\u00e9ligibilit\u00e9. Il fait appel de cette condamnation le 6 juillet 2020. Le proc\u00e8s en appel s'ouvre le 15 novembre 2021. Le 9 mai 2022, la cour d'appel de Paris condamne Marc Joulaud \u00e0 trois ans de prison avec sursis et cinq ans d\u2019in\u00e9ligibilit\u00e9. Il est exempt\u00e9 de l'amende de 20 000 euros. \u00c0 la suite de cette d\u00e9cision, il d\u00e9cide de former un pourvoi en cassation. La Cour de cassation confirme d\u00e9finitivement sa peine le 24 avril 2024. Il saisit, aux c\u00f4t\u00e9s de Fran\u00e7ois et P\u00e9n\u00e9lope Fillon, la Cour europ\u00e9enne des droits de l'homme afin d'obtenir l'annulation de cette condamnation.",
     "affaires": [
         {
@@ -30,15 +23,13 @@
             "autre_peine": "Pourvoi en cassation rejet\u00e9, recours \u00e0 la CEDH en cours",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "D\u00e9tournement de fonds publics"
-            ],
-            "score": 87.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

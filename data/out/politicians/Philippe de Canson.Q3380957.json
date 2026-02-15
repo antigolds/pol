@@ -36,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de bien sociaux",
-                "Prise ill\u00e9gale d'int\u00e9ret"
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Abus de bien sociaux"
             ],
             "score": 9.0
         }

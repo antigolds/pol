@@ -3,6 +3,7 @@
     "name": "Jean-Pierre Mourer",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Jean-Pierre_Mourer.jpg/400px-Jean-Pierre_Mourer.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Pierre_Mourer",
+    "last_wiki_update": "2026-01-04T18:42:21+00:00",
     "description": "Jean-Pierre Mourer, n\u00e9 le 19 ao\u00fbt 1897 \u00e0 Wittring dans le district de Lorraine (Empire allemand) et mort fusill\u00e9 le 10 juin 1947 \u00e0 Mulhouse (Haut-Rhin), est un syndicaliste et homme politique fran\u00e7ais. Il s'engage activement dans la collaboration \u00e0 partir de 1940.",
     "memberships": [],
     "wiki_sections": "\n### Collaboration et fin de vie\n\nEn 1940, il est lib\u00e9r\u00e9 par l'arm\u00e9e allemande, qui avance en territoire fran\u00e7ais, et s'engage alors ardemment dans la collaboration avec l'occupant. Il utilise la forme germanis\u00e9e de son nom \u00ab Hans-Peter Murer \u00bb. En janvier 1941, le commandement allemand le nomme Kreisleiter de Mulhouse, bien que la Gestapo soit peu am\u00e8ne, notamment en raison de son pass\u00e9 communiste. Le Kreisleiter \u00e9tait le chef local \u00e0 la fois du parti nazi et de l'administration.\nArr\u00eat\u00e9 par l'US Army \u00e0 la fin de la Seconde Guerre mondiale \u00e0 Munich, en ao\u00fbt 1945, il est intern\u00e9 au camp de Bad-Mergentheim. L'arm\u00e9e am\u00e9ricaine le livre \u00e0 la France un an plus tard ; il est incarc\u00e9r\u00e9 \u00e0 la prison de Mulhouse. Il est jug\u00e9 par la Cour de justice du Haut-Rhin qui le condamne \u00e0 la peine capitale le 28 f\u00e9vrier 1947. Il est fusill\u00e9 \u00e0 Mulhouse (plus pr\u00e9cis\u00e9ment sur l'\u00eele Napol\u00e9on), le 10 juin 1947, de concert avec un autre Alsacien. Les preuves utilis\u00e9es contre lui lors de son proc\u00e8s ne se rapporteraient pas \u00e0 l'\u00e9poque de la Collaboration (1940-1945), mais principalement aux contacts qu'il aurait eus avec des Allemands avant la guerre.",
@@ -25,9 +26,9 @@
             "party_id": null,
             "party_label": null,
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [],
-            "score": 0.0
+            "score": NaN
         }
     ],
     "position": NaN

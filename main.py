@@ -1,9 +1,11 @@
 #!/usr/bin/env python
 import sys
+from dataclasses import dataclass
+from enum import Enum, StrEnum
 
 sys.path.insert(0, "./src")
 
-from log import info, warning
+from log import info, warning, error
 import argparse
 from concurrent.futures.process import ProcessPoolExecutor
 from functools import partial
@@ -16,30 +18,51 @@ from model import Politician, save_politician, politican_filename, load_politici
 from party import Parties
 import os
 
-def process_single(parties:Parties, politician : Politician, force_update=True):
+class Update(StrEnum):
+    IGNORE = "ignore"
+    FORCE = "force"
+    NORMAL = "normal"
+
+
+
+def _process_intermediate(politician : Politician, update:Update) :
 
     intermediate_filename = politican_filename(politician, intermediate=True)
 
-    if os.path.exists(intermediate_filename) and not force_update:
-
-        if politician.last_wiki_update.timestamp() > os.path.getmtime(intermediate_filename) :
-            warning(f"File {intermediate_filename} is outputdated compared to {politician.last_wiki_update}.")
-        else:
-            info(f"File {intermediate_filename} already exists, skipping.")
-
-        print(f"Processing ... {politician.name}")
-
-        fetch_metadata(politician)
-
-        # Load from disk
+    def _load():
+        nonlocal politician, intermediate_filename
         wiki_update = politician.last_wiki_update
         politician = load_politician(intermediate_filename, raw=True)
         politician.last_wiki_update = wiki_update
+        return politician
 
+    if os.path.exists(intermediate_filename):
+
+        if update == Update.IGNORE:
+            info("Ignoring updates, loading existing file")
+            return _load()
+        elif update == Update.FORCE:
+            info("Forced update")
+        elif politician.last_wiki_update.timestamp() < os.path.getmtime(intermediate_filename):
+            info(f"File {intermediate_filename} already exists, loading it.")
+            # Load from disk
+            return _load()
+        else:
+            warning(f"File {intermediate_filename} exist but it outdated compared to {politician.last_wiki_update}.")
     else:
+        info(f"No intermediate file found. {intermediate_filename}")
 
-        # Process from the web
-        fetch_metadata(politician)
+    print(f"Fetching remote data for ... {politician.name}")
+
+    # Process from the web
+    fetch_metadata(politician)
+    save_politician(politician, intermediate_filename)
+
+    return politician
+
+def _process_single(parties:Parties, politician : Politician, update:Update) :
+
+    politician = _process_intermediate(politician, update=update)
 
     # Post process anyway
     post_process_politician(politician, parties)
@@ -50,6 +73,15 @@ def process_single(parties:Parties, politician : Politician, force_update=True):
     save_politician(politician, out_filename)
 
 
+def process_single(
+        parties:Parties,
+        politician : Politician,
+        update:Update):
+    try:
+        _process_single(parties, politician, update=update)
+    except Exception as e:
+        error(f"Error processing {politician.name} : {e}")
+
 def fetch_last_politician_updates(politicians: list[Politician]):
     last_updates = get_last_update(list(polit.name for polit in politicians))
     for polit, last_update in zip(politicians, last_updates):
@@ -57,7 +89,7 @@ def fetch_last_politician_updates(politicians: list[Politician]):
     return politicians
 
 
-def main(parallel=False, id=None, force=False):
+def main(parallel=False, id=None, update=Update.NORMAL):
 
     # Get from wikidata
     data_dict = get_convicted_list_from_wikidata()
@@ -85,14 +117,18 @@ def main(parallel=False, id=None, force=False):
                 politicians)
     else:
         for polit in politicians:
-            process_single(parties, polit, force_update=force)
+            process_single(
+                parties, polit,
+                update=update)
 
 if __name__ == '__main__':
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--id', type=str)
-    parser.add_argument('--force', action='store_true')
+    parser.add_argument('--update', type=Update, choices=[Update.NORMAL, Update.FORCE, Update.IGNORE], default=Update.NORMAL)
 
     args = parser.parse_args()
 
-    main(id=args.id, force=args.force)
+    main(
+        id=args.id,
+        update=args.update)

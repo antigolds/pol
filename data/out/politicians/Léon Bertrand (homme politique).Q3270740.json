@@ -17,6 +17,30 @@
     "wiki_sections": "\n# L\u00e9on Bertrand (homme politique)\n\n\nL\u00e9on Bertrand, n\u00e9 le 11 mai 1951 \u00e0 Saint-Laurent-du-Maroni (Guyane), est un homme politique fran\u00e7ais.\nDe 1988 \u00e0 2002, il est d\u00e9put\u00e9 fran\u00e7ais pour la Guyane. Il est ensuite, entre 2002 et 2007, secr\u00e9taire d'\u00c9tat puis ministre du Tourisme sous la pr\u00e9sidence de Jacques Chirac.\nIl est condamn\u00e9 en 2017 \u00e0 trois ans de prison ferme pour corruption passive et favoritisme dans le cadre de march\u00e9s publics. Il est \u00e9galement condamn\u00e9 en 2018, dans une autre affaire, pour abus de biens sociaux.\n\n### Affaires judiciaires\n\nMis en examen pour d\u00e9lit de favoritisme et corruption passive, il est plac\u00e9 en d\u00e9tention provisoire au centre p\u00e9nitentiaire de Ducos (Martinique) le 26 novembre 2009, apr\u00e8s avoir \u00e9t\u00e9 en garde \u00e0 vue \u00e0 Cayenne. Il est soup\u00e7onn\u00e9 d'irr\u00e9gularit\u00e9s dans les conditions d'attribution de march\u00e9s publics au sein de la communaut\u00e9 de communes de l'Ouest guyanais. Il est lib\u00e9r\u00e9 le 12 mars 2010 et plac\u00e9 alors sous contr\u00f4le judiciaire. Fin septembre 2010, il r\u00e9clame l'annulation de son proc\u00e8s, expliquant que les policiers qui l'ont interrog\u00e9 \u00ab ont cru devoir porter des jugements de valeur particuli\u00e8rement d\u00e9plaisants \u00bb, comme : \u00ab Comment un ancien ministre peut s'acheter l'ann\u00e9e derni\u00e8re une Jaguar de 120 000 euros et ne pas s'acquitter de ses dettes fiscales ? Est-ce que vos caprices personnels passent avant vos devoirs de citoyen ? \u00bb, ou encore \u00ab Pensez-vous qu'il est normal que le maire d'une ville dont beaucoup d'administr\u00e9s vivent dans la mis\u00e8re, s'ach\u00e8te des v\u00e9hicules de luxe et ne paye pas ses imp\u00f4ts. \u00bb  \nLe 14 mars 2010, soit quarante-huit heures apr\u00e8s sa lib\u00e9ration, la liste divers-droite men\u00e9e par Roger Arel, sur laquelle il figure en troisi\u00e8me position, n'obtient que 4,24 % au premier tour des \u00e9lections r\u00e9gionales.\nL\u00e9on Bertrand est condamn\u00e9 en juillet 2013, par le tribunal correctionnel de Fort-de-France, \u00e0 une peine de trois ans de prison, \u00e0 une amende de 150 000 euros et \u00e0 la privation de ses droits civiques pour cinq ans. Il fait aussit\u00f4t appel. Le 2 octobre 2014, L\u00e9on Bertrand est condamn\u00e9, en appel, \u00e0 20 mois de prison dont 16 fermes ainsi que de deux ans de privation de droits civiques, civils et de famille ainsi que de 80 000 euros d'amende.\nLe 12 juillet 2016, la Cour de cassation rejette son recours dans le cadre de sa condamnation pour corruption passive et atteinte \u00e0 la libert\u00e9 d'acc\u00e8s ou \u00e0 l'\u00e9galit\u00e9 des candidats dans les march\u00e9s publics, mais demande qu'il soit \u00e0 nouveau statu\u00e9 sur leur peine, la Cour d'appel ayant omis de s'expliquer sur l'am\u00e9nagement de la peine d\u2019emprisonnement. Le 7 mars 2017, la cour d'appel de Basse-Terre le condamne \u00e0 trois ans de prison ferme assorti d'un mandat de d\u00e9p\u00f4t. N\u00e9anmoins, L\u00e9on Bertrand se pourvoit en cassation. Il reste donc libre, sa peine n'\u00e9tant pas d\u00e9finitive.\nDans une autre affaire, en mai 2016, L\u00e9on Bertrand est condamn\u00e9 en appel \u00e0 18 mois de prison ferme et 100 000 euros d'amende pour complicit\u00e9 d'abus de biens sociaux. Le 13 d\u00e9cembre 2018, apr\u00e8s que la Cour de cassation a demand\u00e9 un nouveau jugement, la cour d'appel de Cayenne le condamne \u00e0 nouveau \u00e0 18 mois d'emprisonnement ferme, 100 000 euros d'amende mais aussi \u00e0 cinq ans d'in\u00e9ligibilit\u00e9.",
     "affaires": [
         {
+            "date_condamnation": "2018-12-13",
+            "infraction": "Complicit\u00e9 d'abus de biens sociaux",
+            "titre": "Affaire d'abus de biens sociaux",
+            "description": "Condamnation pour complicit\u00e9 d'abus de biens sociaux dans une affaire distincte.",
+            "prison_total_months": 18,
+            "prison_sursis_months": 0,
+            "amende_total": 100000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 60,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Aucune autre peine mentionn\u00e9e",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": "Q20012759",
+            "party_label": "Les R\u00e9publicains",
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Abus de bien sociaux"
+            ],
+            "score": 114.0
+        },
+        {
             "date_condamnation": "2017-03-07",
             "infraction": "Corruption passive et favoritisme dans les march\u00e9s publics",
             "titre": "Affaire des march\u00e9s publics de l'Ouest guyanais",
@@ -40,30 +64,6 @@
                 "Corruption"
             ],
             "score": 132.0
-        },
-        {
-            "date_condamnation": "2018-12-13",
-            "infraction": "Complicit\u00e9 d'abus de biens sociaux",
-            "titre": "Affaire d'abus de biens sociaux",
-            "description": "Condamnation pour complicit\u00e9 d'abus de biens sociaux dans une affaire distincte.",
-            "prison_total_months": 18,
-            "prison_sursis_months": 0,
-            "amende_total": 100000,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 60,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "Aucune autre peine mentionn\u00e9e",
-            "etat_recours": "definitif",
-            "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Abus de bien sociaux"
-            ],
-            "score": 114.0
         }
     ],
     "position": 0.5625

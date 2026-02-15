@@ -3,7 +3,7 @@
     "name": "Catherine Griset",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/1718294517117_20240613_GRISET_Catherine_FR_012.jpg/500px-1718294517117_20240613_GRISET_Catherine_FR_012.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Catherine_Griset",
-    "last_wiki_update": "2025-10-25T05:48:25+00:00",
+    "last_wiki_update": "2026-02-12T17:57:10+00:00",
     "description": "Catherine Griset, n\u00e9e le 20 ao\u00fbt 1972 \u00e0 Boulogne-sur-Mer, est une femme politique fran\u00e7aise. Membre du Rassemblement national, elle est d\u00e9put\u00e9e europ\u00e9enne depuis 2019, r\u00e9\u00e9lue en 2024.",
     "memberships": [
         {
@@ -14,13 +14,13 @@
             "end": null
         }
     ],
-    "wiki_sections": "\n## Affaire judiciaire\n\nElle est mise en examen en 2017 dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en. Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, pour un salaire total de 300 000 euros, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti et ainsi occup\u00e9 un emploi fictif au Parlement europ\u00e9en. \nLe 31 mars 2025, elle est condamn\u00e9e \u00e0 12 mois de prison avec sursis et deux ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution imm\u00e9diate.",
+    "wiki_sections": "\n## Affaire judiciaire\n\nElle est mise en examen en 2017 dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement europ\u00e9en. Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, pour un salaire total de 300 000 euros, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti et ainsi occup\u00e9 un emploi fictif au Parlement europ\u00e9en. Le 31 mars 2025, elle est condamn\u00e9e \u00e0 12 mois de prison avec sursis et deux ans d\u2019in\u00e9ligibilit\u00e9 avec ex\u00e9cution imm\u00e9diate.  \nSon proc\u00e8s en appel, ainsi que celui de onze autres pr\u00e9venus dont Marine Le Pen, a lieu du 13 janvier au 11 f\u00e9vrier 2026. Le parquet g\u00e9n\u00e9ral demande un an de prison avec sursis et deux ans d\u2019in\u00e9ligibilit\u00e9 mais sans ex\u00e9cution provisoire, contrairement au premier proc\u00e8s. La cour rendra sa d\u00e9cision le 7 juillet.",
     "affaires": [
         {
             "date_condamnation": "2025-03-31",
             "infraction": "Emploi fictif au Parlement europ\u00e9en",
             "titre": "Affaire des assistants parlementaires du Front national au Parlement europ\u00e9en",
-            "description": "Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti, constituant ainsi un emploi fictif.",
+            "description": "Catherine Griset aurait \u00e9t\u00e9 salari\u00e9e par le Parlement europ\u00e9en pendant cinq ans comme assistante parlementaire, pour un salaire total de 300 000 euros, mais la justice la soup\u00e7onne d'avoir en r\u00e9alit\u00e9 travaill\u00e9 pour le parti et ainsi occup\u00e9 un emploi fictif au Parlement europ\u00e9en.",
             "prison_total_months": 12,
             "prison_sursis_months": 12,
             "amende_total": 0,
@@ -28,8 +28,8 @@
             "amende_devise": "euro",
             "ineligibilite_total_months": 24,
             "ineligibilite_sursis_months": 0,
-            "autre_peine": "ex\u00e9cution imm\u00e9diate de l'in\u00e9ligibilit\u00e9",
-            "etat_recours": "definitif",
+            "autre_peine": null,
+            "etat_recours": "appel",
             "author": null,
             "party_id": "Q205150",
             "party_label": "Rassemblement national",

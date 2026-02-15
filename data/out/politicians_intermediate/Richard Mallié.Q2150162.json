@@ -3,30 +3,9 @@
     "name": "Richard Malli\u00e9",
     "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Richard_Malli%C3%A9.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Richard_Malli%C3%A9",
+    "last_wiki_update": "2026-01-19T19:04:01+00:00",
     "description": "Richard Malli\u00e9, n\u00e9 le 26 octobre 1948 \u00e0 Besan\u00e7on, est un homme politique fran\u00e7ais ayant occup\u00e9 le poste de maire de Bouc Bel Air.",
-    "memberships": [
-        {
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party": null,
-            "start": "1978-01-01",
-            "end": "2007-01-01"
-        },
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        },
-        {
-            "party_id": "Q3366676",
-            "party_label": "Parti r\u00e9publicain",
-            "party": null,
-            "start": "1977-05-20",
-            "end": "1997-06-24"
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Parcours\n\nRichard Malli\u00e9 est p\u00e8re de trois enfants et grand-p\u00e8re de 5 petits-enfants[r\u00e9f. n\u00e9cessaire]. \nIl est militant d'une corporation au cours de ses \u00e9tudes dentaires \u00e0 l'universit\u00e9 d'Aix-Marseille avant de prendre sa carte au Parti r\u00e9publicain en 1981. Il devient secr\u00e9taire de circonscription en 1988, puis maire de Bouc-Bel-Air en 1989, r\u00e9\u00e9lu en 1995 et en 2001, ann\u00e9e o\u00f9 il devient \u00e9galement conseiller g\u00e9n\u00e9ral du canton de Gardanne[r\u00e9f. n\u00e9cessaire]. \nSon \u00e9lection en 2001 est cependant invalid\u00e9e par le tribunal administratif de Marseille, statuant sur saisine de la Commission nationale des comptes de campagne et des financements politiques, en raison d'infractions aux r\u00e8gles relatives au financement des campagnes \u00e9lectorales. Il n'avait pas d\u00e9pass\u00e9 le plafond des d\u00e9penses mais il avait trop de d\u00e9penses financ\u00e9es par lui-m\u00eame ; ses recettes \u00e9taient l\u00e9gales. \nSon in\u00e9ligibilit\u00e9 pour une p\u00e9riode d'un an est confirm\u00e9e en 2002 par jugement d\u00e9finitif du Conseil d'\u00c9tat. \nEn 1994, il devient le 1er vice-pr\u00e9sident de la Communaut\u00e9 du Pays d'Aix.\nCandidat pour la premi\u00e8re fois aux \u00e9lections l\u00e9gislatives en 2002, Richard Malli\u00e9 est \u00e9lu d\u00e9put\u00e9 dans la 10e circonscription des Bouches-du-Rh\u00f4ne (Gardanne), en battant le d\u00e9put\u00e9 communiste. Il est r\u00e9\u00e9lu le 17 juin 2007. Il fait partie du groupe UMP. Secr\u00e9taire de l'Assembl\u00e9e Nationale entre 2005 et 2007, il est \u00e9lu au poste de premier questeur le 27 juin 2007.\n\u00c0 ce poste, rapporte Mediapart, il confie diverses t\u00e2ches personnelles \u00e0 son majordome telles que la livraison de meubles \u00e0 ses proches ou des achats personnels. Selon le journal d'investigation, il \u00ab semble [\u00e9galement] que Richard Malli\u00e9 ait fait montre, pendant son mandat, d\u2019une vigilance relative face aux pratiques de lobbying \u00bb. Richard Malli\u00e9 r\u00e9pond : \u00ab Son contrat stipulait qu\u2019il \u00e9tait \u00e0 mon service, il \u00e9tait donc \u00e0 mon service. Je n\u2019ai jamais abus\u00e9. \u00bb\nLe 14 juillet 2010, il est membre fondateur du Collectif parlementaire de la Droite populaire.\nIl est battu en triangulaire lors des \u00e9lections l\u00e9gislatives de 2012 par le candidat EELV Fran\u00e7ois-Michel Lambert. En 2014, il est r\u00e9\u00e9lu maire de Bouc-Bel-Air.\nIl est r\u00e9\u00e9lu conseiller d\u00e9partemental en 2015 et en 2021.\nLors des \u00e9lections municipales de 2020, la liste qu'il dirige l'emporte d\u00e8s le 1er tour, avec 63,2 % des voix contre deux listes adverses.\nEn juin 2025, il quitte ses fonctions de maire de Bouc-Bel-Air mais demeure conseiller d\u00e9partemental et le 6 juillet 2025, son premier adjoint Mathieu Pi\u00e9tri lui succ\u00e8de.",
     "affaires": [
         {
@@ -44,13 +23,13 @@
             "autre_peine": "Invalidation de l'\u00e9lection",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party_id": null,
+            "party_label": null,
             "party": null,
             "party_sure": false,
             "norm_infractions": [],
-            "score": 12.0
+            "score": NaN
         }
     ],
-    "position": 0.31875
+    "position": NaN
 }

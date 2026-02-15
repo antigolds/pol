@@ -3,16 +3,9 @@
     "name": "Michel Roussin",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Michel_Roussin",
+    "last_wiki_update": "2025-12-21T03:22:36+00:00",
     "description": "Michel Roussin, n\u00e9 le 3 mai 1939 \u00e0 Rabat (Maroc), est un homme politique fran\u00e7ais, haut fonctionnaire et dirigeant d'entreprise.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n### Affaire des march\u00e9s publics d'\u00cele-de-France\n\nDans l'affaire des march\u00e9s publics d'\u00cele-de-France, Michel Roussin a \u00e9t\u00e9 condamn\u00e9 en premi\u00e8re instance en octobre 2005 pour \u00ab complicit\u00e9 et recel de corruption \u00bb \u00e0 quatre ans de prison avec sursis, 50 000 euros d'amende et cinq ans de privation des droits civiques, civils et familiaux.\nDevant le tribunal, Michel Roussin a ni\u00e9 avoir eu un r\u00f4le dans la corruption. Il a n\u00e9anmoins admis avoir eu connaissance du dispositif de corruption au c\u0153ur du proc\u00e8s, une strat\u00e9gie qui ne lui a pas permis d'avoir la relaxe qu'il demandait. Michel Roussin s'est refus\u00e9 \u00e0 \u00e9voquer le r\u00f4le \u00e9ventuel de son ancien mentor, Jacques Chirac. Roussin a ensuite fait appel de cette d\u00e9cision mais la condamnation est confirm\u00e9e le 7 novembre 2006 et son pourvoi en cassation rejet\u00e9 le 20 f\u00e9vrier 2008.",
     "affaires": [
         {
@@ -30,15 +23,13 @@
             "autre_peine": "privation des droits civiques, civils et familiaux",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Corruption"
-            ],
-            "score": 96.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

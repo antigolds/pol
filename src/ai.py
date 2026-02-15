@@ -1,5 +1,6 @@
 from langchain.agents import create_agent
 from langchain_openai import ChatOpenAI
+from setuptools.unicode_utils import try_encode
 
 from cache import cache
 from config import AI_TOKEN, AI_ENDPOINT, AI_MODEL
@@ -80,7 +81,6 @@ def call_agent(prompt, out_format, text) :
 
 @cache()
 def extract_wiki_condamnation(who, text) -> Affaires:
-
     """Parse wiki text and extract several affaire"""
     print(f"Extracting affaires with AI for {who}")
 

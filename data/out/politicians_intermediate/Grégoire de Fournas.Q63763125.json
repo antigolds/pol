@@ -3,23 +3,9 @@
     "name": "Gr\u00e9goire de Fournas",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Gr%C3%A9goire_de_Fournas.jpg/500px-Gr%C3%A9goire_de_Fournas.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Gr%C3%A9goire_de_Fournas",
+    "last_wiki_update": "2026-01-18T22:21:43+00:00",
     "description": "Gr\u00e9goire de Fournas de La Brosse, n\u00e9 le 19 mars 1985 \u00e0 Lesparre-M\u00e9doc (Gironde), est un homme politique fran\u00e7ais.\nMembre du Rassemblement national, il est conseiller d\u00e9partemental de la Gironde de 2015 \u00e0 2021, \u00e9lu dans le canton du Nord-M\u00e9doc. Il est \u00e9lu conseiller municipal d'opposition \u00e0 Pauillac en 2020.\nIl est \u00e9lu d\u00e9put\u00e9 dans la 5e circonscription de la Gironde en 2022. En novembre 2022, il est exclu de l'Assembl\u00e9e nationale pendant quinze jours de s\u00e9ances pour tumulte, apr\u00e8s des propos consid\u00e9r\u00e9s comme racistes par le bureau de l'Assembl\u00e9e, d\u00e9cision ent\u00e9rin\u00e9e par la majorit\u00e9 des d\u00e9put\u00e9s. Lors des \u00e9lections l\u00e9gislatives de 2024, il perd son si\u00e8ge \u00e0 l\u2019Assembl\u00e9e nationale apr\u00e8s avoir \u00e9t\u00e9 battu au second tour dans sa circonscription.",
-    "memberships": [
-        {
-            "party_id": "Q205150",
-            "party_label": "Rassemblement national",
-            "party": null,
-            "start": "2011-01-01",
-            "end": null
-        },
-        {
-            "party_id": "Q868850",
-            "party_label": "Les Identitaires",
-            "party": null,
-            "start": "2003-04-06",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n### X\u00e9nophobie et racisme\n\nSelon Rue89, Gr\u00e9goire de Fournas \u00ab s\u2019illustre r\u00e9guli\u00e8rement pour ses d\u00e9rapages, notamment contre l\u2019accueil des jeunes mineurs non accompagn\u00e9s, et pour des accointances avec les franges les plus racistes et antis\u00e9mites de son audience sur sa page Facebook \u00bb. Il apporte en 2014 son soutien \u00e0 Anne-Sophie Lecl\u00e8re, une militante FN condamn\u00e9e pour injure raciale, pour avoir compar\u00e9 Christiane Taubira \u00e0 un singe. Durant son mandat au conseil d\u00e9partemental de la Gironde, de 2015 \u00e0 2021, il s'oppose principalement \u00e0 l'accueil des \u00e9trangers et la construction d'\u00e9oliennes.\n### Condamnation pour d\u00e9t\u00e9rioration d'une fresque municipale\n\nLe 25 septembre 2012, Gr\u00e9goire de Fournas et deux autres militants du Bloc identitaire sont condamn\u00e9s par le tribunal judiciaire de Pau \u00e0 une amende de 200 euros pour la d\u00e9t\u00e9rioration le 8 mai 2010 d'une fresque command\u00e9e par la mairie de la commune de Bill\u00e8re nomm\u00e9e le \u00ab Mur des expuls\u00e9s \u00bb, r\u00e9alis\u00e9e en hommage aux familles reconduites \u00e0 la fronti\u00e8re. Ni Gr\u00e9goire de Fournas ni aucun des autres militants condamn\u00e9s n'ont fait appel de la d\u00e9cision judiciaire.\n### Plateforme d'accueil pour les jeunes migrants\n\nEn 2020, dans le contexte des \u00e9lections municipales, il r\u00e9pand une rumeur selon laquelle 70 mineurs isol\u00e9s devraient \u00eatre bient\u00f4t h\u00e9berg\u00e9s \u00e0 Pauillac, et se vante ensuite d'avoir fait reculer le Conseil d\u00e9partemental de la Gironde. Ce dernier r\u00e9torque que l'institution envisag\u00e9e \u00e9tait seulement une plateforme d'accueil et d'orientation (et non pas des logements) et que le choix de finalement l'installer ailleurs dans le M\u00e9doc \u00e9tait li\u00e9 \u00e0 un appel d'offres, ind\u00e9pendant de l'action de Gr\u00e9goire de Fournas.",
     "affaires": [
         {
@@ -37,13 +23,13 @@
             "autre_peine": "aucune",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q205150",
-            "party_label": "Rassemblement national",
+            "party_id": null,
+            "party_label": null,
             "party": null,
             "party_sure": false,
             "norm_infractions": [],
-            "score": 0.0
+            "score": NaN
         }
     ],
-    "position": 0.9583333333333334
+    "position": NaN
 }

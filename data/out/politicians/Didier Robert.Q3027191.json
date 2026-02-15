@@ -3,7 +3,7 @@
     "name": "Didier Robert",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Didier_Robert_2017.jpg/500px-Didier_Robert_2017.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Didier_Robert",
-    "last_wiki_update": "2025-12-24T14:44:02+00:00",
+    "last_wiki_update": "2026-02-13T21:59:26+00:00",
     "description": "Didier Robert, n\u00e9 le 26 avril 1964 \u00e0 Saint-Pierre, est un homme politique fran\u00e7ais.\nEngag\u00e9 \u00e0 droite de l\u2019\u00e9chiquier politique, il est adjoint au maire du Tampon de 2001 \u00e0 2006 et conseiller r\u00e9gional de La R\u00e9union de 2004 \u00e0 2007. Il devient maire du Tampon et pr\u00e9sident de la communaut\u00e9 de communes du Sud en 2006, puis est \u00e9lu d\u00e9put\u00e9 dans la 3e circonscription de La R\u00e9union en 2007, succ\u00e9dant dans ces trois fonctions \u00e0 Andr\u00e9 Thien Ah Koon.\nEn 2010, il est \u00e9lu pr\u00e9sident du conseil r\u00e9gional de La R\u00e9union, et d\u00e9missionne de son mandat de maire. Il quitte son mandat de d\u00e9put\u00e9 la m\u00eame ann\u00e9e, missionn\u00e9 par le gouvernement. \nApr\u00e8s avoir perdu la pr\u00e9sidence d\u2019intercommunalit\u00e9, il devient s\u00e9nateur en 2014 \u00e0 la faveur d\u2019une d\u00e9mission. R\u00e9\u00e9lu \u00e0 la t\u00eate de la r\u00e9gion en 2015, il renonce en 2017 \u00e0 briguer un nouveau mandat parlementaire.\nCandidat aux \u00e9lections municipales de 2020 \u00e0 Saint-Denis, il est \u00e9lu conseiller municipal lors de ce scrutin. Il perd son mandat de pr\u00e9sident du conseil r\u00e9gional \u00e0 l'issue des \u00e9lections r\u00e9gionales de 2021.\nSa carri\u00e8re politique est marqu\u00e9e par plusieurs controverses et d\u00e9m\u00eal\u00e9s judiciaires. Condamn\u00e9 en 2021 \u00e0 trois ans d'in\u00e9ligibilit\u00e9 pour prise ill\u00e9gale d\u2019int\u00e9r\u00eats et abus de biens sociaux, il met un terme \u00e0 sa carri\u00e8re politique.",
     "memberships": [
         {
@@ -36,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de bien sociaux",
-                "Prise ill\u00e9gale d'int\u00e9ret"
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Abus de bien sociaux"
             ],
             "score": 47.25
         }

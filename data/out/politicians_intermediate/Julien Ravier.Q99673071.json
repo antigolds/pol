@@ -3,16 +3,9 @@
     "name": "Julien Ravier",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Julien_Ravier_d%C3%A9put%C3%A9.jpg/500px-Julien_Ravier_d%C3%A9put%C3%A9.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Julien_Ravier",
+    "last_wiki_update": "2026-01-19T21:03:37+00:00",
     "description": "Julien Ravier, n\u00e9 le 16 f\u00e9vrier 1978 \u00e0 Marseille, est un homme politique fran\u00e7ais.\nMembre des R\u00e9publicains (LR), il est \u00e9lu maire du 6e secteur de Marseille en 2017. Il est d\u00e9put\u00e9 des Bouches-du-Rh\u00f4ne de 2020 \u00e0 2022, succ\u00e9dant l\u00e0 aussi \u00e0 Val\u00e9rie Boyer, \u00e9lue s\u00e9natrice.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Affaire de procurations frauduleuses\n\nDans le cadre de l\u2019affaire des procurations soup\u00e7onn\u00e9es frauduleuses lors des \u00e9lections, en particulier concernant celles des r\u00e9sidents de l\u2019EHPAD de Saint-Barnab\u00e9, Julien Ravier d\u00e9cide de suspendre, le 18 juin 2020, son directeur de campagne, Richard Omiros, \u00ab \u00e0 titre conservatoire et en raison des fonctions op\u00e9rationnelles qu\u2019il a occup\u00e9es dans ce domaine \u00bb. Julien Ravier est plac\u00e9 en garde en vue le 22 septembre 2020. Soup\u00e7onn\u00e9 d'avoir pris part \u00e0 des fraudes \u00e9lectorales \u00e0 Marseille, il se trouve menac\u00e9 d\u2019in\u00e9ligibilit\u00e9. Le 11 janvier 2022, le Conseil d'\u00c9tat reconna\u00eet \u00ab l'existence de man\u0153uvres frauduleuses au profit de la liste men\u00e9e par Julien Ravier \u00bb, mais constate qu'elles n'ont pu avoir d'incidence sur les r\u00e9sultats des \u00e9lections. Il confirme les r\u00e9sultats des \u00e9lections municipales de 2020 dans le 6e secteur de Marseille mais annule l'\u00e9lection de Julien Ravier en qualit\u00e9 de conseiller municipal et de conseiller communautaire, qui est d\u00e9clar\u00e9 in\u00e9ligible pour une dur\u00e9e d'un an. Par cons\u00e9quent, il ne peut pas se pr\u00e9senter aux \u00e9lections l\u00e9gislatives de 2022. Il est jug\u00e9 dans cette affaire en 2024. Lors des d\u00e9bats, le parquet l\u2019avait d\u00e9sign\u00e9 comme le b\u00e9n\u00e9ficiaire, mais aussi l\u2019artisan actif de la fraude en r\u00e9clamant contre lui trois ans de prison avec sursis, une amende de 20 000 euros et la dur\u00e9e maximale d\u2019in\u00e9ligibilit\u00e9, soit dix ans. Finalement, Julien Ravier est relax\u00e9 par la justice qui ne reconna\u00eet aucun \u00e9l\u00e9ment mat\u00e9riel contre lui dans le dossier. Plusieurs de ses collaborateurs, parmi lesquels son directeur de cabinet et de campagne, sont eux condamn\u00e9s.",
     "affaires": [
         {
@@ -30,13 +23,13 @@
             "autre_peine": "Relaxe d\u00e9finitive",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [],
-            "score": 0.0
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

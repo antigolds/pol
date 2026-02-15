@@ -9,30 +9,6 @@
     "wiki_sections": "\n## Biographie\n\nIl est n\u00e9 \u00e0 Aubervilliers, d'un p\u00e8re n\u00e9 \u00e0 Saint-Arnaud (actuelle El Eulma) et d'une m\u00e8re n\u00e9e \u00e0 Tunis. Ses deux parents sont des juifs s\u00e9farades arriv\u00e9s en France pendant leur enfance, dans les ann\u00e9es 1950. Il a \u00e9t\u00e9 \u00e9lev\u00e9 \u00e0 Pantin. Il quitte l'\u00e9cole \u00e0 16 ans et se d\u00e9crit comme \u00ab bac moins trois \u00bb. Il commence \u00e0 travailler dans l'import-export. \nEn 2008-2009, il participe \u00e0 la grande fraude \u00e0 la TVA sur les quotas de carbone, qui co\u00fbte au moins 1,6 milliard d\u2019euros de TVA \u00e0 l\u2019\u00c9tat fran\u00e7ais. Arr\u00eat\u00e9 le 8 d\u00e9cembre 2009, il estime la fraude \u00ab trop facile \u00bb et refuse de porter le chapeau. Il est jug\u00e9 en 2017, \u00e0 la suite de quoi il se dit \u00ab totalement ruin\u00e9 \u00bb.\nEntre-temps, il s'enfuit en Isra\u00ebl en juillet 2014 mais revient le 4 mars 2016 et se fait arr\u00eater \u00e0 l'a\u00e9roport de Roissy. Le 13 f\u00e9vrier 2017, le parquet national financier (PNF) requiert le renvoi de Gr\u00e9gory Zaoui et de ses complices devant le tribunal correctionnel pour \u00ab escroquerie en bande organis\u00e9e \u00bb. Le 24 f\u00e9vrier 2017, les juges acc\u00e8dent \u00e0 la demande du parquet. En juin 2017, Gr\u00e9gory Zaoui se soustrait une nouvelle fois \u00e0 son contr\u00f4le judiciaire. Le mois suivant, un mandat d'arr\u00eat est d\u00e9livr\u00e9 \u00e0 son encontre. Le 20 mars 2018, les procureurs du PNF requiert contre lui sept ans de prison et un million d'euros d'amende. Le 23 mai 2018, il est finalement condamn\u00e9 par d\u00e9faut \u00e0 six ans de prison et 200 000\u20ac d'amende dans le volet \u00ab marseillais \u00bb de la fraude portant sur 385 millions d\u2019euros d\u00e9tourn\u00e9s. Cette peine est confondue \u00e0 hauteur de quatre ans avec les six ans de prison et 300 000 euros d'amende auxquels il avait \u00e9t\u00e9 condamn\u00e9 le 13 septembre 2017. Le 6 f\u00e9vrier 2019, il se constitue prisonnier. Le 3 ao\u00fbt 2020, il est lib\u00e9r\u00e9 sous bracelet \u00e9lectronique dans le courant de l'ann\u00e9e suivante. Le 13 janvier 2021, la cour de cassation reconnait qu'il a \u00e9t\u00e9 incarc\u00e9r\u00e9 \u00ab huit mois de trop \u00bb.\nParmi ses co-accus\u00e9s, il d\u00e9note par son style \u00ab moins flambeur, plus c\u00e9r\u00e9bral que la moyenne \u00bb selon L'Obs.\nIl s'engage ensuite dans la d\u00e9nonciation de certains influenceurs.\nLe 11 mars 2023, il annonce se porter candidat \u00e0 l'\u00e9lection l\u00e9gislative partielle organis\u00e9e dans la 9e circonscription des Fran\u00e7ais de l\u2019\u00e9tranger. Le 2 avril 2023, il est \u00e9limin\u00e9 d\u00e8s le premier tour en arrivant dernier du scrutin avec 9 voix (soit 0,07 % des suffrages exprim\u00e9s).",
     "affaires": [
         {
-            "date_condamnation": "2017-09-13",
-            "infraction": "Escroquerie en bande organis\u00e9e",
-            "titre": "Fraude \u00e0 la TVA sur les quotas de carbone - volet g\u00e9n\u00e9ral",
-            "description": "Condamnation initiale pour fraude \u00e0 la TVA sur les quotas de carbone, confondue partiellement avec la condamnation du 23 mai 2018.",
-            "prison_total_months": 72,
-            "prison_sursis_months": 0,
-            "amende_total": 300000,
-            "amende_sursis": 0,
-            "amende_devise": "euro",
-            "ineligibilite_total_months": 0,
-            "ineligibilite_sursis_months": 0,
-            "autre_peine": "Peine confondue \u00e0 hauteur de 4 ans avec la condamnation du 23 mai 2018",
-            "etat_recours": "definitif",
-            "author": null,
-            "party_id": null,
-            "party_label": null,
-            "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Escroquerie"
-            ],
-            "score": 216.0
-        },
-        {
             "date_condamnation": "2018-05-23",
             "infraction": "Escroquerie en bande organis\u00e9e",
             "titre": "Fraude \u00e0 la TVA sur les quotas de carbone - volet marseillais",
@@ -45,6 +21,30 @@
             "ineligibilite_total_months": 0,
             "ineligibilite_sursis_months": 0,
             "autre_peine": "Condamnation par d\u00e9faut",
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": true,
+            "norm_infractions": [
+                "Escroquerie"
+            ],
+            "score": 216.0
+        },
+        {
+            "date_condamnation": "2017-09-13",
+            "infraction": "Escroquerie en bande organis\u00e9e",
+            "titre": "Fraude \u00e0 la TVA sur les quotas de carbone - volet g\u00e9n\u00e9ral",
+            "description": "Condamnation initiale pour fraude \u00e0 la TVA sur les quotas de carbone, confondue partiellement avec la condamnation du 23 mai 2018.",
+            "prison_total_months": 72,
+            "prison_sursis_months": 0,
+            "amende_total": 300000,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": "Peine confondue \u00e0 hauteur de 4 ans avec la condamnation du 23 mai 2018",
             "etat_recours": "definitif",
             "author": null,
             "party_id": null,

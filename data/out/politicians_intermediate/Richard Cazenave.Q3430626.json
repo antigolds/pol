@@ -3,23 +3,9 @@
     "name": "Richard Cazenave",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Richard_Cazenave.jpg/500px-Richard_Cazenave.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Richard_Cazenave",
+    "last_wiki_update": "2025-12-22T01:01:40+00:00",
     "description": "Richard Cazenave, n\u00e9 le 17 mars 1948 \u00e0 Paris (Seine), est un homme politique fran\u00e7ais, d\u00e9put\u00e9 de l'Is\u00e8re de 1988 \u00e0 2007.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-01-01",
-            "end": null
-        },
-        {
-            "party_id": "Q1904825",
-            "party_label": "Union des d\u00e9mocrates pour la R\u00e9publique",
-            "party": null,
-            "start": "1967-01-01",
-            "end": "1976-12-31"
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Affaires et condamnations\n\nEn 1999, Richard Cazenave a \u00e9t\u00e9 condamn\u00e9 \u00e0 vingt mois de prison avec sursis et 300 000 F d'amende, pour abus de biens sociaux. \u00ab L'\u00e9lu a fait r\u00e9mun\u00e9rer de 1990 \u00e0 1994 sa femme de m\u00e9nage par des soci\u00e9t\u00e9s parapubliques et priv\u00e9es qu'il dirigeait, et profit\u00e9 de d\u00e9placements personnels en avion, r\u00e9gl\u00e9s par ces firmes \u00bb, \u00e9crit Lib\u00e9ration.\nEn 2004, il a de nouveau \u00e9t\u00e9 condamn\u00e9 \u00e0 Lyon \u00e0 deux ans de prison dont un  ferme et \u00e0 30 000 euros d'amende pour recel et complicit\u00e9 d'abus de biens sociaux. Il avait notamment reconnu avoir re\u00e7u 800 000 francs de Jean-Claude Joud, PDG du cabinet d'\u00e9tudes SA Martin, condamn\u00e9 pour avoir d\u00e9tourn\u00e9 plus de 10 millions de francs de sa soci\u00e9t\u00e9 au profit notamment de M. Cazenave et du RPR de l'Is\u00e8re. La peine, dont M. Cazenave a fait appel, a \u00e9t\u00e9 assortie d'une privation des droits civiques pendant deux ans. L'ann\u00e9e suivante, la cour d'appel de Lyon confirme la condamnation mais ram\u00e8ne la peine \u00e0 deux ans de prison avec sursis et 30 000 \u20ac d'amende, sans in\u00e9ligibilit\u00e9.",
     "affaires": [
         {
@@ -37,14 +23,12 @@
             "autre_peine": "aucune mention",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Abus de bien sociaux"
-            ],
-            "score": 15.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         },
         {
             "date_condamnation": "2005-01-01",
@@ -61,16 +45,13 @@
             "autre_peine": "aucune mention",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
-                "Abus de bien sociaux"
-            ],
-            "score": 18.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

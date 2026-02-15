@@ -43,8 +43,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Violences",
-                "Agression sexuelle"
+                "Violences"
             ],
             "score": 0.0
         }

@@ -3,16 +3,9 @@
     "name": "Jean-Louis Masson (homme politique, 1947)",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/JLM_SENAT.JPG/500px-JLM_SENAT.JPG",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Louis_Masson_(homme_politique,_1947)",
+    "last_wiki_update": "2026-02-01T14:10:30+00:00",
     "description": "Jean-Louis Masson, n\u00e9 le 25 mars 1947 \u00e0 Metz, est un homme politique fran\u00e7ais.\nD\u00e9put\u00e9 de la Moselle de 1978 \u00e0 1997, il en a \u00e9t\u00e9 s\u00e9nateur de 2001 \u00e0 2023. Membre du Rassemblement pour la R\u00e9publique (RPR), de l'Union pour un mouvement populaire (UMP) et pr\u00e9sident du micro-parti D\u00e9mocratie et r\u00e9publique (DR), il si\u00e8ge parmi les non-inscrits \u00e0 partir du d\u00e9but des ann\u00e9es 2000, avant de se rapprocher de l'extr\u00eame droite. En 2021, il est \u00e9lu conseiller r\u00e9gional du Grand Est sur la liste Rassemblement national de Laurent Jacobelli.",
-    "memberships": [
-        {
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
-            "party": null,
-            "start": "1976-12-05",
-            "end": null
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n## Affaires judiciaires\n\nSon \u00e9lection de 1997 est annul\u00e9e par le Conseil constitutionnel pour avoir financ\u00e9 la campagne d'un concurrent, afin d'affaiblir sa rivale centriste, Nathalie Griesbeck, soutenue par Jean-Marie Rausch. Le rejet de son compte de campagne entra\u00eene son in\u00e9ligibilit\u00e9 pour un an, ce qui lui fait perdre son mandat de d\u00e9put\u00e9.\nPoursuivi avec Marie-Jo Zimmermann pour abus de confiance et fraude \u00e9lectorale \u00e0 la suite d'une plainte de Jean-Marie Rausch, qui les accuse d\u2019avoir utilis\u00e9 des secr\u00e9taires pay\u00e9es par l'OPAC de la Moselle (pr\u00e9sid\u00e9 par lui-m\u00eame) lors des campagnes cantonales de 1994 et l\u00e9gislatives de 1997, il est relax\u00e9 avec Zimmermann en 2006 par la cour d'appel de Metz.\nD'apr\u00e8s Mediapart, sa formation D\u00e9mocratie et r\u00e9publique, d\u00e9pourvue de r\u00e9elle activit\u00e9 nationale, serait un \u00ab parti-guichet \u00bb, quand elle jouit, en 2010, avec 13 d\u00e9put\u00e9s et s\u00e9nateurs affili\u00e9s, de subventions publiques et de 18 294 euros de cotisation des adh\u00e9rents. Dans son livre Argent, Morale, Politique (2017), l\u2019\u00e9lu divers gauche Ren\u00e9 Dosi\u00e8re \u00e9crit que ce parti pr\u00e9sentait des candidats Outre-mer afin de r\u00e9aliser des scores, m\u00eame tr\u00e8s modestes, pour avoir acc\u00e8s au financement public. \u00c0 partir de 2014, cette d\u00e9rogation pour l'outre-mer a \u00e9t\u00e9 supprim\u00e9e, un \u00e9lu m\u00e9tropolitain ne pouvant plus se rattacher \u00e0 un parti ultra-marin. Pour l'ann\u00e9e 2011, le parti pr\u00e9sid\u00e9 par Jean-Louis Masson a per\u00e7u 585 459 euros d'aide budg\u00e9taire de l\u2019\u00c9tat.\nEn mai 2009, Jean-Louis Masson est condamn\u00e9 \u00e0 2 000 euros d'amende avec sursis et 1 000 euros de dommages et int\u00e9r\u00eats pour \u00ab diffamation \u00bb envers son opposant Fran\u00e7ois Grosdidier. Toutefois, par un arr\u00eat du 16 d\u00e9cembre 2015, la cour d\u2019appel de Metz le relaxe reconnaissant sa bonne foi et souligne que le courriel contest\u00e9 \u00e9tait une r\u00e9ponse \u00ab \u00e0 un fascicule \u00e9dit\u00e9 par Fran\u00e7ois Grosdidier \u00bb ayant \u00e9t\u00e9 distribu\u00e9 aux \u00e9lus et aux \u00e9lecteurs en 2013.\nEn 2017, il est condamn\u00e9 par le tribunal correctionnel de Metz \u00e0 2 000 euros d'amende avec sursis et 1 000 euros de dommages et int\u00e9r\u00eats pour diffamation envers Fran\u00e7ois Grosdidier, qu'il avait accus\u00e9 d'\u00eatre au c\u0153ur d'un r\u00e9seau de corruption avec le BTP de la Moselle et de d\u00e9tournement pour des investissements au Maroc. Une semaine plus tard, Jean-Louis Masson porte plainte contre Fran\u00e7ois Grosdidier, qu\u2019il accuse d'avoir \u00e9chafaud\u00e9 un scandale sexuel pour le discr\u00e9diter. La plainte de Jean-Louis Masson est finalement class\u00e9e sans suite[r\u00e9f. n\u00e9cessaire].",
     "affaires": [
         {
@@ -30,12 +23,12 @@
             "autre_peine": "Perte du mandat de d\u00e9put\u00e9",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
+            "party_sure": false,
             "norm_infractions": [],
-            "score": 12.0
+            "score": NaN
         },
         {
             "date_condamnation": "2009-05-01",
@@ -52,14 +45,12 @@
             "autre_peine": "1000 euros de dommages et int\u00e9r\u00eats",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Diffamation"
-            ],
-            "score": 0.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         },
         {
             "date_condamnation": "2017-01-01",
@@ -76,16 +67,13 @@
             "autre_peine": "1000 euros de dommages et int\u00e9r\u00eats",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q20012759",
-            "party_label": "Les R\u00e9publicains",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Diffamation",
-                "Corruption"
-            ],
-            "score": 0.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.5625
+    "position": NaN
 }

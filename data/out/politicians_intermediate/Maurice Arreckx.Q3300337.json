@@ -3,23 +3,9 @@
     "name": "Maurice Arreckx",
     "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Maurice_Arreckx.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Maurice_Arreckx",
+    "last_wiki_update": "2026-02-11T23:19:04+00:00",
     "description": "Maurice Arreckx, n\u00e9 le 13 d\u00e9cembre 1917 \u00e0 Saint-Junien (Haute-Vienne) et mort le 21 mars 2001 \u00e0 Toulon (Var), est un homme politique fran\u00e7ais. \nIl est notamment maire de Toulon de 1959 \u00e0 1985, ainsi que d\u00e9put\u00e9, s\u00e9nateur et pr\u00e9sident du conseil g\u00e9n\u00e9ral du Var.\nSon image est entach\u00e9e par ses relations avec des figures du grand banditisme et ses condamnations dans des affaires de corruption.",
-    "memberships": [
-        {
-            "party_id": "Q3366676",
-            "party_label": "Parti r\u00e9publicain",
-            "party": null,
-            "start": "1977-05-20",
-            "end": "1997-06-24"
-        },
-        {
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
-            "party": null,
-            "start": "1978-01-01",
-            "end": "2007-01-01"
-        }
-    ],
+    "memberships": [],
     "wiki_sections": "\n# Maurice Arreckx\n\n\nMaurice Arreckx, n\u00e9 le 13 d\u00e9cembre 1917 \u00e0 Saint-Junien (Haute-Vienne) et mort le 21 mars 2001 \u00e0 Toulon (Var), est un homme politique fran\u00e7ais. \nIl est notamment maire de Toulon de 1959 \u00e0 1985, ainsi que d\u00e9put\u00e9, s\u00e9nateur et pr\u00e9sident du conseil g\u00e9n\u00e9ral du Var.\nSon image est entach\u00e9e par ses relations avec des figures du grand banditisme et ses condamnations dans des affaires de corruption.\n\n## Relations avec le \u00ab milieu \u00bb et financement politique\n\nMaurice Arreckx a confirm\u00e9 l'alibi de Jean-Louis Fargette, bandit varois sp\u00e9cialis\u00e9 dans l'extorsion de fonds, en 1971 dans une affaire de falsification de ch\u00e8que. Le truand a cr\u00e9\u00e9 le Comit\u00e9 d'action municipal et a organis\u00e9 des meetings en l'honneur du maire pour sa r\u00e9\u00e9lection. Plac\u00e9 par Arreckx \u00e0 la t\u00eate d\u2019une officine \u00e9lectorale, Fargette a notamment pour responsabilit\u00e9 d\u2019assurer la s\u00e9curit\u00e9 des meetings de l'UDF. Bien que fich\u00e9 au grand banditisme, il prononce le discours de bienvenue au Premier ministre Raymond Barre lorsque celui-ci se rendit \u00e0 Toulon pour soutenir les candidats UDF en 1978.\nLes journalistes Simon Fontvieille et Jean-Baptiste Malet rel\u00e8vent qu'\u00ab ensemble, l\u2019\u00e9lu et le truand r\u00e8gnent sur Toulon durant plus de deux d\u00e9cennies. Ils bouleversent la physionomie de la ville en faisant construire d\u2019immenses verrues de b\u00e9ton et tissent des r\u00e9seaux d\u2019all\u00e9geance client\u00e9listes. \u00bb\nLe \u00ab parrain politique du Var \u00bb est \u00e9clabouss\u00e9 par l'assassinat de Yann Piat, en 1994 : dans une lettre posthume, la d\u00e9put\u00e9e a accus\u00e9 de sa mort le pr\u00e9sident du conseil g\u00e9n\u00e9ral mais \u00e9galement son bras droit, Joseph Sercia, et Jean-Louis Fargette .\nL'affaire Yann Piat a mis au jour des affaires de financement ill\u00e9gal de partis politiques. Ainsi, Maurice Arreckx esr reconnu coupable d'avoir re\u00e7u un pot de vin d'un million de francs pour la construction de la Maison des technologies \u00e0 Toulon. Il est incarc\u00e9r\u00e9 \u00e0 la prison des Baumettes \u00e0 Marseille en ao\u00fbt 1994, apr\u00e8s la lev\u00e9e de son immunit\u00e9 parlementaire le 28 juillet 1994.\nLe 18 novembre 1997, la cour d'appel d'Aix-en-Provence reconnait Maurice Arreckx coupable d'avoir re\u00e7u quelque 2 millions de francs d'une filiale de la G\u00e9n\u00e9rale des eaux contre l'attribution du chantier de la Maison des technologies de Toulon. Elle le condamne \u00e0 quatre ans de prison, dont deux avec sursis, et un million de francs d'amende et cinq ans de privation de droits civiques pour complicit\u00e9 et recel d'abus de confiance. Il b\u00e9n\u00e9ficie, en ao\u00fbt 1998, d'une lib\u00e9ration conditionnelle pour raisons de sant\u00e9. Avant sa mort, il est \u00e0 nouveau condamn\u00e9 \u00e0 trois ans de prison ferme et \u00e0 4 millions de francs d\u2019amende pour des march\u00e9s publics truqu\u00e9s entre 1982 et 1994.\nLe 2 juin 2000, Maurice Arreckx est condamn\u00e9 par le tribunal correctionnel de Toulon \u00e0 trois ans de prison ferme et 4 millions de francs d'amende pour recel d'abus de biens sociaux et recel d'abus de confiance dans l'attribution d'importants march\u00e9s publics entre 1982 et 1994.\nIl est enterr\u00e9 au cimeti\u00e8re central de Toulon aupr\u00e8s de ses parents, puis de son \u00e9pouse en 2011.",
     "affaires": [
         {
@@ -37,14 +23,12 @@
             "autre_peine": "Privation de droits civiques",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Abus de confiance"
-            ],
-            "score": 150.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         },
         {
             "date_condamnation": "2000-06-02",
@@ -61,16 +45,13 @@
             "autre_peine": "Lib\u00e9ration conditionnelle accord\u00e9e en 1998 pour raisons de sant\u00e9 (ant\u00e9rieure \u00e0 cette condamnation)",
             "etat_recours": "definitif",
             "author": null,
-            "party_id": "Q827415",
-            "party_label": "Union pour la d\u00e9mocratie fran\u00e7aise",
+            "party_id": null,
+            "party_label": null,
             "party": null,
-            "party_sure": true,
-            "norm_infractions": [
-                "Abus de confiance",
-                "Abus de bien sociaux"
-            ],
-            "score": 108.0
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
         }
     ],
-    "position": 0.075
+    "position": NaN
 }
