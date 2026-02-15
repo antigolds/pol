@@ -43,9 +43,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "D\u00e9tournement de fonds publics",
                 "Prise ill\u00e9gale d'int\u00e9ret",
-                "Faux et usage de faux"
+                "Faux et usage de faux",
+                "D\u00e9tournement de fonds publics"
             ],
             "score": 240.0
         },

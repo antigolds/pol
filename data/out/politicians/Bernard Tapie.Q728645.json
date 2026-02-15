@@ -61,8 +61,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Fraude fiscale",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Fraude fiscale"
             ],
             "score": 76.5
         },
@@ -110,8 +110,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Corruption",
-                "Subornation de t\u00e9moin"
+                "Subornation de t\u00e9moin",
+                "Corruption"
             ],
             "score": 72.0
         },

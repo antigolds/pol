@@ -174,7 +174,9 @@
             "party_label": "Les R\u00e9publicains",
             "party": null,
             "party_sure": true,
-            "norm_infractions": [],
+            "norm_infractions": [
+                "Apologie de crime contre l'humanit\u00e9"
+            ],
             "score": 0.0
         }
     ],

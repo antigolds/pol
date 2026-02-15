@@ -12,7 +12,7 @@ def party_page(id, name) :
 
     with main_template() as template :
 
-        with ui.row().style("padding:1em"):
+        with ui.row().style("padding:2em"):
             ui.link("⬅️ Retour", "/")
 
         ui.page_title(f"[{TITLE}] Condamnations des membres de {party.shortname}")

@@ -197,7 +197,7 @@ class Party:
     start: Optional[datetime] = field(metadata=dt_config)
     end: Optional[datetime] = field(metadata=dt_config)
     logo: Optional[str]=None
-    wikipedia : set[str] = field(default_factory=set)
+    wikipedia : list[str] = field(default_factory=list)
     positions: set[str] = field(default_factory=set)
     other_ids: set[str] = field(default_factory=set)
     position : float = nan
@@ -206,7 +206,11 @@ class Party:
     def absorb(self, prev_party):
 
         self.labels = self.labels | prev_party.labels
-        self.wikipedia = self.wikipedia | prev_party.wikipedia
+        self.wikipedia = self.wikipedia + prev_party.wikipedia
+
+        info(f"{self.shortname} ({self.id}) absorbe {prev_party.shortname} ({prev_party.id})")
+        info(f"Wikiepdia links : {self.wikipedia}")
+        
         self.positions = self.positions | prev_party.positions
 
         self.end = max_date(self.end, prev_party.end)

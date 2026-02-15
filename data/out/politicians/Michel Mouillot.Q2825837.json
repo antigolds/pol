@@ -43,11 +43,11 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Emploi fictif",
-                "Abus de bien sociaux",
                 "Prise ill\u00e9gale d'int\u00e9ret",
                 "Corruption",
-                "Faux et usage de faux"
+                "Faux et usage de faux",
+                "Abus de bien sociaux",
+                "Emploi fictif"
             ],
             "score": 276.0
         }

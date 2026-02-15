@@ -10,7 +10,9 @@ import re
 PARTY_FILENAME = os.path.join(DATA_PATH, "out", "parties.json")
 
 
-def sort_set(js_val):
+def sort_set(js_val, key=None):
+    if key == "wikipedia":
+        return js_val
 
     if isinstance(js_val, list):
         if len(js_val) > 1 and isinstance(js_val[0], str):
@@ -18,7 +20,7 @@ def sort_set(js_val):
         else:
             return list(sort_set(val for val in js_val))
     elif isinstance(js_val, dict):
-        return {key:sort_set(val) for key, val in js_val.items()}
+        return {key:sort_set(val, key=key) for key, val in js_val.items()}
     return js_val
 
 

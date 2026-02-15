@@ -160,3 +160,15 @@ blockquote {
 .node {
     cursor: pointer
 }
+
+.graph-title {
+    text-align: center;
+    font-size: larger;
+    padding-bottom: 1.5em;
+}
+
+@media (min-width: 64rem) {
+  .small-only {
+    display: none;
+  }
+}

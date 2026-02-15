@@ -129,7 +129,6 @@ class Filters:
         self.affaires = get_data().affaires
         self.party_id = party_id
         self.filters = self.make_filters()
-        self.sort_key = "date_condamnation"
 
 
     def on_update(self):
@@ -151,12 +150,8 @@ class Filters:
             return False
         return True
 
-    def filter_affaires(self, affaire: list[Affaire]) -> list[Affaire]:
-        res = [affaire for affaire in affaire if self.filter_affaire(affaire)]
-
-        # Sort
-        res = sorted(res, key=lambda affaire: getattr(affaire, self.sort_key), reverse=True)
-        return res
+    def filter_affaires(self, affaire: list[EnrichedAffaire]) -> list[EnrichedAffaire]:
+        return [affaire for affaire in affaire if self.filter_affaire(affaire)]
 
 
     def make_filters(self) :
@@ -210,23 +205,7 @@ class Filters:
     def display(self) :
         """Display all filters"""
 
-        with ui.card().classes("w-full"):
-            ui.label("Tri").classes("font-bold")
 
-            sort_toggle = ui.toggle(
-                options=dict(
-                    date_condamnation="Date",
-                    prison_total_months="Prison",
-                    amende_ferme_eur="Amende",
-                    ineligibilite_total_months="Ineligibilité"),
-                value=self.sort_key)
-
-            def on_change():
-                print("changed", sort_toggle.value)
-                self.sort_key = sort_toggle.value
-                self.do_update()
-
-            sort_toggle.on_value_change(on_change)
 
         with ui.card().classes("w-full") :
             self.display_date_range()

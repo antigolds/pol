@@ -19,9 +19,20 @@ def main_template(with_sidebar=True):
 
     sidebar=None
     if with_sidebar:
+
         sidebar = ui.left_drawer(
-            value=True,
+            value=None,
             fixed=True).props("width=400")
+
+        def hide_sidebar():
+            sidebar.value = False
+        def show_sidebar():
+            sidebar.value = True
+
+        with sidebar:
+            ui.button('Fermer', icon="close", on_click=hide_sidebar).classes("small-only")
+
+        ui.button('Filtres', icon="filter_alt", on_click=show_sidebar).classes("small-only")
 
     with ui.element("div").classes("main-content"):
         yield dict(sidebar=sidebar)

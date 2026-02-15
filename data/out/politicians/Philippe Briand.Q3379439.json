@@ -36,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Financement ill\u00e9gal de campagne",
-                "Escroquerie"
+                "Escroquerie",
+                "Financement ill\u00e9gal de campagne"
             ],
             "score": 54.0
         }

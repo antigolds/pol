@@ -62,8 +62,8 @@
             "party_sure": true,
             "norm_infractions": [
                 "Subornation de t\u00e9moin",
-                "Corruption",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Corruption"
             ],
             "score": 213.0
         }

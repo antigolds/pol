@@ -664,8 +664,8 @@
     "end": null,
     "logo": null,
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Mouvement_communiste_fran\u00e7ais_marxiste-l\u00e9niniste",
-      "https://fr.wikipedia.org/wiki/Parti_communiste_marxiste-l\u00e9niniste_de_France"
+      "https://fr.wikipedia.org/wiki/Parti_communiste_marxiste-l\u00e9niniste_de_France",
+      "https://fr.wikipedia.org/wiki/Mouvement_communiste_fran\u00e7ais_marxiste-l\u00e9niniste"
     ],
     "positions": [
       "extr\u00eame gauche"
@@ -903,8 +903,8 @@
     "end": null,
     "logo": null,
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Les_Progressistes",
       "https://fr.wikipedia.org/wiki/Parti_socialiste_(France)",
+      "https://fr.wikipedia.org/wiki/Les_Progressistes",
       "https://fr.wikipedia.org/wiki/Parti_socialiste_de_Nouvelle-Cal\u00e9donie"
     ],
     "positions": [
@@ -1237,11 +1237,11 @@
     "end": null,
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Rassemblement%20National.svg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Comit\u00e9s_Jeanne",
-      "https://fr.wikipedia.org/wiki/Front_national_(parti_fran\u00e7ais)",
-      "https://fr.wikipedia.org/wiki/Jeanne_(micro-parti)",
       "https://fr.wikipedia.org/wiki/Rassemblement_national",
-      "https://fr.wikipedia.org/wiki/Rassemblement_national_(Nouvelle-Cal\u00e9donie)"
+      "https://fr.wikipedia.org/wiki/Front_national_(parti_fran\u00e7ais)",
+      "https://fr.wikipedia.org/wiki/Rassemblement_national_(Nouvelle-Cal\u00e9donie)",
+      "https://fr.wikipedia.org/wiki/Jeanne_(micro-parti)",
+      "https://fr.wikipedia.org/wiki/Comit\u00e9s_Jeanne"
     ],
     "positions": [
       "droite",
@@ -1275,8 +1275,8 @@
     "logo": null,
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Comit\u00e9s_faire_front",
-      "https://fr.wikipedia.org/wiki/Occident_(mouvement_politique)",
-      "https://fr.wikipedia.org/wiki/Ordre_nouveau_(mouvement)"
+      "https://fr.wikipedia.org/wiki/Ordre_nouveau_(mouvement)",
+      "https://fr.wikipedia.org/wiki/Occident_(mouvement_politique)"
     ],
     "positions": [
       "extr\u00eame droite"
@@ -1341,8 +1341,8 @@
     "end": "2009-02-05",
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20LCR%20rouge.png",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Ligue_communiste_(1969)",
-      "https://fr.wikipedia.org/wiki/Ligue_communiste_r\u00e9volutionnaire"
+      "https://fr.wikipedia.org/wiki/Ligue_communiste_r\u00e9volutionnaire",
+      "https://fr.wikipedia.org/wiki/Ligue_communiste_(1969)"
     ],
     "positions": [],
     "other_ids": [
@@ -1766,8 +1766,8 @@
     "end": "2007-01-01",
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/UDF%20logo%2C%201978.jpg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Force_d\u00e9mocrate_(France)",
-      "https://fr.wikipedia.org/wiki/Union_pour_la_d\u00e9mocratie_fran\u00e7aise"
+      "https://fr.wikipedia.org/wiki/Union_pour_la_d\u00e9mocratie_fran\u00e7aise",
+      "https://fr.wikipedia.org/wiki/Force_d\u00e9mocrate_(France)"
     ],
     "positions": [
       "centre droit",
@@ -5472,10 +5472,10 @@
     "end": null,
     "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Les%20R%C3%A9publicains%20-%20logo%20%28France%2C%202023%29.svg",
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains",
       "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains_(parti_fran\u00e7ais)",
-      "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_R\u00e9publique",
-      "https://fr.wikipedia.org/wiki/Union_pour_un_mouvement_populaire"
+      "https://fr.wikipedia.org/wiki/Les_R\u00e9publicains",
+      "https://fr.wikipedia.org/wiki/Union_pour_un_mouvement_populaire",
+      "https://fr.wikipedia.org/wiki/Rassemblement_pour_la_R\u00e9publique"
     ],
     "positions": [
       "centre droit",
@@ -6482,8 +6482,8 @@
     "end": null,
     "logo": null,
     "wikipedia": [
-      "https://fr.wikipedia.org/wiki/Dissidence_fran\u00e7aise",
-      "https://fr.wikipedia.org/wiki/Mouvement_national-d\u00e9mocrate"
+      "https://fr.wikipedia.org/wiki/Mouvement_national-d\u00e9mocrate",
+      "https://fr.wikipedia.org/wiki/Dissidence_fran\u00e7aise"
     ],
     "positions": [
       "extr\u00eame droite"

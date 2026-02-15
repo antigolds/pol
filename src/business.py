@@ -496,7 +496,7 @@ def fetch_parties() -> dict[str, Party]:
             labels=set(labels),
             logo=logo,
             positions=set(positions),
-            wikipedia=set(wikipedias))
+            wikipedia=list(wikipedias))
 
         res[party.id] = party
 
@@ -514,7 +514,7 @@ def fetch_parties() -> dict[str, Party]:
 
         # Add links
         if party.id in PARTY_LINKS :
-            party.wikipedia.add(PARTY_LINKS[party.id])
+            party.wikipedia.insert(0, PARTY_LINKS[party.id])
 
     # Merge parties
     for party in list(res.values()) :

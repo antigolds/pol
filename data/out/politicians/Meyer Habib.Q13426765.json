@@ -43,8 +43,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Violences",
-                "R\u00e9bellion"
+                "R\u00e9bellion",
+                "Violences"
             ],
             "score": 9.0
         }

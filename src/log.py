@@ -24,7 +24,7 @@ level = getattr(logging, level_name, logging.INFO)
 
 _console = Console(
     force_jupyter=False,
-    force_terminal=True,
+    #force_terminal=True,
     width=150,
     theme=Theme({"logging.level.success": "green"}))
 

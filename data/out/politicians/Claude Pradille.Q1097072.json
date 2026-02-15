@@ -58,8 +58,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Corruption",
-                "Subornation de t\u00e9moin"
+                "Subornation de t\u00e9moin",
+                "Corruption"
             ],
             "score": 144.0
         }

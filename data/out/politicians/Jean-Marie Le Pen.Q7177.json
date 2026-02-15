@@ -123,6 +123,7 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Apologie de crime contre l'humanit\u00e9",
                 "Contestation de crime contre l'humanit\u00e9"
             ],
             "score": 2.25
@@ -147,9 +148,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Violences",
                 "Discrimination",
-                "Provocation \u00e0 la haine raciale"
+                "Provocation \u00e0 la haine raciale",
+                "Violences"
             ],
             "score": 0.0
         },
@@ -317,9 +318,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Violences",
                 "Discrimination",
-                "Provocation \u00e0 la haine raciale"
+                "Provocation \u00e0 la haine raciale",
+                "Violences"
             ],
             "score": 0.0
         },

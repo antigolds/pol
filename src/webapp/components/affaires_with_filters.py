@@ -7,6 +7,7 @@ from log import info
 from model import EnrichedAffaire
 from webapp.components.filters import Filters
 from webapp.components.hemicycle import Hemicycle
+from webapp.components.sorter import Sorter
 from webapp.data import get_data
 from webapp.utils import link_to_polit, format_party, format_affaire
 
@@ -26,24 +27,40 @@ def format_filter_and_affaires(sidebar, party_id=None) :
 
         Hemicycle(affaires=affaires)
 
+        elus_ids = set(affaire.author.id for affaire in affaires)
+        with ui.element("div").classes("graph-title"):
+
+            ui.label(f"élu•e•s condamné•e•s au pénal, par parti politique.")
+            ui.label(f"{len(affaires)} condamnations. {len(elus_ids)} élu•e•s")
+
+        sorter = Sorter()
+
         @refreshable
         def show_page(page):
             start = page * ITEMS_PER_PAGE
             end = start + ITEMS_PER_PAGE
-
-            for affaire in affaires[start:end]:
+            sorted_affaires = sorter.sorted_affaires(affaires)
+            for affaire in sorted_affaires[start:end]:
                 format_item(affaire)
 
+
+        sorter.on_update = show_page.refresh
+
         def on_page_change(event):
-            page_number = event.value  # récupérer le numéro de page
+            page_number = event.value
             show_page.refresh(page_number - 1)
+
+        sorter.show()
 
         # Pagination NiceGUI
         if total_pages > 1 :
-            ui.pagination(
-                min=1, max=total_pages,
-                on_change=on_page_change,
-                direction_links=True)
+
+                ui.pagination(
+                    min=1, max=total_pages,
+                    on_change=on_page_change,
+                    direction_links=True)
+
+
 
         # Afficher la première page
         show_page(0)
@@ -74,10 +91,6 @@ def format_filter_and_affaires(sidebar, party_id=None) :
 def format_item(affaire:EnrichedAffaire):
 
         with ui.card().classes('m-2'):
-            # if politician.image:
-            #    ui.image(politician.image).classes("thumb")
-            # ui.link(politician.name, f"/p/{politician.name}")
-            # ui.markdown(f"{politician.short_description()}")
 
             with ui.element('a').props(f"href='{link_to_polit(affaire.author)}'").classes('realrow affaire-item'):
 

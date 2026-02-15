@@ -57,8 +57,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Injure publique",
-                "Contestation de crime contre l'humanit\u00e9"
+                "Contestation de crime contre l'humanit\u00e9",
+                "Injure publique"
             ],
             "score": 0.0
         },

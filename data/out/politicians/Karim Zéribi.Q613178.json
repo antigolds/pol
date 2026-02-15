@@ -50,8 +50,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Abus de confiance",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Abus de confiance"
             ],
             "score": 42.0
         }
