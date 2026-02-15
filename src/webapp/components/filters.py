@@ -22,15 +22,18 @@ class EnumFilter:
             self,
             label:str,
             field:str,
-            on_update: Callable,
-            all_affaires: list[EnrichedAffaire],
+            on_update: Callable = None,
+            selected_ids = [],
             label_by_id:dict[str, str]=None):
+
+        all_affaires = get_data().affaires
+
         self.label = label
         self.field = field
         self.labels = self._mk_labels(all_affaires, label_by_id)
-        self.selection = set()
+        self.selection = set(selected_ids)
         self.more = False
-        self._on_update = on_update
+        self.on_update = on_update
 
     @refreshable
     def display(self):
@@ -111,21 +114,23 @@ class EnumFilter:
 
     def _do_update(self):
         self.display.refresh()
-        self._on_update()
+        self.on_update()
 
     def on_update(self, callback:Callable):
-        self._on_update = callback
+        self.on_update = callback
 
 
 @dataclass
 class Filters:
 
-    def __init__(self, all_affaires: list[Affaire]):
-        self.min_year = config.MIN_YEAR
+    def __init__(self, party_id=None):
+        self.min_year = config.DEFAULT_MIN_YEAR
         self.max_year = config.MAX_YEAR
-        self.affaires = all_affaires
+        self.affaires = get_data().affaires
+        self.party_id = party_id
         self.filters = self.make_filters()
         self.sort_key = "date_condamnation"
+
 
     def on_update(self):
         # To be defined by caller
@@ -158,31 +163,19 @@ class Filters:
 
         res = []
 
-        party_by_id = get_data().parties.party_by_id
+        party_ids = [] if self.party_id is None else [self.party_id]
 
-        def party_label(id) :
-            name = party_by_id[id].shortname
-            if "/" in name :
-                name = name.split("/")[-1]
-            return name
-        label_by_id = {id: party_label(id) for id in party_by_id}
-
-        res.append(EnumFilter(
-            label="Parti",
-            label_by_id=label_by_id,
-            all_affaires=self.affaires,
-            field="party_id",
-            on_update=self.do_update))
+        party_filter = PartyFilter(selected_ids=party_ids)
+        party_filter.on_update = self.do_update
+        res.append(party_filter)
 
         res.append(EnumFilter(
             label="Recours",
-            all_affaires=self.affaires,
             field="etat_recours",
             on_update=self.do_update))
 
         res.append(EnumFilter(
             label="Infraction",
-            all_affaires=self.affaires,
             field="norm_infractions",
             on_update=self.do_update
         ))
@@ -241,6 +234,27 @@ class Filters:
         for filter in self.filters :
             with ui.card():
                 filter.display()
+
+
+class PartyFilter(EnumFilter) :
+
+    def __init__(self, selected_ids=[]):
+
+        party_by_id = get_data().parties.party_by_id
+
+        def party_label(id):
+            name = party_by_id[id].shortname
+            if "/" in name:
+                name = name.split("/")[-1]
+            return name
+
+        label_by_id = {id: party_label(id) for id in party_by_id}
+
+        super().__init__(
+            label="Parti",
+            label_by_id=label_by_id,
+            field="party_id",
+            selected_ids=selected_ids)
 
 
 

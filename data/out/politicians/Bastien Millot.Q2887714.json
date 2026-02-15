@@ -36,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
                 "Financement ill\u00e9gal de campagne",
+                "Faux et usage de faux",
                 "Escroquerie"
             ],
             "score": 67.5
@@ -86,8 +86,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Faux et usage de faux"
             ],
             "score": 0.0
         }

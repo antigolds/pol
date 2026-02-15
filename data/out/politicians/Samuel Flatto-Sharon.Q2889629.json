@@ -72,10 +72,10 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "Corruption",
                 "D\u00e9tournement de fonds publics",
-                "Fraude fiscale"
+                "Fraude fiscale",
+                "Corruption",
+                "Abus de confiance"
             ],
             "score": 360.0
         }

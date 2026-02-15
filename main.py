@@ -125,7 +125,7 @@ if __name__ == '__main__':
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--id', type=str)
-    parser.add_argument('--update', type=Update, choices=[Update.NORMAL, Update.FORCE, Update.IGNORE], default=Update.NORMAL)
+    parser.add_argument('--update', type=Update, choices=[Update.NORMAL, Update.FORCE, Update.IGNORE], default=Update.IGNORE)
 
     args = parser.parse_args()
 

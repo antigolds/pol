@@ -2,7 +2,7 @@ from nicegui import ui
 import asyncio
 
 from webapp.data import get_data
-from webapp.utils import link_to_polit
+from webapp.utils import link_to_polit, link_to_party
 
 _options = None
 
@@ -22,7 +22,7 @@ def get_options():
         # Party
         for party in data.parties.parties.values():
             for i, label in enumerate(party.labels):
-                _options[(OptionType.POLITICIAN, party.id, i)] = label
+                _options[(OptionType.PARTY, party.id, i)] = label
 
     return _options
 
@@ -37,6 +37,10 @@ def on_change(e):
     if type == OptionType.POLITICIAN:
         polit = data.politicians[id]
         url = link_to_polit(polit)
+        ui.navigate.to(url)
+    else:
+        party = data.parties.parties[id]
+        url = link_to_party(party)
         ui.navigate.to(url)
 
 

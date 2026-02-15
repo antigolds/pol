@@ -36,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
-                "Irr\u00e9gularit\u00e9 compte campagne"
+                "Irr\u00e9gularit\u00e9 compte campagne",
+                "Abus de confiance"
             ],
             "score": 35.25
         }

@@ -36,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "Abus de bien sociaux"
+                "Abus de bien sociaux",
+                "Faux et usage de faux"
             ],
             "score": 13.5
         },
@@ -61,9 +61,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Subornation de t\u00e9moin",
                 "Corruption",
-                "Abus de bien sociaux",
-                "Subornation de t\u00e9moin"
+                "Abus de bien sociaux"
             ],
             "score": 213.0
         }

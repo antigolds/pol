@@ -12,7 +12,7 @@ import wikipedia
 from ai import extract_wiki_condamnation
 from base_utils import _parse_id, _remove_parenthesis, _parse_date
 from cache import cache
-from config import ROOT_CAT, PARTY_REPLACED, ADD_LABELS, PARTY_LINKS, PARTY_SHORTNAMES
+from config import ROOT_CAT, PARTY_REPLACED, ADD_LABELS, PARTY_LINKS, PARTY_SHORTNAMES, PARTY_POSITIONS
 from infraction import classify_infraction
 from log import warning, info, debug
 from model import Politician, PartyMemberShip, EnrichedAffaire, Devise, Party
@@ -456,6 +456,7 @@ def fetch_parties() -> dict[str, Party]:
         if id in ADD_LABELS :
             labels.append(ADD_LABELS[id])
 
+
         # Keep track of replacements
         if "replaces" in item :
             key = _parse_id(item["replaces"])
@@ -480,6 +481,11 @@ def fetch_parties() -> dict[str, Party]:
             positions = list(position.strip() for position in item["positions"].split(","))
         else:
             positions = []
+
+
+        if id in PARTY_POSITIONS:
+            positions = PARTY_POSITIONS[id]
+
 
         party = Party(
             id=id,

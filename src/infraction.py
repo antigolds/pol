@@ -8,6 +8,7 @@ INFRACTIONS = {
     "Escroquerie" : "escroquerie",
     "Corruption": "corruption",
     "Contestation de crime contre l'humanité" : "contestation humanité",
+    "Apologie de crime contre l'humanité" : "apologie crime humanité",
     "Diffamation": "diffamation",
     "Discrimination" : "discrimination",
     "Détournement de fonds publics" : ["detournement fond", "detournement bien"],
@@ -23,7 +24,7 @@ INFRACTIONS = {
     "Subordination de témoins": "subordination",
     "Violences" : ["violence", "voie fait"],
     "Abus de confiance" : "abus confiance",
-    "Meurtre" : "meurtre",
+    "Meurtre" : "meurtre ~apologie",
     "Rébellion": "rebellion",
     "Vol" : "'vol'",
     "Subornation de témoin": "subornation",
@@ -37,15 +38,22 @@ def split_words(words) :
 
 def word_in_phrase(word, phrase):
 
+    neg = False
+
+    if "~" in word:
+        neg= True
+        word = word.replace("~", "")
+
+
     if "'" in word:
         # Exact word
         word = word.replace("'", "")
         pattern = fr"\b{word}\b"
 
         # Vérification
-        return re.search(pattern, phrase)
+        return (re.search(pattern, phrase) is not None) ^ neg
     else:
-        return word in phrase
+        return (word in phrase) ^neg
 
 
 

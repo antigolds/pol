@@ -1,3 +1,5 @@
+from urllib.parse import quote_plus, quote
+
 from colour import Color
 from nicegui import ui, app
 
@@ -70,7 +72,7 @@ def format_party(party:Party) :
     color= party_color(party)
     light_color = lighten_color(party_color(party), amount=0.4)
     color_css = f"style='background-color:{light_color}; border: 2px solid {color}'"
-    ui.link(text=party.shortname).props(f"title='{party.name}' {color_css}").classes("px-0.2 party")
+    ui.link(text=party.shortname, target=link_to_party(party)).props(f"title='{party.name}' {color_css}").classes("px-0.2 party")
 
 def format_parties(polit:Politician, label=False):
 
@@ -82,6 +84,11 @@ def format_parties(polit:Politician, label=False):
 
 def link_to_polit(politician:Politician):
     return f"/p/{politician.id}_{politician.name}"
+
+
+def link_to_party(party:Party):
+    shortname = quote(party.shortname, safe="")
+    return f"/parti/{party.id}_{shortname}"
 
 
 def lighten_color(hex_color, amount=0.2):

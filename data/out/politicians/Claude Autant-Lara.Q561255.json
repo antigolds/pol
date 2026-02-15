@@ -36,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Diffamation",
                 "Injure publique",
+                "Diffamation",
                 "Provocation \u00e0 la haine raciale"
             ],
             "score": 0.0

@@ -1,3 +1,4 @@
+from config import TITLE
 from webapp.data import get_data
 from webapp.template import main_template
 from nicegui import ui, html
@@ -10,12 +11,12 @@ def politician_page(id, name) :
 
     politician = get_data().politicians_by_id[id]
 
-    with main_template() :
+    with main_template(with_sidebar=False) :
 
         with ui.row().style("padding:1em"):
             ui.link("⬅️ Retour", "/")
 
-        ui.page_title(f"[Crapulopedia] Condamnations de {politician.name}")
+        ui.page_title(f"[{TITLE}] Condamnations de {politician.name}")
 
         with ui.element('div').classes('realrow'):
 

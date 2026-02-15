@@ -50,8 +50,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Faux et usage de faux",
-                "Abus de confiance"
+                "Abus de confiance",
+                "Faux et usage de faux"
             ],
             "score": 45.0
         },

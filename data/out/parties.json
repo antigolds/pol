@@ -1004,9 +1004,11 @@
     "wikipedia": [
       "https://fr.wikipedia.org/wiki/Parti_communiste_breton"
     ],
-    "positions": [],
+    "positions": [
+      "extr\u00eame gauche"
+    ],
     "other_ids": [],
-    "position": NaN
+    "position": -1.0
   },
   "Q6748471": {
     "id": "Q6748471",
@@ -6085,7 +6087,7 @@
     "other_ids": [
       "Q1542710"
     ],
-    "position": -0.15999999999999998
+    "position": -0.16
   },
   "Q55597872": {
     "id": "Q55597872",

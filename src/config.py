@@ -29,6 +29,11 @@ ADD_LABELS = {
     "Q109932430" : "REC"
 }
 
+# Override missing poisitions
+PARTY_POSITIONS ={
+    "Q3142484" : ["extrême gauche"] # Parti comumniste Breton
+}
+
 # Additional links
 PARTY_LINKS = {
     "Q613786" : "https://fr.wikipedia.org/wiki/Europe_Écologie_Les_Verts",
@@ -97,6 +102,7 @@ PARTY_COLOR = {
 OTHER_COLOR = "lightgrey"
 
 MIN_YEAR = 1954
+DEFAULT_MIN_YEAR = 1985
 MAX_YEAR = datetime.today().year + 1
 
 

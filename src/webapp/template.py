@@ -6,7 +6,7 @@ from webapp.components.searchbox import searchbox
 from config import *
 
 @contextmanager
-def main_template():
+def main_template(with_sidebar=True):
     ui.add_head_html('''<link rel="stylesheet" type="text/css" href="/static/css/main.css">''')
     ui.page_title(config.TITLE)
 
@@ -17,9 +17,11 @@ def main_template():
 
             searchbox()
 
-    sidebar = ui.left_drawer(
-        value=True,
-        fixed=True).props("width=400")
+    sidebar=None
+    if with_sidebar:
+        sidebar = ui.left_drawer(
+            value=True,
+            fixed=True).props("width=400")
 
     with ui.element("div").classes("main-content"):
         yield dict(sidebar=sidebar)

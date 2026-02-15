@@ -34,6 +34,7 @@ h1 .icon {
     margin: 1em;
     max-width: var(--container-width);
     margin:auto;
+    padding-bottom: 3em;
 }
 
 html {
@@ -43,7 +44,7 @@ html {
 header {
     overflow: hidden;
     padding: 2em;
-    background-color: lightgoldenrodyellow;
+    background-color: #dfdfdf;
 }
 
 .header {
@@ -56,7 +57,7 @@ header {
 }
 
 footer {
-    background-color: lightgoldenrodyellow;
+    background-color: #dfdfdf;
     margin-top:100px !important;
     padding:5em;
 }
@@ -154,4 +155,8 @@ blockquote {
     margin:0.5px;
     padding: 1em;
     width: calc(50% - var(--container-width) / 2);
+}
+
+.node {
+    cursor: pointer
 }
