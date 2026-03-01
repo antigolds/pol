@@ -23,7 +23,11 @@ print("port", PORT)
 
 if __name__ == "__main__":
 
-    ui.run(host="0.0.0.0", port=PORT, reload=False)
+    ui.run(
+        host="0.0.0.0",
+        favicon="static/img/logo.png",
+        port=PORT,
+        reload=False)
 
 
 

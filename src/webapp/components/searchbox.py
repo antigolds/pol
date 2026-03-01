@@ -68,5 +68,3 @@ def searchbox():
             selector.set_options(options=candidates)
 
     selector.on("input-value", input_change)
-
-ui.run()
