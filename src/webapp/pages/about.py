@@ -1,3 +1,5 @@
+from functools import lru_cache
+
 from webapp.template import main_template
 from nicegui import ui
 import os
@@ -9,13 +11,13 @@ MD_FILE = os.path.join(CURR_FOLDER, 'about.md')
 
 
 @ui.page("/about")
-async def about():
+def about():
     with main_template(with_sidebar=False) as template:
-        md_content=await load_markdown()
+        md_content=load_markdown()
         ui.markdown(md_content)
 
 
-@alru_cache()
-async def load_markdown():
+@lru_cache
+def load_markdown():
     with open(MD_FILE) as f:
         return f.read()

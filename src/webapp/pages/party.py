@@ -6,7 +6,7 @@ from nicegui import ui
 
 
 @ui.page("/parti/{id}_{name:path}")
-async def party_page(id, name) :
+def party_page(id, name) :
 
     party = get_data().parties.parties[id]
 

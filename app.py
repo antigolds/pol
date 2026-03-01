@@ -1,11 +1,10 @@
 #!/usr/bin/env python
 import sys
-
-from config import PROJECT_PATH
-
 import os
 
 sys.path.append("./src")
+
+from config import PROJECT_PATH
 
 from nicegui import ui, app
 
@@ -16,16 +15,15 @@ def setup() :
     from webapp.pages import politician, main_page, party, about
 
 
-
-
 setup()
 
-PORT = int(os.environ.get("PORT", "8080"))
+PORT = int(os.environ.get("PORT", 8083))
 
 print("port", PORT)
 
 if __name__ == "__main__":
-    ui.run(host="0.0.0.0", port=PORT)
+
+    ui.run(host="0.0.0.0", port=PORT, reload=False)
 
 
 
