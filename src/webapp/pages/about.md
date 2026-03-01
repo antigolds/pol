@@ -1,12 +1,12 @@
-# Quoi ?
+### 💡 Quoi ?
 
-Le site [Casier Politique](/) est une base de donnée des condamnations des élu•e•s au pénal, classées par années, parti et infraction.
+Le site [Casier Politique](/) est une base de données des condamnations des élu•e•s au pénal, classées par année, parti et infraction.
 
-# Qui ?
+### 😎 Qui ?
 
 Ce site web est une initiative personnelle de [Raphaël Jolivet](https://rjo.name/).
 
-# Pourquoi ?
+### ⁉️ Pourquoi ?
 
 Ils ne sont pas *"tous"* pourris, mais bien trop le sont. 
 
@@ -20,30 +20,32 @@ En attendant de jouir un jour [d'une véritable démocratie](https://www.dailymo
  
 **Emile Chartier**, dit **Alain**
 
-# Comment ?
+### ⚙️ Comment ?
 
 Le contenu de ce site est une extraction automatique de [Wikipédia](https://www.wikipedia.fr/) et [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
 La liste des élu•e•s condamné•e•s provient de la fusion :
-* Des pages listées dans [cette catégorie wikipédia](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Personnalit%C3%A9_politique_condamn%C3%A9e), filtrées sur les personnalités politiques françaises 
-* D'une [requête SparQL sur Wikidata](https://w.wiki/HrrN)
+
+- Des pages listées dans [cette catégorie wikipédia](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Personnalit%C3%A9_politique_condamn%C3%A9e), filtrées sur les personnalités politiques françaises 
+- D'une [requête SparQL sur Wikidata](https://w.wiki/HrrN)
 
 Le contenu des pages Wikipédia est en suite récupéré :
+
 - L'info-box est parsée pour récupérer les partis dont cette personnalité a été membre
-- Les blocs de texte contenant des mots clefs en lien avec une condamnation sont conservés
+- Les blocs de texte contenant des mots clef en lien avec une condamnation sont conservés
 - Ces blocs de texte sont parsé par un LLM pour en extraire la liste et les caractéristiques des condamnations
 
 Le code source complet est mis à disposition [sur Codeberg](https://codeberg.org/raphael-jolivet/crapulopedia)
 
-## Utilisation de l'IA 
+### 🤖 Utilisation de l'IA 
 
 Le modèle d'IA utilisé pour extraire les caractéristiques des condamnations est [Apertus Instruct](https://apertus.click/) (un modèle suisse entrainé sur des données libres de droit). Ce modèle a été utilisé via [l'API Infomaniak](https://www.infomaniak.com/fr/hebergement/ai-services/open-source-models)
 
-# Réclamations
+### 📢 Réclamations
 
 Vous avez relevé une erreur sur ce site ? Avant toute réclamation, merci de vérifier le contenu de la page Wikipédia associée.
 
 1. Si l'information est également erronée sur la page wikipédia, [vous pouvez vous-même apporter une correction](https://fr.wikipedia.org/wiki/Aide:Premiers_pas), en respectant les règles d'édition de wikipédia.
 
-2. Si l'information présente sur ce site ne corespond pas à la page wikipédia, merci de bien vouloir me le signaler [par mail](mailto:raph@rjo.name) ou [d'ouvrir un ticket sur Codeberg](https://codeberg.org/raphael-jolivet/crapulopedia/issues)
+2. Si l'information présente sur ce site ne corespond pas à la page wikipédia, merci de bien vouloir me le signaler [par mail](mailto:raph@rjo.name) ou [via un ticket sur Codeberg](https://codeberg.org/raphael-jolivet/crapulopedia/issues)
 

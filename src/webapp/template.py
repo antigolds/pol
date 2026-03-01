@@ -38,4 +38,4 @@ def main_template(with_sidebar=True):
         yield dict(sidebar=sidebar)
 
     with ui.footer(fixed=False):
-        ui.markdown("# Footer")
+        ui.markdown("Casier Politique - [à propos](/about)")

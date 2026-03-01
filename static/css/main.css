@@ -60,6 +60,8 @@ footer {
     background-color: #dfdfdf;
     margin-top:100px !important;
     padding:5em;
+    color:black !important;
+    text-align: center;
 }
 
 .politician-name {
@@ -171,4 +173,16 @@ blockquote {
   .small-only {
     display: none;
   }
+}
+
+.introduction {
+    margin: 1.5em;
+    padding: 0.5em;
+    border-radius: 10px;
+    background-color: lightyellow;
+}
+
+.button {
+    background-color: dodgerblue;
+    border-radius: 2px;
 }

@@ -12,7 +12,7 @@ def setup_and_run() :
     app.add_static_files('/static', os.path.join(PROJECT_PATH, "static/"))
 
     # Import pages
-    from webapp.pages import politician, main_page, party
+    from webapp.pages import politician, main_page, party, about
 
     ui.run()
 

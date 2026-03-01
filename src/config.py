@@ -114,4 +114,4 @@ PARTY_SHORTNAMES = {
     "Q109932430" : "R!"
 }
 TITLE = "Casier Politique"
-SUBTITLE= "Base de données des condamnations d'élu•e•s"
+SUBTITLE= "Base de données des condamnations des élu•e•s"
