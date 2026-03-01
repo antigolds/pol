@@ -186,3 +186,12 @@ blockquote {
     background-color: dodgerblue;
     border-radius: 2px;
 }
+
+header h1 {
+    font-size: 28pt;
+    line-height: 4rem;
+}
+
+.subtitle {
+    font-size: 14pt;
+}
