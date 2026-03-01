@@ -2,21 +2,30 @@
 import sys
 
 from config import PROJECT_PATH
+
 import os
 
 sys.path.append("./src")
 
 from nicegui import ui, app
 
-def setup_and_run() :
+def setup() :
     app.add_static_files('/static', os.path.join(PROJECT_PATH, "static/"))
 
     # Import pages
     from webapp.pages import politician, main_page, party, about
 
-    ui.run()
 
 
-# Main
-setup_and_run()
+
+setup()
+
+PORT = int(os.environ.get("PORT", "8080"))
+
+print("port", PORT)
+
+if __name__ == "__main__":
+    ui.run(host="0.0.0.0", port=PORT)
+
+
 

@@ -77,7 +77,7 @@ class Hemicycle(Element, component='hemicycle.vue'):
             else:
                 max_score = float(np.nanquantile(scores, from_quantile))
 
-        info(f"Computed scale from {max_score}")
+        #info(f"Computed scale from {max_score}")
 
         for item in data:
             item["score"] = min(max_score, item["score"])

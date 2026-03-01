@@ -47,7 +47,7 @@ def on_change(e):
 
 def searchbox():
     options = get_options()
-    ui.select(options, label="🔎 parti, politicien", with_input=True, on_change=on_change).classes("searchbox")
+    ui.select(options, label="🔎 parti, élu•e", with_input=True, on_change=on_change).classes("searchbox")
 
 
 ui.run()

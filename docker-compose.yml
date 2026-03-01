@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  nicegui:
+    build: .
+    container_name: nicegui_prod
+    ports:
+      - "8083:8080"  # exposer l'app
+    volumes:
+      - ./:/app      # monte le répertoire courant dans /app
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8083
+    restart: unless-stopped
