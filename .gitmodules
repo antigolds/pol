@@ -4,3 +4,6 @@
 [submodule "lib/touch_cache"]
 	path = lib/touch_cache
 	url = git+ssh://git@codeberg.org/raphael-jolivet/touch_cache.git
+[submodule "nicegui"]
+	path = nicegui
+	url = https://github.com/zauberzeug/nicegui
