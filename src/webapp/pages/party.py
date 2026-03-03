@@ -5,8 +5,8 @@ from webapp.template import main_template
 from nicegui import ui
 
 
-@ui.page("/parti/{id}_{name:path}")
-async def party_page(id, name) :
+@ui.page("/parti/{id}_{name:path}", cache=True)
+def party_page(id, name) :
 
     party = get_data().parties.parties[id]
 

@@ -6,8 +6,8 @@ from nicegui import ui, html
 from webapp.utils import format_affaire, format_parties
 
 
-@ui.page("/p/{id}_{name}")
-async def politician_page(id, name) :
+@ui.page("/p/{id}_{name}", cache=True)
+def politician_page(id, name) :
 
     politician = get_data().politicians_by_id[id]
 

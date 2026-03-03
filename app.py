@@ -21,13 +21,13 @@ PORT = int(os.environ.get("NICEGUI_PORT", 8080))
 
 print("port", PORT)
 
-if __name__ == "__main__":
+if __name__ in {"__main__", "__mp_main__"}:
 
     ui.run(
         host="0.0.0.0",
         favicon="static/img/logo.png",
         port=PORT,
-        reload=False)
+        reload=True)
 
 
 

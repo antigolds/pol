@@ -10,8 +10,8 @@ MD_FILE = os.path.join(CURR_FOLDER, 'about.md')
 
 
 
-@ui.page("/about")
-async def about():
+@ui.page("/about", cache=True)
+def about():
     with main_template(with_sidebar=False) as template:
         md_content=load_markdown()
         ui.markdown(md_content)

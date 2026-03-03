@@ -3,8 +3,8 @@ from webapp.components.affaires_with_filters import format_filter_and_affaires
 from webapp.template import main_template
 from nicegui import ui
 
-@ui.page("/")
-async def main_page():
+@ui.page("/", cache=True)
+def main_page():
     with main_template() as template:
 
         ui.markdown("""
