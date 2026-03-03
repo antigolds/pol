@@ -1,11 +1,16 @@
 from urllib.parse import quote_plus, quote
 
 from colour import Color
+from starlette.requests import Request
+
 from nicegui import ui, app
 
 from config import PARTY_COLOR, OTHER_COLOR
 from model import Affaire, EtatRecours, EnrichedAffaire, Politician, Party
 import re
+
+from nicegui.storage import request_contextvar
+import user_agents
 
 def format_sanctions(affaire):
     with row():
@@ -42,6 +47,10 @@ def format_titre(affaire:Affaire):
 
     return titre + f" [⌛ {label}]"
 
+
+def is_mobile(request:Request) :
+    ua = user_agents.parse(request.headers.get("User-Agent"))
+    return ua.is_mobile
 
 def row():
     return ui.row().classes('gap-1')

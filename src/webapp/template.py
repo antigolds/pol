@@ -6,7 +6,7 @@ from webapp.components.searchbox import searchbox
 from config import *
 
 @contextmanager
-def main_template(with_sidebar=True):
+def main_template(with_sidebar=True, is_mobile=False):
     ui.add_head_html('''<link rel="stylesheet" type="text/css" href="/static/css/main.css">''')
     ui.page_title(config.TITLE)
 
@@ -21,7 +21,7 @@ def main_template(with_sidebar=True):
     if with_sidebar:
 
         sidebar = ui.left_drawer(
-            value=None,
+            value=not is_mobile,
             fixed=True).props("width=400")
 
         def hide_sidebar():

@@ -5,13 +5,15 @@ from nicegui import ui
 import os
 from async_lru import alru_cache
 
+from webapp.utils import is_mobile
+
 CURR_FOLDER = os.path.dirname(os.path.abspath(__file__))
 MD_FILE = os.path.join(CURR_FOLDER, 'about.md')
 
 
 
 @ui.page("/about", cache=True)
-def about():
+async def about():
     with main_template(with_sidebar=False) as template:
         md_content=load_markdown()
         ui.markdown(md_content)

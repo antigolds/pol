@@ -3,14 +3,15 @@ from webapp.components.affaires_with_filters import format_filter_and_affaires
 from webapp.data import get_data
 from webapp.template import main_template
 from nicegui import ui
+from webapp.utils import is_mobile
 
 
-@ui.page("/parti/{id}_{name:path}", cache=True)
-def party_page(id, name) :
+@ui.page("/parti/{id}_{name:path}", cache=True, extra_params={"is_mobile": is_mobile})
+async def party_page(id, name, is_mobile) :
 
     party = get_data().parties.parties[id]
 
-    with main_template() as template :
+    with main_template(is_mobile=is_mobile) as template :
 
         with ui.row().style("padding:2em"):
             ui.link("⬅️ Retour", "/")

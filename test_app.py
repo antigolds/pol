@@ -4,14 +4,14 @@ from nicegui import ui, app
 app.native.start_args['debug'] = True
 
 @ui.page('/async/{name}', cache=True, extra_params=dict(foo=lambda : 'bar'))
-async def asynx_cache_test(name):
+async def asynch_cache_test(name, foo):
     ui.markdown(f"# Sync cache test : hello {name}")
     button = ui.button("Click me")
     button.on_click(lambda e: ui.label("Clicked"))
 
 
 @ui.page('/sync/{name}', cache=True, extra_params=dict(foo=lambda : 'bar'))
-async def synx_cache_test(name):
+async def synch_cache_test(name, foo):
     ui.markdown(f"# Async cache test hello {name}")
     button = ui.button("Click me")
     button.on_click(lambda e: ui.label("Clicked"))
