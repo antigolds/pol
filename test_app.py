@@ -1,12 +1,17 @@
 #!/usr/bin/env python
-import sys
+from nicegui import ui, app
 
-sys.path.append("nicegui")
+app.native.start_args['debug'] = True
 
-from nicegui import ui
-
-ui.page('/')
+@ui.page('/', stateless=True)
 def main_page():
-    ui.button("Click me")
+    ui.markdown("# title")
+    button = ui.button("Click me")
+    button.on_click(lambda e: ui.label("Clicked"))
 
-ui.run()
+
+ui.run(
+    show=False,
+    prod_js=False,
+    reload=True,
+)
