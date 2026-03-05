@@ -38,6 +38,7 @@ if not in_jupyter_env():
     handler = RichHandler(
         console=_console,
         rich_tracebacks=True,
+        tracebacks_show_locals=True,
         show_time=True,
         show_level=True,
         show_path=True)

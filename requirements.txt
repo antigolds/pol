@@ -109,7 +109,7 @@ nbconvert==7.16.6
 nbformat==5.10.4
 nest-asyncio==1.6.0
 newspaper3k==0.2.8
--e git+ssh://git@codeberg.org/raphael-jolivet/nicegui-fork.git@93e2726c01d8f5c1732be68eef36f7664d913288#egg=nicegui&subdirectory=../../nicegui
+#-e git+ssh://git@codeberg.org/raphael-jolivet/nicegui-fork.git@93e2726c01d8f5c1732be68eef36f7664d913288#egg=nicegui&subdirectory=../../nicegui
 nltk==3.9.2
 notebook==7.4.7
 notebook_shim==0.2.4

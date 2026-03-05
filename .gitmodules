@@ -6,4 +6,4 @@
 	url = git+ssh://git@codeberg.org/raphael-jolivet/touch_cache.git
 [submodule "nicegui"]
 	path = nicegui
-	url = https://github.com/zauberzeug/nicegui
+	url = ssh://git@codeberg.org/raphael-jolivet/nicegui-fork.git

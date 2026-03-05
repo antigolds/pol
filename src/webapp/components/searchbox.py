@@ -52,12 +52,12 @@ def on_change(e):
 def searchbox():
     all_options = get_options()
 
-    selector = ui.select(
-        {}, label="🔎 parti, élu•e",
-        with_input=True,
-        on_change=on_change,
 
-    ).classes("searchbox")
+    selector =  ui.select(
+            options={},
+            label="🔎 parti, élu•e",
+            with_input=True,
+            on_change=on_change).classes("searchbox")
 
     def input_change(e: GenericEventArguments):
         query = e.args.lower()
@@ -66,5 +66,7 @@ def searchbox():
         candidates = {key: val for key, val in all_options.items() if query in val.lower()}
         if len(candidates) > 0 :
             selector.set_options(options=candidates)
+            selector.update()
+
 
     selector.on("input-value", input_change)
