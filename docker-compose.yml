@@ -30,7 +30,7 @@ services:
     depends_on:
       - nginx
     volumes:
-      - ./caddy/Caddyfile:/Caddyfile
+      - ./caddy/Caddyfile:/etc/caddy/Caddyfile
       - ./caddy/data:/data
       - ./caddy/config:/config
 
