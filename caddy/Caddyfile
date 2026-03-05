@@ -1,0 +1,3 @@
+casier-politique.fr {
+    reverse_proxy nginx:80
+}

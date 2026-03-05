@@ -1,9 +1,6 @@
-# Utiliser Python 3.12 slim
 FROM python:3.12-slim
 
-# Répertoire de travail dans le conteneur
 WORKDIR /app
-
 
 COPY requirements.txt .
 
@@ -14,7 +11,6 @@ RUN apt-get update && apt-get install -y git
 COPY . .
 
 RUN uv pip install --system ./nicegui
-
 RUN chmod +x /app/start_app.sh
 
 

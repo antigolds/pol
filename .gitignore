@@ -6,3 +6,11 @@ tokenstore.json
 profile.json
 *.bak
 *.yappi
+nginx/logs/*
+!nginx/logs/.gitkeep
+
+caddy/config/*
+!caddy/config/.gitkeep
+caddy/data/*
+!caddy/config/.gitkeep
+

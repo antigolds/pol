@@ -3,7 +3,7 @@ version: "3.9"
 services:
 
   app:
-    build: .
+    build: ./
     #volumes:
     #  - ./:/app      # monte le répertoire courant dans /app
     restart: unless-stopped
@@ -14,7 +14,23 @@ services:
     ports:
       - "${PORT}:80"
     volumes:
-      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/logs/:/var/log/nginx
     depends_on:
       - app
     restart: unless-stopped
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    profiles: ["prod"]
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - nginx
+    volumes:
+      - ./caddy/Caddyfile:/Caddyfile
+      - ./caddy/data:/data
+      - ./caddy/config:/config
+
