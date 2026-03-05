@@ -3,6 +3,6 @@ data/out/politicians/v*
 data/cache/*
 /tmp/*
 tokenstore.json
-
+profile.json
 *.bak
 *.yappi
