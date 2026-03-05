@@ -2,28 +2,10 @@ version: "3.9"
 
 services:
 
-  app_1:
+  app:
     build: .
-    volumes:
-      - ./:/app      # monte le répertoire courant dans /app
-    restart: unless-stopped
-
-  app_2:
-    build: .
-    volumes:
-      - ./:/app      # monte le répertoire courant dans /app
-    restart: unless-stopped
-
-  app_3:
-    build: .
-    volumes:
-      - ./:/app      # monte le répertoire courant dans /app
-    restart: unless-stopped
-
-  app_4:
-    build: .
-    volumes:
-      - ./:/app      # monte le répertoire courant dans /app
+    #volumes:
+    #  - ./:/app      # monte le répertoire courant dans /app
     restart: unless-stopped
 
   nginx:
@@ -34,8 +16,5 @@ services:
     volumes:
       - ./nginx.conf:/etc/nginx/nginx.conf:ro
     depends_on:
-      - app_1
-      - app_2
-      - app_3
-      - app_4
+      - app
     restart: unless-stopped

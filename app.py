@@ -1,6 +1,8 @@
 #!/usr/bin/env python
 import sys
 import os
+import argparse
+from argparse import ArgumentParser
 
 sys.path.append("./src")
 
@@ -17,21 +19,27 @@ def setup() :
 
 setup()
 
-PORT = int(os.environ.get("NICEGUI_PORT", 8080))
+
 ENV = os.environ.get("NICEGUI_ENV", "PROD")
 prod_js =ENV!="DEV"
 
-print("port", PORT)
 print("env", ENV)
 print('prod_js', prod_js)
 
 if __name__ in {"__main__", "__mp_main__"}:
 
+    parser = ArgumentParser()
+    parser.add_argument("-p", "--port", type=int, default=8080)
+
+    args = parser.parse_args()
+
+    print("PORT", args.port)
+
     # ton code async / thread
     ui.run(
         host="0.0.0.0",
         favicon="static/img/logo.png",
-        port=PORT,
+        port=args.port,
         #show=ENV=="DEV",
         prod_js=prod_js,
         reload=ENV=="DEV")

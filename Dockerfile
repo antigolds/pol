@@ -4,18 +4,23 @@ FROM python:3.12-slim
 # Répertoire de travail dans le conteneur
 WORKDIR /app
 
-# Copier uniquement requirements.txt pour installer les dépendances
+
 COPY requirements.txt .
 
-# Installer les dépendances
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install uv
+RUN uv pip install --no-cache-dir --system -r requirements.txt
+RUN apt-get update && apt-get install -y git
+
+COPY . .
+
+RUN uv pip install --system ./nicegui
+
+RUN chmod +x /app/start_app.sh
+
 
 # Exposer le port NiceGUI
 EXPOSE 8080
 
 ENV PYTHONPATH="/app/src:${PYTHONPATH:-}"
 
-# Lancer l'app avec Gunicorn + Uvicorn workers
-# 4 workers async par défaut (ajustable via env)
-#CMD ["gunicorn", "app:app", "-w", "4", "-k", "uvicorn.workers.UvicornWorker", "--bind", "0.0.0.0:8080"]
-CMD ["python", "app.py"]
+CMD ["/app/start_app.sh"]
