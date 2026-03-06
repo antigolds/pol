@@ -55,12 +55,11 @@ Casier Politique © 2026 par Raphaël Jolivet est sous licence [CC BY-NC-SA 4.0]
 
 ### ⚖️ Mentions légales
 
-Ce site est une initiative personnelle de Raphaël Jolivet. Il est hébergé en France par [Hostinger](https://www.hostinger.com/fr).
+Ce site est une initiative personnelle de [Raphaël Jolivet](https://rjo.name). Il est hébergé en France par [Hostinger](https://www.hostinger.com/fr).
 
 Ce site ne collecte aucune donnée personnelle.
 
 Les informations données sur ce site sont à titre informatif, proviennent de Wikipédia et peuvent contenir des erreurs (de source ou de transcription).  
-⚖️
 
 
 

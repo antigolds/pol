@@ -113,5 +113,6 @@ PARTY_SHORTNAMES = {
     "Q613786" : "EELV",
     "Q109932430" : "R!"
 }
+DOMAIN="casier-politique.fr"
 TITLE = "Casier Politique"
 SUBTITLE= "Base de données des condamnations des élu•e•s"
