@@ -4,11 +4,27 @@ from prometheus_client.decorator import contextmanager
 import config
 from webapp.components.searchbox import searchbox
 from config import *
+from webapp.utils import base_url
+
 
 @contextmanager
-def main_template(with_sidebar=True, is_mobile=False):
+def main_template(title, with_sidebar=True, description=None, is_mobile=False):
+
     ui.add_head_html('''<link rel="stylesheet" type="text/css" href="/static/css/main.css">''')
-    ui.page_title(config.TITLE)
+
+    preview_img_url = base_url() + "static/img/preview.jpg"
+
+    tags = {
+        "og:title" : title,
+        "og:description" : description or title,
+        "og:type" : "article",
+        "og:image" : preview_img_url}
+
+    for tag, value in tags.items():
+        ui.add_head_html(f'<meta property={tag} content="{value}" >')
+    ui.add_head_html('<meta name="twitter:card" content="summary_large_image">')
+
+    ui.page_title(title)
 
     with ui.header(fixed=False):
         with ui.element("div").classes("header"):

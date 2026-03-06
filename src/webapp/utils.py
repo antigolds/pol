@@ -11,6 +11,9 @@ import re
 
 from nicegui.storage import request_contextvar
 import user_agents
+import os
+
+from nicegui import ui
 
 def format_sanctions(affaire):
     with row():
@@ -67,7 +70,7 @@ def format_affaire(affaire: EnrichedAffaire):
 
     format_infractions(affaire)
 
-    ui.markdown(f"""{affaire.description}""")
+    ui.markdown(f"""{affaire.description}""").style("margin-bottom:3em")
 
 
 def format_infractions(affaire:EnrichedAffaire) :
@@ -114,3 +117,8 @@ def party_color(party:Party):
         return PARTY_COLOR[party.id]
     else:
         return OTHER_COLOR
+
+def base_url():
+    return os.environ.get(
+        "NICEGUI_BASEURL",
+        str(ui.context.client.request.base_url))

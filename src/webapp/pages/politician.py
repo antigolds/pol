@@ -11,12 +11,13 @@ async def politician_page(id, name) :
 
     politician = get_data().politicians_by_id[id]
 
-    with main_template(with_sidebar=False) :
+    with main_template(
+            title=f"[{TITLE}] Condamnations de {politician.name}",
+            with_sidebar=False) :
 
         with ui.row().style("padding:1em"):
             ui.link("⬅️ Retour", "/")
 
-        ui.page_title(f"[{TITLE}] Condamnations de {politician.name}")
 
         with ui.element('div').classes('realrow'):
 
@@ -34,7 +35,8 @@ async def politician_page(id, name) :
                 ui.link("🌐 Page Wikipédia", politician.wikipedia)
 
 
-        with ui.row():
+        with ui.row().style("border-top: 2px gray solid; margin-top:1em;"):
+
             ui.markdown("### Condamnations")
 
         for affaire in politician.affaires:

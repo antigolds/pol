@@ -11,12 +11,12 @@ async def party_page(id, name, is_mobile) :
 
     party = get_data().parties.parties[id]
 
-    with main_template(is_mobile=is_mobile) as template :
+    with main_template(
+            title=f"[{TITLE}] Condamnations des membres de {party.shortname}",
+            is_mobile=is_mobile) as template :
 
         with ui.row().style("padding:2em"):
             ui.link("⬅️ Retour", "/")
-
-        ui.page_title(f"[{TITLE}] Condamnations des membres de {party.shortname}")
 
         with ui.element('div').classes('realrow'):
 

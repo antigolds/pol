@@ -40,7 +40,7 @@ if __name__ in {"__main__", "__mp_main__"}:
         host="0.0.0.0",
         favicon="static/img/logo.png",
         port=args.port,
-        #show=ENV=="DEV",
+        show=False,
         prod_js=prod_js,
         reload=ENV=="DEV")
 

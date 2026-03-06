@@ -49,3 +49,19 @@ Vous avez relevé une erreur sur ce site ? Avant toute réclamation, merci de v�
 
 2. Si l'information présente sur ce site ne corespond pas à la page wikipédia, merci de bien vouloir me le signaler [par mail](mailto:raph@rjo.name) ou [via un ticket sur Codeberg](https://codeberg.org/raphael-jolivet/crapulopedia/issues)
 
+### 🪪 License
+
+Casier Politique © 2026 par Raphaël Jolivet est sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+### ⚖️ Mentions légales
+
+Ce site est une initiative personnelle de Raphaël Jolivet. Il est hébergé en France par [Hostinger](https://www.hostinger.com/fr).
+
+Ce site ne collecte aucune donnée personnelle.
+
+Les informations données sur ce site sont à titre informatif, proviennent de Wikipédia et peuvent contenir des erreurs (de source ou de transcription).  
+⚖️
+
+
+
+
