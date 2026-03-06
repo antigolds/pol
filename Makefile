@@ -4,3 +4,6 @@ profile:
 
 run:
 	export NICEGUI_ENV=DEV && ./app.py
+
+run-prod:
+	docker compose --profile prod up -d
