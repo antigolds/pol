@@ -7,3 +7,6 @@ run:
 
 run-prod:
 	docker compose --profile prod up -d
+
+run-docker-dev:
+	docker compose up

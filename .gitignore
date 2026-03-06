@@ -8,6 +8,8 @@ profile.json
 *.yappi
 nginx/logs/*
 !nginx/logs/.gitkeep
+nginx/cache/*
+!nginx/cache/.gitkeep
 
 caddy/config/*
 !caddy/config/.gitkeep
