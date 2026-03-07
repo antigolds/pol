@@ -40,7 +40,9 @@ Le code source complet est mis à disposition [sur Codeberg](https://codeberg.or
 
 ### 🤖 Utilisation de l'IA 
 
-Le modèle d'IA utilisé pour extraire les caractéristiques des condamnations est [Apertus Instruct](https://apertus.click/) (un modèle suisse entrainé sur des données libres de droit). Ce modèle a été utilisé via [l'API Infomaniak](https://www.infomaniak.com/fr/hebergement/ai-services/open-source-models)
+Le modèle d'IA utilisé pour extraire les caractéristiques des condamnations est [Apertus Instruct](https://apertus.click/) (un modèle suisse entrainé sur des données libres de droit). 
+
+Ce modèle a tourné via [l'API Infomaniak](https://www.infomaniak.com/fr/hebergement/ai-services/open-source-models), sur leurs serveurs hébergés en Suisse, dans un [data center basse consommation co-générateur de chaleur urbaine](https://news.infomaniak.com/infomaniak-inaugure-un-data-center-revolutionnaire-qui-revalorise-100-de-son-energie-pour-chauffer-des-batiments/).
 
 ### 📢 Réclamations
 
