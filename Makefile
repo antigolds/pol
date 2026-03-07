@@ -19,3 +19,7 @@ stop-docker:
 
 build-docker: clear-nginx-cache stop-docker
 	docker compose build
+
+pull:
+	git pull
+	git submodule update --recursive
