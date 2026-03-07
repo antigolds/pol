@@ -6,6 +6,11 @@ Le site [Casier Politique](/) est une base de données des condamnations des él
 
 Ce site web est une initiative personnelle de [Raphaël Jolivet](https://rjo.name/).
 
+**Contributions** :
+
+* [@raph1](https://bsky.app/profile/raph1.eurosky.social/) : Frontend / CSS 
+
+
 
 ### ⁉️ Pourquoi ?
 
