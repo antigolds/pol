@@ -1,5 +1,3 @@
-version: "3.9"
-
 services:
 
   app:
@@ -8,13 +6,16 @@ services:
       - ./:/app
     restart: unless-stopped
     environment:
-      NICEGUI_CACHE_STORE : 0 # Handled by nginx
+      NICEGUI_CACHE_STORE: 0 # Handled by nginx
     env_file:
       - .env
+    networks:
+      mynet:
+        ipv4_address: 172.20.0.10  # IP statique
+
 
   nginx:
-    image: nginx:stable
-    container_name: nginx_proxy
+    image: imkulikov/nginx-sticky
     ports:
       - "${PORT}:80"
     volumes:
@@ -24,6 +25,8 @@ services:
     depends_on:
       - app
     restart: unless-stopped
+    networks:
+      - mynet
 
   caddy:
     image: caddy:2
@@ -38,4 +41,13 @@ services:
       - ./caddy/Caddyfile:/etc/caddy/Caddyfile
       - ./caddy/data:/data
       - ./caddy/config:/config
+    networks:
+      - mynet
 
+networks:
+  mynet:
+    driver: bridge
+    ipam:
+      driver: default
+      config:
+        - subnet: 172.20.0.0/16
