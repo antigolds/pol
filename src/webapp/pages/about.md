@@ -6,6 +6,7 @@ Le site [Casier Politique](/) est une base de données des condamnations des él
 
 Ce site web est une initiative personnelle de [Raphaël Jolivet](https://rjo.name/).
 
+
 ### ⁉️ Pourquoi ?
 
 Ils ne sont pas *"tous"* pourris, mais bien trop le sont. 
