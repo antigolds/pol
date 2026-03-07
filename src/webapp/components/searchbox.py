@@ -55,7 +55,7 @@ def searchbox():
 
     selector =  ui.select(
             options={},
-            label="🔎 parti, élu•e",
+            label="🔎 parti, élu·e",
             with_input=True,
             on_change=on_change).classes("searchbox")
 

@@ -14,7 +14,7 @@ async def main_page(is_mobile):
             is_mobile=is_mobile) as template:
 
         ui.markdown("""
-        Le site [Casier Politique](/) est une base de données des condamnations des élu•e•s au pénal, classées par année, parti et infraction.
+        Le site [Casier Politique](/) est une base de données des condamnations des élu·e·s au pénal, classées par année, parti et infraction.
         
         <a href="/about" class="q-btn bg-primary text-white q-px-sm q-py-sm" style="cursor: pointer; text-decoration: none;">
             en savoir plus ...

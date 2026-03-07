@@ -30,8 +30,8 @@ def format_filter_and_affaires(sidebar, party_id=None) :
         elus_ids = set(affaire.author.id for affaire in affaires)
         with ui.element("div").classes("graph-title"):
 
-            ui.label(f"élu•e•s condamné•e•s au pénal, par parti politique.")
-            ui.label(f"{len(affaires)} condamnations. {len(elus_ids)} élu•e•s")
+            ui.label(f"élu·e·s condamné·e·s au pénal, par parti politique.")
+            ui.label(f"{len(affaires)} condamnations. {len(elus_ids)} élu·e·s")
 
         sorter = Sorter()
 
