@@ -4,8 +4,6 @@ from nicegui import ui
 from prometheus_client.decorator import contextmanager
 
 import config
-
-_cache_bust = str(int(time.time()))
 from webapp.components.searchbox import searchbox
 from config import *
 from webapp.utils import base_url
@@ -14,7 +12,7 @@ from webapp.utils import base_url
 @contextmanager
 def main_template(title, with_sidebar=True, description=None, is_mobile=False, intro=None):
 
-    ui.add_head_html(f'<link rel="stylesheet" type="text/css" href="/static/css/main.css?v={_cache_bust}">')
+    ui.add_head_html(f'<link rel="stylesheet" type="text/css" href="/static/css/main.css">')
 
     preview_img_url = base_url() + "static/img/preview.jpg"
 
