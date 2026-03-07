@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 from nicegui import ui, app
+import time
 
 app.native.start_args['debug'] = True
 
@@ -12,6 +13,8 @@ async def asynch_cache_test(name, foo):
 
 @ui.page('/async_slider', cache=True)
 async def async_slider():
+
+    time.sleep(1)
     ui.markdown(f"# async slider")
     slider = ui.slider(min=1, max=10, step=1, value=5, on_change=lambda e: ui.label("Changed"))
 
