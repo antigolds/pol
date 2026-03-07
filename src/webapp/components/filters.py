@@ -197,7 +197,6 @@ class Filters:
 
 
     def do_update(self):
-        info("In do_update")
         self.display.refresh()
         self.on_update()
 

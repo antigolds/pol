@@ -10,3 +10,6 @@ run-prod:
 
 run-docker-dev:
 	docker compose up
+
+clear-nginx-cache:
+	sudo rm -r nginx/cache/*
