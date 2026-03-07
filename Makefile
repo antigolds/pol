@@ -17,7 +17,7 @@ clear-nginx-cache:
 stop-docker:
 	docker compose down
 
-build-docker: clear-nginx-cache stop-docker
+build-docker:
 	docker compose build
 
 pull:

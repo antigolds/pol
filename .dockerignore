@@ -2,3 +2,6 @@ tmp
 .venv
 notebooks
 data/cache*
+nginx/cache/*
+nginx/logs/*
+

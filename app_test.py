@@ -10,6 +10,11 @@ async def asynch_cache_test(name, foo):
     button.on_click(lambda e: ui.label("Clicked"))
 
 
+@ui.page('/async_slider', cache=True)
+async def async_slider():
+    ui.markdown(f"# async slider")
+    slider = ui.slider(min=1, max=10, step=1, value=5, on_change=lambda e: ui.label("Changed"))
+
 @ui.page('/sync/{name}', cache=True, extra_params=dict(foo=lambda _ : 'bar'))
 def synch_cache_test(name, foo):
     ui.markdown(f"# Sync cache test hello {name}")
@@ -27,6 +32,7 @@ async def synx_cache_test():
     ui.link("sync test", "/sync/world")
     ui.link("async test", "/async/world")
     ui.link("no cache test", "/no_cache/world")
+    ui.link("async slider", "/async_slider")
 
 ui.run(
     show=False,
