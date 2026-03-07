@@ -1,16 +1,20 @@
+import time
+
 from nicegui import ui
 from prometheus_client.decorator import contextmanager
 
 import config
+
+_cache_bust = str(int(time.time()))
 from webapp.components.searchbox import searchbox
 from config import *
 from webapp.utils import base_url
 
 
 @contextmanager
-def main_template(title, with_sidebar=True, description=None, is_mobile=False):
+def main_template(title, with_sidebar=True, description=None, is_mobile=False, intro=None):
 
-    ui.add_head_html('''<link rel="stylesheet" type="text/css" href="/static/css/main.css">''')
+    ui.add_head_html(f'<link rel="stylesheet" type="text/css" href="/static/css/main.css?v={_cache_bust}">')
 
     preview_img_url = base_url() + "static/img/preview.jpg"
 
@@ -33,12 +37,17 @@ def main_template(title, with_sidebar=True, description=None, is_mobile=False):
 
             searchbox()
 
+        if intro:
+            with ui.element("div").classes("header-intro"):
+                ui.label(intro)
+                ui.link("En savoir plus ...", "/about").classes("intro-btn")
+
     sidebar=None
     if with_sidebar:
 
         sidebar = ui.left_drawer(
             value=not is_mobile,
-            fixed=True).props("width=400")
+            fixed=False).props("width=400")
 
         def hide_sidebar():
             sidebar.value = False

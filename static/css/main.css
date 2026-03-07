@@ -1,5 +1,9 @@
 :root {
-    --container-width: 700px;
+    --container-width: 1000px;
+}
+
+* {
+    box-sizing: border-box;
 }
 
 .nicegui-content {
@@ -14,37 +18,38 @@
 }
 
 h1 {
-    font-size:4em;
-    font-weight:400;
-    color:#1d3557;
+    font-size: 4em;
+    font-weight: 400;
+    color: #1d3557;
 }
 
 .subtitle {
-    font-size:1.5em;
+    font-size: 1.5em;
     color: rgba(29, 53, 87, 0.7);
 }
 
-
 h1 .icon {
-  height: 1.2em;   /* image ajustée à la taille du texte */
+    height: 1.2em;
     display: inline;
 }
 
 .main-content {
-    margin: 1em;
     max-width: var(--container-width);
-    margin:auto;
+    margin: 0 auto;
+    padding: 1em;
     padding-bottom: 3em;
-}
-
-html {
-    /**background-color: #e9c46a;*/
 }
 
 header {
     overflow: hidden;
-    padding: 2em;
-    background-color: #dfdfdf;
+    padding: 3em 1em;
+    background: linear-gradient(135deg, #1d3557, #264b73);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 a {
+    color: white;
+    text-decoration: none;
 }
 
 .header {
@@ -52,16 +57,89 @@ header {
     text-align: center !important;
 }
 
+.header .subtitle {
+    color: rgba(255, 255, 255, 0.7);
+}
+
 .searchbox {
-    float:left
+    width: 100%;
+    max-width: 400px;
+    margin: 0.5em auto 0;
+}
+
+.searchbox .q-field__control {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    backdrop-filter: blur(4px);
+    padding: 0 12px;
+}
+
+.searchbox .q-field__control::before {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.searchbox .q-field__control:hover::before {
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.searchbox .q-field__label,
+.searchbox .q-field__native,
+.searchbox .q-field__input {
+    color: white !important;
+}
+
+.searchbox .q-field__append .q-icon {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.header-intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8em;
+    margin: 1em auto 0;
+    padding: 0.6em 1.2em;
+    background: #edf2f7;
+    border: 1px solid #d0d7e2;
+    border-radius: 50px;
+    color: #1d3557;
+    font-size: 10.5pt;
+    text-align: center;
+    max-width: fit-content;
+}
+
+.intro-btn {
+    white-space: nowrap;
+    background: #1d3557;
+    color: white !important;
+    padding: 0.3em 0.9em;
+    border-radius: 50px;
+    text-decoration: none !important;
+    font-size: 9.5pt;
+    font-weight: 600;
+    transition: background 0.15s, transform 0.1s;
+}
+
+.intro-btn:hover {
+    background: #264b73;
 }
 
 footer {
-    background-color: #dfdfdf;
-    margin-top:100px !important;
-    padding:5em;
-    color:black !important;
+    background: linear-gradient(135deg, #1d3557, #264b73);
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15);
+    margin-top: 100px !important;
+    padding: 3em 1em;
+    color: white !important;
     text-align: center;
+}
+
+footer a {
+    color: rgba(255, 255, 255, 0.85) !important;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: white !important;
 }
 
 .politician-name {
@@ -69,24 +147,24 @@ footer {
     font-weight: bold;
 }
 
-
 .citation {
-    margin: 3em;
+    margin: 1em;
     padding: 1em;
-    font-size:larger;
+    font-size: larger;
     background-color: lightyellow;
-    border-radius:1em;
+    border-radius: 1em;
 }
 
 blockquote {
     font-style: italic;
-    color:#222;
+    color: #222;
 }
 
 .realrow {
     display: flex;
     align-items: flex-start;
     gap: 16px;
+    flex-wrap: wrap;
 }
 
 .realrow img {
@@ -96,11 +174,12 @@ blockquote {
 
 .realrow .content {
     flex: 1;
+    min-width: 0;
 }
 
 .tooltip {
     display: flex;
-    gap:0.5em;
+    gap: 0.5em;
     max-width: 30em;
 }
 
@@ -110,77 +189,73 @@ blockquote {
 }
 
 .tooltip .content {
-    display:block;
+    display: block;
     max-width: 60em;
 }
-
 
 /** CUSTOM ICONS */
 
 .prison-icon::before {
-  content: "";
-  display: inline-block;
-  width: 1em;    /* largeur de l’icône */
-  height: 1em;   /* hauteur de l’icône */
-  background-image: url('/static/icons/ball-chain.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
-  margin-right:0.2em;
+    content: "";
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    background-image: url('/static/icons/ball-chain.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 0.2em;
 }
 
 .no-vote::before {
-  content: "";
-  display: inline-block;
-  width: 1em;    /* largeur de l’icône */
-  height: 1em;   /* hauteur de l’icône */
-  background-image: url('/static/icons/no-vote.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
-  margin-right:0.2em;
+    content: "";
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    background-image: url('/static/icons/no-vote.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 0.2em;
 }
 
 .party {
     text-decoration: none !important;
     background-color: lightgrey;
-    padding: 0.2em;
+    padding: 0.2em 0.5em;
     border-radius: 4px;
     color: black;
-    margin-right:0.5em;
+    margin-right: 0.5em;
     max-width: 40em;
 }
 
 .sidebar {
     position: fixed;
-    left:0px;
-    margin:0.5px;
+    left: 0px;
+    margin: 0.5px;
     padding: 1em;
     width: calc(50% - var(--container-width) / 2);
 }
 
+
 .node {
-    cursor: pointer
+    cursor: pointer;
 }
 
 .graph-title {
     text-align: center;
     font-size: larger;
     padding-bottom: 1.5em;
+    margin-top: 2em;
+    margin-bottom: 1em;
 }
 
 @media (min-width: 64rem) {
-  .small-only {
-    display: none;
-  }
+    .small-only {
+        display: none;
+    }
 }
 
-.introduction {
-    margin: 1.5em;
-    padding: 0.5em;
-    border-radius: 10px;
-    background-color: lightyellow;
-}
 
 .button {
     background-color: dodgerblue;
@@ -190,8 +265,199 @@ blockquote {
 header h1 {
     font-size: 28pt;
     line-height: 4rem;
+    color: white;
 }
 
-.subtitle {
-    font-size: 14pt;
+aside .q-card {
+    width: 370px;
+    max-width: 100%;
+}
+
+.q-chip {
+    vertical-align: middle;
+}
+
+.q-chip .q-icon {
+    font-size: 1.2em;
+    margin-bottom: 2px;
+}
+
+/* Pagination */
+.q-pagination {
+    display: flex;
+    justify-content: center;
+    padding: 1.5em 0;
+    gap: 2px;
+}
+
+.q-pagination .q-btn {
+    min-width: 36px;
+    min-height: 36px;
+    border-radius: 8px;
+    font-weight: 500;
+    color: #1d3557;
+    background: #f0f0f0;
+    box-shadow: none;
+    transition: background 0.15s, color 0.15s;
+}
+
+.q-pagination .q-btn:hover {
+    background: #d0d7e2;
+}
+
+.q-pagination .q-btn--standard.bg-primary {
+    background: #1d3557 !important;
+    color: white !important;
+    font-weight: 700;
+    border-radius: 8px;
+}
+
+/* Sorter select */
+.main-content > .q-field {
+    max-width: 220px;
+    margin-left: auto;
+}
+
+.main-content > .q-field .q-field__control {
+    background: #f0f0f0;
+    border-radius: 8px;
+    padding: 0 12px;
+}
+
+.main-content > .q-field .q-field__control::before {
+    border-color: transparent;
+}
+
+.main-content > .q-field .q-field__label {
+    color: #1d3557;
+    font-weight: 500;
+}
+
+.main-content > .q-field .q-field__native {
+    color: #1d3557;
+    font-weight: 600;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablette */
+@media (max-width: 768px) {
+
+    header {
+        padding: 1em;
+    }
+
+    header h1 {
+        font-size: 18pt;
+        line-height: 2.5rem;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .subtitle {
+        font-size: 11pt;
+    }
+
+    .header-intro {
+        flex-direction: column;
+        gap: 0.5em;
+        font-size: 9.5pt;
+        padding: 0.5em 1em;
+    }
+
+    .main-content {
+        padding: 0.5em;
+    }
+
+    .citation {
+        margin: 0.5em;
+        padding: 0.5em;
+        font-size: medium;
+    }
+
+    footer {
+        padding: 2em 1em;
+        margin-top: 50px !important;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+    }
+
+    .q-card {
+        width: 100%;
+    }
+
+    .realrow {
+        gap: 12px;
+    }
+
+    .thumb {
+        max-width: 100px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    header {
+        padding: 0.75em;
+    }
+
+    header h1 {
+        font-size: 14pt;
+        line-height: 2rem;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    .subtitle {
+        font-size: 9pt;
+    }
+
+    .realrow {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .realrow .content {
+        width: 100%;
+        text-align: left;
+    }
+
+    .thumb {
+        max-width: 120px;
+    }
+
+    .politician-name {
+        font-size: large;
+    }
+
+    .tooltip {
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    .tooltip .content {
+        max-width: 100%;
+    }
+
+    .party {
+        max-width: 100%;
+    }
+
+    .graph-title {
+        font-size: medium;
+    }
+
+    footer {
+        padding: 1.5em 0.5em;
+        margin-top: 30px !important;
+    }
 }

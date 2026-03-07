@@ -193,22 +193,26 @@ export default {
             .endAngle(Math.PI/2))
           .attr("transform", `translate(${cx},${cy})`)
           .attr("fill", "none")
-          .attr("stroke", "#333")
-          .attr("stroke-width", 1)
-          .attr("stroke-dasharray", "4,4")
+          .attr("stroke", "#ccc")
+          .attr("stroke-width", 0.8)
+          .attr("stroke-dasharray", "3,4")
 
         svg.append("text")
           .attr("x", cx - r)
           .attr("y", cy + 14)
           .attr("text-anchor", "middle")
-          .attr("font-size", "12px")
+          .attr("font-size", "11px")
+          .attr("fill", "#666")
+          .attr("font-family", "sans-serif")
           .text(y)
 
         svg.append("text")
           .attr("x", cx + r)
           .attr("y", cy + 14)
           .attr("text-anchor", "middle")
-          .attr("font-size", "12px")
+          .attr("font-size", "11px")
+          .attr("fill", "#666")
+          .attr("font-family", "sans-serif")
           .text(y)
       })
 
@@ -246,8 +250,8 @@ export default {
           .endAngle(Math.PI/2))
         .attr("transform", `translate(${cx},${cy})`)
         .attr("fill", "none")
-        .attr("stroke", "#333")
-        .attr("stroke-width", 2)
+        .attr("stroke", "#aaa")
+        .attr("stroke-width", 1.5)
 
 
       // ==== Prepare nodes ====
@@ -285,17 +289,26 @@ export default {
         .attr("r", d => d.r)
         .attr("fill", d => d.color)
         .attr("stroke", "#333")
-        .attr("opacity", 0.9)
+        .attr("stroke-width", 0.5)
+        .attr("opacity", 0.85)
+        .style("cursor", "pointer")
+        .style("transition", "opacity 0.15s")
 
         // hover (desktop)
         .on("mouseover", (event, d) => {
+          d3.select(event.currentTarget)
+            .attr("opacity", 1)
+            .attr("stroke-width", 1.5)
           if (this.tooltipPinned) return
           this.showTooltip(event, d)
         })
         .on("mousemove", event => {
           if (!this.tooltipPinned) this.moveTooltip(event)
         })
-        .on("mouseout", () => {
+        .on("mouseout", (event) => {
+          d3.select(event.currentTarget)
+            .attr("opacity", 0.85)
+            .attr("stroke-width", 0.5)
           if (!this.tooltipPinned) this.hideTooltip()
         })
 
@@ -359,18 +372,21 @@ export default {
 .hemicycle-container {
   width: 100%;
   position: relative;
+  margin-top: 4rem;
 }
 
 .tooltip {
   position: fixed;
   pointer-events: auto;
   background: white;
-  border: 1px solid #333;
-  padding: 6px 10px;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
   font-size: 12px;
-  border-radius: 4px;
-  max-width: 160px;
+  font-family: sans-serif;
+  border-radius: 6px;
+  max-width: 180px;
   z-index: 10000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
 .tooltip-link {
