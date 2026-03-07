@@ -8,8 +8,14 @@ run:
 run-prod:
 	docker compose --profile prod up -d
 
-run-docker-dev:
+run-dev:
 	docker compose up
 
 clear-nginx-cache:
-	sudo rm -r nginx/cache/*
+	sudo rm -rf nginx/cache/*
+
+stop-docker:
+	docker compose down
+
+build-docker: clear-nginx-cache stop-docker
+	docker compose build
