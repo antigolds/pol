@@ -109,7 +109,7 @@
             "ineligibilite_total_months": 0,
             "ineligibilite_sursis_months": 0,
             "autre_peine": null,
-            "etat_recours": "appel",
+            "etat_recours": "definitif",
             "author": null,
             "party_id": null,
             "party_label": null,
