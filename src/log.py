@@ -18,6 +18,7 @@ def in_jupyter_env():
     return any(k in os.environ for k in ['JPY_PARENT_PID', 'JUPYTERHUB_USER', 'JUPYTER_PATH'])
 
 
+
 # Récupérer le niveau de log depuis la variable d'environnement KLOGLEVEL
 level_name = os.getenv("LOGLEVEL", "INFO").upper()
 level = getattr(logging, level_name, logging.INFO)
@@ -48,6 +49,11 @@ if not in_jupyter_env():
         handlers=[handler])
 
     logger.addHandler(handler)
+
+    logging.basicConfig(
+        level=level,  # Niveau log
+        handlers=[handler]  # Handler Rich
+    )
 
 
 logging.addLevelName(SUCCESS, "SUCCESS")

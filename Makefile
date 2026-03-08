@@ -9,10 +9,13 @@ run-prod:
 	docker compose --profile prod up -d
 
 run-dev:
-	docker compose up
+	NICEGUI_ENV=DEV docker compose up
 
-clear-nginx-cache:
+clear-cache:
 	sudo rm -rf nginx/cache/*
+
+clear-logs:
+	sudo rm -rf nginx/logs/*
 
 stop-docker:
 	docker compose down

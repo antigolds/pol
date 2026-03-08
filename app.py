@@ -21,10 +21,9 @@ setup()
 
 
 ENV = os.environ.get("NICEGUI_ENV", "PROD")
-prod_js =ENV!="DEV"
+is_dev = (ENV == "DEV")
 
 print("env", ENV)
-print('prod_js', prod_js)
 
 if __name__ in {"__main__", "__mp_main__"}:
 
@@ -35,13 +34,17 @@ if __name__ in {"__main__", "__mp_main__"}:
 
     print("PORT", args.port)
 
+    log_level = "debug" if ENV=="DEV" else "warning"
+
     # ton code async / thread
     ui.run(
         host="0.0.0.0",
         favicon="static/img/logo.png",
         port=args.port,
         show=False,
-        prod_js=prod_js,
-        reload=ENV=="DEV")
+        prod_js=not is_dev,
+        uvicorn_logging_level=log_level,
+        reload=is_dev,
+        uvicorn_reload_dirs="src")
 
 
