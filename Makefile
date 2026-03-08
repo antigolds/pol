@@ -26,3 +26,9 @@ build-docker:
 pull:
 	git pull
 	git submodule update --recursive
+
+restart-app:
+	docker compose restart app
+
+restart-nginx:
+	docker compose restart nginx
