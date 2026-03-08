@@ -16,7 +16,9 @@ export default {
     minInnerRadiusFactor: { type: Number, default: 0.3 },
     gap: { type: Number, default: 1 },
     colorInterpolation: { type: String, default: "interpolateRdBu" },
-    noPositionColor: { type: String, default: "#888" }
+    noPositionColor: { type: String, default: "#888" },
+    sizeLegend: { type: Array, default: () => [] },
+    colorLegend: { type: Array, default: () => [] }
   },
 
   data() {
@@ -38,6 +40,12 @@ export default {
   watch: {
     data(newData) {
       if (window.d3) this.draw(newData)
+    },
+    sizeLegend() {
+      if (window.d3 && this.data) this.draw(this.data)
+    },
+    colorLegend() {
+      if (window.d3 && this.data) this.draw(this.data)
     }
   },
 
@@ -114,6 +122,26 @@ export default {
     //------------------------------------------------------------------
     isna(number) {
       return number === null || isNaN(number)
+    },
+
+    /** Luminance perçue (0–1) pour décider texte clair ou foncé sur fond coloré */
+    hexToLuminance(hex) {
+      if (!hex || typeof hex !== 'string') return 0.5
+      let r, g, b
+      const m6 = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex)
+      const m3 = /^#?([a-f\d])([a-f\d])([a-f\d])$/i.exec(hex)
+      if (m6) {
+        r = parseInt(m6[1], 16) / 255
+        g = parseInt(m6[2], 16) / 255
+        b = parseInt(m6[3], 16) / 255
+      } else if (m3) {
+        r = parseInt(m3[1] + m3[1], 16) / 255
+        g = parseInt(m3[2] + m3[2], 16) / 255
+        b = parseInt(m3[3] + m3[3], 16) / 255
+      } else {
+        return 0.5
+      }
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b
     },
 
     //------------------------------------------------------------------
@@ -363,6 +391,82 @@ export default {
         }
 
       node.attr("cx", d => d.x).attr("cy", d => d.y)
+
+      //-------------------------
+      // Légende des tailles (haut droite) — cercles sans chevauchement, labels à droite des cercles
+      //-------------------------
+      if (this.sizeLegend && this.sizeLegend.length > 0) {
+        const sorted = [...this.sizeLegend].sort((a, b) => (a.score || 0) - (b.score || 0))
+        const gap = 6
+        const radii = sorted.map(item => scoreToR(Number(item.score)))
+        const maxR = Math.max(...radii)
+        const legendRight = 130
+        const circleCx = legendRight - maxR - 2
+        const legendSize = svg.append("g").attr("class", "legend-size").attr("transform", `translate(${width - legendRight - 10}, 24)`)
+        let yOffset = 0
+        sorted.forEach((item, i) => {
+          const r = radii[i]
+          const y = yOffset + r
+          yOffset += 2 * r + gap
+          legendSize.append("text")
+            .attr("x", circleCx - r - 6)
+            .attr("y", y + 4)
+            .attr("text-anchor", "end")
+            .attr("font-size", "12px")
+            .attr("fill", "#333")
+            .attr("font-family", "sans-serif")
+            .text(item.label || "")
+          legendSize.append("circle")
+            .attr("cx", circleCx)
+            .attr("cy", y)
+            .attr("r", r)
+            .attr("fill", "#555")
+            .attr("stroke", "#333")
+            .attr("stroke-width", 0.5)
+        })
+      }
+
+      //-------------------------
+      // Légende des couleurs / partis (haut gauche) — inline, taille au texte, retour à la ligne tous les 5 badges
+      //-------------------------
+      if (this.colorLegend && this.colorLegend.length > 0) {
+        const badgesPerRow = 5
+        const badgeHeight = 20
+        const badgePaddingH = 6
+        const badgeGap = 4
+        const fontSize = 11
+        const charWidthEstimate = 6.2
+        const legendColor = svg.append("g").attr("class", "legend-color").attr("transform", "translate(20, 24)")
+        let x = 0
+        let y = 0
+        this.colorLegend.forEach((item, index) => {
+          if (index > 0 && index % badgesPerRow === 0) {
+            x = 0
+            y += badgeHeight + badgeGap
+          }
+          const label = item.label || ""
+          const textWidth = label.length * charWidthEstimate
+          const badgeWidth = textWidth + 2 * badgePaddingH
+          const isDark = this.hexToLuminance(item.color || "#888") < 0.45
+          const textColor = isDark ? "#fff" : "#111"
+          legendColor.append("rect")
+            .attr("x", x)
+            .attr("y", y)
+            .attr("width", badgeWidth)
+            .attr("height", badgeHeight)
+            .attr("rx", 3)
+            .attr("ry", 3)
+            .attr("fill", item.color || "#888")
+          legendColor.append("text")
+            .attr("x", x + badgePaddingH)
+            .attr("y", y + badgeHeight / 2 + 4)
+            .attr("font-size", `${fontSize}px`)
+            .attr("fill", textColor)
+            .attr("font-family", "sans-serif")
+            .text(label)
+          x += badgeWidth + badgeGap
+        })
+      }
     }
   }
 }

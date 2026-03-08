@@ -4,14 +4,14 @@ from charset_normalizer.utils import any_specified_encoding
 from nicegui import ui, app
 from nicegui.element import Element
 
-from config import PARTY_COLOR, OTHER_COLOR, PROJECT_PATH
+from config import PARTY_COLOR, OTHER_COLOR, PROJECT_PATH, COLOR_LEGEND
 from log import info, warning
 from model import EnrichedAffaire
 from webapp.data import get_data
 import numpy as np
 import os
 from webapp.template import main_template
-from webapp.utils import link_to_polit, party_color
+from webapp.utils import link_to_polit, party_color, get_attr_or_key
 
 
 class Hemicycle(Element, component='hemicycle.vue'):
@@ -24,19 +24,24 @@ class Hemicycle(Element, component='hemicycle.vue'):
             scale_to=[5, 32],
             score_mapping=dict(
                 prison_ferme=1.0,
-                prison_sursis=0.2)) -> None:
+                prison_sursis=0.2),
+            size_legend: dict[float, str] = {1.0 : "1 an", 3.0: "3 ans", 5.0: "5 ans"},
+            color_legend: dict[str, str] = COLOR_LEGEND) :
         super().__init__()
 
         data = []
 
+        def compute_score(affaire):
+            scores = np.array([get_attr_or_key(affaire, key, 0.0) * val for key, val in score_mapping.items()])
+            return np.nansum(scores)
+
+        # Compute score for legend
+        size_legend = {compute_score(dict(prison_ferme=val)) : label for val, label in size_legend.items()}
+
         for affaire in affaires:
 
-            # Compute score for this affaire
-            scores = np.array([getattr(affaire, key) * val for key, val in score_mapping.items()])
-            score = np.nansum(scores)
-
             item = {
-                "score": score,
+                "score": compute_score(affaire),
                 "position": (affaire.party.position if (affaire.party and not isnan(affaire.party.position))else affaire.author.position) * 0.9,
                 "date": affaire.date_condamnation.year,
                 "url" : link_to_polit(affaire.author),
@@ -85,5 +90,15 @@ class Hemicycle(Element, component='hemicycle.vue'):
         self._props['data'] = data
         self._props['scaleDomain'] = [0, max_score]
         self._props['scaleRange'] = scale_to
+        # Légende des tailles : liste [{score, label}] pour préserver le type numérique
+        self._props['sizeLegend'] = [
+            {"score": float(s), "label": str(lbl)} for s, lbl in (size_legend or {}).items()
+        ]
+        # Légende des couleurs : liste [{color, label}]
+        self._props['colorLegend'] = [
+            {"color": c, "label": str(lbl)} for c, lbl in (color_legend or {}).items()
+        ]
+
+
 
 

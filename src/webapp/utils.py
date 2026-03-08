@@ -122,3 +122,9 @@ def base_url():
     return os.environ.get(
         "NICEGUI_BASEURL",
         str(ui.context.client.request.base_url))
+
+def get_attr_or_key(obj, key, default):
+    if hasattr(obj, key):
+        return getattr(obj, key, default)
+    else:
+        return obj.get(key, default)

@@ -99,6 +99,21 @@ PARTY_COLOR = {
     "Q111606973": "#ee0000", # PC
     "Q827415" : "#ff6600", # UDF
 }
+LEGEND_LABELS = {
+    "Q205150" : "RN", # RN
+    "Q109932430" : "R!", # R!
+    "Q20012759" : "LR", # LR
+    "Q170972" : "PS", # PS
+    "Q27978402" :"LFI", # LFI
+    "Q613786" : "EELV", # EELV
+    "Q587370" : "MODEM", # MODEM
+    "Q23731823" : "LREM", # LREM
+    "Q111606973": "PC", # PC
+    "Q827415" : "UDF", # UDF
+}
+
+COLOR_LEGEND = {color: LEGEND_LABELS[id] for id, color in PARTY_COLOR.items()}
+
 OTHER_COLOR = "lightgrey"
 
 MIN_YEAR = 1954

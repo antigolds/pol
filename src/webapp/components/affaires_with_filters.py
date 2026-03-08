@@ -30,9 +30,9 @@ def format_filter_and_affaires(sidebar, party_id=None) :
         elus_ids = set(affaire.author.id for affaire in affaires)
         with ui.element("div").classes("graph-title"):
 
-            ui.label(f"Personnalités politiques condamnées [{filters.min_year} - {filters.max_year}]")
-            ui.label(f"Extraction Wikipedia - Tous mandas confondus")
-            ui.label(f"{len(affaires)} condamnations. {len(elus_ids)} personnes")
+            ui.html(f"Personnalités politiques condamnées [<b>{filters.min_year}</b> - <b>{filters.max_year}</b>]")
+            ui.html(f"Extraction <b>Wikipedia</b> - <b>Tous mandats</b> confondus")
+            ui.html(f"<b>{len(affaires)}</b> condamnations. <b>{len(elus_ids)}</b> personnes")
 
         sorter = Sorter()
 

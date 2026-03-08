@@ -30,7 +30,9 @@ def main_template(title, with_sidebar=True, description=None, is_mobile=False, i
 
     with ui.header(fixed=False):
         with ui.element("div").classes("header"):
-            ui.html(f'<h1><a href="/"><img src="/static/img/logo.png" class="icon"/>{config.TITLE}</a></h1>', sanitize=False)
+            with ui.row().classes('items-center').classes('justify-center'):
+                ui.html(f'<h1><a href="/"><img src="/static/img/logo.png" class="icon"/>{config.TITLE}</a></h1>', sanitize=False)
+                ui.badge('bêta', color="#F54927")
             ui.label(SUBTITLE).classes("subtitle")
 
             searchbox()
