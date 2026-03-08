@@ -3,7 +3,7 @@
     "name": "Jean-Marie Le Pen",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Le_Pen_Jean-Marie_1999_%283x4_cropped%29.jpg/500px-Le_Pen_Jean-Marie_1999_%283x4_cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Marie_Le_Pen",
-    "last_wiki_update": "2026-01-15T09:47:51+00:00",
+    "last_wiki_update": "2026-03-06T00:16:42+00:00",
     "description": "Jean-Marie Le Pen ([\u2006\u0292\u0251\u0303ma\u0281i l\u0259p\u025bn]), n\u00e9 le 20 juin 1928 \u00e0 La Trinit\u00e9-sur-Mer (Morbihan) et mort le 7 janvier 2025 \u00e0 Garches (Hauts-de-Seine), est un homme politique fran\u00e7ais d'extr\u00eame droite de la Quatri\u00e8me et de la Cinqui\u00e8me R\u00e9publique.\nIl sert dans l'arm\u00e9e lors des guerres d'Indochine et d'Alg\u00e9rie, et commence un parcours politique dans les courants poujadistes. Il est d\u00e9put\u00e9 du d\u00e9partement de la Seine de 1956 \u00e0 1962, puis dirige la campagne de Jean-Louis Tixier-Vignancour pour l'\u00e9lection pr\u00e9sidentielle de 1965. Sollicit\u00e9 par le mouvement nationaliste Ordre nouveau, il participe en 1972 \u00e0 la fondation du Front national (FN), dont il prend la pr\u00e9sidence.\nClass\u00e9 \u00e0 l'extr\u00eame droite, il fait de la critique de l'immigration son principal axe de campagne et fait \u00e9merger le Front national sur le devant de la sc\u00e8ne politique dans les ann\u00e9es 1980. \u00c9lu d\u00e9put\u00e9 \u00e0 Paris lors des \u00e9lections l\u00e9gislatives de 1986, il pr\u00e9side le groupe FN-RN \u00e0 l'Assembl\u00e9e nationale sous la VIIIe l\u00e9gislature de la Ve R\u00e9publique. Il est d\u00e9put\u00e9 europ\u00e9en \u00e0 partir de 1984 et plusieurs fois \u00e9lu local (conseiller municipal du 20e arrondissement de Paris, conseiller r\u00e9gional d'\u00cele-de-France puis de Provence-Alpes-C\u00f4te d'Azur).\n\u00c0 cinq reprises, il est candidat \u00e0 une \u00e9lection pr\u00e9sidentielle. Apr\u00e8s avoir obtenu un r\u00e9sultat tr\u00e8s faible en 1974, il se hisse par trois fois en quatri\u00e8me position du premier tour (en 1988, 1995 et 2007). \u00c0 la surprise g\u00e9n\u00e9rale, il acc\u00e8de au second tour du scrutin de 2002, \u00e0 l'issue duquel il obtient 17,8 % des suffrages exprim\u00e9s face au pr\u00e9sident sortant, Jacques Chirac, qui b\u00e9n\u00e9ficie d'un \u00ab front r\u00e9publicain \u00bb.\nSa fille, Marine Le Pen, lui succ\u00e8de en 2011 \u00e0 la pr\u00e9sidence du Front national, dont il devient pr\u00e9sident d'honneur. Il en est exclu en 2015. Il cr\u00e9e le parti Comit\u00e9s Jeanne en 2016 et reste pr\u00e9sident d'honneur du FN jusqu'en 2018. Il quitte son mandat de d\u00e9put\u00e9 europ\u00e9en ainsi que la vie politique active en 2019, apr\u00e8s 34 ans pass\u00e9s au Parlement europ\u00e9en et 63 ans apr\u00e8s sa premi\u00e8re \u00e9lection comme d\u00e9put\u00e9.\nFigure majeure et controvers\u00e9e de la Ve R\u00e9publique, sa carri\u00e8re politique est jalonn\u00e9e de d\u00e9clarations racistes, antis\u00e9mites et n\u00e9gationnistes. Plusieurs fois condamn\u00e9 pour apologie de crime de guerre, contestation de crimes contre l'humanit\u00e9, provocation \u00e0 la haine, \u00e0 la discrimination et \u00e0 la violence raciale, injures publiques ou violences, il est aussi relax\u00e9 pour d'autres de ses propos.",
     "memberships": [
         {
@@ -98,8 +98,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Discrimination",
-                "Provocation \u00e0 la haine raciale"
+                "Provocation \u00e0 la haine raciale",
+                "Discrimination"
             ],
             "score": 0.0
         },
@@ -123,8 +123,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Apologie de crime contre l'humanit\u00e9",
-                "Contestation de crime contre l'humanit\u00e9"
+                "Contestation de crime contre l'humanit\u00e9",
+                "Apologie de crime contre l'humanit\u00e9"
             ],
             "score": 2.25
         },
@@ -148,9 +148,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Discrimination",
+                "Violences",
                 "Provocation \u00e0 la haine raciale",
-                "Violences"
+                "Discrimination"
             ],
             "score": 0.0
         },
@@ -318,9 +318,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Discrimination",
+                "Violences",
                 "Provocation \u00e0 la haine raciale",
-                "Violences"
+                "Discrimination"
             ],
             "score": 0.0
         },

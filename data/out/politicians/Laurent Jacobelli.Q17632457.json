@@ -43,8 +43,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Diffamation",
-                "Injure publique"
+                "Injure publique",
+                "Diffamation"
             ],
             "score": 0.0
         }

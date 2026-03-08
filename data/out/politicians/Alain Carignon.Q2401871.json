@@ -3,7 +3,7 @@
     "name": "Alain Carignon",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Alain_Carignon.jpg/500px-Alain_Carignon.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Alain_Carignon",
-    "last_wiki_update": "2026-02-06T14:09:19+00:00",
+    "last_wiki_update": "2026-03-08T12:36:26+00:00",
     "description": "Alain Carignon, n\u00e9 le 23 f\u00e9vrier 1949 \u00e0 Vizille (Is\u00e8re), est un homme politique fran\u00e7ais.\nMembre du RPR, il est \u00e9lu maire de Grenoble en 1983, faisant tomber un bastion socialiste. Il conserve cette fonction jusqu'en 1995. Lors de ses mandats, il inaugure le synchrotron de Grenoble, le Centre national d'art contemporain (Magasin-CNAC) et le World Trade Center Grenoble.\nIl est ministre d\u00e9l\u00e9gu\u00e9 \u00e0 l'Environnement du gouvernement Chirac II puis ministre de la Communication du Gouvernement Balladur en 1993. \u00c0 ce poste, il fait passer la \u00ab loi Carignon \u00bb qui impose un quota de chansons francophones \u00e0 la radio et ent\u00e9rine la cr\u00e9ation de La Cinqui\u00e8me.\nEn 1994, il d\u00e9missionne du gouvernement et se place en retrait de la mairie, apr\u00e8s sa mise en examen pour corruption et abus de biens sociaux pour le financement de sa campagne aux \u00e9lections municipales. Jug\u00e9 coupable, il est condamn\u00e9 \u00e0 5 ans de prison (dont 1 an avec sursis), suivis de cinq ans d'in\u00e9ligibilit\u00e9. Pendant son incarc\u00e9ration, il est mis en examen pour faux, usage de faux et abus de biens sociaux dans une enqu\u00eate sur la soci\u00e9t\u00e9 Grenoble Is\u00e8re d\u00e9veloppement, dont il est rest\u00e9 pr\u00e9sident pendant le d\u00e9but de son incarc\u00e9ration. \u00c0 sa sortie de prison, il revient en politique en 2002. En 2004, il est condamn\u00e9 \u00e0 une amende pour l'affaire Grenoble Is\u00e8re d\u00e9veloppement.\nIl retrouve un si\u00e8ge de conseiller municipal d'opposition \u00e0 Grenoble \u00e0 partir de 2019 et de conseiller communautaire de Grenoble Alpes M\u00e9tropole \u00e0 partir de 2020.",
     "memberships": [
         {
@@ -61,8 +61,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Subornation de t\u00e9moin",
                 "Abus de bien sociaux",
+                "Subornation de t\u00e9moin",
                 "Corruption"
             ],
             "score": 213.0

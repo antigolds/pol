@@ -78,8 +78,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Blanchiment d'argent",
-                "Fraude fiscale"
+                "Fraude fiscale",
+                "Blanchiment d'argent"
             ],
             "score": 87.0
         }

@@ -3,7 +3,7 @@
     "name": "Marcel Daunay",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Marcel_Daunay",
-    "last_wiki_update": "2025-05-25T07:14:55+00:00",
+    "last_wiki_update": "2026-03-08T13:24:21+00:00",
     "description": "Marcel Daunay est un homme politique fran\u00e7ais, n\u00e9 le 20 mars 1930 \u00e0 Saint-M\u00e9en-le-Grand et d\u00e9c\u00e9d\u00e9 le 9 avril 2008 \u00e0 Rennes.",
     "memberships": [],
     "wiki_sections": "\n### Abus de confiance et fraudes fiscales\n\nEn f\u00e9vrier 1997, Daunay est mis en examen pour abus de confiance, faux en \u00e9critures et usage de faux. L'enqu\u00eate men\u00e9 par Pascal Lemoine \u00e9mane de la v\u00e9rification de la chambre r\u00e9gionale des comptes de Bretagne sur la gestion de la chambre d'agriculture d'Ille-et-Vilaine entre 1989 \u00e0 1992. Le pr\u00e9judice porte sur un million de francs de frais de d\u00e9placement, restaurants et de repr\u00e9sentations ind\u00fbment rembours\u00e9s.\nEn mars 1997, son immunit\u00e9 parlementaire est lev\u00e9e pour une affaire de recel d'abus de confiance et recel d'abus de pouvoir et d'abus de biens sociaux. Il est condamn\u00e9 en 2003 \u00e0 trois ans de prison avec sursis et une amende de 30 000 euros pour \u00ab fraudes fiscales \u00bb, \u00ab faux \u00bb et \u00ab usage de faux \u00bb commis dans les ann\u00e9es 1990.\n### Affaire de la liquidation de l'Union laiti\u00e8re normande\n\nEn 1996, il est cit\u00e9 dans l'affaire de l'effondrement de l'Union laiti\u00e8re normande. En f\u00e9vrier 1998, il comparait devant le tribunal correctionnel de Coutances pour avoir vendu \u00e0 la coop\u00e9rative un terrain de 2,5 ha \u00e0 une valeur trois fois sup\u00e9rieure \u00e0 la r\u00e9alit\u00e9 alors que l'ULN \u00e9tait d\u00e9j\u00e0 en difficult\u00e9. Relax\u00e9 en premi\u00e8re instance, Daunay est condamn\u00e9 en appel \u00e0 trois mois de sursis et 50 000 FR d'amende.\n### D\u00e9lit de fuite d'accident de la route\n\nEn mai 1998, il est condamn\u00e9 \u00e0 quatre mois de prison avec sursis et deux ans de mise \u00e0 l'\u00e9preuve pour avoir provoqu\u00e9 un accident de la route avant de prendre la fuite. Dans ce contexte, il d\u00e9cide de ne pas se repr\u00e9senter aux \u00e9lections s\u00e9natoriales de septembre 1998.",
@@ -28,9 +28,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Abus de confiance",
+                "Fraude fiscale",
                 "Faux et usage de faux",
-                "Fraude fiscale"
+                "Abus de confiance"
             ],
             "score": 27.0
         },

@@ -4,7 +4,9 @@ from datetime import datetime
 from unidecode import unidecode
 
 from log import warning
-
+import csv
+import sys
+import traceback
 
 def _parse_id(id) :
     if not "/" in id :
@@ -33,4 +35,27 @@ def strip_accents(s):
 
 def chunk_list(lst, chunk_size):
     return [lst[i:i + chunk_size] for i in range(0, len(lst), chunk_size)]
+
+def dump_result(outfile,  items):
+
+    with open(outfile, "w") as f:
+        writer = csv.DictWriter(f, fieldnames=items[0].keys())
+
+        writer.writeheader()
+        writer.writerows(items)
+
+def load_from_csv(filename) :
+    with open(filename, "r") as f:
+        reader = csv.DictReader(f)
+        return list(reader)
+
+
+def get_error_line() :
+    exc_type, exc_value, exc_traceback = sys.exc_info()
+    tb = traceback.extract_tb(exc_traceback)
+    last_trace = tb[-1]
+    filename = last_trace.filename
+    line_number = last_trace.lineno
+    return str(tb)
+    return f"{filename}:{line_number}"
 

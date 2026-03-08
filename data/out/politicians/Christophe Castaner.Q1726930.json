@@ -3,7 +3,7 @@
     "name": "Christophe Castaner",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Christophe_Castaner_en_2019_%28cropped_2%29.jpg/500px-Christophe_Castaner_en_2019_%28cropped_2%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Christophe_Castaner",
-    "last_wiki_update": "2026-02-07T18:54:49+00:00",
+    "last_wiki_update": "2026-03-08T12:51:39+00:00",
     "description": "Christophe Castaner  (prononc\u00e9 en fran\u00e7ais : [kastan\u025b\u0281]), n\u00e9 le 3 janvier 1966 \u00e0 Ollioules (Var), est un homme politique fran\u00e7ais.\nD'abord membre du Parti socialiste (PS) \u00e0 partir de 1986, il int\u00e8gre les cabinets minist\u00e9riels de Catherine Trautmann et de Michel Sapin sous le gouvernement Lionel Jospin.\nIl devient maire de Forcalquier et pr\u00e9sident de la communaut\u00e9 de communes Pays de Forcalquier - Montagne de Lure puis du Pays de Haute-Provence, ainsi que conseiller r\u00e9gional de Provence-Alpes-C\u00f4te d'Azur. T\u00eate de liste PS lors des \u00e9lections r\u00e9gionales de 2015, il est devanc\u00e9 au premier tour. \u00c9lu d\u00e9put\u00e9 dans la 2e circonscription des Alpes de Haute-Provence en 2012, il rejoint en 2016 le mouvement En marche, conduit par Emmanuel Macron. Il est porte-parole de ce dernier lors de la campagne pr\u00e9sidentielle de 2017, puis est r\u00e9\u00e9lu d\u00e9put\u00e9.\nEn mai 2017, il est nomm\u00e9 secr\u00e9taire d'\u00c9tat charg\u00e9 des Relations avec le Parlement et porte-parole du gouvernement d'\u00c9douard Philippe, une fonction qu'il occupe jusqu'en novembre 2017, lorsqu'il devient d\u00e9l\u00e9gu\u00e9 g\u00e9n\u00e9ral de La R\u00e9publique en marche (LREM). Il est nomm\u00e9 ministre de l'Int\u00e9rieur en octobre 2018 et quitte alors la t\u00eate de LREM. Il occupe cette fonction notamment durant le mouvement des Gilets jaunes, attirant la controverse, puis le confinement de 2020.\nN'\u00e9tant pas reconduit dans le gouvernement de Jean Castex en juillet 2020, il redevient d\u00e9put\u00e9 et est \u00e9lu peu apr\u00e8s pr\u00e9sident du groupe La R\u00e9publique en marche \u00e0 l'Assembl\u00e9e nationale.\nApr\u00e8s la r\u00e9\u00e9lection d'Emmanuel Macron, Christophe Castaner se pr\u00e9sente dans sa circonscription sous l'\u00e9tiquette Ensemble aux \u00e9lections l\u00e9gislatives de 2022, mais est battu au second tour du scrutin par L\u00e9o Walter, candidat NUPES-LFI.\nEn 2024, il est nomm\u00e9 au poste de conseiller RSE de Shein, le site chinois d'ultra fast fashion.",
     "memberships": [
         {
@@ -43,8 +43,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Diffamation",
-                "Injure publique"
+                "Injure publique",
+                "Diffamation"
             ],
             "score": 0.0
         }

@@ -3,7 +3,7 @@
     "name": "Thierry Mandon",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Thierry_Mandon%2C_2015_%28cropped%29.jpg/500px-Thierry_Mandon%2C_2015_%28cropped%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/Thierry_Mandon",
-    "last_wiki_update": "2025-12-25T15:10:45+00:00",
+    "last_wiki_update": "2026-02-19T10:40:41+00:00",
     "description": "Thierry Mandon, n\u00e9 le 30 d\u00e9cembre 1957 \u00e0 Lausanne (Suisse), est un homme politique fran\u00e7ais. Il est nomm\u00e9 secr\u00e9taire d'\u00c9tat \u00e0 la R\u00e9forme de l'\u00c9tat et \u00e0 la Simplification le 3 juin 2014 dans le gouvernement Valls I. Le 17 juin 2015, il change d'affectation et devient secr\u00e9taire d'\u00c9tat charg\u00e9 de l'Enseignement sup\u00e9rieur et de la Recherche.\nMembre du Parti socialiste, il a \u00e9t\u00e9 d\u00e9put\u00e9 de la neuvi\u00e8me circonscription de l'Essonne, a si\u00e9g\u00e9 \u00e0 la commission des finances et a \u00e9galement \u00e9t\u00e9 porte-parole du groupe socialiste \u00e0 l'Assembl\u00e9e nationale jusqu'\u00e0 son entr\u00e9e au gouvernement. Il a \u00e9galement \u00e9t\u00e9 conseiller g\u00e9n\u00e9ral du canton de Ris-Orangis et maire de Ris-Orangis, avant de d\u00e9missionner en 2012, anticipant ainsi la r\u00e8gle du non-cumul des mandats.\nEn 2017, il se reconvertit dans le secteur de l'\u00e9dition.\nEntre septembre 2018 et octobre 2022, Thierry Mandon exerce les fonctions de directeur de la Cit\u00e9 du design \u00e0 Saint-\u00c9tienne.",
     "memberships": [
         {
@@ -36,9 +36,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Faux et usage de faux",
                 "Abus de bien sociaux",
                 "Escroquerie",
-                "Faux et usage de faux",
                 "D\u00e9tournement de fonds publics"
             ],
             "score": 69.0

@@ -52,9 +52,11 @@ Ce modèle a tourné via [l'API Infomaniak](https://www.infomaniak.com/fr/heberg
 
 Vous avez relevé une erreur sur ce site ? Avant toute réclamation, merci de vérifier le contenu de la page Wikipédia associée.
 
-1. Si l'information est également erronée sur la page wikipédia, [vous pouvez vous-même apporter une correction](https://fr.wikipedia.org/wiki/Aide:Premiers_pas), en respectant les règles d'édition de wikipédia.
+1. Si une personnalité manque sur ce site, vérifiez que sa page wikipédia appartient à la catégorie ["Personnalité politique condamnée"](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Personnalit%C3%A9_politique_condamn%C3%A9e) ou l'une de ses sous-catégories.
 
-2. Si l'information présente sur ce site ne corespond pas à la page wikipédia, merci de bien vouloir me le signaler [par mail](mailto:raph@rjo.name) ou [via un ticket sur Codeberg](https://codeberg.org/raphael-jolivet/crapulopedia/issues)
+2. Si l'information est également erronée sur la page wikipédia, [vous pouvez vous-même apporter une correction](https://fr.wikipedia.org/wiki/Aide:Premiers_pas), en respectant les règles d'édition de wikipédia.
+
+3. Si l'information présente sur ce site ne corespond pas à la page wikipédia, merci de bien vouloir me le signaler [par mail](mailto:raph@rjo.name) ou [via un ticket sur Codeberg](https://codeberg.org/raphael-jolivet/crapulopedia/issues)
 
 ### 🪪 License
 

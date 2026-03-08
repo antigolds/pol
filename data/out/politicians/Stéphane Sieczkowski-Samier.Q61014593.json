@@ -28,9 +28,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Subornation de t\u00e9moin",
+                "Faux et usage de faux",
                 "Prise ill\u00e9gale d'int\u00e9ret",
-                "Faux et usage de faux"
+                "Subornation de t\u00e9moin"
             ],
             "score": 40.5
         },

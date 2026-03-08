@@ -3,8 +3,11 @@ import sys
 from dataclasses import dataclass
 from enum import Enum, StrEnum
 
+
+
 sys.path.insert(0, "./src")
 
+from base_utils import dump_result, load_from_csv, get_error_line
 from log import info, warning, error
 import argparse
 from concurrent.futures.process import ProcessPoolExecutor
@@ -13,15 +16,17 @@ from wikipedia import get_last_update
 from business import merge_politicians, fetch_metadata, process_parties, get_convicted_list_from_wikipedia, \
     post_process_politician
 from wikidata import get_convicted_list_from_wikidata
-from config import DB_PATH
+from config import DB_PATH, OUT_PATH
 from model import Politician, save_politician, politican_filename, load_politician
-from party import Parties
+from party import Parties, load_parties
 import os
 
 class Update(StrEnum):
     IGNORE = "ignore"
     FORCE = "force"
     NORMAL = "normal"
+
+POLITICIAN_LIST = OUT_PATH + "/politicians.csv"
 
 
 
@@ -80,7 +85,7 @@ def process_single(
     try:
         _process_single(parties, politician, update=update)
     except Exception as e:
-        error(f"Error processing {politician.name} : {e}")
+        error(f"Error processing {politician.id}:{politician.name} at {get_error_line()}: {e}")
 
 def fetch_last_politician_updates(politicians: list[Politician]):
     last_updates = get_last_update(list(polit.name for polit in politicians))
@@ -89,7 +94,7 @@ def fetch_last_politician_updates(politicians: list[Politician]):
     return politicians
 
 
-def main(parallel=False, id=None, update=Update.NORMAL):
+def command_list_politicians(args) :
 
     # Get from wikidata
     data_dict = get_convicted_list_from_wikidata()
@@ -98,19 +103,31 @@ def main(parallel=False, id=None, update=Update.NORMAL):
     wiki_dict = get_convicted_list_from_wikipedia()
 
     # Merge them
-    politicians = merge_politicians(data_dict, wiki_dict)
+    res = merge_politicians(data_dict, wiki_dict)
 
-    # Fetch last updates, in bulk
-    politicians= fetch_last_politician_updates(politicians)
+    dump_result(POLITICIAN_LIST, res)
 
-    if id :
-        politicians = list(polit for polit in politicians if polit.id == id)
+
+def _load_politician_list():
+    res = load_from_csv(POLITICIAN_LIST)
+    return list(Politician(id=item["id"], name=item["name"]) for item in res)
+
+def main_command(args):
+
+    # Reload from disk
+    politicians = _load_politician_list()
 
     # Fetch list of parties
-    parties = process_parties()
+    parties = load_parties()
+
+    # Fetch last updates, in bulk
+    politicians = fetch_last_politician_updates(politicians)
+
+    if args.id :
+        politicians = list(polit for polit in politicians if polit.id == args.id)
 
     # Add metadata in parallel
-    if parallel :
+    if args.parallel :
         with ProcessPoolExecutor() as executor:
             executor.map(
                 partial(process_single, parties),
@@ -119,16 +136,29 @@ def main(parallel=False, id=None, update=Update.NORMAL):
         for polit in politicians:
             process_single(
                 parties, polit,
-                update=update)
+                update=args.update)
+
+def command_parties(args):
+    process_parties()
 
 if __name__ == '__main__':
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--id', type=str)
     parser.add_argument('--update', type=Update, choices=[Update.NORMAL, Update.FORCE, Update.IGNORE], default=Update.IGNORE)
+    parser.add_argument("-p", "--parallel", action="store_true", default=False)
+
+    subparsers = parser.add_subparsers(title="commands", dest="command")
+
+    parser_list_polit = subparsers.add_parser("list_politicians")
+    parser_list_polit.set_defaults(func=command_list_politicians)
+
+    parser_partis = subparsers.add_parser("partis")
+    parser_partis.set_defaults(func=command_parties)
 
     args = parser.parse_args()
 
-    main(
-        id=args.id,
-        update=args.update)
+    if not hasattr(args, "func"):
+        main_command(args)
+    else:
+        args.func(args)

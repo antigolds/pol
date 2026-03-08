@@ -117,6 +117,7 @@ COLOR_LEGEND = {color: LEGEND_LABELS[id] for id, color in PARTY_COLOR.items()}
 OTHER_COLOR = "lightgrey"
 
 MIN_YEAR = 1954
+MIN_BIRTH_YEAR = 1900
 DEFAULT_MIN_YEAR = 1985
 MAX_YEAR = datetime.today().year + 1
 

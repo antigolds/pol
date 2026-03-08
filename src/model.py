@@ -27,13 +27,20 @@ def datetime_encoder(dt: datetime) -> str:
 
 def datetime_decoder(dt_str: str) -> datetime:
     try:
-        return datetime.fromisoformat(dt_str)
+        return date.fromisoformat(dt_str)
+    except ValueError as e:
+        print(f"unable to parse date {dt_str}", e)
+        return None
+
+def date_decoder(dt_str: str) -> date:
+    try:
+        return date.fromisoformat(dt_str)
     except ValueError as e:
         print(f"unable to parse date {dt_str}", e)
         return None
 
 
-dt_config = config(encoder=datetime_encoder, decoder=datetime_decoder)
+dt_config = config(encoder=datetime_encoder, decoder=date_decoder)
 
 class EtatRecours(str, Enum):
     DEFINITIF = "definitif"
@@ -194,8 +201,8 @@ class Party:
     name: str
     shortname: str
     labels: set[str]
-    start: Optional[datetime] = field(metadata=dt_config)
-    end: Optional[datetime] = field(metadata=dt_config)
+    start: Optional[date] = field(metadata=dt_config)
+    end: Optional[date] = field(metadata=dt_config)
     logo: Optional[str]=None
     wikipedia : list[str] = field(default_factory=list)
     positions: set[str] = field(default_factory=set)

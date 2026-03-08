@@ -6,12 +6,13 @@ from urllib.parse import unquote
 
 from SPARQLWrapper import SPARQLWrapper, JSON, POST
 
-from base_utils import _parse_id, _parse_date
+from base_utils import _parse_id, _parse_date, dump_result
 from cache import cache
-from config import PROJECT_PATH
+from config import PROJECT_PATH, MIN_BIRTH_YEAR, OUT_PATH
 from log import warning
 from model import Politician, Party, Conviction, Position, PartyMemberShip
 from party import Parties
+import csv
 
 SPARQL_PATH = os.path.join(PROJECT_PATH, "src", "sparql_queries")
 WIKIDATA_ENDPOINT= "https://query.wikidata.org/sparql"
@@ -33,7 +34,7 @@ def sparql(query_filename, max_retries=5, default_wait=5, **params) :
         query = f.read()
 
     for key, val in params.items():
-        query = query.replace(key, val)
+        query = query.replace(key, str(val))
 
     def do_query() :
         sparql = SPARQLWrapper(WIKIDATA_ENDPOINT)
@@ -78,8 +79,14 @@ def get_convicted_list_from_wikidata() :
 
 def filter_french_politician(ids: List[str]) :
     ids_clause = " ".join(f"wd:{id_}" for id_ in ids)
-    res = sparql(FILTER_FRENCH_POLITICIAN, IDS=ids_clause)
+    res = sparql(FILTER_FRENCH_POLITICIAN, IDS=ids_clause, MIN_YEAR=MIN_BIRTH_YEAR)
+
+    dump_result(OUT_PATH + "/wikidata_out.csv", res)
+
     return [_parse_id(item["person"]) for item in res]
+
+
+
 
 
 def fetch_politicians_with_convictions():

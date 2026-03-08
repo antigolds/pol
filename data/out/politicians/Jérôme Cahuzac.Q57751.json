@@ -3,7 +3,7 @@
     "name": "J\u00e9r\u00f4me Cahuzac",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/PR-2012-05-15_IMG_1493_%28crop%29.jpg/400px-PR-2012-05-15_IMG_1493_%28crop%29.jpg",
     "wikipedia": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Cahuzac",
-    "last_wiki_update": "2026-02-14T18:45:42+00:00",
+    "last_wiki_update": "2026-03-08T12:36:09+00:00",
     "description": "J\u00e9r\u00f4me Cahuzac, n\u00e9 le 19 juin 1952 \u00e0 Talence (Gironde), est un m\u00e9decin et homme politique fran\u00e7ais. Il est principalement connu pour son implication dans l'affaire qui porte son nom.\nMembre du Parti socialiste (PS), il est maire de Villeneuve-sur-Lot, ancien d\u00e9put\u00e9 et pr\u00e9sident de la commission des Finances, de l'\u00c9conomie g\u00e9n\u00e9rale et du Contr\u00f4le budg\u00e9taire \u00e0 l'Assembl\u00e9e nationale jusqu'en 2012.\nSous la pr\u00e9sidence de Fran\u00e7ois Hollande, il exerce la fonction de ministre d\u00e9l\u00e9gu\u00e9 au Budget aupr\u00e8s du ministre de l\u2019\u00c9conomie et des Finances, au sein des gouvernements Ayrault I et II, du 16 mai 2012 au 19 mars 2013. \u00c0 cette date, il d\u00e9missionne apr\u00e8s des accusations de fraude fiscale. Il est ensuite exclu du PS et renonce \u00e0 retrouver son mandat de d\u00e9put\u00e9.\nEn 2018, il est condamn\u00e9 en appel pour fraude fiscale et blanchiment de fraude fiscale \u00e0 deux ans de prison ferme (peine am\u00e9nag\u00e9e en port d'un bracelet \u00e9lectronique) et deux ans avec sursis, cinq ans d'in\u00e9ligibilit\u00e9 et 300 000 euros d'amende.\n\u00c0 partir de 2019, autoris\u00e9 par l'ordre des m\u00e9decins \u00e0 pratiquer de nouveau la m\u00e9decine, il travaille au centre hospitalier de Bonifacio.\nEn 2024, il est candidat aux \u00e9lections l\u00e9gislatives dans la troisi\u00e8me circonscription de Lot-et-Garonne. Il arrive en quatri\u00e8me position avec 14,56 % des suffrages.",
     "memberships": [
         {
@@ -36,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Blanchiment d'argent",
-                "Fraude fiscale"
+                "Fraude fiscale",
+                "Blanchiment d'argent"
             ],
             "score": 150.0
         },

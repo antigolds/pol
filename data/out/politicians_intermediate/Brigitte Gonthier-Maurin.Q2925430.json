@@ -1,0 +1,35 @@
+{
+    "id": "Q2925430",
+    "name": "Brigitte Gonthier-Maurin",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Brigitte_Gonthier-Maurin",
+    "last_wiki_update": "2026-03-08T15:05:50+00:00",
+    "description": "Brigitte Gonthier-Maurin est une femme politique fran\u00e7aise n\u00e9e le 23 avril 1956, membre du Parti communiste fran\u00e7ais. Elle est s\u00e9natrice des Hauts-de-Seine de 2007 \u00e0 2017.",
+    "memberships": [],
+    "wiki_sections": "\n## Biographie\n\nBrigitte Gonthier-Maurin est secr\u00e9taire d\u00e9partementale de la f\u00e9d\u00e9ration des Hauts-de-Seine du Parti communiste fran\u00e7ais de 2004 \u00e0 f\u00e9vrier 2013. Elle est \u00e9galement, \u00e0 partir du 33e congr\u00e8s (2006) et jusqu'en 2007, membre du Comit\u00e9 ex\u00e9cutif national du PCF, charg\u00e9e du r\u00e9seau des secr\u00e9taires de section (p\u00f4le Vie du parti).\nEn mars 2005, elle est candidate \u00e0 l'\u00e9lection l\u00e9gislative partielle dans la 6e circonscription des Hauts-de-Seine (organis\u00e9e \u00e0 la suite du d\u00e9part de Nicolas Sarkozy du gouvernement). Elle obtient 2,6 % et 624 voix, contre 1,18 % et 478 voix en 2002 (4,68 % contre 2,22 % \u00e0 Puteaux).\nElle est s\u00e9natrice des Hauts-de-Seine de 2007 \u00e0 2017, succ\u00e9dant \u00e0 Roland Muzeau, ce dernier \u00e9tant \u00e9lu au poste de d\u00e9put\u00e9 aux \u00e9lections l\u00e9gislatives de juin 2007. Elle est r\u00e9\u00e9lue le 25 septembre 2011. Au S\u00e9nat, elle est membre de la commission de la culture, de l\u2019\u00e9ducation et de la communication. \nElle est pr\u00e9sidente de la d\u00e9l\u00e9gation aux droits des femmes du S\u00e9nat de 2011 \u00e0 2014.\nEn juin 2014, elle est reconnue coupable d'avoir b\u00e9n\u00e9fici\u00e9, entre 1995 et 2003 alors qu'elle est salari\u00e9e d'EDF depuis 1977, d'un emploi fictif pay\u00e9 par le CE d'EDF, o\u00f9 elle est cens\u00e9e travailler aupr\u00e8s du pr\u00e9sident Jean Lavielle alors qu'elle exerce ses activit\u00e9s \u00e0 la f\u00e9d\u00e9ration du Parti communiste des Hauts-de-Seine. Elle est condamn\u00e9e \u00e0 une peine de 10 mois de prison avec sursis.\n## Condamnation dans l'affaire du CCAS d'EDF\n\nEn 2014, Brigitte Gonthier-Maurin est condamn\u00e9e \u00e0 10 mois de prison avec sursis dans le cadre de l'affaire des d\u00e9tournements de fonds de la Caisse centrale d'activit\u00e9s sociales (CCAS, la structure sociale du comit\u00e9 d'entreprise) d'EDF. Elle a \u00e9t\u00e9 reconnue coupable d'avoir occup\u00e9 un emploi fictif aupr\u00e8s du CCAS alors qu'elle travaillait, \u00e0 la m\u00eame p\u00e9riode, \u00e0 la f\u00e9d\u00e9ration du parti communiste des Hauts-de-Seine.",
+    "affaires": [
+        {
+            "date_condamnation": "2014-01-01",
+            "infraction": "d\u00e9tournement de fonds",
+            "titre": "Affaire du CCAS d'EDF",
+            "description": "Brigitte Gonthier-Maurin a \u00e9t\u00e9 reconnue coupable d'avoir occup\u00e9 un emploi fictif aupr\u00e8s du CCAS d'EDF alors qu'elle travaillait, \u00e0 la m\u00eame p\u00e9riode, \u00e0 la f\u00e9d\u00e9ration du parti communiste des Hauts-de-Seine.",
+            "prison_total_months": 10,
+            "prison_sursis_months": 10,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": null,
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
+        }
+    ],
+    "position": NaN
+}

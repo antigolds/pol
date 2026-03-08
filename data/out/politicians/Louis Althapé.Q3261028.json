@@ -3,7 +3,7 @@
     "name": "Louis Althap\u00e9",
     "image": null,
     "wikipedia": "https://fr.wikipedia.org/wiki/Louis_Althap%C3%A9",
-    "last_wiki_update": "2026-01-12T12:08:29+00:00",
+    "last_wiki_update": "2026-03-08T09:23:13+00:00",
     "description": "Louis Althap\u00e9 est un homme politique fran\u00e7ais, n\u00e9 le 6 novembre 1947.",
     "memberships": [
         {
@@ -36,9 +36,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Faux et usage de faux",
                 "Abus de bien sociaux",
-                "Escroquerie",
-                "Faux et usage de faux"
+                "Escroquerie"
             ],
             "score": 18.0
         }

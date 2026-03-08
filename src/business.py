@@ -132,7 +132,7 @@ def add_party_memberships(parties : Parties, politician:Politician):
 
     politician.memberships = res
 
-def merge_politicians(wikidata, wikipedia) -> List[Politician]:
+def merge_politicians(wikidata, wikipedia) :
 
     keys1 = set(wikidata.keys())
     keys2 = set(wikipedia.keys())
@@ -146,9 +146,7 @@ def merge_politicians(wikidata, wikipedia) -> List[Politician]:
     print("len intersection", len(intersection))
     print("len union", len(res))
 
-    res = list(Politician(id=key, name=val) for key, val in res.items())
-
-    return res
+    return list(dict(id=key, name=val) for key, val in res.items())
 
 
 def fetch_affaires(politician: Politician):
@@ -414,10 +412,12 @@ def fetch_memberships_from_infoboxes(all_parties: Parties, politician: Politicia
     return res
 
 
-def get_convicted_list_from_wikipedia():
+def get_convicted_list_from_wikipedia() -> Dict[str, str] :
     """
     List pages from Wikipedia of the category ROOT_CAT.
     Fetch their wikidata id and returns dict() if wikiid => wikipage
+
+    return : Dict[id, name]
     """
     pages = get_cat_members(ROOT_CAT)
     res = {get_wikidata_id(page) : page for page in pages}

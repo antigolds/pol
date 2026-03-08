@@ -36,8 +36,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Discrimination",
-                "Provocation \u00e0 la haine raciale"
+                "Provocation \u00e0 la haine raciale",
+                "Discrimination"
             ],
             "score": 9.75
         }

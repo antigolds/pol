@@ -1,0 +1,35 @@
+{
+    "id": "Q20384526",
+    "name": "Slimane Amirat",
+    "image": null,
+    "wikipedia": "https://fr.wikipedia.org/wiki/Slimane_Amirat",
+    "last_wiki_update": "2026-03-08T11:48:31+00:00",
+    "description": "Slimane Amirat, n\u00e9 le 24 juillet 1929 \u00e0 M'Chedallah r\u00e9sidant dans le grand village d'Afrique Takreboust et mort le 1er juillet 1992 \u00e0 Alger, est un homme politique alg\u00e9rien.\nMembre de la F\u00e9d\u00e9ration de France du FLN pendant la Guerre d'Alg\u00e9rie. \nIl est le pr\u00e9sident du MDRA du 1977 \u00e0 1992.",
+    "memberships": [],
+    "wiki_sections": "\n## Biographie\n\nSlimane Amirat entre dans la clandestinit\u00e9 et avec d\u2019autres militants dont Krim Belkacem, il participe \u00e0 la cr\u00e9ation du Mouvement d\u00e9mocratique pour le renouveau alg\u00e9rien (MDRA) en octobre 1967.\nSlimane Amirat est condamn\u00e9 \u00e0 mort en avril 1969 par la cour r\u00e9volutionnaire d'Oran, en m\u00eame temps que Krim Belkacem. Son avocat Me Benabdallah demande sa grace au colonel Houari Boum\u00e9di\u00e8ne. Il a pass\u00e9 sept ans et demi en prison de 1968 \u00e0 1975. \nSlimane Amirat est connu pour sa d\u00e9claration dans les ann\u00e9es 1990 : \u00ab Choisir entre l'Alg\u00e9rie et la d\u00e9mocratie, je choisis l'Alg\u00e9rie \u00bb.",
+    "affaires": [
+        {
+            "date_condamnation": "1969-04-01",
+            "infraction": "Terrorisme",
+            "titre": "Condamnation par la cour r\u00e9volutionnaire d'Oran",
+            "description": "Condamnation \u00e0 mort pour activit\u00e9s li\u00e9es au MDRA",
+            "prison_total_months": 90,
+            "prison_sursis_months": 0,
+            "amende_total": 0,
+            "amende_sursis": 0,
+            "amende_devise": "euro",
+            "ineligibilite_total_months": 0,
+            "ineligibilite_sursis_months": 0,
+            "autre_peine": null,
+            "etat_recours": "definitif",
+            "author": null,
+            "party_id": null,
+            "party_label": null,
+            "party": null,
+            "party_sure": false,
+            "norm_infractions": [],
+            "score": NaN
+        }
+    ],
+    "position": NaN
+}
