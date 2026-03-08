@@ -61,7 +61,7 @@ def searchbox():
 
     def input_change(e: GenericEventArguments):
         query = e.args.lower()
-        if len(query) < 3 :
+        if len(query) < 2 :
             return
         candidates = {key: val for key, val in all_options.items() if query in val.lower()}
         if len(candidates) > 0 :

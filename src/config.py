@@ -115,4 +115,4 @@ PARTY_SHORTNAMES = {
 }
 DOMAIN="casier-politique.fr"
 TITLE = "Casier Politique"
-SUBTITLE= "Base de données des condamnations des élu·e·s"
+SUBTITLE= "Base de données des condamnations des personnalités politiques"

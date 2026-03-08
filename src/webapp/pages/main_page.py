@@ -12,7 +12,7 @@ async def main_page(is_mobile):
             title=DOMAIN,
             description=SUBTITLE,
             is_mobile=is_mobile,
-            intro="Le site Casier Politique est une base de données des condamnations des élu·e·s au pénal, classées par année, parti et infraction") as template:
+            intro="Le site Casier Politique est une base de données des condamnations des personnalités politiques, classées par année, parti et infraction") as template:
 
         format_filter_and_affaires(template["sidebar"])
 

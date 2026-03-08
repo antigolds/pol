@@ -1,6 +1,6 @@
 ### 💡 Quoi ?
 
-Le site [Casier Politique](/) est une base de données des condamnations des élu·e·s au pénal, classées par année, parti et infraction.
+Le site [Casier Politique](/) est une base de données des condamnations des personnalités politiques, classées par année, parti et infraction.
 
 ### 😎 Qui ?
 
@@ -9,7 +9,6 @@ Ce site web est une initiative personnelle de [Raphaël Jolivet](https://rjo.nam
 **Contributions** :
 
 * [@raph1](https://bsky.app/profile/raph1.eurosky.social/) : Frontend / CSS 
-
 
 
 ### ⁉️ Pourquoi ?
@@ -30,7 +29,7 @@ En attendant de jouir un jour [d'une véritable démocratie](https://www.dailymo
 
 Le contenu de ce site est une extraction automatique de [Wikipédia](https://www.wikipedia.fr/) et [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
-La liste des élu·e·s condamné·e·s provient de la fusion :
+La liste des condamnations provient de la fusion :
 
 - Des pages listées dans [cette catégorie wikipédia](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Personnalit%C3%A9_politique_condamn%C3%A9e), filtrées sur les personnalités politiques françaises 
 - D'une [requête SparQL sur Wikidata](https://w.wiki/HrrN)
