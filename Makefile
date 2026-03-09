@@ -5,11 +5,11 @@ profile:
 run:
 	export NICEGUI_ENV=DEV && ./app.py
 
-run-prod:
-	docker compose --profile prod up -d
-
 run-dev:
-	NICEGUI_ENV=DEV docker compose up
+	docker compose up
+
+run-prod:
+	docker compose up -d
 
 clear-cache:
 	sudo rm -rf nginx/cache/*
