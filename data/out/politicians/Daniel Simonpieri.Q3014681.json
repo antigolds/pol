@@ -50,8 +50,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Favoritisme",
-                "Emploi fictif"
+                "Emploi fictif",
+                "Favoritisme"
             ],
             "score": 69.0
         }

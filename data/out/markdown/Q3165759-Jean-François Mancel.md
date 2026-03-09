@@ -1,0 +1,8 @@
+
+## Liens avec l'Azerbaïdjan
+
+Président de l'Association des amis de l’Azerbaïdjan, il est considéré comme un relais habituel de la dictature azerbaïdjanaise en France et est régulièrement cité dans la liste des personnalités politiques impliquées dans le système de lobbying et corruption appelé diplomatie du caviar.
+En septembre 2017, il soutient le régime de Bakou et témoigne contre deux journalistes de France Télévisions dans un procès pour diffamation, intenté et perdu devant la justice française par l’État azerbaïdjanais.
+### Condamnation pour prise illégale d'intérêts
+
+Il lui est également reproché un conflit d'intérêts entre sa fonction de président du conseil général attributeur de marchés à Euro-2C et son statut d'actionnaire de la chaîne de parfumeries « Séduire », dont Euro-2C était également l'un des actionnaires. Après une condamnation en première instance par le tribunal correctionnel de Beauvais, il est relaxé le 29 novembre 2001 par la cour d'appel d'Amiens. Cet arrêt est cassé le 27 novembre 2002 par la Cour de cassation, qui estime que les éléments réunis par l'instruction de la cour d'appel caractérisaient l'infraction. Le 14 avril 2005, Jean-François Mancel est condamné par la 9e chambre de la cour d'appel de Paris à 18 mois de prison avec sursis et 30 000 euros d'amende. Saisie par Jean-François Mancel, la Cour européenne des droits de l’homme estime qu'il « existait des raisons objectives de craindre que la Cour de cassation ait fait preuve d'un parti pris », et accorde à ce titre une indemnité de 3 000 euros au plaignant.

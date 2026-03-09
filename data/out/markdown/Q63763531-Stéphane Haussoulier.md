@@ -1,0 +1,20 @@
+
+# Stéphane Haussoulier
+
+
+Stéphane Haussoulier, né le 21 août 1968 à Saint-Valery-sur-Somme, est un homme politique français, membre des Républicains jusqu'en 2017, puis divers droite (UDF, UMP, LR (Les Républicains) puis macroniste).
+Il est conseiller municipal de Saint-Valery-sur-Somme depuis 1989 et maire de la commune de 2001 à 2020. Il est également conseiller départemental de la Somme depuis 2015 élu dans canton d'Abbeville-2 et préside le conseil départemental de la Somme de 2020 à fin 2024. Il démissionne de la présidence du conseil départemental de la Somme après avoir été condamné à trois ans de prison avec sursis et trois ans d'inéligibilité pour détournement de fonds publics, escroquerie et blanchiment d'argent en décembre 2024.
+
+### Relaxe dans le cadre d'une accusation de fraude et de favoritisme
+
+En 2016, Stéphane Haussoulier, président du SDIS de la Somme, est soupçonné de fraude et de favoritisme pour la construction d'une caserne de pompiers. Il est placé en garde à vue et mis en examen, alors que le dossier serait « vide », selon son avocat, et qu'un règlement de comptes judiciaire à son encontre est évoqué par son entourage. Il est relaxé en 2019.
+### Condamnation pour diffamation
+
+Le 23 juillet 2024, Stéphane Haussoulier, ayant « humilié » publiquement l'une des salariées du Conseil départemental de la Somme, est condamné pour diffamation.
+### Condamnation pour détournement de fonds publics
+
+Un courrier adressé en mars 2022 au procureur de la République d'Amiens par l’ancien président du département, Laurent Somon, dénonce des faits concernant la période 2015/2020, alors que Stéphane Haussoulier était son vice-président, et déclenche une enquête préliminaire, des perquisitions, une garde à vue et un contrôle judiciaire.
+En octobre 2024, Stéphane Haussoulier est jugé pour détournement de fonds publics, abus de confiance, escroquerie et blanchiment. Il est notamment accusé d'avoir bénéficié de remboursements doubles, et parfois triples, de notes de frais de déplacements et de frais de bouche. Les faits reprochés s'étalent entre 2016 et 2023. Il est par ailleurs accusé d'avoir utilisé les cartes bleues mises à sa disposition dans le cadre de ses fonctions, pour régler des achats divers, sans rapport avec elles (soins en spa, soirées en cabarets et clubs de strip-tease), et pour retirer de grosses sommes d’argent. Toutes les collectivités et entreprises concernées se sont portées parties civiles, sauf la commune de Saint-Valery-sur-Somme. Le préjudice total est évalué à près de 370 000 €. Le parquet requiert deux ans de prison avec sursis ainsi que 60 000 € d’amende et trois ans d'inéligibilité avec exécution provisoire. Stéphane Haussoulier plaide le complot et la maladresse, les fautes « n'étant pas intentionnelles », selon lui .
+Le 3 décembre 2024, le président du département de la Somme est reconnu coupable et condamné à trois ans de prison avec sursis, à 30 000 € d’amende, au remboursement des sommes détournées et à trois ans d’inéligibilité, sans l'exécution provisoire requise. Des élus appellent à sa démission, dont son prédécesseur, le sénateur Laurent Somon, de même que France Fongueuse, Isabelle de Waziers, Sabrina Holleville-Milhat et Olivier Jardé, ces deniers démissionnant de leur poste au sein du Conseil départemental, en signe de désaveu.
+Le 6 décembre 2024, quatorze élus de sa majorité lui demandent de se retirer de la présidence du Conseil départemental de la Somme, ce qu'il fait le même jour. Il est d'autre part « mis en retrait de ses responsabilités  financières », dans la commune dont il fut le maire avant d'en être le premier adjoint.
+Stéphane Haussoulier ayant fait appel de la décision judiciaire, le procès a lieu le 5 novembre 2025 au tribunal d'Amiens. Le parquet requiert la même peine de prison, la même inéligibilité et une amende plus lourde (60 000 au lieu de 30 000 euros). Le jugement sera prononcé le 11 mars 2026.

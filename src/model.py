@@ -12,7 +12,7 @@ from datetime import date
 from glob import glob
 import re
 
-from config import DB_PATH, TOM_PARTIES, INTERMEDIATE_PATH
+from config import DB_PATH, TOM_PARTIES, INTERMEDIATE_PATH, MIN_YEAR
 from log import info
 import numpy as np
 
@@ -378,14 +378,14 @@ def load_politicians(min_year=None, filter_tom=True) -> Dict[str, Politician]:
     return res
 
 
-def load_affaires(min_year=1958) -> list[EnrichedAffaire]:
+def load_affaires(min_year=MIN_YEAR) -> list[EnrichedAffaire]:
     res = list(affaire for polit in load_politicians().values() for affaire in polit.affaires)
     if min_year :
         res = list(affaire for affaire in res if affaire.date_condamnation.year >= min_year)
     return res
 
 
-def load_affaires_as_df(min_year=1958):
+def load_affaires_as_df(min_year=MIN_YEAR):
 
     affaires = load_affaires(min_year=min_year)
     res = []
@@ -408,6 +408,7 @@ def load_affaires_as_df(min_year=1958):
         item["party_sure"] = affaire.party_sure
         item["position"] = affaire.author.position
         item["score"] = affaire.score
+        item["recours"] =affaire.etat_recours
 
     res = DataFrame.from_dict(res)
     res["prison_ferme"] = res.prison_total - res.prison_sursis

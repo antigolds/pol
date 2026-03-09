@@ -1,0 +1,6 @@
+
+## Affaires judiciaires
+
+Le 4 juillet 2023, elle est condamnée par le tribunal judiciaire de Lille à 6 000 € de dommages et intérêts pour « constitution de partie civile abusive » et à rembourser l'intégralité des frais de justice (3 784,50 €) du directeur de la rédaction du journal Mediacités, qu'elle avait attaqué pour harcèlement. Après avoir fait appel de la décision, elle est finalement uniquement condamnée au remboursement des frais de justice.
+En 2023, Violette Spillebout accuse Martine Aubry, son adversaire lors des élections municipales de 2020 à Lille, d'avoir acheté le soutien de la boxeuse Licia Boudersa en lui promettant un emploi à la ville de Lille pour lui permettre d'obtenir des voix supplémentaires. Licia Boudersa décide alors de porter plainte pour diffamation. Par ailleurs, la sportive a souhaité faire valoir que le contrat qu'elle avait signé n'était pas le seul. Plusieurs contrats entre elle et la ville de Lille avaient été signés avant 2020 : « Visiblement, mon accusatrice se moque de cette réalité et, souhaitant atteindre la majorité municipale, me salit au passage. »
+La plainte en diffamation est classée sans suite le 9 mars 2025.

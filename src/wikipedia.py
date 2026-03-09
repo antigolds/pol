@@ -1,3 +1,5 @@
+from types import SimpleNamespace
+
 import requests
 import wikipediaapi
 from wikipediaapi import WikipediaPageSection
@@ -136,17 +138,18 @@ def _extract_text(section : WikipediaPageSection, words, whole_section = True, l
     else:
         return ""
 
-
-
 @cache()
+def get_sections(title):
+    page = wapi.page(title)
+    return SimpleNamespace(sections=page.sections, text=page.text)
+
+
+
 def extract_sections(title, words=CONDEMN_WORDS, whole_section=True) :
 
     print("Fetching sections from wikipedia")
 
-    page  = wapi.page(title)
-
-    if isinstance(words, str):
-        words = [words]
+    page = get_sections(title)
 
     def _rec(section, level=1) :
 

@@ -1,0 +1,16 @@
+
+# Jean-Michel Boucheron (homme politique, 1946)
+
+
+Jean-Michel Boucheron, né le 15 décembre 1946 à Angoulême, est un homme politique français, ancien député et ancien maire socialiste d'Angoulême, condamné pour plusieurs malversations et détournements d'argent public.
+
+### Condamnations judiciaires
+
+En 1989, la chambre régionale des comptes constate un trou de 164 millions de francs dans les finances de la ville et accuse l’ancien maire de faux en écriture publique. Georges Chavanes, le successeur de Jean-Michel Boucheron à la mairie d'Angoulême, engage des poursuites judiciaires au vu de l'audit de la chambre régionale des comptes. L'ancien maire est inculpé le 22 février 1991 par Guy Joly, président de la 3e section de la chambre d’accusation de la cour d’appel de Paris, pour  complicité de faux en écriture de commerce et usage, recel d’abus de biens sociaux et délit d'ingérence. 
+Jean-Michel Boucheron s'enfuit en Argentine en février 1992 avec sa maîtresse et ouvre un restaurant à Buenos Aires « Chez Agnès ».
+Le 9 mars 1992, il est inculpé à Bordeaux pour l'affaire dite du Citel (Centre international des techniques d'expression locale) : « La mairie d'Angoulême a versé 540 000 F de subventions à cette association dont Boucheron était le président. [...] Citel aurait servi à financer le voyage aux Etats-Unis de 37 élus et une cure de thalasso à l'épouse de l'ancien député socialiste. »
+Le 3 décembre 1992, l'Assemblée nationale vote à l'unanimité la levée de son immunité parlementaire. Il est alors sous le coup d'une inculpation de  complicité de faux, recel d'abus de biens sociaux et prise illégale d'intérêts (anciennement connue sous le nom de délit d'ingérence).
+Le 8 juillet 1994, alors qu'il est toujours en Argentine, Jean-Michel Boucheron est condamné par défaut pour trafic d'influence et faux et usage de faux à quatre ans de prison ferme, cinq ans de privation des droits civiques, civils et de famille, et à un million de francs d’amende. Il fait opposition, prétendant « éventuellement bénéficier des lois de 1988 et 1990 amnistiant les délits commis en relation avec le financement politique. »
+Il est extradé le 25 mars 1997 et jugé  en juin 1997 pour « complicité de faux en écriture de commerce et complicité d’usage de ces faux, recel d’abus de biens sociaux et d’usage de faux, trafic d’influence et délit d'ingérence » par la 11e chambre du tribunal correctionnel de Paris qui confirme la peine de quatre ans de prison, mais lui accorde un sursis pour deux ans.
+Il avait déjà été établi lors du premier procès une entente avec la CGE pour le marché de l'eau, contre une rémunération indirecte. Il lui est aussi reproché un système de fausses factures, des salaires reçus sans aucune justification et le détournement de 746 000 francs aux dépens de la ville d’Angoulême.
+Le 30 janvier 2018 Jean-Michel Boucheron est jugé pour fraude fiscale mais aussi pour organisation d’insolvabilité. En effet, l’ancien député a transféré les revenus issus de sa retraite parlementaire sur le compte de son épouse, pour être déclaré insolvable. Le 27 mars, il est condamné à 18 mois de prison avec sursis, 20 000 € d’amende et la privation de ses droits civils, civiques et familiaux durant trois ans.

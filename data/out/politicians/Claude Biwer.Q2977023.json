@@ -60,8 +60,8 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
-                "Escroquerie",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Escroquerie"
             ],
             "score": 0.0
         },

@@ -1,0 +1,384 @@
+"",politician,annee,affaire,prison_total,prison_sursis,amende_total,amende_sursis,ineligibilite_total,ineligibilite_sursis,party,party_sure,position,score,recours,prison_ferme,amende_ferme,ineligibilite_ferme
+0,Georges Beaufils,1978,Affaire d'espionnage au profit de l'URSS,96,0,0,0,0,0,Parti communiste de France (marxiste-léniniste-maoïste),True,-1.0,288.0,definitif,96,0,0
+1,Francis Delattre,2012,Affaire Soumaré,0,0,1000,1000,0,0,Les Républicains,True,0.31875,0.0,definitif,0,0,0
+2,Gilbert Baumet,2019,Attribution de marchés sans appel d'offres,6,0,15000,0,0,0,Les Républicains,False,-0.07749999999999999,18.0,definitif,6,15000,0
+3,Gilbert Baumet,2017,Attribution de marchés sans appel d'offres,4,0,15000,0,0,0,Front démocrate,False,-0.07749999999999999,12.0,appel,4,15000,0
+4,Gilbert Baumet,2016,Détournement de fonds publics à Pont-Saint-Esprit,4,0,20000,0,0,0,Front démocrate,False,-0.07749999999999999,12.0,appel,4,20000,0
+5,Gilbert Baumet,1977,Démolition de l'hôtel de Lisleroy,0,0,75000,0,0,0,Les Républicains,False,-0.07749999999999999,0.0,definitif,0,75000,0
+6,Jean-Jacques Urvoas,2019,Affaire de la transmission de la fiche d'action publique à Thierry Solère,1,1,5000,5000,0,0,Parti socialiste,True,-0.4125,0.75,definitif,0,0,0
+7,Catherine Mégret,2008,Affaire des timbres-poste de Vitrolles,8,8,35000,0,0,0,Mouvement national républicain,False,0.875,6.0,definitif,0,35000,0
+8,Catherine Mégret,2003,Affaire de la prime aux enfants nés français de parents européens,3,3,100000,0,24,0,Mouvement national républicain,False,0.875,26.25,definitif,0,100000,24
+9,Philippe Cochet,2025,Discrimination prud'homale entre collaboratrices,0,0,140000,0,0,0,Les Républicains,True,0.3125,0.0,definitif,0,140000,0
+10,Philippe Cochet,2024,Détournement de fonds publics (emploi fictif et fraude sociale),36,24,0,0,60,0,Les Républicains,True,0.3125,114.0,appel,12,0,60
+11,Jean-Yves Cozan,1996,Affaire des voitures louées avec la carte bancaire de la SAFI,6,6,0,0,0,0,Union pour la démocratie française,True,0.11249999999999999,4.5,definitif,0,0,0
+12,Jacques Masdeu-Arus,2009,Affaire Bédier,24,24,75000,0,120,0,Les Républicains,True,0.5625,138.0,definitif,0,75000,120
+13,Florent de Kersauson,2025,Nestadio Capital / Lorient,24,24,50000,0,60,0,Rassemblement national,True,0.9166666666666667,78.0,appel,0,50000,60
+14,Florent de Kersauson,2024,Conduite sans permis,3,3,135,0,0,0,Rassemblement national,True,0.9166666666666667,2.25,definitif,0,135,0
+15,Florent de Kersauson,2022,Délits financiers 2015–2017,0,0,50000,30000,60,0,Rassemblement national,True,0.9166666666666667,60.0,definitif,0,20000,60
+16,Laurent Wauquiez,2015,Affaire Kaltenbach,0,0,500,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,500,0
+17,Ary Chalus,2025,Affaire de financement illégal de campagne régionale 2015,15,15,25000,0,24,0,"Guadeloupe unie, solidaire et responsable",True,,35.25,cassation,0,25000,24
+18,Denis Baupin,2019,Plainte en dénonciation calomnieuse contre ses accusatrices,0,0,7500,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,0.0,definitif,0,7500,0
+19,Patrick Labaune,2021,La gestion des finances publiques,24,24,10000,0,60,0,Les Républicains,True,0.5625,78.0,appel,0,10000,60
+20,Patrick Labaune,2002,L'affaire du mariage,0,0,2000,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,2000,0
+21,Patrick Labaune,1994,L'affaire du tract diffamatoire,0,0,5000,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,5000,0
+22,Philippe Nachbar,2023,Détournement de l'IRFM (2015-2017),0,0,100000,0,36,0,Les Républicains,True,0.3125,36.0,definitif,0,100000,36
+23,Jean-Jacques Jégou,2023,Affaire MoDem,12,12,10000,0,24,24,Mouvement démocrate,True,0.11249999999999999,15.0,appel,0,10000,0
+24,Alain Marsaud,2018,Affaire de l'emploi fictif de sa fille,12,12,300000,0,36,0,Les Républicains,True,0.5625,45.0,definitif,0,300000,36
+25,Manuel Bompard,2019,Affaire des perquisitions chez La France insoumise (2018),0,0,7000,0,0,0,La France insoumise,False,-0.75,0.0,definitif,0,7000,0
+26,Jean-Michel Baylet,2003,Gestion de La Dépêche du Midi,6,6,30000,30000,0,0,Parti radical de gauche,True,-0.22999999999999998,4.5,definitif,0,0,0
+27,Philippe Briand,2021,Affaire Bygmalion,24,12,0,0,36,36,Les Républicains,True,0.5625,54.0,definitif,12,0,0
+28,Christian Bourquin,2014,Affaire de favoritisme (Bordeaux),2,2,0,0,0,0,Parti socialiste,True,-0.4125,1.5,definitif,0,0,0
+29,Christian Bourquin,2010,Affaire complicité de faux et minoration de comptes de campagne,0,0,5000,0,0,0,Parti socialiste,True,-0.4125,0.0,definitif,0,5000,0
+30,Georges Fenech,2012,Affaire TFP,0,0,1000,1000,0,0,Les Républicains,True,0.5625,0.0,cassation,0,0,0
+31,Georges Fenech,2008,Invalidation de l'élection de 2007,0,0,0,0,12,0,Les Républicains,True,0.5625,12.0,definitif,0,0,12
+32,Paul Natali,2003,Affaire de la Coupole / Hôtel du département,0,0,20000,0,24,0,Les Républicains,True,0.5625,24.0,definitif,0,20000,24
+33,Paul Natali,2003,Affaire de la Coupole / Hôtel du département,0,0,20000,0,24,0,Les Républicains,True,0.5625,24.0,definitif,0,20000,24
+34,Harlem Désir,1998,Affaire des salaires fictifs à SOS Racisme,18,18,30000,30000,0,0,Parti socialiste,True,-0.4125,13.5,definitif,0,0,0
+35,Marc Joulaud,2024,Affaire Penelope Fillon,36,36,0,0,60,0,Les Républicains,True,0.5625,87.0,definitif,0,0,60
+36,Catherine Griset,2025,Affaire des assistants parlementaires du Front national au Parlement européen,12,12,0,0,24,0,Rassemblement national,True,0.9166666666666667,33.0,appel,0,0,24
+37,Philippe de Canson,1997,Affaire de gestion de la commune de La Londe-les-Maures et de sa maison de retraite,12,12,0,0,0,0,Les Républicains,True,0.5625,9.0,definitif,0,0,0
+38,Max Mathiasin,2024,Détournement de fonds publics à la caisse des écoles de Pointe-à-Pitre,12,12,5000,0,0,0,Parti socialiste,True,-0.4125,9.0,appel,0,5000,0
+39,Henri Jibrayel,2025,Violence volontaire en réunion,6,6,0,0,0,0,Parti socialiste,True,-0.4125,4.5,definitif,0,0,0
+40,Henri Jibrayel,2023,Mini-croisières,36,21,30000,0,60,0,Parti socialiste,True,-0.4125,120.75,cassation,15,30000,60
+41,Henri Jibrayel,2023,Utilisation illégale de son indemnité de député,24,15,10000,0,60,0,Parti socialiste,True,-0.4125,98.25,cassation,9,10000,60
+42,Patrick Balkany,2020,Affaire Balkany (2013-2020),48,12,0,0,120,0,Les Républicains,True,0.5625,237.0,cassation,36,0,120
+43,Patrick Balkany,2004,Affaire Annie Mandois (2003),0,0,1500,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,1500,0
+44,Patrick Balkany,1997,Affaire des employés municipaux (1996),15,15,200000,0,24,0,Les Républicains,True,0.5625,35.25,definitif,0,200000,24
+45,Michel Mercier,2024,Assistants parlementaires du MoDem,18,18,20000,0,24,24,Mouvement démocrate,True,0.125,19.5,definitif,0,20000,0
+46,Michel Mercier,2023,Emplois fictifs de sa famille,36,36,50000,0,60,0,Mouvement démocrate,True,0.125,87.0,definitif,0,50000,60
+47,Joëlle Bergeron,2025,Affaire des malversations financières à l'Hôtel des ventes Bretagne Atlantique de Quimper,0,0,0,0,12,0,Rassemblement national,True,0.9166666666666667,12.0,definitif,0,0,12
+48,Jean-Luc Mélenchon,2023,Non-respect du droit d'auteur de l'œuvre 'La Marianne asiatique',0,0,40000,0,0,0,La France insoumise,False,-0.6375000000000001,0.0,definitif,0,40000,0
+49,Jean-Luc Mélenchon,2022,Injure publique et diffamation contre des journalistes de Radio France,0,0,500,500,0,0,La France insoumise,False,-0.6375000000000001,0.0,appel,0,0,0
+50,Jean-Luc Mélenchon,2021,Diffamation contre Paulo Paranaguá (2e plainte),0,0,500,500,0,0,La France insoumise,False,-0.6375000000000001,0.0,definitif,0,0,0
+51,Jean-Luc Mélenchon,2019,Rébellion et actes d'intimidation lors de la perquisition du 16 octobre 2018,3,3,8000,8000,0,0,La France insoumise,False,-0.6375000000000001,2.25,definitif,0,0,0
+52,M'jid El Guerrab,2022,Altercation avec Boris Faure,36,24,0,0,24,0,Mouvement radical,True,-0.19083333333333333,78.0,appel,12,0,24
+53,Laurence Arribagé,2024,Affaire de déstabilisation de Corinne Vignon,36,36,10000,0,60,0,Horizons,False,0.43125,87.0,appel,0,10000,60
+54,Laurence Arribagé,2024,Affaire de déstabilisation de Corinne Vignon,36,36,10000,0,60,0,Horizons,False,0.43125,87.0,appel,0,10000,60
+55,Laurence Arribagé,2024,Affaire de déstabilisation de Corinne Vignon,36,36,10000,0,60,0,Horizons,False,0.43125,87.0,appel,0,10000,60
+56,Roland Dumas,2007,Affaire Giacometti,12,12,150000,0,0,0,Parti socialiste,True,-0.50625,9.0,definitif,0,150000,0
+57,Isabelle Balkany,2024,Affaire des insultes à la municipalité de Levallois-Perret,0,0,10000,0,0,0,Les Républicains,True,0.5625,0.0,appel,0,10000,0
+58,Isabelle Balkany,2020,Affaire Balkany (fraude fiscale),36,0,0,0,120,0,Les Républicains,True,0.5625,228.0,definitif,36,0,120
+59,Isabelle Balkany,1999,Affaire des employés municipaux,15,15,117385,0,0,0,Les Républicains,True,0.5625,11.25,definitif,0,117385,0
+60,Marie-Christine Arnautu,2025,Emploi fictif d'assistant parlementaire au Parlement européen,18,18,800,800,36,0,Rassemblement national,True,0.9166666666666667,49.5,appel,0,0,36
+61,Rama Yade,2014,Affaire élection Parti radical 2014,0,0,51000,0,0,0,Union des démocrates et indépendants,False,0.06312500000000001,0.0,definitif,0,51000,0
+62,Rama Yade,2014,Affaire Le Pen,0,0,800,0,0,0,Union des démocrates et indépendants,False,0.06312500000000001,0.0,definitif,0,800,0
+63,Rama Yade,2013,Affaire Philippe Sarre,0,0,2000,0,0,0,Union des démocrates et indépendants,False,0.06312500000000001,0.0,definitif,0,2000,0
+64,Rama Yade,2013,Affaire Manuel Aeschlimann,0,0,800,800,0,0,Union des démocrates et indépendants,False,0.06312500000000001,0.0,definitif,0,0,0
+65,Karim Zéribi,2021,Abus de confiance et abus de biens sociaux,36,36,80000,80000,60,60,Les Écologistes – Europe Écologie Les Verts,False,-0.43124999999999997,42.0,definitif,0,0,0
+66,Xavier Iacovelli,2014,Affaire de la formation indue à la mairie de Suresnes,3,3,3120,0,0,0,Parti socialiste,True,-0.33749999999999997,2.25,definitif,0,3120,0
+67,Claude Guéant,2025,Affaire des sondages de l'Élysée,12,12,0,0,0,0,Les Républicains,True,0.5625,9.0,appel,0,0,0
+68,Claude Guéant,2025,Affaire Sarkozy-Kadhafi,72,0,0,0,0,0,Les Républicains,True,0.5625,216.0,definitif,72,0,0
+69,Claude Guéant,2019,Affaire des primes en liquide,24,12,75000,0,60,0,Les Républicains,True,0.5625,105.0,definitif,12,75000,60
+70,Claude Biwer,2012,Affaire de prise illégale d'intérêts,2,2,10000,0,60,0,Union pour la démocratie française,True,0.075,61.5,definitif,0,10000,60
+71,Claude Biwer,2008,Affaire des fonds publics 2008,0,0,10000,0,0,0,Union pour la démocratie française,True,0.075,0.0,definitif,0,10000,0
+72,Claude Biwer,2006,Affaire des marchés publics 2006,0,0,4000,0,0,0,Union pour la démocratie française,True,0.075,0.0,definitif,0,4000,0
+73,Brigitte Barèges,2025,Annulation de son élection législative 2024,0,0,0,0,12,0,Union des droites pour la République,False,0.78125,12.0,definitif,0,0,12
+74,Brigitte Barèges,2021,Affaire du financement d'un emploi fictif à la mairie de Montauban,12,12,15000,0,60,0,Les Républicains,True,0.78125,69.0,definitif,0,15000,60
+75,Brigitte Barèges,2014,Affaire des comptes de campagne municipales 2014,0,0,0,0,12,0,Les Républicains,True,0.78125,12.0,definitif,0,0,12
+76,Maxette Pirbakas,2024,Détournement de fonds à la FNSEA,12,12,8000,0,60,0,Rassemblement pour la France,True,0.9166666666666667,69.0,appel,0,8000,60
+77,Maxette Pirbakas,2024,Non-paiement de salaires à un attaché parlementaire,0,0,160000,0,0,0,Rassemblement pour la France,True,0.9166666666666667,0.0,definitif,0,160000,0
+78,Maxette Pirbakas,2023,Non-paiement de pension alimentaire à l'ex-mari,6,6,0,0,0,0,Rassemblement pour la France,True,0.9166666666666667,4.5,appel,0,0,0
+79,Olivier Dussopt,2025,Favoritisme dans l'attribution de marchés publics avec le groupe Saur,0,0,15000,10000,0,0,Renaissance,False,-0.33749999999999997,0.0,definitif,0,5000,0
+80,Patrick Devedjian,1967,Affaire de Rouen (1967),0,0,1000,0,0,0,Comité faire front,True,0.78125,0.0,definitif,0,1000,0
+81,Patrick Devedjian,1965,"Affaire d'Occident (Draguignan, 1965)",12,12,0,0,0,0,Comité faire front,True,0.78125,9.0,definitif,0,0,0
+82,Thomas Thévenoud,2019,Affaire de fraude fiscale,12,12,0,0,36,0,Parti socialiste,True,-0.4125,45.0,definitif,0,0,36
+83,Jean-Pierre Bansard,2018,Invalidation de l'élection sénatoriale 2017,0,0,0,0,12,0,Alliance solidaire des Français de l’étranger,True,,12.0,definitif,0,0,12
+84,Alain Lambert ,2025,Centre d'enfouissement de Nonant-le-Pin,18,18,60000,60000,36,0,Union des démocrates et indépendants,False,0.2625,49.5,definitif,0,0,36
+85,Jérôme Peyrat,2020,Affaire de violences conjugales (2019),0,0,3000,3000,0,0,Les Républicains,True,0.5625,0.0,definitif,0,0,0
+86,Charles Pasqua,2013,Affaire de la Fondation Hamon,24,24,150000,0,24,0,Les Républicains,True,0.5625,42.0,cassation,0,150000,24
+87,Charles Pasqua,2010,Affaire du casino d'Annemasse,18,18,0,0,0,0,Les Républicains,False,0.5625,13.5,definitif,0,0,0
+88,Charles Pasqua,2010,Affaire de la Sofremi,12,12,0,0,0,0,Les Républicains,False,0.5625,9.0,definitif,0,0,0
+89,Léon Bertrand ,2018,Affaire d'abus de biens sociaux,18,0,100000,0,60,0,Les Républicains,True,0.5625,114.0,definitif,18,100000,60
+90,Léon Bertrand ,2017,Affaire des marchés publics de l'Ouest guyanais,36,0,80000,0,24,0,Les Républicains,True,0.5625,132.0,cassation,36,80000,24
+91,Richard Cazenave,2005,Affaire des détournements de fonds du cabinet SA Martin,24,24,30000,0,0,0,Les Républicains,True,0.5625,18.0,definitif,0,30000,0
+92,Richard Cazenave,1999,Affaire des rémunérations de la femme de ménage et déplacements personnels,20,20,300000,300000,0,0,Les Républicains,True,0.5625,15.0,definitif,0,0,0
+93,Éric Piolle,2022,Affaire de la 'fête des tuiles',0,0,8000,8000,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,0.0,appel,0,0,0
+94,Gilles Bourdouleix,2023,Prise illégale d'intérêts (protection fonctionnelle),0,0,1000,0,0,0,Les Républicains,True,0.2625,0.0,definitif,0,1000,0
+95,Gilles Bourdouleix,2022,Outrages à agents publics,4,4,0,0,0,0,Les Républicains,True,0.2625,3.0,definitif,0,0,0
+96,Gilles Bourdouleix,2022,Diffamation contre la Ligue nationale de basket (LNB),0,0,1500,0,0,0,Les Républicains,True,0.2625,0.0,definitif,0,1500,0
+97,Gilles Bourdouleix,2021,Injures publiques contre Ouest-France,0,0,5500,0,0,0,Les Républicains,True,0.2625,0.0,definitif,0,5500,0
+98,Gilles Bourdouleix,2014,Apologie de crime contre l'humanité (propos sur les Roms),0,0,3000,3000,0,0,Les Républicains,True,0.2625,0.0,definitif,0,0,0
+99,Jean-Michel Boucheron ,2018,Affaire de fraude fiscale et insolvabilité,18,18,20000,0,36,0,Parti socialiste,True,-0.4125,49.5,definitif,0,20000,36
+100,Jean-Michel Boucheron ,1997,Affaire des finances d'Angoulême,48,24,1000000,0,60,0,Parti socialiste,True,-0.4125,150.0,definitif,24,1000000,60
+101,Malek Boutih,2006,Affaire MRAP,0,0,1000,0,0,0,Parti socialiste,True,-0.4125,0.0,definitif,0,1000,0
+102,Daniel Simonpieri,2011,Affaire de favoritisme et emplois fictifs,12,12,0,0,60,0,Mouvement national républicain,False,0.7708333333333334,69.0,definitif,0,0,60
+103,Yves Moraine,2025,Affaire des procurations frauduleuses aux élections municipales de 2020 à Marseille,6,6,0,0,12,0,Les Républicains,True,0.31875,16.5,definitif,0,0,12
+104,Nathalie Kosciusko-Morizet,2015,Affaire de diffamation contre Jean-Luc Mélenchon,0,0,1000,1000,0,0,Les Républicains,True,0.5625,0.0,cassation,0,0,0
+105,Didier Schuller,2007,Financement occulte de ses activités politiques,36,24,150000,0,60,0,Les Républicains,True,0.5625,114.0,definitif,12,150000,60
+106,Hubert Falco,2025,Affaire du frigo,18,18,30000,0,60,0,Horizons,False,0.309375,73.5,definitif,0,30000,60
+107,Hubert Falco,2025,Injure envers un journaliste,0,0,1000,0,0,0,Horizons,False,0.309375,0.0,definitif,0,1000,0
+108,Hubert Falco,2024,Affaire du frigo,18,18,30000,0,60,0,Horizons,False,0.309375,73.5,cassation,0,30000,60
+109,Hubert Falco,2023,Affaire du frigo,36,36,0,0,60,0,Horizons,False,0.309375,87.0,appel,0,0,60
+110,Jean-François Mancel,2005,Condamnation pour prise illégale d'intérêts,18,18,30000,0,0,0,Les Républicains,True,0.5625,13.5,definitif,0,30000,0
+111,Marie-France Lorho,2025,Détournement de fonds publics et subornation de témoin au détriment de l'Assemblée nationale,18,18,10000,0,60,0,Ligue du Sud,True,1.0,73.5,appel,0,10000,60
+112,Véronique Louwagie,2022,Affaire de licenciement de la femme de ménage,0,0,15635,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,15635,0
+113,Jean-François Jalkh,2023,Affaire Jeanne,24,18,0,0,36,0,Rassemblement national,True,0.9166666666666667,67.5,definitif,6,0,36
+114,Sandrine Josso,2021,Comptes de campagne élections municipales 2020,0,0,0,0,12,0,Les Nouveaux Démocrates,True,-0.11249999999999999,12.0,definitif,0,0,12
+115,Élie Brun,2016,Affaire de la mosquée de Fréjus,18,18,0,0,0,0,Les Républicains,True,0.5625,13.5,definitif,0,0,0
+116,Élie Brun,2014,Affaire de la plage de l'Alba,0,0,20000,0,60,0,Les Républicains,True,0.5625,60.0,definitif,0,20000,60
+117,Frédéric Boccaletti,2000,Affaire de violence en réunion à Six-Fours-les-Plages (2000),12,6,0,0,0,0,Mouvement national républicain,False,0.875,22.5,definitif,6,0,0
+118,Joëlle Ceccaldi-Raynaud,2006,Diffamation envers Christophe Grébert,0,0,2500,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,2500,0
+119,Bernard Lehideux,2023,Affaire des assistants parlementaires du Mouvement démocrate au Parlement européen,18,18,50000,0,24,24,Mouvement démocrate,True,0.11249999999999999,19.5,appel,0,50000,0
+120,Alain Ferrand,2001,Affaire de fraude fiscale dans ses entreprises,18,15,0,0,0,0,Les Républicains,True,0.5625,20.25,definitif,3,0,0
+121,Alain Ferrand,1999,Affaire de commissions illégales sur placement de la Semeta,24,24,0,0,60,0,Les Républicains,True,0.5625,78.0,definitif,0,0,60
+122,Alain Ferrand,1999,Affaire des casinos et holding Grand-Sud,36,36,300000,0,36,0,Les Républicains,True,0.5625,63.0,definitif,0,300000,36
+123,Jean-Paul Huchon,2024,Subvention à Green Lotus,8,8,10000,10000,12,0,Parti socialiste,True,-0.4125,18.0,definitif,0,0,12
+124,Jean-Paul Huchon,2007,Emplois fictifs / Prise illégale d'intérêts (marchés publics 2002–2003),6,6,60000,60000,12,0,Parti socialiste,True,-0.4125,16.5,appel,0,0,12
+125,Adrien Quatennens,2022,Violences conjugales sur Céline Quatennens,4,4,2000,0,0,0,La France insoumise,False,-0.75,3.0,definitif,0,2000,0
+126,Jean-Marie Le Chevallier,2001,Affaire Jean-Claude Poulet-Dachary,12,12,4573,4573,60,0,Rassemblement national,True,0.9166666666666667,69.0,definitif,0,0,60
+127,Jean-Marie Le Chevallier,2001,Affaire Jeunesse toulonnaise,12,12,15244,15244,0,0,Rassemblement national,True,0.9166666666666667,9.0,definitif,0,0,0
+128,Jean-Christophe Cambadélis,2025,Affaire des frais de mandat,8,8,60000,30000,60,60,Parti socialiste,True,-0.4125,21.0,definitif,0,30000,0
+129,Jean-Christophe Cambadélis,2006,Affaire de la MNEF,6,6,20000,0,0,0,Parti socialiste,True,-0.4125,4.5,definitif,0,20000,0
+130,Jean-Christophe Cambadélis,2000,Affaire Agos,5,5,15244,0,0,0,Parti socialiste,True,-0.4125,3.75,definitif,0,15244,0
+131,Serge Dassault,2017,Affaire de blanchiment d'argent,0,0,2000000,0,60,0,Les Républicains,True,0.5625,60.0,appel,0,2000000,60
+132,Serge Dassault,2009,Affaire des élections municipales de Corbeil-Essonnes (2008),0,0,0,0,12,0,Les Républicains,True,0.5625,12.0,definitif,0,0,12
+133,Serge Dassault,1998,Affaire Agusta,24,24,0,0,0,0,Les Républicains,True,0.5625,18.0,definitif,0,0,0
+134,Serge Dassault,1997,Affaire chasse illégale à Rambouillet,0,0,10000,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,10000,0
+135,Serge Dassault,1991,Affaire comité d'entreprise Avions Marcel-Dassault-Breguet,0,0,20000,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,20000,0
+136,Pierre Cabaré,2024,Affaire d'agression et harcèlement sexuels sur ancienne suppléante,15,15,10000,0,60,0,En commun,False,-0.15,71.25,appel,0,10000,60
+137,Jean-Jacques Panunzi,2017,Marchés publics,12,12,5000,0,0,0,Les Républicains,True,0.5625,9.0,definitif,0,5000,0
+138,Jean-Pierre Kucheida,2013,Procès des frais de la Soginorpa,0,0,30000,0,0,0,Parti socialiste,True,-0.4125,0.0,definitif,0,30000,0
+139,Robert Navarro,2019,Abus de confiance au sein de la fédération PS de l'Hérault,3,3,30000,30000,36,36,Parti socialiste,True,-0.4125,11.25,definitif,0,0,0
+140,Raphaël Arnault,2025,Agression du 24 avril 2021 à Lyon,4,4,0,0,0,0,La France insoumise,False,-0.95,3.0,definitif,0,0,0
+141,Paul Giacobbi ,2019,Affaire des gîtes ruraux de Haute-Corse,36,36,25000,0,60,0,Parti radical de gauche,True,-0.3,87.0,definitif,0,25000,60
+142,Marie-Christine Boutonnet,2025,Affaire des assistants parlementaires du FN,18,18,0,0,36,36,Rassemblement national,True,0.9166666666666667,22.5,appel,0,0,0
+143,Lyne Cohen-Solal,2011,Affaire de l'emploi fictif à Lille,0,0,19654,0,0,0,Parti socialiste,True,-0.4125,0.0,definitif,0,19654,0
+144,Timothée Houssin,2025,Affaire des emplois présumés fictifs d’assistants des eurodéputés du Front national,6,6,0,0,12,0,Rassemblement national,True,0.9166666666666667,16.5,appel,0,0,12
+145,Padrig Montauzier,1978,Attentat du château de Versailles (1978),180,0,0,0,0,0,Parti communiste breton,False,0.19999999999999998,540.0,definitif,180,0,0
+146,Kléber Malécot,1997,Affaire du « corbeau »,3,3,20000,0,0,0,Union pour la démocratie française,True,0.075,2.25,definitif,0,20000,0
+147,Kléber Malécot,1996,Affaire de l'aérodrome de Saint-Denis-de-l'Hôtel,10,10,100000,0,0,0,Union pour la démocratie française,True,0.075,7.5,definitif,0,100000,0
+148,Thierry Mandon,2024,Affaire de détournement de fonds à la Cité du design,12,12,22000,0,60,0,Parti socialiste,True,-0.4125,69.0,definitif,0,22000,60
+149,Gérard Longuet,1967,Affaire de l'attaque du Comité Vietnam national à l'université de Rouen,0,0,1000,0,0,0,Comité faire front,True,0.484375,0.0,definitif,0,1000,0
+150,Jean Boyer ,1999,Affaire GID,15,15,50000,50000,0,0,républicains indépendants,True,,11.25,definitif,0,0,0
+151,Alexandre Gabriac,2015,Manifestation contre le racisme anti-blanc à Paris (2012),2,0,0,0,0,0,Rassemblement national,True,0.9166666666666667,6.0,definitif,2,0,0
+152,Claude Pradille,2019,Affaire d'organisation d'insolvabilité,24,0,0,0,0,0,Parti socialiste,True,-0.4125,72.0,definitif,24,0,0
+153,Claude Pradille,1995,Affaire de corruption et abus de confiance,36,0,300000,0,36,0,Parti socialiste,True,-0.4125,144.0,definitif,36,300000,36
+154,Franck Marlin,1997,Affaire des emplois fictifs du conseil général de l'Essonne,18,18,300000,0,0,0,Les Républicains,True,0.5625,13.5,definitif,0,300000,0
+155,Joël Wilmotte,2004,Affaire des mariages musulmans à Hautmont,0,0,500,0,0,0,Les Républicains,True,0.3555555555555556,0.0,definitif,0,500,0
+156,Joël Wilmotte,2003,Affaire des mariages musulmans à Hautmont,8,8,0,0,0,0,Les Républicains,True,0.3555555555555556,6.0,definitif,0,0,0
+157,Gérard Trémège,2025,Affaire des « marchés » de Tarbes,24,24,75000,0,24,0,Les Républicains,False,0.19437500000000002,42.0,definitif,0,75000,24
+158,Gérard Trémège,2020,Travail dissimulé,0,0,35000,0,0,0,Les Républicains,False,0.19437500000000002,0.0,definitif,0,35000,0
+159,Lucette Michaux-Chevry,2020,Affaire chlordécone,24,24,0,0,0,0,Les Républicains,True,0.5625,18.0,appel,0,0,0
+160,Lucette Michaux-Chevry,2002,Affaire marchés publics,0,0,20000,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,20000,0
+161,Maurice Papon,2004,Affaire du port illégal de la Légion d'honneur,0,0,2500,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,2500,0
+162,Maurice Papon,1998,Affaire de la déportation des Juifs de Gironde,120,0,0,0,120,0,Les Républicains,True,0.5625,480.0,definitif,120,0,120
+163,Gilbert Annette,2021,Affaire de la rémunération des personnels non titulaires de Saint-Denis,0,0,4000,0,0,0,Parti socialiste,True,-0.4125,0.0,definitif,0,4000,0
+164,Gilbert Annette,1996,Affaire des marchés publics de Saint-Denis,30,12,200000,0,60,0,Parti socialiste,True,-0.4125,123.0,definitif,18,200000,60
+165,Jean-Luc Bennahmias,2023,Affaire des emplois fictifs au MoDem,12,12,30000,0,24,24,Front démocrate,False,-0.25,15.0,appel,0,30000,0
+166,Henri Plagnol,2024,Affaire Bygmalion Saint-Maur,6,6,0,0,36,0,Union des démocrates et indépendants,False,0.2625,40.5,definitif,0,0,36
+167,Thierry Robert ,2018,Affaire fiscale et inéligibilité (2018),0,0,0,0,36,0,Mouvement démocrate,True,0.11249999999999999,36.0,definitif,0,0,36
+168,Alain Carignon,1999,Affaire Grenoble Isère développement,18,18,80000,0,0,0,Les Républicains,True,0.5625,13.5,definitif,0,80000,0
+169,Alain Carignon,1996,Affaire Dauphiné News,60,12,400000,0,60,0,Les Républicains,True,0.5625,213.0,definitif,48,400000,60
+170,Bruno Mégret,2006,Utilisation illégale des services de la mairie de Vitrolles pour la campagne présidentielle 2002,0,0,0,0,12,0,Mouvement national républicain,False,0.7708333333333334,12.0,definitif,0,0,12
+171,Bruno Mégret,1998,Déclaration sur les races lors de l'émission France 2,0,0,10000,0,0,0,Mouvement national républicain,False,0.7708333333333334,0.0,definitif,0,10000,0
+172,Anne Laperrouze,2023,Affaire des assistants parlementaires du Mouvement démocrate au Parlement européen,12,12,15000,0,24,24,Alliance centriste,False,0.075,15.0,definitif,0,15000,0
+173,Philippe Martin ,2022,Affaire des emplois fictifs au profit de ses proches,24,24,70000,0,36,0,Parti socialiste,True,-0.4125,54.0,definitif,0,70000,36
+174,Agnès Firmin-Le Bodo,2024,Affaire Urgo,0,0,8000,0,0,0,Horizons,False,0.3875,0.0,definitif,0,8000,0
+175,Jacques Krabal,2019,Travail dissimulé et harcèlement moral,0,0,50548,0,0,0,Renaissance,False,-0.15,0.0,definitif,0,50548,0
+176,Alain Madelin,1967,Affaire de l'attaque à l'université de Rouen (1967),0,0,1000,0,0,0,républicains indépendants,False,0.484375,0.0,definitif,0,1000,0
+177,Alain Madelin,1965,Affaire de Draguignan (1965),12,12,0,0,36,36,Comité faire front,True,0.484375,18.0,definitif,0,0,0
+178,Jean-Louis Masson ,2017,Diffamation envers François Grosdidier (2017),0,0,2000,2000,0,0,Les Républicains,True,0.5625,0.0,definitif,0,0,0
+179,Jean-Louis Masson ,2009,Diffamation envers François Grosdidier (2009),0,0,2000,2000,0,0,Les Républicains,True,0.5625,0.0,definitif,0,0,0
+180,Jean-Louis Masson ,1997,Annulation de l'élection de 1997,0,0,0,0,12,0,Les Républicains,True,0.5625,12.0,definitif,0,0,12
+181,Bastien Millot,2021,Affaire Bygmalion - Financement illégal de campagne,36,18,100000,0,0,0,Les Républicains,True,0.5625,67.5,definitif,18,100000,0
+182,Bastien Millot,2017,Affaire Bygmalion - Contrats de favoritisme,5,5,75000,0,0,0,Les Républicains,True,0.5625,3.75,definitif,0,75000,0
+183,Bastien Millot,2004,Affaire Beauvais,0,0,8000,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,8000,0
+184,Benoît Simian,2022,Harcèlement de son ex-compagne,8,8,5000,0,0,0,Parti socialiste,True,-0.19083333333333333,6.0,definitif,0,5000,0
+185,Jérôme Lavrilleux,2024,Affaire Bygmalion,24,18,0,0,60,0,Les Républicains,True,0.5625,91.5,definitif,6,0,60
+186,Janelly Fourtou,2023,Affaire des assistants parlementaires du Mouvement démocrate au Parlement européen,12,12,50000,0,24,24,Union pour la démocratie française,True,0.075,15.0,appel,0,50000,0
+187,Éric Diard,2021,Affaire des injures envers Willy Schraen,0,0,500,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,500,0
+188,René-Paul Victoria,2016,Affaire de discrimination à l’emploi (2002),6,6,15000,0,36,0,Les Républicains,True,0.5625,40.5,definitif,0,15000,36
+189,Laroussi Oueslati,2016,Affaire de l'emploi d'un contractuel,24,24,20000,20000,0,0,Parti radical de gauche,True,-0.3,18.0,definitif,0,0,0
+190,Laroussi Oueslati,2016,Affaire des inscriptions,24,12,0,0,0,0,Parti radical de gauche,True,-0.3,45.0,definitif,12,0,0
+191,Sylvie Andrieux,2016,Affaire des subventions régionales PACA,48,36,100000,0,60,0,Parti socialiste,True,-0.4125,123.0,definitif,12,100000,60
+192,Bernard Tapie,2019,Affaire Adidas / Crédit lyonnais,60,60,300000,0,0,0,Parti radical de gauche,True,-0.3,45.0,appel,0,300000,0
+193,Bernard Tapie,1997,Affaire du Phocéa,48,30,0,0,0,0,Parti radical de gauche,True,-0.3,76.5,definitif,18,0,0
+194,Bernard Tapie,1996,Affaire Testut,24,24,300000,0,60,0,Parti radical de gauche,True,-0.3,78.0,definitif,0,300000,60
+195,Bernard Tapie,1995,Affaire VA-OM,24,16,0,0,36,0,Parti radical de gauche,True,-0.3,72.0,definitif,8,0,36
+196,Bernard Tapie,1981,Affaire Cœur Assistance,12,12,0,0,0,0,Parti radical de gauche,True,-0.3,9.0,definitif,0,0,0
+197,Jacques Chirac,2011,Affaire des emplois fictifs de la mairie de Paris,24,24,0,0,0,0,Les Républicains,True,0.5625,18.0,definitif,0,0,0
+198,Christian Cuvilliez,2003,Affaire des emplois fictifs à Dieppe,12,12,0,0,24,0,Parti communiste de France (marxiste-léniniste-maoïste),True,-1.0,33.0,definitif,0,0,24
+199,Gérard Dalongeville,2013,Affaire des détournements de fonds publics à Hénin-Beaumont,48,12,50000,0,0,0,Parti socialiste,True,-0.4125,117.0,definitif,36,50000,0
+200,Gérald Gérin,2025,Affaire des assistants parlementaires du Front national,12,12,0,0,12,0,Rassemblement national,True,0.9166666666666667,21.0,definitif,0,0,12
+201,Gérald Gérin,2025,Affaire des lingots d’or cachés de Jean-Marie Le Pen,24,24,0,0,0,0,Rassemblement national,True,0.9166666666666667,18.0,definitif,0,0,0
+202,Frédéric Mitterrand,2016,Injure contre Frédéric Martel,0,0,5000,0,0,0,Parti radical de gauche,True,-0.3,0.0,definitif,0,5000,0
+203,Fabien Engelmann,2020,Affaire de conduite en état d'ivresse à Luxembourg,0,0,1000,0,0,0,Rassemblement national,True,-0.04166666666666663,0.0,definitif,0,1000,0
+204,Fabien Engelmann,2017,Affaire des photocopieurs de Hayange,0,0,15000,10000,0,0,Rassemblement national,True,-0.04166666666666663,0.0,definitif,0,5000,0
+205,Louis Aliot,2025,Affaire des assistants parlementaires du Front national au Parlement européen,18,12,30000,0,36,0,Rassemblement national,True,0.9166666666666667,63.0,appel,6,30000,36
+206,Louis Aliot,2000,Affaire de diffamation contre Christian Baeckeroot,0,0,500,500,0,0,Rassemblement national,True,0.9166666666666667,0.0,appel,0,0,0
+207,Brice Hortefeux,2025,Affaire Sarkozy-Kadhafi,24,0,50000,0,60,0,Les Républicains,True,0.5625,132.0,appel,24,50000,60
+208,Brice Hortefeux,2012,Injures à caractère raciste (MRAP),0,0,750,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,750,0
+209,Brice Hortefeux,2012,Menaces contre Me Olivier Morice (affaire Karachi),0,0,5000,5000,0,0,Les Républicains,True,0.5625,0.0,definitif,0,0,0
+210,Brice Hortefeux,2010,Atteinte à la présomption d'innocence (David Sénat),0,0,3000,0,0,0,Les Républicains,True,0.5625,0.0,appel,0,3000,0
+211,François Pupponi,2025,Détournement de fonds publics IRFM,10,10,80000,40000,60,0,Parti socialiste,True,-0.4125,67.5,definitif,0,40000,60
+212,François Pupponi,2022,Abus de biens sociaux SEM Chaleur,0,0,5000,0,0,0,Parti socialiste,True,-0.4125,0.0,appel,0,5000,0
+213,Guillaume Delbar,2025,Affaire de fraude fiscale,6,6,3000,0,24,0,Les Républicains,True,0.5625,28.5,definitif,0,3000,24
+214,Dominique Bilde,2025,Affaire des assistants parlementaires du Front national au Parlement européen,18,18,0,0,36,36,Rassemblement national,True,0.9166666666666667,22.5,appel,0,0,0
+215,Maurice Arreckx,2000,Affaire des marchés publics truqués (1982-1994),36,0,4000000,0,0,0,Union pour la démocratie française,True,0.075,108.0,definitif,36,4000000,0
+216,Maurice Arreckx,1997,Affaire de la Maison des technologies de Toulon,48,24,1000000,0,60,0,Union pour la démocratie française,True,0.075,150.0,definitif,24,1000000,60
+217,Sébastien Delogu,2025,Violences volontaires sur fonctionnaires de l'Éducation nationale,0,0,5000,0,0,0,La France insoumise,True,-0.95,0.0,appel,0,5000,0
+218,Joseph Castelli,2023,Détournement de fonds publics,48,24,100000,0,0,0,Mouvement radical,False,-0.22999999999999998,90.0,appel,24,100000,0
+219,Joseph Castelli,2018,Minoration de déclaration de patrimoine,2,2,30000,0,0,0,Mouvement radical,False,-0.22999999999999998,1.5,definitif,0,30000,0
+220,Bernard Perrut,2024,Détournement de fonds publics et manquements déclaratifs à la HATVP,12,12,60000,0,60,0,Les Républicains,True,0.3125,69.0,appel,0,60000,60
+221,Gabriel Tambon,2015,Affaire de harcèlement moral,0,0,15000,0,0,0,Les Républicains,True,0.5625,0.0,definitif,0,15000,0
+222,Gabriel Tambon,1997,Affaire des marchés publics,36,36,800000,0,0,0,Les Républicains,True,0.5625,27.0,definitif,0,800000,0
+223,Dominique Tian,2019,Compte à l'étranger non déclaré,18,18,900000,0,60,0,Les Républicains,True,0.31875,73.5,definitif,0,900000,60
+224,Jacques Cheminade,2005,Affaire Perben,0,0,15000,0,0,0,Solidarité et progrès,True,,0.0,definitif,0,15000,0
+225,Jacques Cheminade,1992,Affaire Pazéry,15,15,0,0,0,0,Solidarité et progrès,True,,11.25,definitif,0,0,0
+226,François Léotard,2004,Affaire du Fondo,10,10,0,0,0,0,Union pour la démocratie française,True,0.075,7.5,definitif,0,0,0
+227,Jérôme Cahuzac,2018,Affaire Cahuzac - Fraude fiscale et blanchiment,48,24,300000,0,60,0,Parti socialiste,True,-0.4125,150.0,definitif,24,300000,60
+228,Didier Robert,2021,Affaire des musées régionaux,15,15,0,0,36,0,Les Républicains,True,0.5625,47.25,definitif,0,0,36
+229,Michel Vialay,2025,Affaire des frais et cadeaux indûment remboursés (2014-2017),0,0,20000,0,0,0,Les Républicains,True,0.5625,0.0,appel,0,20000,0
+230,Maryse Joissains-Masini,2021,Affaire des emplois présumés de complaisance,8,8,0,0,36,0,Les Républicains,False,0.15916666666666668,42.0,definitif,0,0,36
+231,Maryse Joissains-Masini,2006,Plainte contre Le Nouvel Observateur,0,0,1500,0,0,0,Union pour la démocratie française,False,0.15916666666666668,0.0,definitif,0,1500,0
+232,Jean-Pierre Schosteck,2013,Affaire des marchés publics de Châtillon,6,6,10000,0,0,0,Les Républicains,True,0.5625,4.5,definitif,0,10000,0
+233,Julien Sanchez,2013,Affaire des commentaires racistes sur Facebook,0,0,3000,0,0,0,Rassemblement national,True,0.9166666666666667,0.0,definitif,0,3000,0
+234,Bernard Antony,2002,Affaire Libération / Christophe Forcari,0,0,1000,0,0,0,Rassemblement national,True,0.9583333333333334,0.0,definitif,0,1000,0
+235,Bastien Lachaud,2019,Perquisition et altercation avec les forces de l'ordre (2018),0,0,6000,0,0,0,La France insoumise,False,-0.6375000000000001,0.0,definitif,0,6000,0
+236,Michel Giraud,2005,Affaire du financement des lycées d'Île-de-France,48,48,80000,0,0,0,Les Républicains,True,0.5625,36.0,definitif,0,80000,0
+237,Marine Le Pen,2025,Affaire des assistants parlementaires du Front national au Parlement européen,48,24,100000,0,60,0,Rassemblement national,True,0.9166666666666667,150.0,appel,24,100000,60
+238,Marine Le Pen,2023,Affaire Cimade à Mayotte,0,0,500,500,0,0,Rassemblement national,True,0.9166666666666667,0.0,definitif,0,0,0
+239,Marine Le Pen,2020,Affaire Jeanne / Riwal,0,0,18750,0,0,0,Rassemblement national,True,0.9166666666666667,0.0,definitif,0,18750,0
+240,Fernand Le Rachinel,2025,Affaire des assistants parlementaires du Front national au Parlement européen,24,24,15000,0,36,0,Parti de la France,False,0.9583333333333334,54.0,appel,0,15000,36
+241,François Fillon,2025,Affaire Penelope Fillon,48,48,375000,0,60,0,Les Républicains,True,0.5625,96.0,cassation,0,375000,60
+242,Joël Guerriau,2026,Affaire Sandrine Josso,48,30,0,0,60,0,Union des démocrates et indépendants,False,0.10300000000000001,136.5,appel,18,0,60
+243,Claire O'Petit,2016,Affaire SARL ADCP,0,0,0,0,60,0,Renaissance,True,-0.04687499999999999,60.0,appel,0,0,60
+244,Jean-François Copé,2024,Affaire des frais de déplacement liés à la campagne présidentielle de Nicolas Sarkozy en 2012,6,6,15000,0,12,0,Les Républicains,True,0.5625,16.5,definitif,0,15000,12
+245,Jean-François Copé,2023,Affaire Bygmalion / surfacturation des prestations de communication pour la campagne présidentielle de Nicolas Sarkozy en 2012,12,12,30000,0,36,0,Les Républicains,True,0.5625,45.0,appel,0,30000,36
+246,Henry de Lesquen,2018,Affaire Vélodrome d'Hiver et Alicia Aylies,0,0,6000,0,0,0,Parti national-libéral,False,0.58125,0.0,definitif,0,6000,0
+247,Henry de Lesquen,2017,Affaire Twitter et site de campagne 2016,0,0,6000,0,0,0,Mouvement pour la France,False,0.58125,0.0,definitif,0,6000,0
+248,Henry de Lesquen,2006,Affaire Pinte,0,0,1500,0,0,0,Mouvement pour la France,False,0.58125,0.0,definitif,0,1500,0
+249,Karl Olive,2024,Affaire de népotisme à la mairie de Poissy,8,8,0,0,0,0,Renaissance,False,0.28125,6.0,appel,0,0,0
+250,Jean-Charles Marchiani,2009,Angolagate,36,21,0,0,0,0,Rassemblement pour la France et l'indépendance de l'Europe,True,,60.75,definitif,15,0,0
+251,Jean-Charles Marchiani,2008,Affaires ADP-Vanderland et des boîtes de vitesses des chars Leclerc,48,0,0,0,0,0,Rassemblement pour la France et l'indépendance de l'Europe,True,,144.0,definitif,48,0,0
+252,Georges Tron,2021,Affaire des viols et agressions sexuelles à Draveil,60,24,0,0,72,0,Les Républicains,True,0.5625,198.0,definitif,36,0,72
+253,Sira Sylla,2025,Diffamation,0,0,1500,1500,0,0,Renaissance,True,0.0,0.0,definitif,0,0,0
+254,Sira Sylla,2024,Harcèlement moral et licenciement abusif (Charles M.),0,0,80000,0,0,0,Renaissance,True,0.0,0.0,definitif,0,80000,0
+255,Sira Sylla,2022,Harcèlement moral et licenciement abusif (Charles M.),0,0,76000,0,0,0,Renaissance,True,0.0,0.0,appel,0,76000,0
+256,Penelope Fillon,2024,Affaire Fillon,24,24,375000,375000,24,0,Les Républicains,True,0.5625,42.0,definitif,0,0,24
+257,Xavier Darcos,2024,Affaire de prise illégale d'intérêts en tant que chancelier de l'Institut de France,12,12,0,0,36,0,Les Républicains,True,0.5625,45.0,definitif,0,0,36
+258,Philippe Kaltenbach,2019,Affaire de corruption à Clamart,30,30,20000,0,60,0,Parti socialiste,True,-0.4125,82.5,definitif,0,20000,60
+259,Jean-Marc Ayrault,1997,Affaire Nantes Passion / Omnic,6,6,30000,0,0,0,Parti socialiste,True,-0.4125,4.5,definitif,0,30000,0
+260,Jacques Bompard,2021,"Affaire de prise illégale d'intérêts (Orange, 2004-2005)",12,12,30000,0,60,0,Ligue du Sud,True,0.9033333333333333,69.0,definitif,0,30000,60
+261,Alain Joissains,2015,Affaire du contrat de directeur de cabinet,0,0,475778,0,0,0,Les Républicains,False,0.15916666666666668,0.0,definitif,0,475778,0
+262,Alain Joissains,1983,Affaire Joissains,24,24,150000,0,0,0,Union pour la démocratie française,False,0.15916666666666668,18.0,definitif,0,150000,0
+263,Jean-Christophe Lagarde,2022,Emploi fictif de sa belle-mère comme assistante parlementaire,10,10,60000,0,24,0,Union des démocrates et indépendants,False,0.125,31.5,appel,0,60000,24
+264,Jean-Christophe Lagarde,2012,Attribution illégale de marché public (2010),0,0,5000,0,0,0,Union des démocrates et indépendants,False,0.125,0.0,definitif,0,5000,0
+265,Jacques Médecin,1998,Affaire fiscale,24,0,0,0,0,0,Les Républicains,True,0.5625,72.0,definitif,24,0,0
+266,Jacques Médecin,1996,Affaire de la SEREL,24,0,1000000,0,60,0,Parti républicain,False,0.5625,132.0,definitif,24,1000000,60
+267,Jacques Médecin,1995,Affaire Nice-Opéra,24,0,200000,0,60,0,Parti républicain,False,0.5625,132.0,definitif,24,200000,60
+268,Jacques Médecin,1992,Affaire de l'Action Nice-Côte d'Azur,12,0,300000,0,0,0,Parti républicain,False,0.5625,36.0,definitif,12,300000,0
+269,Mylène Troszczynski,2025,Affaire des assistants parlementaires du FN,18,18,800,0,36,0,Rassemblement national,True,0.9166666666666667,49.5,appel,0,800,36
+270,Jean-Paul Virapoullé,2021,Vente d'un terrain à Saint-André en 2019,18,18,50000,0,120,0,Union des démocrates et indépendants,False,0.2625,133.5,appel,0,50000,120
+271,Richard Mallié,2002,"Affaire de financement de campagne électorale (Bouc-Bel-Air, 2001)",0,0,0,0,12,0,Union pour la démocratie française,False,0.31875,12.0,definitif,0,0,12
+272,Olivier Hoarau,2024,Affaire du centre commercial Cap Sacré-Cœur,15,15,50000,0,60,0,Pour La Réunion,True,,71.25,appel,0,50000,60
+273,Thérèse Aillaud,2002,Affaire de détournement de fonds publics,18,18,0,0,60,0,Les Républicains,True,0.5625,73.5,definitif,0,0,60
+274,Jean Tiberi,2015,Affaire des faux électeurs du 5e arrondissement,10,10,10000,0,36,0,Les Républicains,True,0.5625,43.5,definitif,0,10000,36
+275,Georges Theil,2006,Affaire de négationnisme - TV8 Mont-Blanc 2004,6,0,0,0,0,0,Rassemblement national,True,0.9166666666666667,18.0,definitif,6,0,0
+276,Georges Theil,2005,Affaire de négationnisme - Limoges 2005,6,0,30000,0,0,0,Rassemblement national,True,0.9166666666666667,18.0,definitif,6,30000,0
+277,Georges Theil,2001,Affaire de négationnisme - Grenoble 2001,3,3,50000,50000,0,0,Rassemblement national,True,0.9166666666666667,2.25,definitif,0,0,0
+278,Manuel Aeschlimann,2009,Affaire du marché CDA Production (1998),0,0,0,0,12,0,Les Républicains,True,0.5625,12.0,definitif,0,0,12
+279,Louis Althapé,2005,Condamnation pour banqueroute et abus de biens sociaux,24,24,50000,0,0,0,Les Républicains,True,0.5625,18.0,definitif,0,50000,0
+280,Michel Mouillot,2005,Affaire des casinos cannois et urbanisme du Gonnet de la Reine,72,0,100000,0,60,0,Union pour la démocratie française,True,0.075,276.0,definitif,72,100000,60
+281,Jean-Noël Guérini,2024,Affaire Guérini,36,18,30000,0,60,0,Parti socialiste,True,-0.4125,127.5,definitif,18,30000,60
+282,Nicolas Sarkozy,2025,Affaire Sarkozy-Kadhafi,60,0,100000,0,60,0,Les Républicains,True,0.5625,240.0,appel,60,100000,60
+283,Nicolas Sarkozy,2024,Affaire Bygmalion,12,6,3750,0,0,0,Les Républicains,True,0.5625,22.5,definitif,6,3750,0
+284,Nicolas Sarkozy,2023,Affaire Sarkozy-Azibert,36,24,0,0,36,0,Les Républicains,True,0.5625,90.0,definitif,12,0,36
+285,Christophe Castaner,1996,Affaire de la bande dessinée pornographique,0,0,50000,0,0,0,Parti socialiste,True,-0.20625,0.0,definitif,0,50000,0
+286,Julien Odoul,2025,Affaire des assistants parlementaires du RN au Parlement européen,12,0,0,0,12,0,Rassemblement national,True,0.2010416666666667,48.0,appel,12,0,12
+287,Julien Odoul,2020,Affaire Tariq Ramadan,0,0,10000,0,0,0,Rassemblement national,True,0.2010416666666667,0.0,definitif,0,10000,0
+288,Annick Girardin,2024,Affaire des appels d'offres sans concurrence à Saint-Pierre-et-Miquelon,0,0,0,0,12,0,Cap sur l'avenir,False,-0.25333333333333335,12.0,definitif,0,0,12
+289,Anne Hidalgo,2017,Affaire Front national,0,0,500,500,0,0,Parti socialiste,True,-0.4125,0.0,definitif,0,0,0
+290,Anne Hidalgo,2016,Affaire Jean-François Cabestan,0,0,500,500,0,0,Parti socialiste,True,-0.4125,0.0,definitif,0,0,0
+291,André Santini,2014,Injures publiques envers Serge Brière,0,0,1000,0,0,0,Union des démocrates et indépendants,False,0.125,0.0,definitif,0,1000,0
+292,André Santini,2013,Affaire de la Fondation Hamon,24,24,200000,0,60,0,Union des démocrates et indépendants,False,0.125,78.0,definitif,0,200000,60
+293,Jacques Mellick,1997,Affaire VA-OM,12,12,30000,0,60,0,Parti socialiste,True,-0.4125,69.0,definitif,0,30000,60
+294,Jacques Mellick,1997,Affaire VA-OM,0,0,0,0,24,0,Parti socialiste,True,-0.4125,24.0,definitif,0,0,24
+295,Jacques Barrot,1995,Affaire du financement irrégulier du CDS,8,8,0,0,0,0,Union pour la démocratie française,False,0.2125,6.0,definitif,0,0,0
+296,Jean-Marie Le Pen,2019,Injures homophobes,0,0,2400,2400,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+297,Jean-Marie Le Pen,2018,Affaire du 'point de détail' (réitération 2015),0,0,30000,30000,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+298,Jean-Marie Le Pen,2017,Roms à Nice,0,0,5000,5000,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+299,Jean-Marie Le Pen,2009,Occupation allemande / Oradour-sur-Glane,3,3,10000,10000,0,0,Rassemblement national,True,0.9722222222222223,2.25,definitif,0,0,0
+300,Jean-Marie Le Pen,2008,25 millions de musulmans (réitération),0,0,10000,10000,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+301,Jean-Marie Le Pen,1999,Affaire du 'point de détail' (réitération 1997),0,0,5000,5000,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+302,Jean-Marie Le Pen,1998,Violences sur personne dépositaire de l'autorité publique,3,3,0,0,12,12,Rassemblement national,True,0.9722222222222223,5.25,definitif,0,0,0
+303,Jean-Marie Le Pen,1998,Gros zébu fou,0,0,5000,5000,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+304,Jean-Marie Le Pen,1993,Durafour-crématoire,0,0,10000,10000,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+305,Jean-Marie Le Pen,1991,Affaire du 'point de détail' (sur le fond),0,0,1200000,1200000,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+306,Jean-Marie Le Pen,1988,Affaire du 'point de détail' (référé),0,0,1,1,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+307,Jean-Marie Le Pen,1986,Antisémitisme insidieux,0,0,1,1,0,0,Rassemblement national,True,0.9722222222222223,0.0,definitif,0,0,0
+308,François Grosdidier,2023,Prise illégale d'intérêts (réserve parlementaire / Valeur Écologie),6,6,10000,0,0,0,Soyons libres,False,0.78125,4.5,definitif,0,10000,0
+309,François Grosdidier,2015,Détournement de biens publics (véhicule de fonction),0,0,6000,0,0,0,Les Républicains,True,0.78125,0.0,definitif,0,6000,0
+310,Henri Emmanuelli,1997,Affaire Urba,18,18,0,0,24,0,Parti socialiste,True,-0.4125,37.5,definitif,0,0,24
+311,Nicolas Bay,2025,Affaire des assistants parlementaires du Front national,12,2,0,0,36,0,Identité-Libertés,True,0.9375,67.5,appel,10,0,36
+312,Éric Delcroix,1996,Condamnation pour l'ouvrage La Police de la pensée contre le révisionnisme,0,0,20000,0,0,0,Rassemblement national,True,0.875,0.0,definitif,0,20000,0
+313,Françoise Vallet,2009,Sanction des comptes de campagne municipale 2008,0,0,0,0,12,0,Parti socialiste,True,-0.4125,12.0,definitif,0,0,12
+314,Françoise Vallet,2008,Invalidation de l'élection législative de février 2008,0,0,0,0,12,0,Parti socialiste,True,-0.4125,12.0,definitif,0,0,12
+315,Mark Fredriksen,1980,Affaire Notre Europe / FANE,13,13,3000,0,0,0,Rassemblement national,True,0.9166666666666667,9.75,definitif,0,3000,0
+316,Brigitte Gonthier-Maurin,2014,Affaire du CCAS d'EDF,10,10,0,0,0,0,Parti communiste de France (marxiste-léniniste-maoïste),True,-1.0,7.5,definitif,0,0,0
+317,François Bernardini,2002,Affaire d'abus de confiance (2002),18,18,60980,0,60,0,Parti socialiste,True,-0.4125,73.5,definitif,0,60980,60
+318,François Bernardini,2001,Affaire Istres-Promo / AOSVI / OCID,18,18,400000,0,60,0,Parti socialiste,True,-0.4125,73.5,definitif,0,400000,60
+319,Grégoire de Fournas,2012,Détérioration de la fresque 'Mur des expulsés',0,0,200,0,0,0,Rassemblement national,False,0.9583333333333334,0.0,definitif,0,200,0
+320,Laetitia Avia,2025,Affaire des anciens assistants parlementaires,6,6,0,0,24,0,Renaissance,True,0.0,28.5,definitif,0,0,24
+321,Jean-Claude Gaudin,2023,Affaire des emplois fictifs à la mairie de Marseille,6,6,10000,0,0,0,Les Républicains,True,0.3125,4.5,definitif,0,10000,0
+322,Philippe Doucet ,2024,Affaire des notes de restaurant,12,12,0,0,24,0,Parti socialiste,True,-0.4125,33.0,definitif,0,0,24
+323,Philippe Doucet ,2023,Affaire de gestion municipale (marchés publics et chargé de mission),8,8,20000,0,24,0,Parti socialiste,True,-0.4125,30.0,definitif,0,20000,24
+324,Éric Zemmour,2025,Contestation de crime contre l'humanité (Pétain),0,0,10000,0,0,0,Reconquête,True,1.0,0.0,appel,0,10000,0
+325,Éric Zemmour,2025,Injure raciale (affaire de Crépol),0,0,9000,0,0,0,Reconquête,True,1.0,0.0,definitif,0,9000,0
+326,Éric Zemmour,2024,Provocation à la haine contre les migrants et les mineurs isolés (2019),0,0,15000,0,0,0,Reconquête,True,1.0,0.0,definitif,0,15000,0
+327,Éric Zemmour,2023,Injure à caractère raciste contre Hapsatou Sy (2018),0,0,4000,0,0,0,Reconquête,True,1.0,0.0,definitif,0,4000,0
+328,Éric Zemmour,2022,Contrefaçon de droits d'auteur (clip de candidature),0,0,165000,0,0,0,Reconquête,True,1.0,0.0,definitif,0,165000,0
+329,Éric Zemmour,2022,Complicité d'injure raciale et provocation à la haine (2020),0,0,10000,0,0,0,Reconquête,True,1.0,0.0,definitif,0,10000,0
+330,Éric Zemmour,2018,Provocation à la haine religieuse envers les musulmans (2016),0,0,5000,0,0,0,Reconquête,True,1.0,0.0,definitif,0,5000,0
+331,Éric Zemmour,2011,Provocation à la discrimination raciale (2010),0,0,1000,1000,0,0,Reconquête,True,1.0,0.0,definitif,0,0,0
+332,José Bové,2012,Affaire Monsanto Trèbes (2006),0,0,135702,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,0.0,definitif,0,135702,0
+333,José Bové,2008,Affaire Lugos (2006),0,0,18000,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,0.0,definitif,0,18000,0
+334,José Bové,2005,Affaire Menville (2004),4,0,0,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,12.0,definitif,4,0,0
+335,José Bové,2003,Affaires combinées CIRAD et Novartis (2003),10,0,0,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,30.0,definitif,10,0,0
+336,José Bové,2002,Affaire CETIOM Gaudiès (2000),0,0,3000,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,0.0,definitif,0,3000,0
+337,José Bové,2001,Affaire CIRAD Montpellier (1999),6,0,0,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,18.0,definitif,6,0,0
+338,José Bové,2000,Affaire du McDonald's de Millau (1999),3,0,915,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,9.0,definitif,3,915,0
+339,José Bové,1998,Affaire Novartis à Nérac (1998),8,8,0,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,6.0,definitif,0,0,0
+340,José Bové,1976,Affaire du Larzac (1976),4,4,0,0,0,0,Les Écologistes – Europe Écologie Les Verts,True,-0.44999999999999996,3.0,definitif,0,0,0
+341,Alain Juppé,2004,Affaire des emplois fictifs de la mairie de Paris,14,14,0,0,12,0,Les Républicains,True,0.5625,22.5,definitif,0,0,12
+342,Stéphane Haussoulier,2024,"Détournement de fonds publics, escroquerie et blanchiment",36,36,30000,0,36,36,Les Républicains,True,0.31875,36.0,appel,0,30000,0
+343,Thierry Légier,2025,Affaire des assistants parlementaires du Front national au Parlement européen,12,12,0,0,24,0,Rassemblement national,True,0.9166666666666667,33.0,definitif,0,0,24
+344,Michel Roussin,2008,Affaire des marchés publics d'Île-de-France,48,48,50000,0,60,0,Les Républicains,True,0.5625,96.0,definitif,0,50000,60
+345,Anne-Christine Lang,2023,Détournement de fonds publics,0,0,60000,0,36,0,Renaissance,True,-0.20625,36.0,definitif,0,60000,36
+346,Renaud Donnedieu de Vabres,2025,Affaire Karachi (volet financier),48,48,50000,0,0,0,Les Républicains,True,0.31875,36.0,appel,0,50000,0
+347,Renaud Donnedieu de Vabres,2004,Affaire du financement du Parti républicain,0,0,15000,0,0,0,Union pour la démocratie française,False,0.31875,0.0,definitif,0,15000,0
+348,Jean Anciant,2001,Détournement de fonds publics à Oise habitat,8,8,4573,0,0,0,Parti socialiste,True,-0.4125,6.0,definitif,0,4573,0
+349,Jacques Farran,1999,Affaire du château de Corbère,24,15,1000000,0,60,0,Union pour la démocratie française,True,0.075,98.25,definitif,9,1000000,60
+350,Jacques Farran,1995,Affaire de l'aéroport de Perpignan-Rivesaltes,24,24,1200000,0,0,0,Union pour la démocratie française,False,0.075,18.0,definitif,0,1200000,0
+351,Jean-Pierre Bechter,2022,Affaire Dassault - corruption électorale à Corbeil-Essonnes,24,24,0,0,60,0,Les Républicains,True,0.5625,78.0,definitif,0,0,60
+352,Gérard Ducray,2014,Affaire d'agression sexuelle à Villefranche-sur-Saône,1,1,3000,0,0,0,républicains indépendants,True,,0.75,definitif,0,3000,0
+353,Gérard Ducray,2011,Affaire de harcèlement sexuel à la mairie de Villefranche-sur-Saône,3,3,0,0,24,0,républicains indépendants,True,,26.25,definitif,0,0,24
+354,Jean-Marc Governatori,2002,Affaire des comptes de campagne 1997,0,0,0,0,12,0,Union pour la démocratie française,True,0.075,12.0,definitif,0,0,12
+355,Roselyne Bachelot,2017,Affaire Rafael Nadal,0,0,500,500,0,0,Les Républicains,True,0.5625,0.0,definitif,0,0,0
+356,Stéphane Ravier,2024,Affaire de corruption et de favoritisme dans les marchés publics de la mairie de secteur de Marseille,6,6,0,0,12,0,Reconquête,True,0.9583333333333334,16.5,appel,0,0,12
+357,Stéphane Ravier,2024,Affaire SOS Méditerranée,0,0,3000,0,0,0,Reconquête,True,0.9583333333333334,0.0,definitif,0,3000,0
+358,Stéphane Ravier,2023,Affaire Metaxas,0,0,10000,0,0,0,Reconquête,True,0.9583333333333334,0.0,definitif,0,10000,0
+359,François Commeinhes,2025,Affaire des primes indûment versées à des responsables municipaux,12,12,15000,0,60,0,Les Républicains,True,0.5625,69.0,definitif,0,15000,60
+360,François Commeinhes,2021,Affaire des concessions de plage de Sète,10,10,8000,0,0,0,Les Républicains,True,0.5625,7.5,definitif,0,8000,0
+361,René Vestri,2011,Affaire des subventions européennes détournées à Saint-Jean-Cap-Ferrat,3,3,3000,0,0,0,Les Républicains,True,0.5625,2.25,definitif,0,3000,0
+362,Pierre Mauroy,2011,Affaire de l'emploi fictif de Lyne Cohen-Solal,0,0,20000,20000,0,0,Parti socialiste,True,-0.4125,0.0,definitif,0,0,0
+363,Pierre-Philippe Pasqua,2010,Affaire Alsthom,24,12,300000,0,0,0,Comité faire front,True,1.0,45.0,definitif,12,300000,0
+364,Pierre-Philippe Pasqua,2010,Affaire de la Sofremi,24,12,300000,0,0,0,Comité faire front,True,1.0,45.0,definitif,12,300000,0
+365,Pierre-Philippe Pasqua,2010,Conjonction des peines des affaires Alsthom et Sofremi,24,12,600000,0,0,0,Comité faire front,True,1.0,45.0,definitif,12,600000,0
+366,Bruno Gollnisch,2025,Affaire des assistants parlementaires du FN au Parlement européen,36,24,50000,0,60,0,Rassemblement national,True,0.9166666666666667,114.0,appel,12,50000,60
+367,Bruno Gollnisch,2009,Affaire des propos négationnistes de 2004,3,3,3000,3000,0,0,Rassemblement national,True,0.9166666666666667,2.25,definitif,0,0,0
+368,Michèle Alliot-Marie,2024,Affaire des subventions au Festival de Saint-Jean-de-Luz,6,6,0,0,0,0,Les Républicains,True,0.5625,4.5,appel,0,0,0
+369,Christian Estrosi,2019,Injure publique contre Philippe Vardon,0,0,2000,0,0,0,La France audacieuse,False,0.43125,0.0,cassation,0,2000,0
+370,Christian Estrosi,2015,Diffamation sur l'origine des loups dans le Mercantour,0,0,10000,0,0,0,Les Républicains,True,0.43125,0.0,cassation,0,10000,0
+371,Jean-Paul Delevoye,2021,Déclaration d'intérêts incomplète à la HATVP,4,4,15000,15000,0,0,Renaissance,True,0.28125,3.0,definitif,0,0,0
+372,Mustapha Laabid,2021,Affaire Collectif Intermède,8,8,10000,0,36,0,Renaissance,False,-0.20625,42.0,definitif,0,10000,36
+373,Pierre Bédier,2009,Affaire Bédier / Delfau,18,18,25000,0,72,0,Les Républicains,True,0.5625,85.5,definitif,0,25000,72
+374,Paul Anselin,2009,Affaire des ventes d'armes à l'Angola,15,15,30000,0,0,0,Les Républicains,True,0.31875,11.25,definitif,0,30000,0
+375,Wallerand de Saint-Just,2025,Affaire des assistants parlementaires européens,36,0,50000,0,36,0,Rassemblement national,True,0.9166666666666667,144.0,appel,36,50000,36
+376,Wallerand de Saint-Just,2020,Affaire Jeanne,6,6,0,0,0,0,Rassemblement national,True,0.9166666666666667,4.5,definitif,0,0,0
+377,Jean-Vincent Placé,2021,Affaire de harcèlement sur gendarme,0,0,5000,0,0,0,Parti radical de gauche,True,-0.3,0.0,definitif,0,5000,0
+378,Jean-Vincent Placé,2018,Affaire de la garde à vue du 4-5 avril 2018,3,3,1000,0,0,0,Union des démocrates et des écologistes,False,-0.3,2.25,definitif,0,1000,0
+379,Jean-Vincent Placé,2012,Affaire Vanneste,0,0,500,0,0,0,Parti radical de gauche,True,-0.3,0.0,definitif,0,500,0
+380,Jérôme Rivière,2025,Affaire de fraude fiscale,36,36,90000,0,60,0,Reconquête,True,0.5756944444444444,87.0,definitif,0,90000,60
+381,Michel Noir,2003,Affaire des comptes suisses,18,18,15000,0,0,0,Les Républicains,True,0.5625,13.5,definitif,0,15000,0
+382,Michel Noir,1996,Affaire Botton,18,18,0,0,60,0,Les Républicains,True,0.5625,73.5,definitif,0,0,60

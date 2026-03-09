@@ -1,0 +1,9 @@
+
+### Médiatisation puis retrait de l'action politique
+
+Les JNR sont médiatisées, dans les années 1980-1990, du fait de la violence de leur engagement et Serge Ayoub fait plusieurs apparitions télévisées lors de débats ou de reportages. Après avoir été associées à Jean-Gilles Malliarakis, dirigeant du Mouvement nationaliste révolutionnaire, puis de Troisième Voie, les JNR s'en dissocient dès 1989, à la suite de la « droitisation » de ce dernier. En 1993, Ayoub se présente aux élections législatives et obtient 0,17 % des voix dans les Hauts-de-Seine.
+Il ouvre ensuite plusieurs boutiques de fanzines et d'accessoires pour skinheads d'extrême droite : Dark Side (dans le 14e arrondissement), dynamité fin 1993, puis un autre magasin, Dark Lords (dans le 15e), fermé par décision préfectorale, en mai 1994, à la suite d'une manifestation marquée par la mort du militant nationaliste Sébastien Deyzieu.
+Le 19 janvier 1994, il est condamné, avec Joël Giraud et Éric Rossi, à 8 mois de prison avec sursis après l’attaque d’un groupe de jeunes, le 22 avril 1990, ainsi que pour l'agression de Karim Diallo à Paris en 1990 sous l'œil des caméras de La Cinq.
+Dans les années 1990, Ayoub s'éloigne de l'action politique. Il rejoint un club de bikers proche des Hells Angels et tente sans succès d'y monter un « chapitre ». Il effectue un séjour de neuf mois en prison pour trafic de stéroïdes, s'essaie à la production de films pornographiques et dit avoir travaillé plusieurs années à l'étranger : au Salvador, en Lituanie et en Russie.
+De retour en France, il ouvre le bar Le Garage, pendant l'été 2006, dans le quartier d'Oberkampf à Paris (11e arrondissement).
+Il vit à Soissons (Aisne).

@@ -1,0 +1,17 @@
+
+#### Affaire Souaïdia
+
+Le général Nezzar porte plainte pour diffamation contre Habib Souaïdia, auteur du livre La sale Guerre publié en 2001, et dénonçant l'utilisation de la torture par l'armée et d'exécutions extrajudiciaires. L'éditeur étant français et l'auteur résidant en exil en France, c'est le tribunal correctionnel de Paris qui est saisi. Il se prononce pour la relaxe de Souaïdia.
+#### Affaire TRIAL
+
+Arrêté à Genève le 20 octobre 2011 à la suite d'une dénonciation de l'ONG TRIAL, puis à la plainte de deux victimes, l'accusant de crimes de guerre commis durant les premières années de la guerre civile algérienne (1992-2002). Khaled Nezzar est entendu deux jours durant par le ministère public de la Confédération (MPC). Il est remis en liberté sur la promesse de participer à la suite de la procédure. Invoquant son immunité, le général Nezzar conteste la procédure ouverte à son encontre.
+Le 25 juillet 2012, le Tribunal pénal fédéral suisse rend une décision considérant qu'il est exclu d'invoquer une immunité pour des faits si graves qu’ils pourraient constituer des crimes internationaux, en l'occurrence des crimes de guerre. Toutefois, en janvier 2017, le parquet suisse décide de classer l'affaire. La décision est cassée en juin 2018 par le Tribunal pénal fédéral ; ce dernier estime en effet que les conditions de la notion de conflit armé telles que définies par le CICR sont remplies. La procédure pénale va dès lors reprendre.
+L'affaire est relancée en 2019.
+Le ministère public de la Confédération suisse (MPC) procède à l’audition finale de M. Nezzar le 4 février 2022 puis transmet le 28 août 2023 un acte d'accusation au Tribunal pénal fédéral (TPF) pour des faits de « crimes de guerre – actes de torture, traitements inhumains, détentions et condamnations arbitraires –, ainsi que des crimes contre l’humanité sous forme d’assassinats » commis entre janvier 1992 et janvier 1994. À la suite de cette annonce, le ministre algérien des Affaires étrangères, Ahmed Attaf, dénonce une « lecture révisionniste, par la justice suisse, de la bravoure du combat solitaire que l’Algérie a mené contre le terrorisme ».
+#### Manifestations de 2019 en Algérie
+
+Dans un contexte des manifestations de 2019 en Algérie, le général Nezzar est convoqué le 14 mai par le tribunal militaire de Blida, entendu comme témoin par le juge d'instruction dans l'affaire impliquant Saïd Bouteflika, les généraux à la retraite Toufik et Tartag ainsi que Louisa Hanoune.
+Le 6 août 2019, le tribunal militaire de Blida a émis des mandats d'arrêt internationaux à l'encontre de Khaled Nezzar, de son fils Lotfi et de Farid Benhamdine, homme d'affaires proche de Khaled Nezzar. Ils sont accusés de complot et d'atteinte à l'ordre public.
+Le 8 août, il diffuse une vidéo où il appelle l'armée au soulèvement. La tentative de censure de cette vidéo provoque le blocage de YouTube et de Google en Algérie.
+Le procès a eu lieu le 23 septembre en l'absence de Khaled Nezzar, de son fils Lotfi Nezzar et de Farid Benhamdine. Considérés en état de fuite, le tribunal militaire de Blida prononce une peine de 20 ans de prison à leur encontre.
+Le 11 décembre, il rentre en Algérie et rejoint son domicile sans être arrêté. Ni Nezzar ni les autorités n'ont fourni une communication pour justifier cet état de fait.

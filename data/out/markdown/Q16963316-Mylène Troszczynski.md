@@ -1,0 +1,6 @@
+
+## Affaire judiciaire
+
+
+En juin 2016, le Parlement européen décide qu’un montant de 56 554 € (67 641,24 €2024) lui avait été indûment versé au titre d’assistance parlementaire et que ce montant devait être recouvré. Par la suite, le Parlement procède à un recouvrement par compensation en prélevant mensuellement 50 % de l’indemnité parlementaire de Mylène Troszczynski. Elle fait, ainsi que cinq autres députés européens, dont Marine Le Pen, l'objet d'une enquête à la fois européenne et française sur l'emploi supposé fictif d'assistants parlementaires.
+En novembre 2024, le parquet requiert contre Mylène Troszczynski, 18 mois d’emprisonnement dont 12 avec sursis, 30 000 euros d’amende et 3 ans d’inéligibilité avec exécution provisoire. Le jugement rendu le 31 mars 2025, la condamne à dix-huit mois de prison avec sursis, 800 euros d'amende et trois ans d'inéligibilité pour avoir employé fictivement Julien Odoul entre octobre 2014 et juillet 2015, alors qu’il est conseiller spécial de Marine Le Pen.

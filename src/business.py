@@ -12,13 +12,14 @@ import wikipedia
 from ai import extract_wiki_condamnation
 from base_utils import _parse_id, _remove_parenthesis, _parse_date
 from cache import cache
-from config import ROOT_CAT, PARTY_REPLACED, ADD_LABELS, PARTY_LINKS, PARTY_SHORTNAMES, PARTY_POSITIONS
+from config import ROOT_CAT, PARTY_REPLACED, ADD_LABELS, PARTY_LINKS, PARTY_SHORTNAMES, PARTY_POSITIONS, OUT_PATH
 from infraction import classify_infraction
 from log import warning, info, debug
 from model import Politician, PartyMemberShip, EnrichedAffaire, Devise, Party
 from parse_membership import parse_line
 from party import Parties, save_parties
 from positions import compute_politician_position, compute_party_position
+from webapp.pages import politician
 from wikidata import fetch_politicians_with_convictions, fetch_positions, fetch_party_memberships_from_wiki, sparql
 from wikidata import filter_french_politician
 from wikipedia import get_thumbnail, get_summary, get_url, extract_sections, get_cat_members, get_wikidata_id
@@ -132,7 +133,8 @@ def add_party_memberships(parties : Parties, politician:Politician):
 
     politician.memberships = res
 
-def merge_politicians(wikidata, wikipedia) :
+def merge_politicians(wikidata, wikipedia)  :
+    """ Retuns list <id, name>"""
 
     keys1 = set(wikidata.keys())
     keys2 = set(wikipedia.keys())
@@ -149,17 +151,29 @@ def merge_politicians(wikidata, wikipedia) :
     return list(dict(id=key, name=val) for key, val in res.items())
 
 
+def dump_markdown(polit:Politician):
+    filename = OUT_PATH + f"/markdown/{polit.id}-{polit.name}.md"
+    with open(filename, "wt", encoding="utf-8") as f:
+        f.write(polit.wiki_sections)
+
 def fetch_affaires(politician: Politician):
 
-    text = extract_sections(politician.name, cache_newer_than=politician.last_wiki_update)
+    text = extract_sections(politician.name)
+    politician.wiki_sections = text
+
+    # Save the raw text as raw markdown
+    dump_markdown(politician)
+
     res = extract_wiki_condamnation(politician.name, text)
 
     # Upgrade to enriched affaire
     affaires = list(EnrichedAffaire(**affaire.model_dump()) for affaire in res.affaires)
 
     # Set the output
-    politician.wiki_sections = text
+
     politician.affaires = affaires
+
+
 
 
 def months_difference(start_date, end_date, curr_date):
@@ -251,6 +265,8 @@ def fetch_metadata(politician : Politician):
     fetch_affaires(politician)
 
 
+
+
 def post_process_politician(politician: Politician, parties:Parties):
 
     # Cheap post process to do anyway
@@ -260,7 +276,6 @@ def post_process_politician(politician: Politician, parties:Parties):
     classify_infractions(politician)
     assign_affaires(parties, politician)
     assign_scores(politician)
-
 
 
 

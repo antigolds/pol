@@ -1,0 +1,13 @@
+
+#### Député de la Moselle
+
+Suppléé par Fabien Engelmann, le maire RN de Hayange, Laurent Jacobelli se présente aux élections législatives de 2022 dans la huitième circonscription de la Moselle où il arrive en tête du premier tour avec 35,18 % des suffrages exprimés avant de l'emporter au second avec 52,43 % des suffrages exprimés face à la candidate de La France insoumise Céline Léger. Cependant, dans un contexte de forte abstention (64,99 %), seuls 16,64 % des inscrits lui ont accordé leur voix, ce qui en fait le député le moins bien élu de France métropolitaine lors de ces élections. Il a pour assistant parlementaire Bastien Holingue, ancien responsable de Génération identitaire Normandie. Il est nommé par la suite vice-président du groupe RN.
+En octobre 2023, il alerte le ministre de l'Intérieur Gérald Darmanin sur ce qu'il appelle « l’impunité des mouvements antifas ». Le ministre indique alors que le mouvement ou groupement de fait Défense collective fait partie de la mouvance d'extrême-gauche. Selon le ministre, la venue du président du Rassemblement national Jordan Bardella en septembre 2022 à Bruz avait été perturbée par 200 manifestants d'extrême-gauche, parmi lesquels des membres de Defco se trouvaient potentiellement.
+En mai 2024, il est nommé porte-parole de Jordan Bardella, tête de liste du Rassemblement national aux élections européennes.
+Le 7 juillet suivant, il est réélu député en obtenant 54,41 % des voix, de nouveau face à Céline Léger.
+Mediapart et Le Canard enchaîné relatent que Laurent Jacobelli multiplie dans l’hémicycle les invectives et insultes, souvent sexistes, à l'endroit de ses opposants et surtout opposantes politiques.
+## Affaire judiciaire
+
+Le 13 octobre 2023, il est l'auteur de propos polémiques, qualifiées de racistes, à l'encontre du député Renaissance Belkhir Belhaddad : en référence au fait que ce dernier a déposé des fleurs en compagnie de Charlotte Leduc, qu'il considère complaisante envers le Hamas, dans le contexte de la guerre déclarée quelques jours plus tôt, il lui demande « Il va bien le Hamas ? » puis, quand ce dernier lui répond, Laurent Jacobelli réplique « Joue pas ta racaille ». Le jour même, le député RN reconnaît avoir eu une « réaction maladroite » ; de son côté, Belkhir Belhaddad porte plainte.
+Laurent Jacobelli est mis en examen pour « injures et diffamation envers un membre du Parlement » le 8 avril 2024.
+Il est condamné en septembre 2025.

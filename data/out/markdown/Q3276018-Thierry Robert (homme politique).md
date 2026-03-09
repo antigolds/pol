@@ -1,0 +1,31 @@
+
+### Ralliement à Emmanuel Macron
+
+Soutien d'Alain Juppé lors de la primaire de la droite et du centre de 2016, il rallie le 6 février 2017 la candidature d'Emmanuel Macron pour l'élection présidentielle, devançant en ce sens de deux semaines François Bayrou.
+Annoncé comme possible ministre des Outre-mer après la victoire d’Emmanuel Macron et initialement investi dans sa circonscription par La République en marche pour les élections législatives de 2017, le parti lui retire finalement son investiture car il ne répond pas à un des critères du mouvement, à savoir la possession d'un casier judiciaire vierge. En effet, Thierry Robert a été condamné en appel pour diffamation en 2016, bien que cette mention n'apparaisse pas sur son casier judiciaire.
+### Période d’inéligibilité
+
+Le 6 décembre 2018, Thierry Robert démissionne de son poste de conseiller municipal de Saint-Leu, et concomitamment de son siège au conseil communautaire du Territoire de la Côte Ouest (TCO), les derniers mandats électifs qu’il exerçait depuis sa démission d’office de son mandat de député par le Conseil constitutionnel.
+À partir d’avril 2019, il est chroniqueur sur Radio Free Dom, où il anime une émission hebdomadaire intitulée Allô Thierry, proposant un commentaire de l’actualité.
+Le même mois, le retour en politique de Thierry Robert est envisagé par les médias réunionnais, notamment après le lancement de son association « Dobout et Solider », dont la déclinaison des objectifs prend, selon La Première, l’allure d’un programme électoral. En septembre 2019, Thierry Robert annonce qu’il entend briguer un nouveau mandat aux élections municipales de 2020 à Saint-Leu, malgré sa peine d’inéligibilité. Mais le 6 décembre, le Conseil d’État confirme le jugement rendu le mois précédent par le tribunal administratif de La Réunion en rejetant le recours formé par Thierry Robert contre la validité de la décision du Conseil constitutionnel.
+Il apporte son soutien à la socialiste Ericka Bareigts pour les élections régionales de 2021 à La Réunion.
+### Retour actif dans la vie politique
+
+À la fin de sa période d'inéligibilité, Thierry Robert annonce son intention de se relancer dans la vie politique et de se présenter aux élections législatives de 2022. En octobre 2021, il crée un nouveau parti politique, Le Peuple aux commandes du territoire (PACT). En janvier 2022, il se met en retrait de ses activités médiatiques sur Radio Free Dom. En avril, il officialise sa candidature aux élections législatives dans la 7e circonscription de La Réunion. Le 19 juin, il est battu au second tour par Perceval Gaillard (LFI-NUPES).
+En décembre 2022, Thierry Robert est condamné pour diffamation à l'encontre de son successeur à la mairie de Saint-Leu, Bruno Domen.
+À nouveau candidat lors des élections législatives de 2024 dans la 7e circonscription de La Réunion, il ne parvient pas à se faire réélire à l'Assemblée nationale, arrivant en troisième position au premier tour avec 22,1 % des suffrages exprimés face à Perceval Gaillard et Jean-Luc Poudroux.
+### Conflits d’intérêts
+
+Promoteur immobilier, Thierry Robert est condamné en appel en 2019 pour avoir vendu des logements défectueux.
+En 2015, la Haute Autorité pour la transparence de la vie publique informe la présidence de l'Assemblée nationale qu'elle considère que « ses fonctions exercées dans ses sociétés sont incompatibles avec son mandat parlementaire ». Le 17 décembre 2015, le Conseil constitutionnel, saisi de la question, décide qu'il n'y a pas incompatibilité entre les fonctions conservées par Thierry Robert dans diverses sociétés et son mandat de député.
+En novembre 2017, il est rappelé à l’ordre par le président de l’Assemblée nationale, François de Rugy, pour l’utilisation de son statut de député dans le cadre d’activités privées. Thierry Robert faisait de la publicité pour une de ses sociétés immobilières sur son compte Facebook, où il s'affiche en tant que député.
+### Accusations d’emploi fictif et de harcèlement
+
+En 2017, il est l'objet de poursuites pour soupçons d'emploi fictif, de harcèlement sexuel et de favoritisme.
+Le 15 février 2018, il est condamné par la cour d'appel de Paris pour des faits de harcèlement moral, harcèlement sexuel et rupture abusive de contrat.
+### Déboires financiers
+
+Le 9 avril 2013, lors d'une conférence de presse, alors que la question du patrimoine des élus suscite le débat, Thierry Robert dévoile ses revenus importants et déclare en avoir « marre de payer autant [d'impôts] » en menaçant de quitter le pays. Ses déclarations fracassantes auraient pour objectif d'interpeller le gouvernement afin qu'il revoit la politique fiscale dans sa totalité ; il déclare : « Une politique qui n’encourage pas l’investissement et empêche le développement, ce n’est pas productif. Les impôts ne cessent d’augmenter et même si le président a annoncé qu’ils n’augmenteraient pas l’année prochaine, je doute ».
+En 2015, la Haute Autorité pour la transparence de la vie publique informe la présidence de l'Assemblée nationale qu'il « existe un doute sérieux quant à l'exhaustivité, l'exactitude et la sincérité de sa déclaration de patrimoine ».
+Le 12 février 2018, pour la seconde fois, la Haute Autorité pour la transparence de la vie publique saisit la justice de sa déclaration de patrimoine de fin de mandat. Elle déclare avoir « jugé nécessaire de porter ces faits, susceptibles de constituer des infractions pénales, à la connaissance du procureur de la République de Paris et lui a transmis l’ensemble du dossier ». Il est en 2018 le seul député à ne pas avoir reçu une « attestation de conformité fiscale ». Il admet un retard sur le paiement de l'ISF.
+Le 6 juillet 2018, le Conseil constitutionnel le déclare inéligible pour une période de trois ans et le démet d'office de son mandat de député pour non-respect de « ses obligations fiscales ». Le Conseil précise que s'il a « régularisé sa situation fiscale », en partie après les délais impartis, il y a lieu de le condamner « compte tenu de l’importance des sommes dues et de l’ancienneté de sa dette fiscale ».

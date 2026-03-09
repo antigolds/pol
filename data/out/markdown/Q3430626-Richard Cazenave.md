@@ -1,0 +1,5 @@
+
+## Affaires et condamnations
+
+En 1999, Richard Cazenave a été condamné à vingt mois de prison avec sursis et 300 000 F d'amende, pour abus de biens sociaux. « L'élu a fait rémunérer de 1990 à 1994 sa femme de ménage par des sociétés parapubliques et privées qu'il dirigeait, et profité de déplacements personnels en avion, réglés par ces firmes », écrit Libération.
+En 2004, il a de nouveau été condamné à Lyon à deux ans de prison dont un  ferme et à 30 000 euros d'amende pour recel et complicité d'abus de biens sociaux. Il avait notamment reconnu avoir reçu 800 000 francs de Jean-Claude Joud, PDG du cabinet d'études SA Martin, condamné pour avoir détourné plus de 10 millions de francs de sa société au profit notamment de M. Cazenave et du RPR de l'Isère. La peine, dont M. Cazenave a fait appel, a été assortie d'une privation des droits civiques pendant deux ans. L'année suivante, la cour d'appel de Lyon confirme la condamnation mais ramène la peine à deux ans de prison avec sursis et 30 000 € d'amende, sans inéligibilité.

@@ -1,0 +1,5 @@
+
+## Procédures judiciaires et condamnation
+
+En 1994, Gabriel Tambon est mis en examen pour « corruption passive, usage de faux et escroquerie et délit dans l'accès des candidats aux marchés publics ». Après avoir versé une caution de 1 500 000 francs, il est finalement condamné pour escroquerie et délit sur l’égalité d'accès des candidats aux marchés publics en 1997, à trois ans de prison avec sursis et 800 000 francs d'amende.
+Par ailleurs, deux plaintes au pénal pour harcèlement moral sont déposées en 2011 par deux employés municipaux (l'ancien directeur des services techniques ainsi que l'ancienne responsable de l’office de tourisme). Le conseil municipal du Castellet vote la protection juridique pour le maire. En mai 2015 il est reconnu coupable par le tribunal correctionnel de Toulon et condamné à 15 000 euros et à l'interdiction définitive de toute fonction publique à titre exécutoire.

@@ -1,0 +1,4 @@
+
+#### Affaire des assistants parlementaires du FN
+
+Dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement européen, son assistant parlementaire Charles Hourcade est mis en examen en mars 2017. À la suite de son refus de répondre aux convocations des juges d'instruction, ces derniers demandent la levée de l'immunité parlementaire de Marine Le Pen et de Marie-Christine Boutonnet en avril 2017. Le 20 juin 2017, Marie-Christine Boutonnet est à son tour mise en examen pour abus de confiance concernant l'emploi comme assistant parlementaire de Charles Hourcade. Le 31 mars 2025, elle est condamnée à dix-huit mois de prison avec sursis et trois ans d’inéligibilité avec sursis.

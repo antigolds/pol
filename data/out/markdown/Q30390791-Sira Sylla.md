@@ -1,0 +1,10 @@
+
+### Harcèlement moral et licenciement abusif
+
+Le 3 janvier 2022, la presse évoque les plaintes aux prud'hommes de plusieurs de ses assistants parlementaires pour harcèlement moral. Le demandeur de la première affaire est débouté. Dans le cadre de la deuxième affaire, Sira Sylla est reconnue responsable de harcèlement moral, heures supplémentaires non payées et d’un licenciement sans cause réelle. La députée a fait appel. 
+Une nouvelle affaire est en cours devant les prud'hommes, mise en délibéré au 6 septembre. Un ancien assistant parlementaire entré à son service en 2019 décrit « une relation de travail qui l’a détruit », l'obligeant à répondre aux messages de la députée à toutes heures de la journée et de la nuit, y compris durant ses congés, ainsi que des brimades et des menaces disciplinaires. Selon son avocate, l'assistant parlementaire devait également garder le chien de la députée, suivre à sa place une formation destinée aux parlementaires et lui livrer des cigarettes et du champagne à son domicile, y compris durant le couvre-feu lors de la crise sanitaire. D'autre part, plusieurs ex-collaborateurs de la députée ont directement sollicité la cellule d’alerte mise en place par le parti présidentiel.
+Le 6 septembre 2022, Sira Sylla est condamnée par le Conseil des prud'hommes de Rouen pour « harcèlement moral et licenciement abusif » envers l'un de ses anciens collaborateurs parlementaires Charles M., 24 ans, en arrêt maladie depuis septembre 2021 pour cause de dépression. L'ancienne députée LREM de la Seine-Maritime doit alors lui verser 76 000 euros d'indemnités.
+Elle est condamnée en appel le 11 avril 2024 à une peine de 80 000 euros d'amende.
+### Diffamation
+
+Le 2 décembre 2025, elle est condamnée à 1 500 euros d'amendes avec sursis pour diffamation. Elle est également condamnée à 2.000 euros de dommages et intérêts pour "préjudice moral". Un ancien collaborateur de la députée avait porté plainte en 2023 suite à la publication de messages et photos sur le réseau social X.

@@ -1,0 +1,9 @@
+
+## 1992-1998 : Président du Conseil Général de la Haute-Corse
+
+Paul Natali était libéral ; faire reposer sur les impôts l’atténuation du chômage de masse n’était pas une saine politique publique. Au contraire, la force publique doit pouvoir attirer des investissements afin d’organiser l’économie.  
+Durant ses six années à la tête de l’institution départementale, il favorisera le soutien au monde rural, via la réalisation d’un grand programme de réfection, de rénovation et de création des routes. Améliorer l’accès, fluidifier la circulation, créer la mobilité, l’idée était de connecter tous les territoires de la Haute-Corse, de lier le littoral à la montagne. La richesse produite dans les stations balnéaires et touristiques devait se répartir et inonder le monde rural.  
+Les programmes sont lancés, les initiatives se multiplient. Parmi ses grandes mesures, il y a la « Coupole ». Siégeant dans les locaux de la Préfecture de la Haute-Corse, Paul Natali entrepris dès son arrivée la construction de l’hôtel du département. L’architecte du projet est Franck Beaucé, un des grands architectes en France. Il réalisa de nombreux édifices et travailla pour la Principauté de Monaco. L’esthétisme et la longévité sont les critères retenus. Il est aujourd'hui le siège de la Chambre des Territoires et un bâtiment annexe de la Collectivité de Corse. il est cité en exemple pour son infrastructure. Pour ses élus, la salle des délibérations est la plus belle et la plus fonctionnelle de Corse.  La « Coupole » a son cachet et s’est ancrée dans l’imaginaire des bastiaises et des bastiais. 
+Il sera élu sénateur de la Haute-Corse de 1998 à 2005.
+En décembre 2003, il est condamné par la cour d'appel de Bastia à 2 ans d'inéligibilité et 20 000 euros d'amende pour prise illégale d'intérêt et usage de faux. Il doit démissionner de ses mandats en 2005.
+Il meurt le 31 mars 2020, à l'âge de 86 ans, à la clinique Maymard de Bastia, des suites d'une longue maladie.

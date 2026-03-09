@@ -1,0 +1,12 @@
+
+### Famille et vie privée
+
+Née à Séoul de sexe masculin le 15 avril 1983 sous le nom de Kim Jae-duk, l'enfant est recueillie en juillet 1983, à l'âge de trois mois et est adoptée six mois plus tard par une famille française, la famille Forget, composée d'une mère au foyer et d'un père juriste. Ses parents adoptifs lui donnent « Joachim » comme prénom.
+Mariée en secondes noces à une femme coréenne — dont  le nom « Son » est adjoint à son nom de famille —, Son-Forget réside à Genève avec son épouse, leur fille, et un fils issu de son premier mariage.
+Elle obtient la nationalité kosovare en juin 2018 à titre exceptionnel, se disant « très tôt captivée par la richesse culturelle et humaine du pays ». Vice-présidente du groupe d'amitié France-Kosovo à l'Assemblée nationale, elle reçoit en 2018 la médaille présidentielle du dixième anniversaire de l'indépendance de la République du Kosovo. Elle est naturalisée suisse en 2020.
+En novembre 2024, elle annonce une transition de genre et choisit de se faire appeler Eva Son-Forget.
+## Condamnations et affaires judiciaires en cours
+
+En novembre 2024, elle est condamnée par le tribunal correctionnel de Paris à rembourser un crédit non utilisé de 5 000 € (5 000 €2024) prêté par l'Assemblée nationale lors de son mandat de députée.
+En juin 2024, Eva Son-Forget est interpellée à Paris pour refus d'obtempérer avec mise en danger de la vie d’autrui, défaut de maîtrise de son véhicule, conduite en ayant fait usage de stupéfiants et délit de fuite après accident matériel, lors d’un contrôle routier, sous l’emprise de la cocaïne et en possession de cette substance. En octobre 2025, l'ancienne députée est condamnée à huit mois d’emprisonnement avec sursis et à l'annulation de son permis de conduire avec interdiction de le repasser pendant une année. Durant son procès, son avocat évoque certains troubles psychiatriques.
+En mai 2025, en utilisant son badge de l'Assemblée nationale encore actif, elle s’introduit sans autorisation dans la chambre privée de la députée RN Manon Bouquin, située rue de l'Université dans un immeuble appartenant à l'Assemblée nationale. Elle aurait vidé le minibar et volé des robes appartenant à l'élue avant de prendre la fuite, poursuivie par le service de sécurité. Cet incident, signalé par une plainte déposée par la présidence de l’Assemblée nationale, fait l’objet d’une enquête préliminaire ouverte par le parquet de Paris pour « vol » et « violation de domicile ».

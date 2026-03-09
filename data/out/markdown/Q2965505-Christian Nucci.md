@@ -1,0 +1,9 @@
+
+## Biographie
+
+Après avoir été instituteur au Maroc, ce pied-noir est nommé professeur d'histoire-géographie sur promotion, en tant que coopérant, au collège de Beaurepaire en Isère. Il adhère au PS en 1973 et est repéré par Louis Mermaz qui croit en son ascension : Christian Nucci devient conseiller général PS du canton de Beaurepaire en 1976, maire de la ville en 1977 puis député dans la 6e circonscription de l'Isère lors des élections législatives de 1978. Du 19 décembre 1981 au 22 octobre 1982, il est haut-commissaire de la République en Nouvelle-Calédonie.
+En 1982, à la suite du prolongement de sa mission en Nouvelle-Calédonie, il est remplacé à l'Assemblée nationale par son suppléant René Bourget.
+Le 8 décembre 1982, Christian Nucci succède à Jean-Pierre Cot comme ministre délégué auprès du ministre des Relations extérieures, chargé de la Coopération et du Développement. À la suite de la défaite des élections législatives de 1986, il laisse la Coopération à Michel Aurillac.
+Il est impliqué et condamné avec Yves Chalier dans l'affaire du Carrefour du développement. L'affaire porte sur un détournement de 27 millions de francs entre 1984 et 1986. Inculpé de détournement de fonds, de faux en écritures publiques et privées par la commission d'instruction de la Haute Cour de justice, Christian Nucci bénéficie d'une loi d'amnistie sur les délits de financement illégal de campagnes électorales.
+Il est réélu aux élections cantonales de 2008 dès le 1er tour avec 53,38 % des voix et devient le 5e, puis 2e en 2011, vice-président du conseil général, chargé de l'agriculture, du développement rural et de l'équipement des territoires. Il ne se représente pas aux élections départementales de 2015 lors desquelles son canton disparaît et la droite reconquiert le département.
+Franc-maçon, il est membre du Grand Orient de France.

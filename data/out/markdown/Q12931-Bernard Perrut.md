@@ -1,0 +1,7 @@
+
+## Détournement de fonds publics
+
+Bernard Perrut est accusé d'avoir dépensé illégalement une partie de son indemnité représentative de frais de mandat (IRFM), à hauteur d'environ 100 000 euros, entre 2015 et 2017. Il aurait utilisé cet argent pour des dépenses sans rapport avec l'exercice de son mandat, comme des dépenses en bijouterie et en biens immobiliers, et des placements dont des assurances vie. 
+Il est également poursuivi pour manquement à ses obligations déclaratives vis-à-vis de la Haute Autorité pour la transparence de la vie publique (HATVP). Selon le parquet national financier, il lui est reproché une « évaluation mensongère de son patrimoine par minoration » et une « omission de déclaration d’une partie substantielle de son patrimoine ». Un procès pour détournement de fonds publics, initialement prévu pour septembre 2023, est finalement renvoyé à février 2024 pour raisons de santé.
+Durant le procès, l'avocat général requiert contre Bernard Perrut une peine de quatre mois de prison avec sursis, 80 000 euros d'amende et trois ans d'inéligibilité.
+Le 13 mai 2024, Bernard Perrut est reconnu coupable de détournement de fonds publics par utilisation abusive de son indemnité représentative de frais de mandat et pour manquements à ses obligations déclaratives vis-à-vis de la Haute Autorité pour la transparence de la vie publique. Il est condamné à un an de prison avec sursis, 60 000 euros d'amende et cinq ans d'inéligibilité. Il juge la décision démesurée et décide de faire appel.

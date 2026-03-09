@@ -9,7 +9,7 @@ NAN = float('nan')
 
 WIKI_AGENT = "Crapulopedia (raph@rjo.name)"
 ROOT_CAT = "Catégorie:Personnalité_politique_condamnée"
-CONDEMN_WORDS = ['condamn', 'appel', 'cassation', 'relax', 'ligibilit', 'prison', 'sanction']
+CONDEMN_WORDS = ['condamn', 'cassation', 'relax']
 
 AI_ENDPOINT = os.environ.get("AI_ENDPOINT")
 AI_TOKEN = os.environ.get("AI_TOKEN")

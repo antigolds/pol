@@ -1,0 +1,4 @@
+
+## Condamnation judiciaire pour rébellion
+
+Le 16 octobre 2018, dans le cadre des enquêtes préliminaires sur les comptes de campagne de 2017 et sur les emplois présumés fictifs au Parlement européen, une perquisition est menée par l'Office central de lutte contre la corruption et les infractions financières et fiscales dans les locaux de La France insoumise. Manuel Bompard, au côté notamment de Jean-Luc Mélenchon, est impliqué dans les échanges avec les forces de l'ordre. Un procès en correctionnelle s'est tenu à Bobigny en septembre 2019 pour « actes d'intimidation contre l'autorité judiciaire, rébellion et provocation ». Le 9 décembre 2019, il est condamné à une amende de 7 000 €.

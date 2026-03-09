@@ -1,0 +1,6 @@
+
+## Affaire judiciaire
+
+Pour avoir été, entre juillet 2014 et fin janvier 2015, l’attaché parlementaire de Nicolas Bay, Timothée Houssin est mis en examen le 20 mars 2018 pour recel d'abus de confiance, dans le cadre de l'affaire des emplois présumés fictifs d’assistants des eurodéputés du Front national dont le procès est prévu de septembre à novembre 2024. L’Union européenne a évalué son préjudice dans l’affaire des « faux assistants » à sept millions d’euros.
+En novembre 2024, le parquet requiert contre Timothée Houssin, 10 mois de prison avec sursis, 10 000 euros d’amende et un an d'inéligibilité avec exécution provisoire. Lundi 31 mars 2025, le tribunal correctionnel de Paris condamne Timothée Houssin à six mois de prison avec sursis et à un an d'inéligibilité sans exécution provisoire pour recel de détournement de fonds publics.
+En janvier 2026, l’eurodéputé Nicolas Bay reconnait avoir employé son assistant Timothée Houssin à des tâches qui ne concernaient pas le Parlement européen, devant la cour d’appel de Paris. Mais il dit n’avoir pas eu conscience de commettre un délit. En février, le parquet général demande, à l'encontre de Timothée Houssin, six mois de prison avec sursis simple et une peine d’inéligibilité d’un an, pour recel de détournements de fonds publics, comme en première instance. La cour rendra sa décision le 7 juillet.

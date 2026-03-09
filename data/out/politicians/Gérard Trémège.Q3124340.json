@@ -64,8 +64,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Favoritisme",
-                "Prise ill\u00e9gale d'int\u00e9ret"
+                "Prise ill\u00e9gale d'int\u00e9ret",
+                "Favoritisme"
             ],
             "score": 42.0
         },

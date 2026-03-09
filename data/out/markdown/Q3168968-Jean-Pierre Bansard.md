@@ -1,0 +1,11 @@
+
+### Parcours politique
+
+Lors des élections législatives de 1988, Jean-Pierre Bansard se présente comme candidat « majorité présidentielle » à Saint-Pierre-et-Miquelon à l'invitation du sénateur-maire Albert Pen. Il annonce son retrait du scrutin mais obtient néanmoins une voix.
+En 2009, il crée l’Alliance solidaire des Français de l'étranger (ASFE). Ce parti politique a pour but de fédérer les associations qui regroupent les Français hors des frontières. En 2010, le ministre des Affaires étrangères, Bernard Kouchner, le désigne membre de l’Assemblée des Français de l'étranger (AFE) au titre des « personnalités qualifiées ».
+Jean-Pierre Bansard se présente aux élections sénatoriales de 2011, mais est battu. En 2014, il se représente et manque d’être élu à une voix près.
+En 2016, Jean-Pierre Bansard lance le site French Planète, dont l’objectif est de rassembler des informations à destination des expatriés français, pays par pays, et fédérer une communauté.
+Toujours avec l’Alliance solidaire des Français de l’étranger, Jean-Pierre Bansard se présente aux élections sénatoriales de 2017 (série 1), à la tête d'une liste classée divers droite mais qu’il présente comme apolitique. Sa liste obtient deux sièges : lui-même et Évelyne Renaud-Garabedian. Il siège au Sénat en tant que rattaché au groupe Les Républicains (LR).
+Le 27 juillet 2018, son élection en tant que sénateur est invalidée après la saisine du Conseil constitutionnel par un conseiller consulaire. D’après le plaignant, l’homme d’affaires aurait « acheté » sa fonction de sénateur en mettant en place « un système frauduleux d’achats de voix à grande échelle ». Jean-Pierre Bansard est condamné à un an d’inéligibilité par le Conseil constitutionnel en raison d'une irrégularité dans ses comptes de campagne, qui avaient été validés par la Commission nationale des comptes de campagne et des financements politiques. Cette décision est contestée par l'intéressé mais aucun appel n'est possible. Damien Regnard, troisième sur sa liste, lui succède.
+Aux élections sénatoriales de 2021 (série 2), il est réélu sénateur. Comme Évelyne Renaud-Garabedian et Damien Regnard (tous deux également ASFE), il est à nouveau rattaché au groupe LR.
+Il soutient Bruno Retailleau lors de sa campagne pour la présidence LR en 2022.

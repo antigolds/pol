@@ -1,0 +1,23 @@
+
+# Florent de Kersauson
+
+
+Florent de Kersauson, né le 5 décembre 1949 au Mans (Sarthe), est un homme d'affaires et homme politique français, membre du Rassemblement national. Il est président des fonds d'investissement Nestadio Capital et Greenvest et possède plusieurs entreprises qu'il a l'interdiction de gérer à la suite de trois condamnations pour des infractions et des délits financiers répétés. 
+Depuis 2021, Kersauson est engagé en politique, comme conseiller régional de la Bretagne et a été par deux fois candidats aux législatives sous les couleurs du Rassemblement national.
+
+### Carrière professionnelle
+
+De 1972 à 1974, il est analyste financier de la Chase Manhattan Bank puis de 1975 à 1977, directeur général d'une PME, et entre 1978 et 1979, directeur financier de FSL au sein du groupe Stokvis.
+En 1980, il intègre le groupe Alcatel : il est contrôleur de gestion de 1980 à 1981, puis directeur financier de filiales jusqu'en 1990, directeur des financements d'Alcatel Radio Space and Defence de 1991 à 1995, directeur des relations internationales en 1995 puis directeur des ventes pour la France d'Alcatel Telspace en 1996, vice-président pour l'Afrique de 1997 à 1999, puis directeur des affaires gouvernementales de 1999 à 2000.
+De 2000 à 2003, il est ensuite PDG de Belgacom France au sein du groupe de l'opérateur Belgacom du Groupe Proximus, et depuis 2004 président de la Compagnie de Guicla. En 2004, il est président fondateur de Nestadio Capital, société de gestion des fonds d'investissement de Bretagne, qui investit principalement dans les start-up, administrateur de VirusBoats depuis 2004, gérant de Maël Nevez depuis 2005. Il dirige par ailleurs l'entreprise 6S Cosmétiques depuis 2015 ; sa gestion lui a valu une condamnation en justice.
+#### Prises de position
+
+Florent de Kersauson affiche des positions climatosceptiques sur les réseaux sociaux. Il accuse ainsi le Groupe d'experts intergouvernemental sur l'évolution du climat (Giec) de mentir et appelle à se « débarrasser des écolos et de tous ceux qui promeuvent leurs mensonges ».
+## Affaires judiciaires
+
+En décembre 2019, la société Nestadio Capital, dont il est le président, est privée de son agrément par l'Autorité des Marchés Financiers. Il est reproché, à Florent de Kersauson et à sa société, des infractions recensées jusqu'en décembre 2017, « multiples, répétées et pour des montants investis relativement importants, notamment pour une clientèle non professionnelle ».
+Le 24 septembre 2020, la Commission des sanctions de l'Autorité des marchés financiers (AMF), gendarme des marchés financiers, inflige une sanction de 10 000 euros, assortie d’un blâme à la société Nestadio Capital en plus d'une sanction de 100 000 euros à l’encontre de Florent de Kersauson qui écope de surcroît d’une interdiction d’exercer la profession de gérant ou de dirigeant d’une société de gestion pendant une durée de cinq ans.
+Faisant suite aux présentations de Florent de Kersauson comme étant fondateur et/ou créateur de la Route du Rhum, la société organisatrice de cette course rappelle le 8 mai 2021 que Michel Etevenon en est « le seul auteur, créateur et fondateur ».
+Florent de Kersauson est condamné en 2022 à 50 000 euros d'amende, dont 30 000 avec sursis, assorti d'une interdiction de gérer une entreprise pendant 5 ans, Il était poursuivi pour une série de délits financiers commis entre 2015 et 2017 : abus des biens ou du crédit d'une société par actions par un dirigeant à des fins personnelles, abus de pouvoir, non-établissement de l'inventaire, des comptes ou du rapport de gestion et non-soumission des documents comptables à l'assemblée générale. Le jugement est confirmé en appel en 2024.
+En décembre 2024, Florent de Kersauson est condamné à 3 mois de prison avec sursis et 135 euros d'amende, pour avoir conduit une voiture sans permis. Le véhicule n'avait de plus pas de contrôle technique à jour.
+Alors qu'il dirige le fonds d’investissements Nestadio entre 2016 et 2020, il l'utilise pour renflouer illégalement une société en cessation de paiements. Poursuivi pour 5 infractions financières (abus de confiance, de biens, de ses voix à des fins personnelles, faux et usage de faux), le tribunal de Lorient le condamne le 10 septembre 2025 à 5 ans d'inéligibilité, 50 000 € d'amende et 2 ans de prison avec sursis assortis de l'interdiction de diriger une entreprise pendant 5 ans. Il annonce son intention de faire appel de sa condamnation.

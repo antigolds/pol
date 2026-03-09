@@ -1,0 +1,5 @@
+
+## Affaire judiciaire
+
+Elle est mise en examen en 2017 dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement européen. Catherine Griset aurait été salariée par le Parlement européen pendant cinq ans comme assistante parlementaire, pour un salaire total de 300 000 euros, mais la justice la soupçonne d'avoir en réalité travaillé pour le parti et ainsi occupé un emploi fictif au Parlement européen. Le 31 mars 2025, elle est condamnée à 12 mois de prison avec sursis et deux ans d’inéligibilité avec exécution immédiate.  
+Son procès en appel, ainsi que celui de onze autres prévenus dont Marine Le Pen, a lieu du 13 janvier au 11 février 2026. Le parquet général demande un an de prison avec sursis et deux ans d’inéligibilité mais sans exécution provisoire, contrairement au premier procès. La cour rendra sa décision le 7 juillet.

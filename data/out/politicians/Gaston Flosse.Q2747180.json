@@ -191,8 +191,8 @@
             "party": null,
             "party_sure": false,
             "norm_infractions": [
-                "Prise ill\u00e9gale d'int\u00e9ret",
-                "D\u00e9tournement de fonds publics"
+                "D\u00e9tournement de fonds publics",
+                "Prise ill\u00e9gale d'int\u00e9ret"
             ],
             "score": 72.0
         },

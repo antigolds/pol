@@ -1,0 +1,14 @@
+
+### Parcours politique au Front national
+
+Il s'engage d'abord à l'UDF.
+Par la suite, il adhère au Front national, dont il devient responsable dans la Manche et en Basse-Normandie, puis membre du bureau politique, où il est responsable de la collecte des parrainages pour la candidature de Jean-Marie Le Pen à l’élection présidentielle de 2007. Il est également délégué du FN à la propagande et administrateur du Mouvement normand.
+Il siège au conseil général de la Manche entre 1979 et 2001 (élu dans le canton de Canisy), et au conseil régional de Basse-Normandie entre 1986 et 2006.
+Il entre une première fois au Parlement européen lors de la 4e législature (1994-1999), après avoir été élu sur la liste FN ; il siège en tant que non inscrit. Il exerce un second mandat de député européen à partir de 2004, en remplacement de Chantal Simonot, démissionnaire. Il s’inscrit au groupe Identité, tradition, souveraineté (ITS) en 2007.
+Lors des élections législatives de 2002, il se présente dans la 1re circonscription de la Manche. Il obtient 12,1 % des suffrages au premier tour. Pour celles de 2007, il recueille dans la même circonscription 6,8 % des voix exprimées.
+À l'échelle nationale, Fernand Le Rachinel est un important bailleur de fonds du Front national. Lors des élections législatives, présidentielle, et municipales de 2007-2008, il apporte au parti quelque huit millions d'euros, somme qu'il a lui-même refinancée par de l'emprunt bancaire. Face au refus de rembourser de la direction du parti, il entame une procédure de saisie conservatoire sur le montant de la vente du Paquebot, le siège historique du FN à Saint-Cloud. La cour d'appel de Versailles condamne le FN à lui rembourser 6,3 millions d'euros et à lui verser 600 000 euros d'intérêts.
+## Affaire judiciaire
+
+Entendu en 2024 par le tribunal correctionnel de Paris dans le cadre de l'affaire des assistants parlementaires du Front national au Parlement européen, il reconnait que ses assistants parlementaires, Micheline Bruna et Thierry Légier, occupaient un emploi fictif et travaillaient en réalité pour Jean-Marie Le Pen, en qualité de secrétaire et de chauffeur.  Selon lui, ces pratiques étaient courantes au Parlement européen et l'institution en avait connaissance.
+Le 13 novembre 2024, le parquet requiert contre Fernand Le Rachinel deux ans de prison dont un an avec sursis, 100 000 euros d’amende et cinq ans d’inéligibilité avec exécution provisoire. Il est condamné le 31 mars 2025 à deux ans de prison avec sursis, 15 000 euros d’amende et trois ans d'inéligibilité.
+Sa conviction d’être innocent l’incite à faire appel et les auditions reprennent en janvier 2026. Selon lui, les pratiques qu'on lui reproche relevaient de décisions de Jean-Marie Le Pen auxquelles il ne pensait pas à s'opposer[réf. nécessaire]. En février, l'avocat général demande la confirmation des peines prononcées. La cour rendra sa décision le 7 juillet.

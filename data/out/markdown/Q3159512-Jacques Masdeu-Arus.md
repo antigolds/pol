@@ -1,0 +1,8 @@
+
+### Intégrité publique
+
+Dans le cadre de l'affaire Bédier, Jacques Masdeu-Arus a été condamné en première instance le 12 décembre 2006 à deux ans de prison avec sursis, 150 000 euros d'amende, cinq ans de privation des droits civiques et dix ans d'inéligibilité pour corruption passive et recel d'abus de biens sociaux. Son ancien premier adjoint, Gilles Forray, a été condamné à trois ans de prison avec sursis.
+En vertu de l'effet suspensif de leur appel à cette décision de justice, Jacques Masdeu-Arus a été investi par l'UMP pour les élections législatives de 2007 et réélu député au second tour du 17 juin.
+La cour d'appel de Paris, après l'audience du 2 au 4 avril 2008, confirme leurs peines à l'exception des amendes, divisées par deux de 150 000 à 75 000 euros.
+Le 20 mai 2009, la Cour de cassation rejette leurs pourvois, rendant les condamnations définitives. Si Gilles Forray démissionne alors de son mandat de conseiller général, Jacques Masdeu-Arus reste député des Yvelines et conseiller municipal d'opposition.
+Le 6 août 2009, le Conseil constitutionnel prononce sa déchéance de son mandat dans sa décision n°2009-20 D. Une élection législative partielle est donc organisée les 11 et 18 octobre 2009, gagnée par David Douillet ; Fatiha El Masaoudi, suivante sur la liste Union pour Poissy, le remplace en septembre au conseil municipal. Jacques Masdeu-Arus se retire définitivement de la vie politique. Il meurt le 4 novembre 2018 des suites de la maladie d'Alzheimer.

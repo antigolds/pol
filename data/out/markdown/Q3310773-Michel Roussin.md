@@ -1,0 +1,5 @@
+
+### Affaire des marchés publics d'Île-de-France
+
+Dans l'affaire des marchés publics d'Île-de-France, Michel Roussin a été condamné en première instance en octobre 2005 pour « complicité et recel de corruption » à quatre ans de prison avec sursis, 50 000 euros d'amende et cinq ans de privation des droits civiques, civils et familiaux.
+Devant le tribunal, Michel Roussin a nié avoir eu un rôle dans la corruption. Il a néanmoins admis avoir eu connaissance du dispositif de corruption au cœur du procès, une stratégie qui ne lui a pas permis d'avoir la relaxe qu'il demandait. Michel Roussin s'est refusé à évoquer le rôle éventuel de son ancien mentor, Jacques Chirac. Roussin a ensuite fait appel de cette décision mais la condamnation est confirmée le 7 novembre 2006 et son pourvoi en cassation rejeté le 20 février 2008.

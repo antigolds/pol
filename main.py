@@ -16,9 +16,10 @@ from wikipedia import get_last_update
 from business import merge_politicians, fetch_metadata, process_parties, get_convicted_list_from_wikipedia, \
     post_process_politician
 from wikidata import get_convicted_list_from_wikidata
-from config import DB_PATH, OUT_PATH
-from model import Politician, save_politician, politican_filename, load_politician
+from config import DB_PATH, OUT_PATH, MIN_YEAR
+from model import Politician, save_politician, politican_filename, load_politician, load_affaires_as_df
 from party import Parties, load_parties
+from datetime import datetime
 import os
 
 class Update(StrEnum):
@@ -27,7 +28,6 @@ class Update(StrEnum):
     NORMAL = "normal"
 
 POLITICIAN_LIST = OUT_PATH + "/politicians.csv"
-
 
 
 def _process_intermediate(politician : Politician, update:Update) :
@@ -87,10 +87,10 @@ def process_single(
     except Exception as e:
         error(f"Error processing {politician.id}:{politician.name} at {get_error_line()}: {e}")
 
-def fetch_last_politician_updates(politicians: list[Politician]):
-    last_updates = get_last_update(list(polit.name for polit in politicians))
+def fetch_last_revisions(politicians: list[dict]):
+    last_updates = get_last_update(list(polit["name"] for polit in politicians))
     for polit, last_update in zip(politicians, last_updates):
-        polit.last_wiki_update = last_update
+        polit["last_wiki_update"] = last_update
     return politicians
 
 
@@ -105,12 +105,20 @@ def command_list_politicians(args) :
     # Merge them
     res = merge_politicians(data_dict, wiki_dict)
 
+    # Fetch last revision in wikipedia
+    res = fetch_last_revisions(res)
+
     dump_result(POLITICIAN_LIST, res)
 
 
 def _load_politician_list():
     res = load_from_csv(POLITICIAN_LIST)
-    return list(Politician(id=item["id"], name=item["name"]) for item in res)
+    return list(Politician(
+        id=item["id"],
+        name=item["name"],
+        last_wiki_update=datetime.fromisoformat(item["last_wiki_update"])) for item in res)
+
+
 
 def main_command(args):
 
@@ -119,9 +127,6 @@ def main_command(args):
 
     # Fetch list of parties
     parties = load_parties()
-
-    # Fetch last updates, in bulk
-    politicians = fetch_last_politician_updates(politicians)
 
     if args.id :
         politicians = list(polit for polit in politicians if polit.id == args.id)
@@ -138,6 +143,11 @@ def main_command(args):
                 parties, polit,
                 update=args.update)
 
+    # Save as CSV
+    if not args.id:
+        df = load_affaires_as_df()
+        df.to_csv(OUT_PATH + "/affaires-out.csv")
+
 def command_parties(args):
     process_parties()
 
@@ -150,10 +160,10 @@ if __name__ == '__main__':
 
     subparsers = parser.add_subparsers(title="commands", dest="command")
 
-    parser_list_polit = subparsers.add_parser("list_politicians")
+    parser_list_polit = subparsers.add_parser("fetch_polit")
     parser_list_polit.set_defaults(func=command_list_politicians)
 
-    parser_partis = subparsers.add_parser("partis")
+    parser_partis = subparsers.add_parser("fetch_partis")
     parser_partis.set_defaults(func=command_parties)
 
     args = parser.parse_args()

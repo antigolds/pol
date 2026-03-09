@@ -28,9 +28,9 @@
             "party": null,
             "party_sure": true,
             "norm_infractions": [
+                "Abus de confiance",
                 "Fraude fiscale",
-                "Faux et usage de faux",
-                "Abus de confiance"
+                "Faux et usage de faux"
             ],
             "score": 27.0
         },

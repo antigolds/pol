@@ -1,0 +1,27 @@
+
+# Éric Piolle
+
+
+Éric Piolle , né le 6 janvier 1973 à Pau (Pyrénées-Atlantiques), est un homme politique français.
+Après avoir passé son enfance et son adolescence à Pau, Éric Piolle se rend à Grenoble pour faire ses études. Puis il devient cadre dirigeant de Hewlett-Packard. Engagé à partir de 1997 au sein du mouvement Semaine de quatre jours, puis de Nouvelle Donne, Éric Piolle intègre par la suite Europe Écologie Les Verts et obtient alors ses premiers succès électoraux avec un mandat de conseiller régional de Rhône-Alpes en 2010, puis le mandat de maire de Grenoble en 2014 avec une réélection en 2020.
+Second maire EÉLV d'une ville de plus de 100 000 habitants après Dominique Voynet à Montreuil, il se porte candidat à la primaire écologiste en vue de l'élection présidentielle de 2022 : il arrive quatrième au premier tour de la primaire, avec 22,3 % des voix. Un an plus tard, son ascension est à nouveau freinée par une condamnation pour favoritisme.
+
+### Accueil de réfugiés
+
+Éric Piolle participe à partir de septembre 2015 au mouvement d’accueil des réfugiés en ouvrant une plateforme de coordination pour recueillir les propositions d’accueil et d'aide des habitants, des associations et des œuvres de charité. En mai 2018, il remet à Cédric Herrou la médaille de la ville de Grenoble, se présentant lui-même comme « délinquant solidaire ». Le préfet de l'Isère déplore alors « des propos qui appellent à commettre des infractions ou des actes illégaux ».
+### Politique énergétique
+
+Par une procédure d'appel d'offres démarrée en 2012 par l'ancienne municipalité, la gestion de l'éclairage public de la ville de Grenoble aurait dû être transférée au plus tard le 1er janvier 2015 au groupement Vinci-Bouygues, qui a remporté cet appel d'offres. L'éclairage public était jusqu'alors géré par Gaz électricité de Grenoble (GEG), une société d'économie mixte dont la ville détient la moitié des actions (l'essentiel du reste du capital est détenu par GDF Suez). Face à des mouvements sociaux des salariés de GEG, Éric Piolle a réaffirmé son souhait de faire rentrer de nouveau GEG dans un giron 100 % public. Il obtient par la suite un délai de 9 mois auprès du préfet de l'Isère pour étudier la possibilité de mettre en place une régie publique pour la gestion de l'éclairage public, afin de permettre aux salariés de GEG jusqu'ici affectés à cette tâche de rester en poste.
+En avril 2015 la municipalité prend la décision de confier cette gestion au groupe privé ayant remporté l'appel d'offres, du fait du refus des salariés de GEG jusqu'ici affectés à l'éclairage public d'être transférés à une régie municipale, et afin de respecter la procédure du marché public. Elle décide néanmoins, dans le même temps, de créer une régie municipale chargé de veiller à ce que le contrat passé soit bien respecté. La ville s'est par ailleurs engagée à préserver les 21 emplois du service de l'éclairage public.
+### Condamnation pour favoritisme dans l'attribution des marchés publics
+
+En 2018, la chambre régionale des comptes signale à la justice plusieurs « irrégularités importantes » dans la passation de marchés publics relatifs à la « fête des tuiles ». Le service des marchés publics de la ville, « a [...] refusé de donner son visa, la procédure ayant été menée par la direction de la communication, sans publicité ni mise en concurrence ». Une structure, proche de la majorité municipale, était chargée de l’organisation de cette fête.
+À la suite de cette saisine, en juin 2021, Eric Piolle est placé brièvement en garde à vue dans le cadre d’une enquête préliminaire pour des soupçons de favoritisme, puis renvoyé devant la justice. Lors de sa comparution en septembre 2022, le procureur estime qu’il n’y a pas de certitude « qu’il a manœuvré » ou « dissimulé », et ne réclame pas de condamnation. Il est relaxé dans un premier temps.
+Éric Piolle est finalement condamné en appel à une peine de 8 000 euros d’amende avec sursis pour favoritisme. Son ancien directeur général des services François Langlois, l’adjoint de ce dernier Paul Coste, et l’ancien directeur de la communication de la ville de Grenoble, Erwan Lecœur, sont également condamnés à la même peine.
+## Engagements locaux et nationaux
+
+
+Interrogé en 2014 sur le projet de Center Parcs dans la forêt de Chambaran, à Roybon, à une soixantaine de kilomètres de Grenoble, Éric Piolle qualifie le projet de « préhistorique ». Répondant aux critiques concernant l'impact sur les emplois induits par le projet, il ajoute qu'il est « important de porter des projets bons pour de suite et pour l'avenir [...] Nous avons des enjeux extraordinaires en Isère et dans les Alpes pour accueillir un tourisme toute saison qui créera de l'emploi et de l'emploi pérenne. ». Le projet a été abandonné en juillet 2020.
+En février 2016, Éric Piolle participe à une lecture à trois voix de l’encyclique sur l’écologie du pape François Laudato si'
+avec le cardinal Philippe Barbarin et le député de l’Ain Xavier Breton.
+Le 29 février 2016, Éric Piolle met en place un dispositif d'interpellation citoyenne prévoyant de soumettre des pétitions ayant recueilli au moins 2 000 signatures, au vote d'un conseil municipal ou à celui des grenoblois. Sur demande du Préfet de l'Isère, le tribunal administratif de Grenoble a, par jugement du 24 mai 2018, annulé ce dispositif d'interpellation et de votation citoyenne. Cette décision a été confirmée en appel.

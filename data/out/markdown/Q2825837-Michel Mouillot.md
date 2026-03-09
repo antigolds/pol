@@ -1,0 +1,7 @@
+
+## Condamnations
+
+Michel Mouillot est condamné le 4 février 2005 par le tribunal correctionnel de Nice à six ans d'emprisonnement ferme pour « corruption, prise illégale d'intérêts, abus de biens sociaux, faux et usage de faux, et emplois fictifs ».
+Il avait réclamé d'importantes sommes d'argent à des casinos cannois en échange de l'autorisation d'installer des machines à sous.
+Le 4 février 2005, le tribunal correctionnel de Nice le condamne  à six ans de prison ferme, 100 000 euros d’amende et cinq ans de privations de droit civils et civiques, peine confondue avec celle infligée dans le dossier d’urbanisme du Gonnet de la Reine de quatre ans d'emprisonnement ferme auxquels l'ex-maire avait été condamné par la cour d'appel d'Aix-en-Provence. Michel Mouillot avait obtenu un non-lieu dans une autre affaire immobilière, liée à l’aménagement du Palm-Beach et d’autres enquêtes lancées en 1996 n’ont jamais abouti. Il est libéré après 48 mois de détention, période de détention la plus longue pour un homme politique de la Cinquième République.
+Auparavant, Michel Mouillot avait déjà été condamné dans le cadre des démêlés judiciaires impliquant l'homme d'affaires Pierre Botton, gendre du maire RPR de Lyon Michel Noir.
