@@ -15,8 +15,7 @@ async def party_page(id, name, is_mobile) :
             title=f"[{TITLE}] Condamnations des membres de {party.shortname}",
             is_mobile=is_mobile) as template :
 
-        with ui.row().style("padding:2em"):
-            ui.link("⬅️ Retour", "/")
+        ui.link("⬅️ Retour", "/").classes("back-link")
 
         with ui.element('div').classes('realrow'):
 
@@ -32,7 +31,7 @@ async def party_page(id, name, is_mobile) :
 
                 wikis = list(party.wikipedia)
                 if len(wikis) > 0:
-                    ui.link("🌐 Page Wikipédia", wikis[0])
+                    ui.link("🌐 Page Wikipédia", wikis[0]).classes("wiki-link")
 
         format_filter_and_affaires(
             template["sidebar"],

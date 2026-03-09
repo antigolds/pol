@@ -82,8 +82,9 @@ def format_infractions(affaire:EnrichedAffaire) :
 
 def format_party(party:Party) :
     color= party_color(party)
-    light_color = lighten_color(party_color(party), amount=0.4)
-    color_css = f"style='background-color:{light_color}; border: 2px solid {color}'"
+    light_color = lighten_color(color, amount=0.4)
+    txt_color = text_color_for_bg(light_color)
+    color_css = f"style='background-color:{light_color}; border: 2px solid {color}; color:{txt_color}'"
     ui.link(text=party.shortname, target=link_to_party(party)).props(f"title='{party.name}' {color_css}").classes("px-0.2 party")
 
 def format_parties(polit:Politician, label=False):
@@ -101,6 +102,14 @@ def link_to_polit(politician:Politician):
 def link_to_party(party:Party):
     shortname = quote(party.shortname, safe="")
     return f"/parti/{party.id}_{shortname}"
+
+
+def text_color_for_bg(hex_color):
+    """Return white or black text color based on background luminance (WCAG formula)."""
+    color = Color(hex_color)
+    r, g, b = color.rgb
+    luminance = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    return "#fff" if luminance < 0.45 else "#111"
 
 
 def lighten_color(hex_color, amount=0.2):

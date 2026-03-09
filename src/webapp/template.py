@@ -57,7 +57,7 @@ def main_template(title, with_sidebar=True, description=None, is_mobile=False, i
         with sidebar:
             ui.button('Fermer', icon="close", on_click=hide_sidebar).props('size=sm')
 
-        filter_btn = ui.button('Filtres', icon="filter_alt", on_click=show_sidebar).props('size=sm')
+        filter_btn = ui.button('Filtres', icon="filter_alt", on_click=show_sidebar).props('size=sm').classes('filter-btn')
         filter_btn.bind_visibility_from(sidebar, "value", backward=lambda v: not v)
 
     with ui.element("div").classes("main-content"):

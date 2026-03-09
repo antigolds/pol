@@ -95,20 +95,16 @@ def format_item(affaire:EnrichedAffaire):
 
             with ui.element('a').props(f"href='{link_to_polit(affaire.author)}'").classes('realrow affaire-item'):
 
-                # Colonne droite : titre + description
-                with ui.element('div').classes('author'):
+                # Photo
+                if affaire.author.image:
+                    ui.image(affaire.author.image).classes("thumb")
 
-                    # Colonne gauche : photo
-                    with ui.column():
-
-                        if affaire.author.image:
-                            ui.image(affaire.author.image).classes("thumb")
-
+                with ui.element('div').classes('content'):
+                    # Nom + parti en haut
+                    with ui.element('div').classes('author-header'):
                         with ui.element("b"):
                             ui.label(affaire.author.name).classes("author")
-
                         if affaire.party:
                             format_party(affaire.party)
 
-                with ui.element('div').classes('content'):
                     format_affaire(affaire)

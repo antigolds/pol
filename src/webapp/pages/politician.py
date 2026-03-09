@@ -15,8 +15,7 @@ async def politician_page(id, name) :
             title=f"[{TITLE}] Condamnations de {politician.name}",
             with_sidebar=False) :
 
-        with ui.row().style("padding:1em"):
-            ui.link("⬅️ Retour", "/")
+        ui.link("⬅️ Retour", "/").classes("back-link")
 
 
         with ui.element('div').classes('realrow'):
@@ -32,7 +31,7 @@ async def politician_page(id, name) :
                 format_parties(politician)
 
                 html.p(politician.short_description()).classes("p-2")
-                ui.link("🌐 Page Wikipédia", politician.wikipedia)
+                ui.link("🌐 Page Wikipédia", politician.wikipedia).classes("wiki-link")
 
 
         with ui.row().style("border-top: 2px gray solid; margin-top:1em;"):

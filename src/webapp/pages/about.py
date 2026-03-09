@@ -21,5 +21,5 @@ async def about():
 
 @lru_cache
 def load_markdown():
-    with open(MD_FILE) as f:
+    with open(MD_FILE, encoding="utf-8") as f:
         return f.read()

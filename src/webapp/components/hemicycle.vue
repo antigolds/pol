@@ -205,45 +205,6 @@ export default {
         .domain([minYear, maxYear])
         .range([R * this.minInnerRadiusFactor, R])
 
-      // decades
-      const decades = []
-      for (let y = minYear - (minYear % 10) + 10; y <= maxYear; y += 10)
-        decades.push(y)
-
-      decades.forEach(y => {
-        const r = yearRadius(y)
-
-        svg.append("path")
-          .attr("d", d3.arc()
-            .innerRadius(r-2)
-            .outerRadius(r+2)
-            .startAngle(-Math.PI/2)
-            .endAngle(Math.PI/2))
-          .attr("transform", `translate(${cx},${cy})`)
-          .attr("fill", "none")
-          .attr("stroke", "#ccc")
-          .attr("stroke-width", 0.8)
-          .attr("stroke-dasharray", "3,4")
-
-        svg.append("text")
-          .attr("x", cx - r)
-          .attr("y", cy + 14)
-          .attr("text-anchor", "middle")
-          .attr("font-size", "11px")
-          .attr("fill", "#666")
-          .attr("font-family", "sans-serif")
-          .text(y)
-
-        svg.append("text")
-          .attr("x", cx + r)
-          .attr("y", cy + 14)
-          .attr("text-anchor", "middle")
-          .attr("font-size", "11px")
-          .attr("fill", "#666")
-          .attr("font-family", "sans-serif")
-          .text(y)
-      })
-
       //-------------------------
       // scoring scale
       //-------------------------
@@ -261,13 +222,55 @@ export default {
           "d",
           d3
             .arc()
-            .innerRadius(0)
+            .innerRadius(R * this.minInnerRadiusFactor)
             .outerRadius(R)
             .startAngle(-Math.PI / 2)
             .endAngle(Math.PI / 2)
         )
         .attr("transform", `translate(${cx},${cy})`)
         .attr("fill", "#f4f7fb")
+
+      // year gridlines (every 5 years, labels every 10)
+      const gridYears = []
+      for (let y = minYear - (minYear % 5) + 5; y <= maxYear; y += 5)
+        gridYears.push(y)
+
+      gridYears.forEach(y => {
+        const r = yearRadius(y)
+        const isDecade = y % 10 === 0
+
+        svg.append("path")
+          .attr("d", d3.arc()
+            .innerRadius(r)
+            .outerRadius(r)
+            .startAngle(-Math.PI/2)
+            .endAngle(Math.PI/2))
+          .attr("transform", `translate(${cx},${cy})`)
+          .attr("fill", "none")
+          .attr("stroke", "#ddd")
+          .attr("stroke-width", 0.5)
+          .attr("stroke-dasharray", "3,4")
+
+        if (isDecade) {
+          svg.append("text")
+            .attr("x", cx - r)
+            .attr("y", cy + 14)
+            .attr("text-anchor", "middle")
+            .attr("font-size", "11px")
+            .attr("fill", "#666")
+            .attr("font-family", "sans-serif")
+            .text(y)
+
+          svg.append("text")
+            .attr("x", cx + r)
+            .attr("y", cy + 14)
+            .attr("text-anchor", "middle")
+            .attr("font-size", "11px")
+            .attr("fill", "#666")
+            .attr("font-family", "sans-serif")
+            .text(y)
+        }
+      })
 
       // ==== Outline ====
       svg.append("path")
