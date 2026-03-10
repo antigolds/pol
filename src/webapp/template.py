@@ -64,4 +64,4 @@ def main_template(title, with_sidebar=True, description=None, is_mobile=False, i
         yield dict(sidebar=sidebar)
 
     with ui.footer(fixed=False):
-        ui.markdown("Casier Politique - [à propos](/about)")
+        ui.markdown("Casier Politique | [à propos  / méthodologie](/about) | [source & données](https://codeberg.org/raphael-jolivet/crapulopedia) ").style("margin:auto")

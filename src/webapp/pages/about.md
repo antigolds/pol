@@ -48,7 +48,31 @@ Le modèle d'IA utilisé pour extraire les caractéristiques des condamnations e
 
 Ce modèle a tourné via [l'API Infomaniak](https://www.infomaniak.com/fr/hebergement/ai-services/open-source-models), sur leurs serveurs hébergés en Suisse, dans un [data center basse consommation co-générateur de chaleur urbaine](https://news.infomaniak.com/infomaniak-inaugure-un-data-center-revolutionnaire-qui-revalorise-100-de-son-energie-pour-chauffer-des-batiments/).
 
-### 📢 Réclamations
+### 🚧 Biais et limitations connus
+
+Bien que la méthologie exposée ici soit neutre / systématique, il existe des biais dans les données source et sa représentation :
+
+- Les contributeurs réguliers de Wikipédia peuvent être [davantage de gauche](https://authueil.fr/2025/01/22/wikipedia-est-il-de-gauche/) 
+que la population en général. Les informations, toutes sourcées, sont véridiques mais on peut imaginer que les condamnations 
+à droite seront plus facilement / rapidement reportées qu'à gauche.
+
+- Le graphe en hémicycle ne représente pas des députés et ne dit rien du poids électoral réel de chaque groupe : 
+  La représentation choisie ici place de manière uniforme les personnalités sur l'axe gauche / droite, de -90° à +90°, en 
+fonction de l'attribut [alignement politique](https://www.wikidata.org/wiki/Property:P1387) sur [la page WikiData](https://www.wikidata.org/w/index.php?language=en&search=parti+politique+france&title=Special%3ASearch&fulltext=1&ns0=1) des partis dont ils ont été membre.
+Je travaille à des représentations alternatives.
+
+- La catégorie utilisée ["Personnalité politique condamnée"](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Personnalit%C3%A9_politique_condamn%C3%A9e) 
+est assez mal renseignée et laisse passer beaucoup d'élus. Je travaille à un filtre beaucoup plus large, qui ressortirait potentiellement 5x plus de condamnations 
+mais nécessiterait un gros travail collaboratif de validation. 
+
+
+### 📂 Données 
+
+Les données sont librement disponibles, sous licence [CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/) : 
+* au [format json](https://codeberg.org/raphael-jolivet/crapulopedia/src/branch/main/data/out/politicians)
+* au [format CSV](https://codeberg.org/raphael-jolivet/crapulopedia/src/branch/main/data/out/affaires-out.csv)
+
+### 📢 Signaler une erreur / un manque 
 
 Vous avez relevé une erreur sur ce site ? Avant toute réclamation, merci de vérifier le contenu de la page Wikipédia associée.
 
@@ -71,5 +95,15 @@ Ce site ne collecte aucune donnée personnelle.
 Les informations données sur ce site sont à titre informatif, proviennent de Wikipédia et peuvent contenir des erreurs (de source ou de transcription).  
 
 
+### 🌐 Services similaires
+
+#### Poligraph
+
+Le site [Poligraph](https://poligraph.fr/statistiques), sorti depuis peu, est bien plus complet. vous y trouverez :
+* Les **affaires judiciaires** : y compris en attente de jugement.
+* Les **déclarations de patrimoine**
+* Les **votes** 
+* Du **fact-checking**
+* ...
 
 
