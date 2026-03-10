@@ -183,7 +183,7 @@ class Filters:
         date_range = ui.range(
             min=config.MIN_YEAR,
             max=config.MAX_YEAR,
-
+            step=10,
             value=dict(
                 min=self.min_year,
                 max=self.max_year)).props("label")
@@ -194,7 +194,11 @@ class Filters:
             self.max_year = date_range.value["max"]
             self.do_update()
 
-        date_range.on("change", on_change, throttle=0.5, leading_events=False)
+        date_range.on("change",
+            on_change,
+            throttle=0.5,
+            leading_events=False,
+            trailing_events=True)
 
 
     def do_update(self):
