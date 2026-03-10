@@ -100,6 +100,7 @@ Les informations données sur ce site sont à titre informatif, proviennent de W
 #### Poligraph
 
 Le site [Poligraph](https://poligraph.fr/statistiques), sorti depuis peu, est bien plus complet. vous y trouverez :
+
 * Les **affaires judiciaires** : y compris en attente de jugement.
 * Les **déclarations de patrimoine**
 * Les **votes** 
