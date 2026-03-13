@@ -12,11 +12,11 @@ async def asynch_cache_test(name, foo):
 
 
 @ui.page('/async_slider', cache=True)
-async def async_slider():
+async def async_range():
 
     time.sleep(1)
     ui.markdown(f"# async slider")
-    slider = ui.slider(min=1, max=10, step=1, value=5, on_change=lambda e: ui.label("Changed"))
+    slider = ui.range(min=1, max=10, step=1, on_change=lambda e: ui.label("Changed"), throttle=1)
 
 @ui.page('/sync/{name}', cache=True, extra_params=dict(foo=lambda _ : 'bar'))
 def synch_cache_test(name, foo):

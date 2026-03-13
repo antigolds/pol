@@ -2,6 +2,8 @@
 
 import logging
 import os
+from logging import LoggerAdapter
+
 import rich.box
 import rich.traceback
 from rich.panel import Panel
@@ -12,12 +14,12 @@ import builtins
 
 SUCCESS=70
 
+
+
 print("INIT LOGGER")
 
 def in_jupyter_env():
     return any(k in os.environ for k in ['JPY_PARENT_PID', 'JUPYTERHUB_USER', 'JUPYTER_PATH'])
-
-
 
 # Récupérer le niveau de log depuis la variable d'environnement KLOGLEVEL
 level_name = os.getenv("LOGLEVEL", "INFO").upper()
@@ -33,6 +35,7 @@ _console = Console(
 logger = logging.getLogger("crapulopedia")
 logger.setLevel(level)
 logger.propagate = False
+
 
 
 if not in_jupyter_env():

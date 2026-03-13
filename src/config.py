@@ -5,6 +5,7 @@ from datetime import datetime
 
 load_dotenv()
 
+
 NAN = float('nan')
 
 WIKI_AGENT = "Crapulopedia (raph@rjo.name)"

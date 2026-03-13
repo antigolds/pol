@@ -9,6 +9,7 @@ sys.path.append("./src")
 from config import PROJECT_PATH
 
 from nicegui import ui, app
+from log import logger
 
 def setup() :
     app.add_static_files('/static', os.path.join(PROJECT_PATH, "static/"))
@@ -32,9 +33,11 @@ if __name__ in {"__main__", "__mp_main__"}:
 
     args = parser.parse_args()
 
-    print("PORT", args.port)
+    logger.name = str(args.port)
 
     log_level = "debug" if ENV=="DEV" else "warning"
+
+
 
     # ton code async / thread
     ui.run(

@@ -180,26 +180,29 @@ class Filters:
     def display_date_range(self):
         ui.label("Date").classes("font-bold")
 
-        date_range = ui.range(
-            min=config.MIN_YEAR,
-            max=config.MAX_YEAR,
-            step=10,
-            value=dict(
-                min=self.min_year,
-                max=self.max_year)).props("label")
-
-
-        def on_change():
-            self.min_year = date_range.value["min"]
-            self.max_year = date_range.value["max"]
+        def do_change(min_year=None, max_year=None):
+            if min_year:
+                self.min_year = int(min_year)
+            if max_year:
+                self.max_year = int(max_year)
             self.do_update()
 
-        date_range.on("change",
-            on_change,
-            throttle=0.5,
-            leading_events=False,
-            trailing_events=True)
+        with ui.row():
 
+            years = list(range(config.MIN_YEAR, config.MAX_YEAR+10, 10))
+            years = years[::-1]
+
+            ui.select(
+                label="de",
+                options=[str(year) for year in years if year < self.max_year],
+                value=str(self.min_year),
+                on_change=lambda e: do_change(min_year=e.value))
+
+            ui.select(
+                label="à",
+                options=[str(year) for year in years if year > self.min_year],
+                value=str(self.max_year),
+                on_change=lambda e: do_change(max_year=e.value))
 
     def do_update(self):
         self.display.refresh()
