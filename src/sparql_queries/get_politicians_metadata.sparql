@@ -1,0 +1,33 @@
+# Filters french politicians only
+# Returns birth/date year and wikipedia pages
+
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+PREFIX schema: <http://schema.org/>
+
+SELECT ?id ?birth ?death ?wikipedia ?nationalityLabel WHERE {
+  VALUES ?id { IDS }
+
+  ?id wdt:P106 wd:Q82955;   # Politician
+      wdt:P27 ?nationality.
+
+  OPTIONAL {
+    ?id wdt:P569 ?birthDate .
+    BIND(YEAR(?birthDate) AS ?birth)
+  }
+
+  OPTIONAL {
+    ?id wdt:P570 ?deathDate .
+    BIND(YEAR(?deathDate) AS ?death)
+  }
+
+  OPTIONAL {
+    ?wikipedia schema:about ?id ;
+               schema:isPartOf <https://fr.wikipedia.org/> .
+  }
+
+
+   SERVICE wikibase:label { bd:serviceParam wikibase:language "fr". }
+}

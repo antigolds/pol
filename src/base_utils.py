@@ -1,6 +1,7 @@
 import re
 from datetime import datetime
 
+from six import StringIO
 from unidecode import unidecode
 
 from log import warning
@@ -36,16 +37,30 @@ def strip_accents(s):
 def chunk_list(lst, chunk_size):
     return [lst[i:i + chunk_size] for i in range(0, len(lst), chunk_size)]
 
+def _sort_list_of_dict(items:list[dict]):
+    if not items:
+        return []
+
+    keys = list(items[0].keys())
+    return sorted(items, key=lambda d: tuple(d.get(k) for k in keys))
+
+def serialize_csv(items: list[dict]) -> str:
+    res = StringIO()
+
+    items = _sort_list_of_dict(items)
+
+    writer = csv.DictWriter(res, fieldnames=items[0].keys())
+    writer.writeheader()
+    writer.writerows(items)
+    return res.getvalue()
+    return _sort_list_of_dict(res)
+
 def dump_result(outfile,  items):
-
     with open(outfile, "w") as f:
-        writer = csv.DictWriter(f, fieldnames=items[0].keys())
-
-        writer.writeheader()
-        writer.writerows(items)
+        f.write(serialize_csv(items))
 
 def load_from_csv(filename) :
-    with open(filename, "r") as f:
+    with open(str(filename), "r") as f:
         reader = csv.DictReader(f)
         return list(reader)
 

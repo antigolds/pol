@@ -24,12 +24,16 @@ def sort_set(js_val, key=None):
     return js_val
 
 
-def save_parties(parties:Dict[str, Party]):
+def serialize_parties(parties:Dict[str, Party]):
 
     data = {party.id: party.to_dict() for party in parties.values()}
     data = sort_set(data)
+    return json.dumps(data, indent=2)
+
+
+def save_parties(parties:Dict[str, Party]):
     with open(PARTY_FILENAME, "w") as f:
-        json.dump(data, f, indent=2)
+        f.write(serialize_parties(parties))
 
 
 class Parties:

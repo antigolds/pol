@@ -1,3 +1,4 @@
+import time
 from types import SimpleNamespace
 
 import requests
@@ -12,14 +13,15 @@ from datetime import datetime
 from model import Politician
 
 LANG = "fr"
-WIKI_URL = "https://fr.wikipedia.org/w/api.php"
+WIKI_URL = f"https://{LANG}.wikipedia.org/w/api.php"
+PAGE_SIZE=100
 
 wapi = wikipediaapi.Wikipedia(
     user_agent=WIKI_AGENT,
     language=LANG,
     extract_format=wikipediaapi.ExtractFormat.WIKI)
 
-@cache()
+
 def get_cat_members(cat_name):
     """List all pages members of a Wikimedia category"""
 
@@ -50,25 +52,16 @@ def get_last_update(title) :
             res += get_last_update(chunk)
         return res
 
-    url = WIKI_URL
     params = {
-        "action": "query",
         "prop": "revisions",
         "rvprop": "timestamp|user|comment",
         "titles": "|".join(titles),
-        "format": "json"
     }
 
     if len(titles)==1:
         params.update({"rvlimit": 1})
 
-    headers = {
-        "User-Agent": WIKI_AGENT
-    }
-
-    r = requests.get(url, params=params, headers=headers)
-
-    result = r.json()["query"]
+    result = _query_wikipedia_api(**params)
 
     normalized = {item:item for item in titles}
     if "normalized" in result:
@@ -90,10 +83,6 @@ def get_last_update(title) :
         return res
     else :
         return res[0]
-
-
-
-
 
 def _get_section_text(section: WikipediaPageSection) :
     """There's a bug in Wikipedia API that it in section.text the congtent of the subsections """
@@ -143,8 +132,6 @@ def get_sections(title):
     page = wapi.page(title)
     return SimpleNamespace(sections=page.sections, text=page.text)
 
-
-
 def extract_sections(title, words=CONDEMN_WORDS, whole_section=True) :
 
     print("Fetching sections from wikipedia")
@@ -163,9 +150,6 @@ def extract_sections(title, words=CONDEMN_WORDS, whole_section=True) :
 
     return _rec(page, 1)
 
-
-
-
 @cache()
 def get_summary(title) :
     page = wapi.page(title)
@@ -179,52 +163,62 @@ def get_url(title) :
 
 @cache()
 def get_wikidata_id(titre):
-
-    url = f"https://{LANG}.wikipedia.org/w/api.php"
-    params = {
-        "action": "query",
-        "titles": titre,
-        "prop": "pageprops",
-        "format": "json"
-    }
-
-    headers = {"User-Agent": WIKI_AGENT}
-
-    response = requests.get(url, params=params, headers=headers)
-
-    try:
-        data = response.json()
-    except:
-        raise ValueError("invalid json ", response.text)
-
-    pages = data["query"]["pages"]
-    wikidata_id = list(pages.values())[0]["pageprops"]["wikibase_item"]
-
-    return wikidata_id
+    res = _query_wikipedia_api(titles=titre, prop="pageprops")
+    pages = res["pages"]
+    return list(pages.values())[0]["pageprops"]["wikibase_item"]
 
 @cache()
 def get_thumbnail(title, size=400):
 
-    url = f"https://{LANG}.wikipedia.org/w/api.php"
-    params = {
-        "action": "query",
-        "titles": title,
-        "prop": "pageimages",
-        "format": "json",
-        "pithumbsize" : size,
-    }
-    headers = {
-        "User-Agent": WIKI_AGENT
-    }
+    res = _query_wikipedia_api(
+        titles=title,
+        prop="pageimages",
+        pithumbsize=size)
 
-    r = requests.get(url, params=params, headers=headers)
-    r.raise_for_status()
-    data = r.json()
-
-    pages = data.get("query", {}).get("pages", {})
+    pages = res.get("pages", {})
     if not pages:
         return None
 
     page = next(iter(pages.values()))
     thumbnail = page.get("thumbnail", {})
     return thumbnail.get("source")
+
+
+def search_in_cat(query, cat):
+    res =  _query_wikipedia_api(
+        list="search",
+        srsearch=f'{query} deepcat:"{cat}"',
+        paged=True)
+    for page in res :
+        for item in page["search"]:
+            yield item
+
+
+def _query_wikipedia_api(sleep_time=0.5, paged=False, **params) :
+
+    def inner_generator():
+        headers = {
+            "User-Agent": WIKI_AGENT
+        }
+
+        params["format"] = "json"
+        params["srlimit"] = PAGE_SIZE
+        params["action"] = "query"
+
+        while True:
+            res = requests.get(WIKI_URL, params=params, headers=headers)
+            res.raise_for_status()
+            try :
+                res = res.json()
+            except:
+                raise ValueError("invalid json ", res.text)
+
+            yield res.get("query", {})
+
+            if not paged or "continue" not in res:
+                return
+
+            params.update(res["continue"])
+            time.sleep(sleep_time)
+
+    return inner_generator() if paged else list(inner_generator())[0]

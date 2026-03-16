@@ -1,0 +1,9 @@
+[project]
+name = "casier_politique"
+version = "0.1.0"
+requires-python = ">=3.12.3"
+dependencies = ["pytask"]
+
+
+[tool.pytask.ini_options]
+paths = ["src/tasks"]

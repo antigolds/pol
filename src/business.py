@@ -21,7 +21,6 @@ from party import Parties, save_parties
 from positions import compute_politician_position, compute_party_position
 from webapp.pages import politician
 from wikidata import fetch_politicians_with_convictions, fetch_positions, fetch_party_memberships_from_wiki, sparql
-from wikidata import filter_french_politician
 from wikipedia import get_thumbnail, get_summary, get_url, extract_sections, get_cat_members, get_wikidata_id
 from wme_utils import get_infobox
 
@@ -133,8 +132,11 @@ def add_party_memberships(parties : Parties, politician:Politician):
 
     politician.memberships = res
 
-def merge_politicians(wikidata, wikipedia)  :
-    """ Retuns list <id, name>"""
+def merge_politicians(wikidata:list[dict], wikipedia:list[dict])  :
+    """ Retuns list of dict<id, name>"""
+
+    wikidata = {item["id"] : item["name"] for item in wikidata}
+    wikipedia = {item["id"]: item["name"] for item in wikipedia}
 
     keys1 = set(wikidata.keys())
     keys2 = set(wikipedia.keys())
@@ -436,12 +438,7 @@ def get_convicted_list_from_wikipedia() -> Dict[str, str] :
     """
     pages = get_cat_members(ROOT_CAT)
     res = {get_wikidata_id(page) : page for page in pages}
-
-    # Filter only french politicians
-    ids = list(res.keys())
-    filtered_ids = set(filter_french_politician(ids))
-
-    return {id : page for id, page in res.items() if id in filtered_ids}
+    return res
 
 
 GET_PARTY_LIST_QUERY= f"get_party_list.sparql"
@@ -560,8 +557,7 @@ def fetch_parties() -> dict[str, Party]:
     return res
 
 
-def process_parties() -> Parties :
+def process_parties()  :
     "Fetcth partiesn, save them and return a Parties object"
     parties = fetch_parties()
     save_parties(parties)
-    return Parties(parties)

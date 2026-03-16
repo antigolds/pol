@@ -1,5 +1,6 @@
 import os
 import time
+from collections import defaultdict
 from typing import List, Dict
 from urllib.error import HTTPError
 from urllib.parse import unquote
@@ -20,12 +21,12 @@ WIKIDATA_ENDPOINT= "https://query.wikidata.org/sparql"
 
 GET_CONVICTIONS_QUERY = f"get_convictions.sparql"
 GET_CONVICTED_LIST_QUERY = f"get_convicted_list.sparql"
-FILTER_FRENCH_POLITICIAN = f"filter_french_politician.sparql"
+GET_POLITICIANS_METADATA = f"get_politicians_metadata.sparql"
 GET_POSITIONS_QUERY = f"get_positions.sparql"
 GET_PARTY_QUERY = f"get_party.sparql"
 
-@cache()
-def sparql(query_filename, max_retries=5, default_wait=5, **params) :
+
+def sparql(query_filename, max_retries=5, default_wait=5, groupby=None, **params) :
 
     filename = os.path.join(SPARQL_PATH, query_filename)
 
@@ -42,7 +43,36 @@ def sparql(query_filename, max_retries=5, default_wait=5, **params) :
         sparql.setMethod(POST)
         sparql.setReturnFormat(JSON)
         res = sparql.query().convert()["results"]["bindings"]
-        return list({key: val["value"] for key, val in item.items()} for item in res)
+
+        rows = [{k: v["value"] for k, v in item.items()} for item in res]
+
+        # Normalize columns
+        all_cols = set()
+        for r in rows:
+            all_cols.update(r.keys())
+
+        for r in rows:
+            for col in all_cols:
+                if not col in r:
+                    r[col] = None
+
+        if not groupby:
+            return rows
+
+        grouped = defaultdict(lambda: defaultdict(set))
+        for row in rows:
+            key = row[groupby]
+            for col, val in row.items():
+                grouped[key][col].add(val)
+
+        # Collapse singletons to scalars
+        final_res = []
+        for key_vals in grouped.values():
+            processed = {col: list(vals)[0] if len(vals) == 1 else list(vals)
+                         for col, vals in key_vals.items()}
+            final_res.append(processed)
+
+        return final_res
 
     for attempt in range(max_retries):
         try:
@@ -77,13 +107,27 @@ def get_convicted_list_from_wikidata() :
     return {_parse_id(item["person"]) : cleanup_wikiurl(item["wikipedia"]) for item in res}
 
 
-def filter_french_politician(ids: List[str]) :
-    ids_clause = " ".join(f"wd:{id_}" for id_ in ids)
-    res = sparql(FILTER_FRENCH_POLITICIAN, IDS=ids_clause, MIN_YEAR=MIN_BIRTH_YEAR)
+def get_politician_metadata(politicians: List[dict]) :
 
-    dump_result(OUT_PATH + "/wikidata_out.csv", res)
+    politicians = {item["id"]: item for item in politicians}
 
-    return [_parse_id(item["person"]) for item in res]
+    ids_clause = " ".join(f"wd:{id}" for id in politicians.keys())
+
+    results = sparql(
+        GET_POLITICIANS_METADATA,
+        IDS=ids_clause,
+        groupby="id")
+
+    # Merge results
+    for res in results:
+        id =_parse_id(res["id"])
+        polit = politicians[id]
+        for key in res.keys():
+            if key == "id":
+                continue
+            polit[key] = res[key]
+
+    return list(politicians.values())
 
 
 
