@@ -1,6 +1,7 @@
 /.env
 data/out/politicians/v*
 data/cache/*
+__pycache__
 /tmp/*
 tokenstore.json
 profile.json

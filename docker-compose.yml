@@ -11,7 +11,7 @@ services:
       - .env
     networks:
       mynet:
-        ipv4_address: 172.20.0.10  # IP statique
+        ipv4_address: 172.100.0.10  # IP statique
 
 
   nginx:
@@ -26,20 +26,20 @@ services:
     networks:
       - mynet
 
-  caddy:
-    image: caddy:2
-    restart: unless-stopped
-    ports:
-      - "${PORT:-80}:80"
-      - "${HTTPS_PORT:-443}:443"
-    depends_on:
-      - nginx
-    volumes:
-      - ./caddy/Caddyfile-${ENV:-prod}:/etc/caddy/Caddyfile
-      - ./caddy/data:/data
-      - ./caddy/config:/config
-    networks:
-      - mynet
+  #caddy:
+  #  image: caddy:2
+  #  restart: unless-stopped
+  #  ports:
+  #    - "${PORT:-80}:80"
+  #    - "${HTTPS_PORT:-443}:443"
+  #  depends_on:
+  #    - nginx
+  #  volumes:
+  #    - ./caddy/Caddyfile-${ENV:-prod}:/etc/caddy/Caddyfile
+  #    - ./caddy/data:/data
+  #    - ./caddy/config:/config
+  #  networks:
+  #    - mynet
 
 networks:
   mynet:
@@ -47,4 +47,4 @@ networks:
     ipam:
       driver: default
       config:
-        - subnet: 172.20.0.0/16
+        - subnet: 172.100.0.0/16
